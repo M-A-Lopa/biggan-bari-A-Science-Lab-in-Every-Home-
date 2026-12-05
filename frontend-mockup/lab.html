@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · কেন? ল্যাব</title>
+<meta name="description" content="Biggan Bari: offline, Bangla-first science learning for SSC students. Static Round 1 mockup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+
+a{color:#3B2A1E}a:hover{color:#3B2A1E}
+.plank{background:#F7E7C4;border:3px solid #3B2A1E;box-shadow:inset 0 -3px 0 #E2C98F,0 3px 0 #3B2A1E}
+.wood{background:#9A6534;border:3px solid #3B2A1E;box-shadow:inset 0 0 0 2px #C48A4E,0 3px 0 #3B2A1E}
+.ol{color:#FFFFFF;text-shadow:0 2px 0 #3B2A1E,2px 0 0 #3B2A1E,-2px 0 0 #3B2A1E,0 -2px 0 #3B2A1E,1.5px 1.5px 0 #3B2A1E,-1.5px 1.5px 0 #3B2A1E,1.5px -1.5px 0 #3B2A1E,-1.5px -1.5px 0 #3B2A1E}
+.ab{border:0;padding:0;background:transparent;cursor:pointer;font-family:inherit}
+.rb{width:40px;height:40px;border-radius:50%;border:3px solid #3B2A1E;font-family:inherit;font-size:24px;font-weight:800;line-height:1;color:#3B2A1E;display:flex;align-items:center;justify-content:center;padding:0 0 3px;cursor:pointer;box-shadow:inset 0 -5px 0 rgba(0,0,0,0.18),inset 0 3px 0 rgba(255,255,255,0.5),0 3px 0 #3B2A1E}
+@keyframes swing{0%{transform:rotate(15deg)}50%{transform:rotate(-15deg)}100%{transform:rotate(15deg)}}
+@media (prefers-reduced-motion: reduce){.swing{animation:none !important}}
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage"></div></div></div>
+<template id="screen">
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #9BCB5B; font-family: 'Baloo Da 2', sans-serif; color: #3B2A1E">
+  <svg aria-hidden="true" width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0">
+    <sc-for list="{{shapes}}" as="s" hint-placeholder-count="0">
+      <path d="{{s.d}}" fill="{{s.f}}" stroke="{{s.s}}" stroke-width="{{s.w}}" opacity="{{s.o}}" stroke-linejoin="round" stroke-linecap="round"></path>
+    </sc-for>
+    <g class="swing" style="{{swingStyle}}">
+      <line x1="{{pivX}}" y1="{{pivY}}" x2="{{pivX}}" y2="{{bobY}}" stroke="#3B2A1E" stroke-width="2.2"></line>
+      <circle cx="{{pivX}}" cy="{{bobY}}" r="{{bobR}}" fill="#E0A92A" stroke="#3B2A1E" stroke-width="2.4"></circle>
+      <circle cx="{{bobHX}}" cy="{{bobHY}}" r="{{bobHR}}" fill="#FFF1B8"></circle>
+    </g>
+  </svg>
+
+  <div style="{{boardStyle}}">
+    <div style="font-size: 13px; font-weight: 700; line-height: 1.3; color: #F4F1E8">বল ভারী হলে দোলক কি দ্রুত দুলবে?</div>
+    <div style="display: flex; gap: 8px; margin-top: 5px">
+      <button type="button" class="ab" onClick="{{pickYes}}" aria-pressed="{{yesPressed}}" style="{{yesStyle}}">হ্যাঁ, দ্রুত</button>
+      <button type="button" class="ab" onClick="{{pickNo}}" aria-pressed="{{noPressed}}" style="{{noStyle}}">না, একই</button>
+    </div>
+  </div>
+  <sc-if value="{{discovered}}" hint-placeholder-val="{{false}}">
+    <svg aria-label="বিজ্ঞান বাড়ি ব্যাজ" role="img" width="46" height="58" viewBox="0 0 46 58" style="{{medalStyle}}"><path d="M12 30 L6 56 L16 50 L22 57 L26 32 Z" fill="#E2553A" stroke="#3B2A1E" stroke-width="2.4" stroke-linejoin="round"/><path d="M34 30 L40 56 L30 50 L24 57 L20 32 Z" fill="#2FA7A0" stroke="#3B2A1E" stroke-width="2.4" stroke-linejoin="round"/><circle cx="23" cy="20" r="17" fill="#FFC93C" stroke="#3B2A1E" stroke-width="3"/><path d="M23 9 L26.5 16.5 L34.5 17.3 L28.4 22.6 L30.3 30.5 L23 26.4 L15.7 30.5 L17.6 22.6 L11.5 17.3 L19.5 16.5 Z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8" stroke-linejoin="round"/></svg>
+  </sc-if>
+
+  <sc-for list="{{weights}}" as="w" hint-placeholder-count="3">
+    <button type="button" class="ab" onClick="{{w.pick}}" aria-label="{{w.aria}}" aria-pressed="{{w.pressed}}" style="{{w.hit}}"></button>
+    <span class="plank" style="{{w.tag}}">{{w.label}}</span>
+  </sc-for>
+
+  <button type="button" class="ab" onClick="{{record}}" aria-label="স্টপওয়াচ চাপো, সময় খাতায় লেখো" style="{{swBtn}}"></button>
+  <div style="{{swDigits}}">{{tText}}</div>
+
+  <button type="button" class="rb" onClick="{{shorter}}" aria-label="সুতা ছোট করো" style="{{minusStyle}}">−</button>
+  <button type="button" class="rb" onClick="{{longer}}" aria-label="সুতা লম্বা করো" style="{{plusStyle}}">+</button>
+  <div class="plank" style="{{lenTag}}">সুতা {{lText}} m</div>
+
+  <div style="{{bookStyle}}">
+    <div style="font-size: 13px; font-weight: 800; color: #B4441F; line-height: 1.25">ভুলের খাতা · পরীক্ষা</div>
+    <sc-for list="{{rows}}" as="r" hint-placeholder-count="3"><div style="font-size: 13px; font-weight: 700; color: #24467A; line-height: 1.3; border-bottom: 1px solid #B9D3EA">{{r.text}}</div></sc-for>
+  </div>
+
+  <div class="plank" style="{{bubbleStyle}}">
+    <div style="font-size: 12px; font-weight: 800; color: #2FA7A0; line-height: 1.2">বন্ধু বট</div>
+    <div style="font-size: 14px; font-weight: 700; line-height: 1.35">{{botSays}}</div>
+  </div>
+
+  <div style="position: absolute; left: 10px; top: 10px; right: 10px; display: flex; align-items: center; gap: 8px">
+    <a href="index.html" class="wood" aria-label="মানচিত্রে ফিরে যাও" style="width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#3B2A1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5 L8 12 L15 19" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <div class="plank" style="flex: 1; border-radius: 12px; padding: 2px 10px 3px; text-align: center">
+      <div style="font-size: 15px; font-weight: 800; line-height: 1.15">উঠানের বিজ্ঞান ঘর</div>
+      <div style="font-size: 11.5px; font-weight: 700; line-height: 1.15; color: #B4441F">কেন? ল্যাব · দোলকের রহস্য</div>
+    </div>
+    <div class="plank" style="display: flex; align-items: center; gap: 4px; border-radius: 10px; padding: 0 8px 0 4px; height: 30px; flex: none">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 32 32"><path d="M16 2 L20 11 L30 12 L22.5 19 L25 29 L16 24 L7 29 L9.5 19 L2 12 L12 11 Z" fill="#62C7FF" stroke="#3B2A1E" stroke-width="2.8" stroke-linejoin="round"/></svg>
+      <span style="font-size: 15px; font-weight: 800">১২</span>
+    </div>
+  </div>
+
+  <div class="wood" style="position: absolute; left: 8px; right: 8px; bottom: 12px; border-radius: 16px; padding: 8px 8px 10px">
+    <div style="display: flex; gap: 6px">
+      <div class="plank" style="flex: 1; border-radius: 10px; padding: 1px 6px 3px; text-align: center"><div style="font-size: 12px; font-weight: 700; line-height: 1.2">সুতা L</div><div style="font-size: 19px; font-weight: 800; line-height: 1.15">{{lText}} m</div></div>
+      <div class="plank" style="flex: 1; border-radius: 10px; padding: 1px 6px 3px; text-align: center"><div style="font-size: 12px; font-weight: 700; line-height: 1.2">বলের ভর</div><div style="font-size: 19px; font-weight: 800; line-height: 1.15">{{mText}} g</div></div>
+      <div class="plank" style="flex: 1.3; border-radius: 10px; padding: 1px 6px 3px; text-align: center; background: {{formulaBg}}"><div style="font-size: 12px; font-weight: 700; line-height: 1.2">সূত্র</div><div style="font-size: 17px; font-weight: 800; line-height: 1.3; white-space: nowrap">{{formula}}</div></div>
+    </div>
+    <button type="button" class="ol" onClick="{{record}}" style="margin-top: 10px; width: 100%; height: 54px; border-radius: 14px; background: #5DBB46; border: 3px solid #3B2A1E; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-weight: 800; font-size: 19px; cursor: pointer; box-shadow: inset 0 -6px 0 #3E9A34, inset 0 3px 0 #8FE070, 0 4px 0 #3B2A1E">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="8.5" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="2"/><path d="M12 13.5 V8.5 M9.5 2.5 H14.5" stroke="#3B2A1E" stroke-width="2.2" stroke-linecap="round"/></svg>ঘড়ি চাপো, সময় লেখো</button>
+  </div>
+</div>
+</template>
+<script src="assets/js/stage.js"></script>
+<script src="assets/js/screen-runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { len: 1, mass: 200, guess: null, trials: [{ len: 1, mass: 50 }] };
+  }
+  period(Lm) { return 2 * Math.PI * Math.sqrt(Lm / 9.8); }
+  renderVals() {
+    const SX = 34, SD = 25, SH = 30, oy = 72;
+    const INK = '#3B2A1E';
+    const P = (x, y, z) => [x * SX, oy + y * SD - (z || 0) * SH];
+    const f1 = (v) => (Math.round(v * 10) / 10).toString();
+    const L = []; let n = 0;
+    const pathOf = (a) => 'M' + a.map((p) => f1(p[0]) + ' ' + f1(p[1])).join(' L');
+    const raw = (k, d, f, s, w, o) => L.push({ k, i: n++, d, f: f || 'none', s: s || 'none', w: w || 0, o: o == null ? 1 : o });
+    const poly = (k, a, f, s, w, o) => raw(k, pathOf(a) + ' Z', f, s === undefined ? INK : s, w == null ? 1.6 : w, o);
+    const line = (k, a, s, w, o) => raw(k, pathOf(a), 'none', s, w, o);
+    const E = (cx, cy, rx, ry) => 'M' + f1(cx - rx) + ' ' + f1(cy) + ' a' + f1(rx) + ' ' + f1(ry) + ' 0 1 0 ' + f1(2 * rx) + ' 0 a' + f1(rx) + ' ' + f1(ry) + ' 0 1 0 ' + f1(-2 * rx) + ' 0 Z';
+    const ell = (k, cx, cy, rx, ry, f, s, w, o) => raw(k, E(cx, cy, rx, ry), f, s, w, o);
+    const shadow = (k, x, y, rx, ry) => { const p = P(x, y, 0); ell(k, p[0], p[1], rx, ry, '#2E4A1A', null, 0, 0.22); };
+    let seed = 11;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const smooth = (pts) => {
+      let d = 'M' + f1(pts[0][0]) + ' ' + f1(pts[0][1]);
+      for (let i = 0; i < pts.length - 1; i++) {
+        const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+        d += ' C' + f1(p1[0] + (p2[0] - p0[0]) / 6) + ' ' + f1(p1[1] + (p2[1] - p0[1]) / 6) + ' ' + f1(p2[0] - (p3[0] - p1[0]) / 6) + ' ' + f1(p2[1] - (p3[1] - p1[1]) / 6) + ' ' + f1(p2[0]) + ' ' + f1(p2[1]);
+      }
+      return d;
+    };
+    // front face (facing camera) and top face
+    const box = (x, y, z, w, d, h, top, front, k) => {
+      poly(k, [P(x, y + d, z), P(x + w, y + d, z), P(x + w, y + d, z + h), P(x, y + d, z + h)], front);
+      poly(k, [P(x, y, z + h), P(x + w, y, z + h), P(x + w, y + d, z + h), P(x, y + d, z + h)], top);
+    };
+    const faceRect = (k, x0, x1, yy, z0, z1, f, s, w) => poly(k, [P(x0, yy, z0), P(x1, yy, z0), P(x1, yy, z1), P(x0, yy, z1)], f, s, w);
+    const cyl = (k, x, y, r, z0, h, side, top, bands) => {
+      const b = P(x, y, z0), t = P(x, y, z0 + h), rx = r * SX, ry = r * SD;
+      raw(k, 'M' + f1(b[0] - rx) + ' ' + f1(t[1]) + ' L' + f1(b[0] - rx) + ' ' + f1(b[1]) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(b[1]) + ' L' + f1(b[0] + rx) + ' ' + f1(t[1]) + ' Z', side, INK, 1.6);
+      (bands || []).forEach((bd) => { const ya = P(x, y, z0 + bd[1])[1], yb = P(x, y, z0 + bd[0])[1]; raw(k, 'M' + f1(b[0] - rx) + ' ' + f1(ya) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(ya) + ' L' + f1(b[0] + rx) + ' ' + f1(yb) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 1 ' + f1(b[0] - rx) + ' ' + f1(yb) + ' Z', bd[2], INK, 1.2); });
+      raw(k, 'M' + f1(b[0] + rx * 0.4) + ' ' + f1(t[1] + ry * 0.92) + ' L' + f1(b[0] + rx * 0.4) + ' ' + f1(b[1] + ry * 0.92) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(b[1]) + ' L' + f1(b[0] + rx) + ' ' + f1(t[1]) + ' Z', '#000000', null, 0, 0.13);
+      line(k, [[b[0] - rx * 0.55, t[1] + ry + 2], [b[0] - rx * 0.55, b[1] + ry * 0.6]], '#FFFFFF', 2.4, 0.5);
+      ell(k, t[0], t[1], rx, ry, top, INK, 1.6);
+    };
+    const puffs = (k, x0, y0, list) => list.forEach((c) => { ell(k, x0 + c[0], y0 + c[1], c[2] + 1.5, c[2] * 0.85 + 1.5, '#C9D3D8', null, 0, 0.9); ell(k, x0 + c[0] - 1, y0 + c[1] - 1.5, c[2], c[2] * 0.85, '#FFFFFF', null, 0, 0.95); });
+    const canopy = (k, cx, cy, s, blobs, dark, mid, light) => {
+      blobs.forEach((b) => ell(k, cx + b[0] * s, cy + b[1] * s, b[2] * s, b[2] * s * 0.9, dark, INK, 3.4));
+      blobs.forEach((b) => ell(k, cx + b[0] * s, cy + b[1] * s, b[2] * s, b[2] * s * 0.9, dark));
+      blobs.forEach((b) => ell(k, cx + b[0] * s - 2 * s, cy + b[1] * s - 3 * s, b[2] * s * 0.74, b[2] * s * 0.62, mid));
+      blobs.forEach((b) => ell(k, cx + b[0] * s - 4.5 * s, cy + b[1] * s - 6 * s, b[2] * s * 0.28, b[2] * s * 0.22, light, null, 0, 0.9));
+    };
+    const tree = (x, y, s, kind) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.35, y + 0.15, 22 * s, 8 * s);
+      raw(k, 'M' + f1(b[0] - 4 * s) + ' ' + f1(b[1]) + ' L' + f1(b[0] - 3 * s) + ' ' + f1(b[1] - 26 * s) + ' L' + f1(b[0] + 3 * s) + ' ' + f1(b[1] - 26 * s) + ' L' + f1(b[0] + 4 * s) + ' ' + f1(b[1]) + ' Z', '#8A5A30', INK, 1.5);
+      const blobs = [[-11, 2, 12], [11, 2, 12], [0, -9, 14], [-5, 8, 11], [7, 8, 11]];
+      if (kind === 'mango') canopy(k, b[0], b[1] - 36 * s, s, blobs, '#2C8A3E', '#3FAE48', '#8FE070');
+      else if (kind === 'sal') canopy(k, b[0], b[1] - 34 * s, s, [[-8, 2, 11], [8, 2, 11], [0, -8, 12]], '#3A8F3A', '#56B54A', '#A7E57A');
+      else canopy(k, b[0], b[1] - 36 * s, s, blobs, '#2F7F45', '#46A055', '#9BD98A');
+      if (kind === 'mango') [[-8, -2], [6, 4], [2, -12]].forEach((m) => { ell(k, b[0] + m[0] * s, b[1] - 36 * s + m[1] * s, 2.6 * s, 3.2 * s, '#FFB531', INK, 1); });
+    };
+    const palm = (x, y, s) => {
+      const b = P(x, y, 0), k = y, t = [b[0] + 8 * s, b[1] - 70 * s];
+      shadow(k - 0.01, x + 0.6, y + 0.15, 20 * s, 6 * s);
+      raw(k, 'M' + f1(b[0] - 3.5 * s) + ' ' + f1(b[1]) + ' Q' + f1(b[0] - 2 * s) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(t[0] - 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(t[0] + 2.5 * s) + ' ' + f1(t[1]) + ' Q' + f1(b[0] + 3 * s) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(b[0] + 3.5 * s) + ' ' + f1(b[1]) + ' Z', '#A47448', INK, 1.5);
+      for (let i = 1; i < 7; i++) { const yy = b[1] - i * 10 * s, xx = b[0] + (i * i) * 0.2 * s; line(k, [[xx - 3 * s, yy], [xx + 3 * s, yy]], '#7A5230', 1.2); }
+      [[-26, 8], [-20, -10], [-4, -16], [14, -12], [26, 4], [18, 14], [-12, 16]].forEach((v) => {
+        raw(k, 'M' + f1(t[0]) + ' ' + f1(t[1]) + ' Q' + f1(t[0] + v[0] * 0.45 * s) + ' ' + f1(t[1] + (v[1] - 12) * s) + ' ' + f1(t[0] + v[0] * s) + ' ' + f1(t[1] + v[1] * s) + ' Q' + f1(t[0] + v[0] * 0.5 * s) + ' ' + f1(t[1] + v[1] * 0.2 * s) + ' ' + f1(t[0]) + ' ' + f1(t[1]) + ' Z', '#3DA64A', INK, 1.4);
+        line(k, [[t[0], t[1]], [t[0] + v[0] * 0.8 * s, t[1] + (v[1] * 0.8 - 3) * s]], '#2B7F38', 1);
+      });
+      [[-3, 4], [3, 5], [0, 7]].forEach((c) => ell(k, t[0] + c[0] * s, t[1] + c[1] * s, 3 * s, 3 * s, '#6B8E23', INK, 1));
+    };
+    const banana = (x, y, s) => {
+      const b = P(x, y, 0), k = y, t = [b[0], b[1] - 26 * s];
+      shadow(k - 0.01, x + 0.3, y + 0.1, 16 * s, 5 * s);
+      raw(k, 'M' + f1(b[0] - 3 * s) + ' ' + f1(b[1]) + ' L' + f1(t[0] - 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(t[0] + 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(b[0] + 3 * s) + ' ' + f1(b[1]) + ' Z', '#9DB44E', INK, 1.3);
+      [[-22, -4], [-14, -22], [2, -26], [16, -18], [22, -2]].forEach((v) => {
+        raw(k, 'M' + f1(t[0]) + ' ' + f1(t[1]) + ' Q' + f1(t[0] + v[0] * 0.35 * s) + ' ' + f1(t[1] + (v[1] - 9) * s) + ' ' + f1(t[0] + v[0] * s) + ' ' + f1(t[1] + v[1] * s) + ' Q' + f1(t[0] + v[0] * 0.75 * s) + ' ' + f1(t[1] + v[1] * 0.4 * s) + ' ' + f1(t[0]) + ' ' + f1(t[1]) + ' Z', '#67C24A', INK, 1.3);
+        line(k, [[t[0], t[1]], [t[0] + v[0] * 0.9 * s, t[1] + v[1] * 0.9 * s]], '#3E9A38', 1);
+      });
+    };
+    const bamboo = (x, y, s) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.3, y + 0.15, 22 * s, 7 * s);
+      [[-12, 64, -6], [-6, 74, -2], [0, 80, 2], [6, 72, 5], [12, 62, 8]].forEach((c) => {
+        line(k, [[b[0] + c[0] * s, b[1]], [b[0] + (c[0] + c[2]) * s, b[1] - c[1] * s]], INK, 4.6);
+        line(k, [[b[0] + c[0] * s, b[1]], [b[0] + (c[0] + c[2]) * s, b[1] - c[1] * s]], '#9CC34A', 2.6);
+        for (let j = 1; j < 5; j++) { const yy = b[1] - j * c[1] / 5 * s, xx = b[0] + (c[0] + c[2] * j / 5) * s; line(k, [[xx - 2, yy], [xx + 2, yy]], '#5E7F2A', 1.2); }
+      });
+      canopy(k, b[0], b[1] - 74 * s, s, [[-14, 4, 10], [12, 6, 10], [0, -4, 12]], '#4E9A3A', '#6CBF4A', '#B9EA86');
+    };
+    const hay = (x, y, s) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.3, y + 0.1, 16 * s, 6 * s);
+      raw(k, 'M' + f1(b[0] - 13 * s) + ' ' + f1(b[1]) + ' C' + f1(b[0] - 15 * s) + ' ' + f1(b[1] - 22 * s) + ' ' + f1(b[0] - 6 * s) + ' ' + f1(b[1] - 34 * s) + ' ' + f1(b[0]) + ' ' + f1(b[1] - 34 * s) + ' C' + f1(b[0] + 6 * s) + ' ' + f1(b[1] - 34 * s) + ' ' + f1(b[0] + 15 * s) + ' ' + f1(b[1] - 22 * s) + ' ' + f1(b[0] + 13 * s) + ' ' + f1(b[1]) + ' Q' + f1(b[0]) + ' ' + f1(b[1] + 4 * s) + ' ' + f1(b[0] - 13 * s) + ' ' + f1(b[1]) + ' Z', '#F0C45A', INK, 1.5);
+      [[-9, -10, 8, -12], [-10, -20, 2, -24], [-4, -4, 10, -6]].forEach((l) => line(k, [[b[0] + l[0] * s, b[1] + l[1] * s], [b[0] + l[2] * s, b[1] + l[3] * s]], '#C9952E', 1.4));
+      raw(k, 'M' + f1(b[0] - 10 * s) + ' ' + f1(b[1] - 24 * s) + ' Q' + f1(b[0]) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(b[0] + 10 * s) + ' ' + f1(b[1] - 24 * s) + ' Z', '#E2AE3E', INK, 1.3);
+      line(k, [[b[0], b[1] - 34 * s], [b[0], b[1] - 44 * s]], '#7A5230', 2.4);
+    };
+    const cow = (x, y, white) => {
+      const c = P(x, y, 0), k = y, body = white ? '#F4EFE6' : '#B8763E';
+      shadow(k - 0.01, x + 0.1, y + 0.05, 18, 5);
+      [[-11], [-6], [6], [11]].forEach((l) => line(k, [[c[0] + l[0], c[1] - 8], [c[0] + l[0], c[1]]], INK, 3));
+      raw(k, 'M' + f1(c[0] - 15) + ' ' + f1(c[1] - 20) + ' h26 a5 5 0 0 1 5 5 v4 a4 4 0 0 1 -4 4 h-27 a4 4 0 0 1 -4 -4 v-4 a5 5 0 0 1 4 -5 Z', body, INK, 1.6);
+      if (white) ell(k, c[0] + 3, c[1] - 15, 5, 3.5, '#9B6A3E');
+      raw(k, 'M' + f1(c[0] - 24) + ' ' + f1(c[1] - 24) + ' h9 a3 3 0 0 1 3 3 v7 a3 3 0 0 1 -3 3 h-7 a4 4 0 0 1 -4 -4 v-6 a3 3 0 0 1 2 -3 Z', body, INK, 1.6);
+      line(k, [[c[0] - 22, c[1] - 24], [c[0] - 25, c[1] - 29]], INK, 1.8); line(k, [[c[0] - 16, c[1] - 24], [c[0] - 13, c[1] - 29]], INK, 1.8);
+      ell(k, c[0] - 21, c[1] - 15, 3, 2, '#E8A7A0');
+      line(k, [[c[0] + 15, c[1] - 18], [c[0] + 18, c[1] - 10]], INK, 1.6);
+    };
+    const person = (x, y, shirt, pants, hat) => {
+      const c = P(x, y, 0), k = y;
+      ell(k - 0.01, c[0] + 1, c[1], 6, 2.2, '#2E4A1A', null, 0, 0.25);
+      line(k, [[c[0] - 2, c[1] - 7], [c[0] - 2, c[1]]], INK, 2.6); line(k, [[c[0] + 2, c[1] - 7], [c[0] + 2, c[1]]], INK, 2.6);
+      raw(k, 'M' + f1(c[0] - 5) + ' ' + f1(c[1] - 7) + ' h10 v-4 h-10 Z', pants, INK, 1.2);
+      raw(k, 'M' + f1(c[0] - 5.5) + ' ' + f1(c[1] - 10) + ' v-7 a3 3 0 0 1 3 -3 h5 a3 3 0 0 1 3 3 v7 Z', shirt, INK, 1.3);
+      ell(k, c[0], c[1] - 24, 5, 5, '#C98B5B', INK, 1.3);
+      if (hat === 'helmet') raw(k, 'M' + f1(c[0] - 6.5) + ' ' + f1(c[1] - 24) + ' a6.5 6 0 0 1 13 0 h2 v1.5 h-17 v-1.5 Z', '#FFC93C', INK, 1.2);
+      else if (hat) raw(k, 'M' + f1(c[0] - 9) + ' ' + f1(c[1] - 26) + ' L' + f1(c[0]) + ' ' + f1(c[1] - 34) + ' L' + f1(c[0] + 9) + ' ' + f1(c[1] - 26) + ' Z', '#E8C26A', INK, 1.3);
+      else raw(k, 'M' + f1(c[0] - 5) + ' ' + f1(c[1] - 24) + ' a5 5 0 0 1 10 0 q-5 -2 -10 0 Z', '#2B1A12', INK, 1);
+    };
+    const boat = (x, y, sail) => {
+      const c = P(x, y, 0), k = y + 100;
+      ell(k - 0.01, c[0], c[1] + 2, 30, 5, '#2B7FA6', null, 0, 0.35);
+      raw(k, 'M' + f1(c[0] - 30) + ' ' + f1(c[1] - 10) + ' Q' + f1(c[0] - 18) + ' ' + f1(c[1] + 4) + ' ' + f1(c[0]) + ' ' + f1(c[1] + 3) + ' Q' + f1(c[0] + 18) + ' ' + f1(c[1] + 4) + ' ' + f1(c[0] + 30) + ' ' + f1(c[1] - 12) + ' Q' + f1(c[0]) + ' ' + f1(c[1] - 4) + ' ' + f1(c[0] - 30) + ' ' + f1(c[1] - 10) + ' Z', '#8B4A22', INK, 1.6);
+      line(k, [[c[0] - 24, c[1] - 6], [c[0] + 24, c[1] - 7]], '#E9C27A', 1.6);
+      raw(k, 'M' + f1(c[0] - 12) + ' ' + f1(c[1] - 6) + ' Q' + f1(c[0]) + ' ' + f1(c[1] - 22) + ' ' + f1(c[0] + 12) + ' ' + f1(c[1] - 6) + ' Z', '#C99A55', INK, 1.4);
+      for (let i = -8; i <= 8; i += 4) line(k, [[c[0] + i, c[1] - 7], [c[0] + i * 0.8, c[1] - 15]], '#8A6230', 1);
+      if (sail) {
+        line(k, [[c[0] + 16, c[1] - 8], [c[0] + 16, c[1] - 48]], INK, 2.2);
+        raw(k, 'M' + f1(c[0] + 17) + ' ' + f1(c[1] - 46) + ' Q' + f1(c[0] + 36) + ' ' + f1(c[1] - 34) + ' ' + f1(c[0] + 30) + ' ' + f1(c[1] - 14) + ' L' + f1(c[0] + 17) + ' ' + f1(c[1] - 14) + ' Z', sail, INK, 1.5);
+        line(k, [[c[0] + 18, c[1] - 30], [c[0] + 32, c[1] - 28]], 'rgba(0,0,0,0.25)', 1.4);
+      }
+      person(x - 0.75, y - 0.35, '#FFFFFF', '#2E5FA8', true);
+      L[L.length - 1].k = k + 0.01;
+      for (let j = 1; j <= 7; j++) L[L.length - j].k = k + 0.01;
+    };
+    const hutX = (x, y, w, d, h, o) => {
+      const k = o.k == null ? y + d : o.k, ov = 0.22, rh = o.rh || 0.75, ym = y + d / 2;
+      shadow(k - 0.02, x + w / 2 + 0.35, y + d + 0.1, w * SX * 0.6, 10);
+      if (o.plinth !== false) box(x - 0.15, y - 0.1, 0, w + 0.3, d + 0.3, 0.22, '#D4A866', '#B0834A', k);
+      const z0 = o.plinth === false ? 0 : 0.22;
+      faceRect(k, x, x + w, y + d, z0, h, o.wall);
+      if (o.mat) for (let xx = x + 0.12; xx < x + w; xx += 0.22) line(k, [P(xx, y + d, z0 + 0.04), P(xx, y + d, h - 0.04)], 'rgba(120,80,30,0.25)', 1);
+      (o.wins || []).forEach((wx) => { faceRect(k, wx, wx + 0.42, y + d, h * 0.45, h * 0.78, '#4A3020'); line(k, [P(wx + 0.21, y + d, h * 0.45), P(wx + 0.21, y + d, h * 0.78)], '#C48A4E', 1.4); });
+      if (o.door != null) { faceRect(k, o.door, o.door + 0.48, y + d, z0, h * 0.8, o.doorCol || '#2FA7A0'); line(k, [P(o.door + 0.24, y + d, z0), P(o.door + 0.24, y + d, h * 0.8)], INK, 1.2); }
+      poly(k, [P(x - ov, y - ov, h), P(x + w + ov, y - ov, h), P(x + w + ov, ym, h + rh), P(x - ov, ym, h + rh)], o.roofDk);
+      poly(k, [P(x - ov, ym, h + rh), P(x + w + ov, ym, h + rh), P(x + w + ov, y + d + ov, h - 0.05), P(x - ov, y + d + ov, h - 0.05)], o.roof);
+      for (let xx = x - ov + 0.14; xx < x + w + ov - 0.05; xx += 0.2) line(k, [P(xx, ym, h + rh), P(xx, y + d + ov, h - 0.05)], o.rib || 'rgba(255,255,255,0.35)', 1.2);
+      line(k, [P(x - ov, ym, h + rh), P(x + w + ov, ym, h + rh)], INK, 2.4);
+      line(k, [P(x - ov, y + d + ov, h - 0.05), P(x + w + ov, y + d + ov, h - 0.05)], INK, 2.2);
+    };
+    const hutY = (x, y, w, d, h, o) => {
+      const k = y + d, ov = 0.22, rh = o.rh || 0.95, xm = x + w / 2;
+      shadow(k - 0.02, x + w / 2 + 0.35, y + d + 0.1, w * SX * 0.62, 10);
+      box(x - 0.15, y - 0.1, 0, w + 0.3, d + 0.3, 0.22, '#D4A866', '#B0834A', k);
+      poly(k, [P(x, y + d, 0.22), P(x + w, y + d, 0.22), P(x + w, y + d, h), P(xm, y + d, h + rh), P(x, y + d, h)], o.wall);
+      if (o.mat) for (let xx = x + 0.12; xx < x + w; xx += 0.22) { const zt = h + rh * (1 - Math.abs(xx - xm) / (w / 2)) - 0.06; line(k, [P(xx, y + d, 0.26), P(xx, y + d, zt)], 'rgba(120,80,30,0.25)', 1); }
+      ell(k, P(xm, y + d, h + rh * 0.42)[0], P(xm, y + d, h + rh * 0.42)[1], 4.5, 4.5, '#4A3020', INK, 1.2);
+      faceRect(k, xm - 0.26, xm + 0.26, y + d, 0.22, h * 0.84, o.doorCol || '#E2553A');
+      line(k, [P(xm, y + d, 0.22), P(xm, y + d, h * 0.84)], INK, 1.2);
+      (o.wins || []).forEach((wx) => { faceRect(k, wx, wx + 0.36, y + d, h * 0.42, h * 0.74, '#4A3020'); });
+      poly(k, [P(x - ov, y - ov, h - 0.05), P(xm, y - ov, h + rh), P(xm, y + d + ov, h + rh), P(x - ov, y + d + ov, h - 0.05)], o.roof);
+      poly(k, [P(xm, y - ov, h + rh), P(x + w + ov, y - ov, h - 0.05), P(x + w + ov, y + d + ov, h - 0.05), P(xm, y + d + ov, h + rh)], o.roofDk);
+      for (let yy = y - ov + 0.18; yy < y + d + ov - 0.05; yy += 0.26) { line(k, [P(x - ov, yy, h - 0.05), P(xm, yy, h + rh)], 'rgba(255,255,255,0.35)', 1.1); line(k, [P(xm, yy, h + rh), P(x + w + ov, yy, h - 0.05)], 'rgba(0,0,0,0.12)', 1.1); }
+      line(k, [P(x - ov, y + d + ov, h - 0.05), P(xm, y + d + ov, h + rh), P(x + w + ov, y + d + ov, h - 0.05)], INK, 2.4);
+      line(k, [P(xm, y - ov, h + rh), P(xm, y + d + ov, h + rh)], INK, 2);
+    };
+    const hill = (x, y, rw, rh, k) => {
+      const b = P(x, y, 0);
+      raw(k, 'M' + f1(b[0] - rw) + ' ' + f1(b[1]) + ' C' + f1(b[0] - rw * 0.8) + ' ' + f1(b[1] - rh * 1.2) + ' ' + f1(b[0] + rw * 0.8) + ' ' + f1(b[1] - rh * 1.2) + ' ' + f1(b[0] + rw) + ' ' + f1(b[1]) + ' Q' + f1(b[0]) + ' ' + f1(b[1] + 10) + ' ' + f1(b[0] - rw) + ' ' + f1(b[1]) + ' Z', '#5DAE4A', INK, 1.8);
+      raw(k, 'M' + f1(b[0] + rw * 0.15) + ' ' + f1(b[1] - rh * 0.88) + ' C' + f1(b[0] + rw * 0.7) + ' ' + f1(b[1] - rh * 0.8) + ' ' + f1(b[0] + rw * 0.9) + ' ' + f1(b[1] - rh * 0.3) + ' ' + f1(b[0] + rw * 0.98) + ' ' + f1(b[1] - 2) + ' Q' + f1(b[0] + rw * 0.4) + ' ' + f1(b[1] + 6) + ' ' + f1(b[0]) + ' ' + f1(b[1] + 4) + ' Z', '#43923C', null, 0, 0.8);
+      ell(k, b[0] - rw * 0.35, b[1] - rh * 0.62, rw * 0.28, rh * 0.18, '#8BD46A', null, 0, 0.8);
+      for (let i = 0; i < 6; i++) { const tx = b[0] - rw * 0.6 + rnd() * rw * 1.2, ty = b[1] - rh * 0.2 - rnd() * rh * 0.55; ell(k, tx, ty, 7, 6, '#2F7F3A', INK, 1.2); ell(k, tx - 1.5, ty - 2, 4, 3, '#4DA848'); }
+    };
+
+    const { len, mass, guess, trials } = this.state;
+    const bn = (v, d) => Number(v).toLocaleString('bn-BD', { minimumFractionDigits: d, maximumFractionDigits: d });
+
+    // grass and courtyard (uthon) of packed earth
+    raw(-1000, 'M0 0 H390 V844 H0 Z', '#9BCB5B');
+    for (let i = 0; i < 50; i++) { const x = rnd() * 390, y = rnd() * 844, r = 18 + rnd() * 30; ell(-990, x, y, r, r * 0.55, rnd() < 0.5 ? '#8EC24F' : '#A9D669', null, 0, 0.9); }
+    for (let i = 0; i < 200; i++) { const x = rnd() * 390, y = rnd() * 844; raw(-980, 'M' + f1(x - 4) + ' ' + f1(y - 5) + ' L' + f1(x - 1) + ' ' + f1(y) + ' L' + f1(x + 1) + ' ' + f1(y - 6) + ' L' + f1(x + 3) + ' ' + f1(y) + ' L' + f1(x + 6) + ' ' + f1(y - 4), 'none', '#5F9A36', 1.4); }
+    for (let i = 0; i < 50; i++) { const x = rnd() * 390, y = rnd() * 844, c = ['#FFFFFF', '#FFE45C', '#FF8FB1'][i % 3]; ell(-975, x, y, 2.2, 2, c, '#5F9A36', 0.6); }
+    const yard = smooth([P(-0.5, 4.8, 0), P(11.9, 4.8, 0), P(12.2, 12, 0), P(11.2, 19.6, 0), P(6, 21.2, 0), P(0.6, 20.2, 0), P(-0.6, 12, 0), P(-0.5, 4.8, 0)]);
+    raw(-960, yard + ' Z', '#E5C48C', '#C9A060', 3);
+    for (let i = 0; i < 28; i++) { const p = P(0.6 + rnd() * 10.4, 6 + rnd() * 13, 0); raw(-959, 'M' + f1(p[0] - 14) + ' ' + f1(p[1]) + ' q14 -5 28 0', 'none', '#D3AE70', 1.6, 0.8); }
+
+    // mud house with red tin roof (back wall)
+    hutX(-0.1, 2.6, 11.7, 2.4, 4.0, { roof: '#E2553A', roofDk: '#B8432C', wall: '#E2B77A', door: 6.95, doorCol: '#2FA7A0' });
+    for (let i = 0; i < 18; i++) { const p = P(0.2 + rnd() * 11, 5, 0.4 + rnd() * 3.2); ell(5.01, p[0], p[1], 5 + rnd() * 6, 2.2, '#D1A267', null, 0, 0.7); }
+    // blackboard on the wall
+    faceRect(5.02, 0.35, 6.55, 5, 0.55, 3.45, '#9A6534', INK, 2);
+    faceRect(5.03, 0.5, 6.4, 5, 0.7, 3.3, '#2F4A3A', INK, 1.6);
+    line(5.04, [P(0.7, 5, 3.05), P(2.3, 5, 3.05)], 'rgba(244,241,232,0.35)', 1.6);
+    box(0.45, 5, 0.42, 6.0, 0.16, 0.12, '#B98A55', '#8A5A30', 5.2);
+    raw(5.21, 'M' + f1(P(4.6, 5.05, 0.56)[0]) + ' ' + f1(P(4.6, 5.05, 0.56)[1]) + ' h10 v-3 h-10 Z', '#FFFFFF', INK, 0.8);
+
+    // bamboo pendulum stand
+    const pole = (x, k) => { line(k, [P(x, 8.4, 0), P(x, 8.4, 5.45)], INK, 9); line(k + 0.001, [P(x, 8.4, 0), P(x, 8.4, 5.45)], '#B9C85A', 6); for (let z = 0.9; z < 5.2; z += 1.1) line(k + 0.002, [P(x - 0.09, 8.4, z), P(x + 0.09, 8.4, z)], '#6E7F2A', 2); ell(k + 0.003, P(x, 8.4, 0)[0], P(x, 8.4, 0)[1], 9, 4, '#8A5A30', INK, 1.4); };
+    shadow(8.3, 9.3, 8.6, 70, 9);
+    pole(7.6, 8.4); pole(11.0, 8.41);
+    line(8.42, [P(7.35, 8.4, 5.25), P(11.25, 8.4, 5.25)], INK, 9); line(8.43, [P(7.35, 8.4, 5.25), P(11.25, 8.4, 5.25)], '#C9D66A', 6);
+    line(8.44, [P(7.6, 8.4, 4.4), P(8.3, 8.4, 5.25)], INK, 4); line(8.44, [P(11.0, 8.4, 4.4), P(10.3, 8.4, 5.25)], INK, 4);
+    // ruler hanging from the bar
+    const piv = P(9.2, 8.4, 5.2), pxPerM = 70;
+    { const x0 = piv[0] + 24; raw(8.45, 'M' + f1(x0) + ' ' + f1(piv[1]) + ' h12 v' + f1(2 * pxPerM + 6) + ' h-12 Z', '#F2CF8E', INK, 1.6);
+      for (let i = 0; i <= 8; i++) line(8.46, [[x0, piv[1] + 3 + i * pxPerM / 4], [x0 + (i % 4 === 0 ? 9 : 5), piv[1] + 3 + i * pxPerM / 4]], INK, 1.4); }
+    ell(8.47, piv[0], piv[1], 4, 4, '#8E9AA4', INK, 1.4);
+
+    // wooden table (chouki) with brass weights and the stopwatch
+    const tz = 1.0;
+    shadow(9.0, 3.4, 9.2, 110, 12);
+    [[0.5, 7.5], [5.6, 7.5], [0.5, 8.75], [5.6, 8.75]].forEach((l) => box(l[0], l[1], 0, 0.22, 0.22, tz, '#8A5A30', '#6E4424', l[1] + 0.22));
+    box(0.3, 7.35, tz - 0.14, 5.7, 1.75, 0.14, '#C48A4E', '#9A6534', 9.15);
+    for (let x = 0.3 + 0.95; x < 6; x += 0.95) line(9.16, [P(x, 7.35, tz), P(x, 9.1, tz)], 'rgba(110,68,36,0.45)', 1.2);
+    const wts = [[50, 1.0, 0.24, 0.32], [200, 2.05, 0.32, 0.45], [500, 3.2, 0.42, 0.6]];
+    wts.forEach((w) => { cyl(9.3, w[1], 8.25, w[2], tz, w[3] * 0.75, '#E0A92A', '#F2C24E', [[0.05, 0.12, '#C48A1E']]); const t = P(w[1], 8.25, tz + w[3] * 0.75); line(9.31, [[t[0], t[1]], [t[0], t[1] - 9]], INK, 3); ell(9.32, t[0], t[1] - 10, 4, 3, 'none', INK, 2.2); });
+    const swc = P(4.85, 8.25, tz + 0.2);
+    { const k = 9.4; ell(k, swc[0] + 3, swc[1] + 14, 22, 6, '#2E4A1A', null, 0, 0.2); raw(k, 'M' + f1(swc[0] - 5) + ' ' + f1(swc[1] - 34) + ' h10 v6 h-10 Z', '#B9C3CB', INK, 1.6); ell(k, swc[0], swc[1] - 36, 8, 3, '#E2553A', INK, 1.6); ell(k, swc[0], swc[1] - 5, 25, 25, '#D6DDE2', INK, 2.2); ell(k, swc[0], swc[1] - 5, 20, 20, '#F4F7FA', INK, 1.4); raw(k, 'M' + f1(swc[0] - 17) + ' ' + f1(swc[1] - 14) + ' h34 v15 h-34 Z', '#C9D8B6', INK, 1.4); ell(k, swc[0] - 9, swc[1] - 15, 4, 2.5, '#FFFFFF', null, 0, 0.8); }
+
+    // thread spool on the floor
+    const spc = P(6.75, 10.6, 0);
+    { const k = 10.6; ell(k - 0.01, spc[0] + 3, spc[1], 18, 5, '#2E4A1A', null, 0, 0.22); cyl(k, 6.75, 10.35, 0.42, 0, 0.12, '#9A6534', '#C48A4E'); cyl(k + 0.001, 6.75, 10.35, 0.3, 0.12, 0.55, '#FFFFFF', '#F4F1E8'); for (let z = 0.2; z < 0.65; z += 0.09) line(k + 0.002, [P(6.47, 10.65, z), P(7.03, 10.65, z + 0.04)], '#D8D2C4', 1); cyl(k + 0.003, 6.75, 10.35, 0.42, 0.67, 0.12, '#9A6534', '#C48A4E'); }
+
+    // mat (madur) with the open notebook
+    { const a = [P(0.4, 12.6, 0), P(6.6, 12.6, 0), P(6.6, 16.6, 0), P(0.4, 16.6, 0)]; poly(-950, a, '#E8C97A', INK, 2); for (let x = 0.55; x < 6.6; x += 0.3) line(-949, [P(x, 12.6, 0), P(x, 16.6, 0)], 'rgba(150,100,30,0.35)', 2); line(-948, [P(0.4, 13.0, 0), P(6.6, 13.0, 0)], '#E2553A', 3); line(-948, [P(0.4, 16.2, 0), P(6.6, 16.2, 0)], '#2E9E4F', 3); }
+    { const a = [P(0.9, 13.3, 0.02), P(6.1, 13.3, 0.02), P(6.1, 16.0, 0.02), P(0.9, 16.0, 0.02)]; poly(-940, [P(0.84, 13.25, 0), P(6.16, 13.25, 0), P(6.16, 16.1, 0), P(0.84, 16.1, 0)], '#2E5FA8', INK, 1.8); poly(-939, a, '#FFFDF5', INK, 1.4); line(-938, [P(3.5, 13.3, 0.02), P(3.5, 16.0, 0.02)], '#C9C2B2', 1.6); line(-938, [P(1.2, 13.3, 0.02), P(1.2, 16.0, 0.02)], '#F2A0A0', 1.2); }
+    { const p = P(6.4, 15.2, 0); raw(15.3, 'M' + f1(p[0] - 14) + ' ' + f1(p[1] + 4) + ' L' + f1(p[0] + 18) + ' ' + f1(p[1] - 10) + ' l3 4 L' + f1(p[0] - 11) + ' ' + f1(p[1] + 8) + ' Z', '#FFC93C', INK, 1.3); }
+
+    // Bondhu Bot
+    { const b = P(9.4, 13.0, 0), k = 13.0;
+      ell(k - 0.01, b[0] + 3, b[1], 18, 5, '#2E4A1A', null, 0, 0.25);
+      raw(k, 'M' + f1(b[0] - 12) + ' ' + f1(b[1] - 2) + ' h24 l-2 -18 h-20 Z', '#2FA7A0', INK, 1.8);
+      raw(k, 'M' + f1(b[0] - 18) + ' ' + f1(b[1] - 50) + ' h36 a6 6 0 0 1 6 6 v18 a6 6 0 0 1 -6 6 h-36 a6 6 0 0 1 -6 -6 v-18 a6 6 0 0 1 6 -6 Z', '#F7F4EE', INK, 1.8);
+      raw(k, 'M' + f1(b[0] - 14) + ' ' + f1(b[1] - 45) + ' h28 a3 3 0 0 1 3 3 v14 a3 3 0 0 1 -3 3 h-28 a3 3 0 0 1 -3 -3 v-14 a3 3 0 0 1 3 -3 Z', '#24361F', INK, 1.2);
+      raw(k, 'M' + f1(b[0] - 9) + ' ' + f1(b[1] - 36) + ' q3.5 -4 7 0 M' + f1(b[0] + 2) + ' ' + f1(b[1] - 36) + ' q3.5 -4 7 0 M' + f1(b[0] - 5) + ' ' + f1(b[1] - 30) + ' q5 3 10 0', 'none', '#B8F28A', 2.2);
+      line(k, [[b[0], b[1] - 50], [b[0], b[1] - 58]], INK, 2.2); ell(k, b[0], b[1] - 60, 3.5, 3.5, '#E2553A', INK, 1.4);
+      ell(k, b[0] - 24, b[1] - 37, 4, 6, '#FFC93C', INK, 1.4); ell(k, b[0] + 24, b[1] - 37, 4, 6, '#FFC93C', INK, 1.4); }
+
+    // courtyard life
+    const hen = (x, y, col) => { const c = P(x, y, 0), k = y; ell(k - 0.01, c[0] + 2, c[1], 10, 3, '#2E4A1A', null, 0, 0.22); line(k, [[c[0] - 2, c[1] - 6], [c[0] - 2, c[1]]], '#E0A92A', 2); line(k, [[c[0] + 3, c[1] - 6], [c[0] + 3, c[1]]], '#E0A92A', 2); raw(k, 'M' + f1(c[0] - 10) + ' ' + f1(c[1] - 12) + ' q2 -9 12 -7 q6 -6 9 0 l-2 6 q-4 7 -12 7 q-6 0 -7 -6 Z', col, INK, 1.4); ell(k, c[0] + 6, c[1] - 19, 4.5, 4.5, col, INK, 1.3); raw(k, 'M' + f1(c[0] + 10) + ' ' + f1(c[1] - 19) + ' l4 1 l-4 2 Z', '#F2A03D', INK, 0.8); raw(k, 'M' + f1(c[0] + 4) + ' ' + f1(c[1] - 23) + ' q2 -4 4 0 Z', '#E2553A', INK, 0.8); ell(k, c[0] + 7, c[1] - 20, 1, 1, INK); };
+    hen(5.0, 18.6, '#FFFFFF'); hen(6.1, 19.3, '#C9773A'); hen(4.2, 19.6, '#FFFFFF');
+    const kolshi = (x, y) => { const c = P(x, y, 0), k = y; ell(k - 0.01, c[0] + 3, c[1], 14, 4, '#2E4A1A', null, 0, 0.22); raw(k, 'M' + f1(c[0] - 6) + ' ' + f1(c[1] - 32) + ' h12 l-1 5 q12 6 11 15 q-1 12 -16 12 q-15 0 -16 -12 q-1 -9 11 -15 Z', '#C9714A', INK, 1.6); ell(k, c[0], c[1] - 32, 7, 2.5, '#8A4A2A', INK, 1.2); line(k, [[c[0] - 11, c[1] - 15], [c[0] + 11, c[1] - 15]], '#F2CF8E', 1.6); ell(k, c[0] - 6, c[1] - 18, 2.5, 4, '#E6A07A', null, 0, 0.8); };
+    kolshi(10.0, 19.6); kolshi(10.7, 20.2);
+    tree(0.6, 23.4, 1.15, 'mango'); banana(11.4, 22.6, 1.05); hay(5.6, 21.6, 0.9); palm(0.2, 18.6, 0.9);
+    cow(8.4, 23.4, true);
+    person(3.0, 11.7, '#FFFFFF', '#2E5FA8');
+
+    L.sort((a, b) => a.k - b.k || a.i - b.i);
+    const shapes = L.map((s) => ({ d: s.d, f: s.f, s: s.s, w: s.w, o: s.o }));
+
+    const drop = len * pxPerM, bobR = 7 + mass / 50, per = this.period(len);
+    const last = trials[trials.length - 1], prev = trials[trials.length - 2];
+    const unfair = !!prev && prev.len !== last.len && prev.mass !== last.mass;
+    const discovered = trials.some((a, i) => trials.some((b, j) => j !== i && a.len === b.len && a.mass !== b.mass));
+    let botSays = 'আগে বোর্ডে অনুমান দাও। তারপর বল বদলে ঘড়ি চাপো!';
+    if (guess && !discovered) botSays = 'এবার শুধু বলটা বদলাও, সুতা একই রাখো। ঘড়ি চাপো!';
+    if (unfair) botSays = 'ন্যায্য পরীক্ষা ভেঙেছে! একবারে একটা জিনিস বদলাও।';
+    else if (discovered) botSays = 'বিজ্ঞান বাড়ি! বলের ভর বদলালেও সময় একই। এবার সুতা বদলে দেখো।';
+    const rows = trials.slice(-3).map((t) => ({ text: bn(t.len, 2) + ' m · ' + bn(t.mass, 0) + ' g → ' + bn(this.period(t.len), 2) + ' s' }));
+
+    const bA = P(0.5, 5, 3.3), bB = P(6.4, 5, 0.7);
+    const chalk = (on) => 'height: 28px; padding: 0 10px; border-radius: 14px; color: #F4F1E8; font-size: 13px; font-weight: 700; border: 2px ' + (on ? 'solid #FFC93C; background: rgba(255,201,60,0.18)' : 'dashed rgba(244,241,232,0.6)');
+    const book = P(0.95, 13.35, 0);
+    const weights = wts.map((w) => {
+      const t = P(w[1], 8.25, tz), on = mass === w[0];
+      return {
+        label: bn(w[0], 0) + ' g', pressed: on ? 'true' : 'false', aria: bn(w[0], 0) + ' গ্রাম বল লাগাও',
+        pick: () => this.setState({ mass: w[0] }),
+        hit: 'position: absolute; left: ' + f1(t[0] - 22) + 'px; top: ' + f1(t[1] - 44) + 'px; width: 44px; height: 56px; border-radius: 12px' + (on ? '; outline: 3px solid #FFC93C; outline-offset: -2px' : ''),
+        tag: 'position: absolute; left: ' + f1(t[0] - 22) + 'px; top: ' + f1(t[1] + 26) + 'px; width: 44px; box-sizing: border-box; border-radius: 7px; text-align: center; font-size: 11.5px; font-weight: 800; line-height: 1.3; pointer-events: none' + (on ? '; background: #FFC93C' : '')
+      };
+    });
+    return {
+      shapes, weights, rows, discovered, botSays,
+      pivX: f1(piv[0]), pivY: f1(piv[1]), bobY: f1(piv[1] + drop), bobR: f1(bobR),
+      bobHX: f1(piv[0] - bobR * 0.35), bobHY: f1(piv[1] + drop - bobR * 0.35), bobHR: f1(bobR * 0.3),
+      swingStyle: 'transform-origin: ' + f1(piv[0]) + 'px ' + f1(piv[1]) + 'px; animation: swing ' + per.toFixed(2) + 's ease-in-out infinite',
+      boardStyle: 'position: absolute; left: ' + f1(bA[0] + 8) + 'px; top: ' + f1(bA[1] + 6) + 'px; width: ' + f1(bB[0] - bA[0] - 16) + 'px',
+      medalStyle: 'position: absolute; left: ' + f1(bB[0] - 40) + 'px; top: ' + f1(bA[1] - 4) + 'px',
+      yesStyle: chalk(guess === 'yes'), noStyle: chalk(guess === 'no'), yesPressed: guess === 'yes' ? 'true' : 'false', noPressed: guess === 'no' ? 'true' : 'false',
+      pickYes: () => this.setState({ guess: 'yes' }), pickNo: () => this.setState({ guess: 'no' }),
+      swBtn: 'position: absolute; left: ' + f1(swc[0] - 28) + 'px; top: ' + f1(swc[1] - 42) + 'px; width: 56px; height: 66px; border-radius: 28px',
+      swDigits: 'position: absolute; left: ' + f1(swc[0] - 17) + 'px; top: ' + f1(swc[1] - 15) + 'px; width: 34px; height: 16px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px; color: #1F3A14; pointer-events: none',
+      minusStyle: 'position: absolute; left: ' + f1(spc[0] - 66) + 'px; top: ' + f1(spc[1] - 34) + 'px',
+      plusStyle: 'position: absolute; left: ' + f1(spc[0] + 26) + 'px; top: ' + f1(spc[1] - 34) + 'px',
+      lenTag: 'position: absolute; left: ' + f1(spc[0] - 40) + 'px; top: ' + f1(spc[1] + 8) + 'px; width: 80px; box-sizing: border-box; border-radius: 8px; text-align: center; font-size: 12.5px; font-weight: 800; line-height: 1.3',
+      bookStyle: 'position: absolute; left: ' + f1(book[0] + 8) + 'px; top: ' + f1(book[1] + 2) + 'px; width: ' + f1(5.1 * SX - 14) + 'px; transform-origin: 0 0; transform: scaleY(0.78)',
+      bubbleStyle: 'position: absolute; left: ' + f1(P(7.0, 0, 0)[0]) + 'px; top: ' + f1(P(0, 14.0, 0)[1]) + 'px; width: ' + f1(382 - P(7.0, 0, 0)[0]) + 'px; box-sizing: border-box; border-radius: 14px; padding: 6px 10px 7px',
+      lText: bn(len, 2), mText: bn(mass, 0), tText: bn(per, 2),
+      formula: discovered ? 'T = 2π√(L/g)' : 'T = ?', formulaBg: discovered ? '#FFE590' : '#F7E7C4',
+      shorter: () => this.setState({ len: Math.max(0.25, len - 0.25) }),
+      longer: () => this.setState({ len: Math.min(2, len + 0.25) }),
+      record: () => this.setState({ trials: trials.concat([{ len, mass }]) })
+    };
+  }
+}
+
+Screen.mount(Component);
+</script>
+</body>
+</html>

@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · মানচিত্র</title>
+<meta name="description" content="Biggan Bari: offline, Bangla-first science learning for SSC students. Static Round 1 mockup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+
+a{color:#3B2A1E}a:hover{color:#3B2A1E}
+.plank{background:#F7E7C4;border:3px solid #3B2A1E;box-shadow:inset 0 -3px 0 #E2C98F,0 3px 0 #3B2A1E}
+.wood{background:#9A6534;border:3px solid #3B2A1E;box-shadow:inset 0 0 0 2px #C48A4E,0 3px 0 #3B2A1E}
+.slot{flex:1;height:60px;background:#F7E7C4;border:2.5px solid #3B2A1E;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-decoration:none;box-shadow:inset 0 -4px 0 #E2C98F}
+.slot span{font-size:12px;font-weight:800;line-height:1.1;color:#3B2A1E}
+.side{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage"></div></div></div>
+<template id="screen">
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #9BCB5B; font-family: 'Baloo Da 2', sans-serif; color: #3B2A1E">
+  <svg aria-hidden="true" width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0">
+    <sc-for list="{{shapes}}" as="s" hint-placeholder-count="0">
+      <path d="{{s.d}}" fill="{{s.f}}" stroke="{{s.s}}" stroke-width="{{s.w}}" opacity="{{s.o}}" stroke-linejoin="round" stroke-linecap="round"></path>
+    </sc-for>
+  </svg>
+
+  <sc-for list="{{pins}}" as="p" hint-placeholder-count="0">
+    <div style="{{p.wrap}}">
+      <div class="plank" style="{{p.chip}}">
+        <sc-if value="{{p.locked}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 26 26"><rect x="4" y="11" width="18" height="13" rx="3" fill="#FFC93C" stroke="#3B2A1E" stroke-width="3"/><path d="M8 11 V8 a5 5 0 0 1 10 0 V11" fill="none" stroke="#3B2A1E" stroke-width="3"/></svg></sc-if>
+        <sc-if value="{{p.done}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 26 26"><circle cx="13" cy="13" r="11" fill="#5DBB46" stroke="#3B2A1E" stroke-width="3"/><path d="M7.5 13.5 l4 4 7-8" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></sc-if>
+        <span>{{p.label}}</span>
+      </div>
+      <svg aria-hidden="true" width="14" height="9" viewBox="0 0 14 9" style="margin-top: -3px"><path d="M1 1 L7 8 L13 1" fill="#F7E7C4" stroke="#3B2A1E" stroke-width="2.5" stroke-linejoin="round"/></svg>
+    </div>
+  </sc-for>
+
+  <a href="factory.html" aria-label="চলমান মিশন: ঘোড়াশাল সার কারখানা" style="{{questStyle}}">
+    <svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="14.5" fill="#FFC93C" stroke="#3B2A1E" stroke-width="3"/><rect x="14.6" y="7" width="4.8" height="12" rx="2.2" fill="#3B2A1E"/><circle cx="17" cy="24.5" r="2.7" fill="#3B2A1E"/></svg>
+    <div class="plank" style="margin-top: 3px; border-radius: 10px; padding: 2px 10px 3px; text-align: center; white-space: nowrap">
+      <div style="font-size: 14px; font-weight: 800; line-height: 1.15">ঘোড়াশাল সার কারখানা</div>
+      <div style="font-size: 11.5px; font-weight: 700; line-height: 1.15; color: #B4441F">মিশন ১ · ইউরিয়া বানাও</div>
+    </div>
+  </a>
+
+  <div style="position: absolute; left: 10px; top: 10px; display: flex; align-items: center">
+    <div class="wood" style="position: relative; z-index: 1; width: 56px; height: 56px; border-radius: 12px; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44"><rect x="2" y="2" width="40" height="40" rx="7" fill="#BFE3F2"/><path d="M8 44 C9 33 15 29 22 29 C29 29 35 33 36 44 Z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="2"/><path d="M18 30 L22 36 L26 30" fill="none" stroke="#2E5FA8" stroke-width="2.4"/><circle cx="22" cy="19" r="10" fill="#C98B5B" stroke="#3B2A1E" stroke-width="2"/><path d="M12 18 C12 9 32 8 32 18 C29 13 24 12 18 14 C16 15 14 16 12 18 Z" fill="#2B1A12" stroke="#3B2A1E" stroke-width="1.6"/><circle cx="18.5" cy="20" r="1.6" fill="#2B1A12"/><circle cx="25.5" cy="20" r="1.6" fill="#2B1A12"/><path d="M19 24.5 Q22 26.5 25 24.5" fill="none" stroke="#2B1A12" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <div style="position: absolute; right: -9px; bottom: -9px; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 32 32" style="position: absolute; left: 0; top: 0"><path d="M16 2 L20 11 L30 12 L22.5 19 L25 29 L16 24 L7 29 L9.5 19 L2 12 L12 11 Z" fill="#FFC93C" stroke="#3B2A1E" stroke-width="2.6" stroke-linejoin="round"/></svg>
+        <span style="position: relative; font-size: 12px; font-weight: 800; line-height: 1; margin-top: 2px">৭</span>
+      </div>
+    </div>
+    <div class="plank" style="margin-left: -8px; border-left: none; border-radius: 0 10px 10px 0; padding: 2px 10px 6px 14px">
+      <div style="font-size: 15px; font-weight: 800; line-height: 1.2">মিতু</div>
+      <div style="width: 92px; height: 10px; background: #6B4A2A; border: 2px solid #3B2A1E; border-radius: 6px; overflow: hidden"><div style="width: 62%; height: 100%; background: #6CC04A; box-shadow: inset 0 3px 0 #9BE071"></div></div>
+    </div>
+  </div>
+
+  <div style="position: absolute; right: 10px; top: 10px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px">
+    <div style="display: flex; align-items: center">
+      <div class="plank" style="border-right: none; border-radius: 10px 0 0 10px; padding: 2px 12px 3px 10px; text-align: right">
+        <div style="font-size: 12px; font-weight: 800; line-height: 1.15; color: #2E7D32">শীতকাল</div>
+        <div style="font-size: 14px; font-weight: 800; line-height: 1.15">দিন ৩ · সকাল</div>
+      </div>
+      <svg aria-hidden="true" width="50" height="50" viewBox="0 0 50 50" style="margin-left: -6px; position: relative; z-index: 1"><circle cx="25" cy="25" r="22.5" fill="#9A6534" stroke="#3B2A1E" stroke-width="3"/><circle cx="25" cy="25" r="16" fill="#9ED8F2" stroke="#3B2A1E" stroke-width="2.4"/><path d="M10 29 Q18 23 25 28 Q32 33 40 27 L40 33 A16 16 0 0 1 10 33 Z" fill="#7CC05A"/><circle cx="20" cy="20" r="5" fill="#FFD24A" stroke="#3B2A1E" stroke-width="1.8"/><path d="M25 25 L33 15" stroke="#3B2A1E" stroke-width="2.6" stroke-linecap="round"/><circle cx="25" cy="25" r="2.6" fill="#3B2A1E"/></svg>
+    </div>
+    <div style="display: flex; gap: 6px">
+      <div class="plank" style="display: flex; align-items: center; gap: 4px; border-radius: 10px; padding: 0 8px 0 4px; height: 28px">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#FFC93C" stroke="#3B2A1E" stroke-width="3"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#D9921B" stroke-width="2.6"/></svg>
+        <span style="font-size: 15px; font-weight: 800">২৪০</span>
+      </div>
+      <div class="plank" style="display: flex; align-items: center; gap: 4px; border-radius: 10px; padding: 0 8px 0 4px; height: 28px">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 32 32"><path d="M16 2 L20 11 L30 12 L22.5 19 L25 29 L16 24 L7 29 L9.5 19 L2 12 L12 11 Z" fill="#62C7FF" stroke="#3B2A1E" stroke-width="2.8" stroke-linejoin="round"/></svg>
+        <span style="font-size: 15px; font-weight: 800">১২</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: absolute; right: 8px; top: 560px; display: flex; flex-direction: column; gap: 8px">
+    <a href="notebook.html" class="wood side" aria-label="মিশনের তালিকা"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><path d="M6 3 H20 V21 a2 2 0 0 1-2 2 H8 a2 2 0 0 1-2-2 Z" fill="#F7E7C4" stroke="#3B2A1E" stroke-width="2"/><path d="M9.5 9 H16.5 M9.5 13 H16.5 M9.5 17 H14" stroke="#B4441F" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <a href="journey.html" class="wood side" aria-label="ব্যাজ"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><path d="M7 3 H19 V9 a6 6 0 0 1-12 0 Z" fill="#FFC93C" stroke="#3B2A1E" stroke-width="2"/><path d="M7 5 H3 V7 a4 4 0 0 0 4 4 M19 5 H23 V7 a4 4 0 0 1-4 4" fill="none" stroke="#3B2A1E" stroke-width="2"/><path d="M13 15 V19 M8.5 22.5 H17.5 V19.5 H8.5 Z" fill="#C48A4E" stroke="#3B2A1E" stroke-width="2" stroke-linejoin="round"/></svg></a>
+  </div>
+
+  <nav aria-label="প্রধান মেনু" style="position: absolute; left: 8px; right: 8px; bottom: 12px; display: flex; align-items: flex-end; gap: 8px">
+    <div class="wood" style="flex: 1; display: flex; gap: 5px; border-radius: 14px; padding: 5px">
+      <div class="slot" aria-current="page" style="background: #FFD24A; box-shadow: inset 0 -4px 0 #E0A92A, 0 0 0 2px #FFFFFF">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><path d="M3 6 L10 3 L18 6 L25 3 V22 L18 25 L10 22 L3 25 Z" fill="#F7E7C4" stroke="#3B2A1E" stroke-width="2" stroke-linejoin="round"/><path d="M10 3 V22 M18 6 V25" stroke="#3B2A1E" stroke-width="1.6"/><path d="M5 15 Q9 11 13 15 T22 13" fill="none" stroke="#3F98BF" stroke-width="2.2"/></svg>
+        <span>মানচিত্র</span></div>
+      <a href="lab.html" class="slot">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M9 2h6v6l5 9a3 3 0 0 1-2.6 4.5H6.6A3 3 0 0 1 4 17l5-9z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 15h11l1.2 2.2a1.6 1.6 0 0 1-1.4 2.3H6.7a1.6 1.6 0 0 1-1.4-2.3z" fill="#5DBB46"/></svg>
+        <span>ল্যাব</span></a>
+      <a href="notebook.html" class="slot">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 0 1 3 3v14H7a3 3 0 0 1-3-3z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8"/><path d="M8 9h6M8 13h4" stroke="#E2553A" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>ভুলের খাতা</span></a>
+      <a href="journey.html" class="slot">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5" fill="#E8B48A" stroke="#3B2A1E" stroke-width="1.8"/><path d="M3.5 21c1.5-4.5 4.5-6.5 8.5-6.5s7 2 8.5 6.5z" fill="#2FA7A0" stroke="#3B2A1E" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span>বিজ্ঞানী</span></a>
+      <a href="teacher.html" class="slot">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8"/><path d="M6 8h8M6 11h11M6 14h6" stroke="#1F7A74" stroke-width="1.9" stroke-linecap="round"/><path d="M8 20h8" stroke="#3B2A1E" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>শিক্ষক</span></a>
+    </div>
+    <a href="factory.html" aria-label="মিশন শুরু করো" style="display: flex; flex-direction: column; align-items: center; text-decoration: none">
+      <span style="width: 70px; height: 70px; border-radius: 50%; background: #FFC93C; border: 3px solid #3B2A1E; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 -7px 0 #E0A92A, inset 0 4px 0 #FFE590, 0 4px 0 #3B2A1E"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="2" stroke-linejoin="round"/></svg></span>
+    </a>
+  </nav>
+</div>
+</template>
+<script src="assets/js/stage.js"></script>
+<script src="assets/js/screen-runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const SX = 26, SD = 19, SH = 22, oy = 40;
+    const INK = '#3B2A1E';
+    const P = (x, y, z) => [x * SX, oy + y * SD - (z || 0) * SH];
+    const f1 = (v) => (Math.round(v * 10) / 10).toString();
+    const L = []; let n = 0;
+    const pathOf = (a) => 'M' + a.map((p) => f1(p[0]) + ' ' + f1(p[1])).join(' L');
+    const raw = (k, d, f, s, w, o) => L.push({ k, i: n++, d, f: f || 'none', s: s || 'none', w: w || 0, o: o == null ? 1 : o });
+    const poly = (k, a, f, s, w, o) => raw(k, pathOf(a) + ' Z', f, s === undefined ? INK : s, w == null ? 1.6 : w, o);
+    const line = (k, a, s, w, o) => raw(k, pathOf(a), 'none', s, w, o);
+    const E = (cx, cy, rx, ry) => 'M' + f1(cx - rx) + ' ' + f1(cy) + ' a' + f1(rx) + ' ' + f1(ry) + ' 0 1 0 ' + f1(2 * rx) + ' 0 a' + f1(rx) + ' ' + f1(ry) + ' 0 1 0 ' + f1(-2 * rx) + ' 0 Z';
+    const ell = (k, cx, cy, rx, ry, f, s, w, o) => raw(k, E(cx, cy, rx, ry), f, s, w, o);
+    const shadow = (k, x, y, rx, ry) => { const p = P(x, y, 0); ell(k, p[0], p[1], rx, ry, '#2E4A1A', null, 0, 0.22); };
+    let seed = 11;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const smooth = (pts) => {
+      let d = 'M' + f1(pts[0][0]) + ' ' + f1(pts[0][1]);
+      for (let i = 0; i < pts.length - 1; i++) {
+        const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+        d += ' C' + f1(p1[0] + (p2[0] - p0[0]) / 6) + ' ' + f1(p1[1] + (p2[1] - p0[1]) / 6) + ' ' + f1(p2[0] - (p3[0] - p1[0]) / 6) + ' ' + f1(p2[1] - (p3[1] - p1[1]) / 6) + ' ' + f1(p2[0]) + ' ' + f1(p2[1]);
+      }
+      return d;
+    };
+    // front face (facing camera) and top face
+    const box = (x, y, z, w, d, h, top, front, k) => {
+      poly(k, [P(x, y + d, z), P(x + w, y + d, z), P(x + w, y + d, z + h), P(x, y + d, z + h)], front);
+      poly(k, [P(x, y, z + h), P(x + w, y, z + h), P(x + w, y + d, z + h), P(x, y + d, z + h)], top);
+    };
+    const faceRect = (k, x0, x1, yy, z0, z1, f, s, w) => poly(k, [P(x0, yy, z0), P(x1, yy, z0), P(x1, yy, z1), P(x0, yy, z1)], f, s, w);
+    const cyl = (k, x, y, r, z0, h, side, top, bands) => {
+      const b = P(x, y, z0), t = P(x, y, z0 + h), rx = r * SX, ry = r * SD;
+      raw(k, 'M' + f1(b[0] - rx) + ' ' + f1(t[1]) + ' L' + f1(b[0] - rx) + ' ' + f1(b[1]) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(b[1]) + ' L' + f1(b[0] + rx) + ' ' + f1(t[1]) + ' Z', side, INK, 1.6);
+      (bands || []).forEach((bd) => { const ya = P(x, y, z0 + bd[1])[1], yb = P(x, y, z0 + bd[0])[1]; raw(k, 'M' + f1(b[0] - rx) + ' ' + f1(ya) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(ya) + ' L' + f1(b[0] + rx) + ' ' + f1(yb) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 1 ' + f1(b[0] - rx) + ' ' + f1(yb) + ' Z', bd[2], INK, 1.2); });
+      raw(k, 'M' + f1(b[0] + rx * 0.4) + ' ' + f1(t[1] + ry * 0.92) + ' L' + f1(b[0] + rx * 0.4) + ' ' + f1(b[1] + ry * 0.92) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(b[1]) + ' L' + f1(b[0] + rx) + ' ' + f1(t[1]) + ' Z', '#000000', null, 0, 0.13);
+      line(k, [[b[0] - rx * 0.55, t[1] + ry + 2], [b[0] - rx * 0.55, b[1] + ry * 0.6]], '#FFFFFF', 2.4, 0.5);
+      ell(k, t[0], t[1], rx, ry, top, INK, 1.6);
+    };
+    const puffs = (k, x0, y0, list) => list.forEach((c) => { ell(k, x0 + c[0], y0 + c[1], c[2] + 1.5, c[2] * 0.85 + 1.5, '#C9D3D8', null, 0, 0.9); ell(k, x0 + c[0] - 1, y0 + c[1] - 1.5, c[2], c[2] * 0.85, '#FFFFFF', null, 0, 0.95); });
+    const canopy = (k, cx, cy, s, blobs, dark, mid, light) => {
+      blobs.forEach((b) => ell(k, cx + b[0] * s, cy + b[1] * s, b[2] * s, b[2] * s * 0.9, dark, INK, 3.4));
+      blobs.forEach((b) => ell(k, cx + b[0] * s, cy + b[1] * s, b[2] * s, b[2] * s * 0.9, dark));
+      blobs.forEach((b) => ell(k, cx + b[0] * s - 2 * s, cy + b[1] * s - 3 * s, b[2] * s * 0.74, b[2] * s * 0.62, mid));
+      blobs.forEach((b) => ell(k, cx + b[0] * s - 4.5 * s, cy + b[1] * s - 6 * s, b[2] * s * 0.28, b[2] * s * 0.22, light, null, 0, 0.9));
+    };
+    const tree = (x, y, s, kind) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.35, y + 0.15, 22 * s, 8 * s);
+      raw(k, 'M' + f1(b[0] - 4 * s) + ' ' + f1(b[1]) + ' L' + f1(b[0] - 3 * s) + ' ' + f1(b[1] - 26 * s) + ' L' + f1(b[0] + 3 * s) + ' ' + f1(b[1] - 26 * s) + ' L' + f1(b[0] + 4 * s) + ' ' + f1(b[1]) + ' Z', '#8A5A30', INK, 1.5);
+      const blobs = [[-11, 2, 12], [11, 2, 12], [0, -9, 14], [-5, 8, 11], [7, 8, 11]];
+      if (kind === 'mango') canopy(k, b[0], b[1] - 36 * s, s, blobs, '#2C8A3E', '#3FAE48', '#8FE070');
+      else if (kind === 'sal') canopy(k, b[0], b[1] - 34 * s, s, [[-8, 2, 11], [8, 2, 11], [0, -8, 12]], '#3A8F3A', '#56B54A', '#A7E57A');
+      else canopy(k, b[0], b[1] - 36 * s, s, blobs, '#2F7F45', '#46A055', '#9BD98A');
+      if (kind === 'mango') [[-8, -2], [6, 4], [2, -12]].forEach((m) => { ell(k, b[0] + m[0] * s, b[1] - 36 * s + m[1] * s, 2.6 * s, 3.2 * s, '#FFB531', INK, 1); });
+    };
+    const palm = (x, y, s) => {
+      const b = P(x, y, 0), k = y, t = [b[0] + 8 * s, b[1] - 70 * s];
+      shadow(k - 0.01, x + 0.6, y + 0.15, 20 * s, 6 * s);
+      raw(k, 'M' + f1(b[0] - 3.5 * s) + ' ' + f1(b[1]) + ' Q' + f1(b[0] - 2 * s) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(t[0] - 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(t[0] + 2.5 * s) + ' ' + f1(t[1]) + ' Q' + f1(b[0] + 3 * s) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(b[0] + 3.5 * s) + ' ' + f1(b[1]) + ' Z', '#A47448', INK, 1.5);
+      for (let i = 1; i < 7; i++) { const yy = b[1] - i * 10 * s, xx = b[0] + (i * i) * 0.2 * s; line(k, [[xx - 3 * s, yy], [xx + 3 * s, yy]], '#7A5230', 1.2); }
+      [[-26, 8], [-20, -10], [-4, -16], [14, -12], [26, 4], [18, 14], [-12, 16]].forEach((v) => {
+        raw(k, 'M' + f1(t[0]) + ' ' + f1(t[1]) + ' Q' + f1(t[0] + v[0] * 0.45 * s) + ' ' + f1(t[1] + (v[1] - 12) * s) + ' ' + f1(t[0] + v[0] * s) + ' ' + f1(t[1] + v[1] * s) + ' Q' + f1(t[0] + v[0] * 0.5 * s) + ' ' + f1(t[1] + v[1] * 0.2 * s) + ' ' + f1(t[0]) + ' ' + f1(t[1]) + ' Z', '#3DA64A', INK, 1.4);
+        line(k, [[t[0], t[1]], [t[0] + v[0] * 0.8 * s, t[1] + (v[1] * 0.8 - 3) * s]], '#2B7F38', 1);
+      });
+      [[-3, 4], [3, 5], [0, 7]].forEach((c) => ell(k, t[0] + c[0] * s, t[1] + c[1] * s, 3 * s, 3 * s, '#6B8E23', INK, 1));
+    };
+    const banana = (x, y, s) => {
+      const b = P(x, y, 0), k = y, t = [b[0], b[1] - 26 * s];
+      shadow(k - 0.01, x + 0.3, y + 0.1, 16 * s, 5 * s);
+      raw(k, 'M' + f1(b[0] - 3 * s) + ' ' + f1(b[1]) + ' L' + f1(t[0] - 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(t[0] + 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(b[0] + 3 * s) + ' ' + f1(b[1]) + ' Z', '#9DB44E', INK, 1.3);
+      [[-22, -4], [-14, -22], [2, -26], [16, -18], [22, -2]].forEach((v) => {
+        raw(k, 'M' + f1(t[0]) + ' ' + f1(t[1]) + ' Q' + f1(t[0] + v[0] * 0.35 * s) + ' ' + f1(t[1] + (v[1] - 9) * s) + ' ' + f1(t[0] + v[0] * s) + ' ' + f1(t[1] + v[1] * s) + ' Q' + f1(t[0] + v[0] * 0.75 * s) + ' ' + f1(t[1] + v[1] * 0.4 * s) + ' ' + f1(t[0]) + ' ' + f1(t[1]) + ' Z', '#67C24A', INK, 1.3);
+        line(k, [[t[0], t[1]], [t[0] + v[0] * 0.9 * s, t[1] + v[1] * 0.9 * s]], '#3E9A38', 1);
+      });
+    };
+    const bamboo = (x, y, s) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.3, y + 0.15, 22 * s, 7 * s);
+      [[-12, 64, -6], [-6, 74, -2], [0, 80, 2], [6, 72, 5], [12, 62, 8]].forEach((c) => {
+        line(k, [[b[0] + c[0] * s, b[1]], [b[0] + (c[0] + c[2]) * s, b[1] - c[1] * s]], INK, 4.6);
+        line(k, [[b[0] + c[0] * s, b[1]], [b[0] + (c[0] + c[2]) * s, b[1] - c[1] * s]], '#9CC34A', 2.6);
+        for (let j = 1; j < 5; j++) { const yy = b[1] - j * c[1] / 5 * s, xx = b[0] + (c[0] + c[2] * j / 5) * s; line(k, [[xx - 2, yy], [xx + 2, yy]], '#5E7F2A', 1.2); }
+      });
+      canopy(k, b[0], b[1] - 74 * s, s, [[-14, 4, 10], [12, 6, 10], [0, -4, 12]], '#4E9A3A', '#6CBF4A', '#B9EA86');
+    };
+    const hay = (x, y, s) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.3, y + 0.1, 16 * s, 6 * s);
+      raw(k, 'M' + f1(b[0] - 13 * s) + ' ' + f1(b[1]) + ' C' + f1(b[0] - 15 * s) + ' ' + f1(b[1] - 22 * s) + ' ' + f1(b[0] - 6 * s) + ' ' + f1(b[1] - 34 * s) + ' ' + f1(b[0]) + ' ' + f1(b[1] - 34 * s) + ' C' + f1(b[0] + 6 * s) + ' ' + f1(b[1] - 34 * s) + ' ' + f1(b[0] + 15 * s) + ' ' + f1(b[1] - 22 * s) + ' ' + f1(b[0] + 13 * s) + ' ' + f1(b[1]) + ' Q' + f1(b[0]) + ' ' + f1(b[1] + 4 * s) + ' ' + f1(b[0] - 13 * s) + ' ' + f1(b[1]) + ' Z', '#F0C45A', INK, 1.5);
+      [[-9, -10, 8, -12], [-10, -20, 2, -24], [-4, -4, 10, -6]].forEach((l) => line(k, [[b[0] + l[0] * s, b[1] + l[1] * s], [b[0] + l[2] * s, b[1] + l[3] * s]], '#C9952E', 1.4));
+      raw(k, 'M' + f1(b[0] - 10 * s) + ' ' + f1(b[1] - 24 * s) + ' Q' + f1(b[0]) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(b[0] + 10 * s) + ' ' + f1(b[1] - 24 * s) + ' Z', '#E2AE3E', INK, 1.3);
+      line(k, [[b[0], b[1] - 34 * s], [b[0], b[1] - 44 * s]], '#7A5230', 2.4);
+    };
+    const cow = (x, y, white) => {
+      const c = P(x, y, 0), k = y, body = white ? '#F4EFE6' : '#B8763E';
+      shadow(k - 0.01, x + 0.1, y + 0.05, 18, 5);
+      [[-11], [-6], [6], [11]].forEach((l) => line(k, [[c[0] + l[0], c[1] - 8], [c[0] + l[0], c[1]]], INK, 3));
+      raw(k, 'M' + f1(c[0] - 15) + ' ' + f1(c[1] - 20) + ' h26 a5 5 0 0 1 5 5 v4 a4 4 0 0 1 -4 4 h-27 a4 4 0 0 1 -4 -4 v-4 a5 5 0 0 1 4 -5 Z', body, INK, 1.6);
+      if (white) ell(k, c[0] + 3, c[1] - 15, 5, 3.5, '#9B6A3E');
+      raw(k, 'M' + f1(c[0] - 24) + ' ' + f1(c[1] - 24) + ' h9 a3 3 0 0 1 3 3 v7 a3 3 0 0 1 -3 3 h-7 a4 4 0 0 1 -4 -4 v-6 a3 3 0 0 1 2 -3 Z', body, INK, 1.6);
+      line(k, [[c[0] - 22, c[1] - 24], [c[0] - 25, c[1] - 29]], INK, 1.8); line(k, [[c[0] - 16, c[1] - 24], [c[0] - 13, c[1] - 29]], INK, 1.8);
+      ell(k, c[0] - 21, c[1] - 15, 3, 2, '#E8A7A0');
+      line(k, [[c[0] + 15, c[1] - 18], [c[0] + 18, c[1] - 10]], INK, 1.6);
+    };
+    const person = (x, y, shirt, pants, hat) => {
+      const c = P(x, y, 0), k = y;
+      ell(k - 0.01, c[0] + 1, c[1], 6, 2.2, '#2E4A1A', null, 0, 0.25);
+      line(k, [[c[0] - 2, c[1] - 7], [c[0] - 2, c[1]]], INK, 2.6); line(k, [[c[0] + 2, c[1] - 7], [c[0] + 2, c[1]]], INK, 2.6);
+      raw(k, 'M' + f1(c[0] - 5) + ' ' + f1(c[1] - 7) + ' h10 v-4 h-10 Z', pants, INK, 1.2);
+      raw(k, 'M' + f1(c[0] - 5.5) + ' ' + f1(c[1] - 10) + ' v-7 a3 3 0 0 1 3 -3 h5 a3 3 0 0 1 3 3 v7 Z', shirt, INK, 1.3);
+      ell(k, c[0], c[1] - 24, 5, 5, '#C98B5B', INK, 1.3);
+      if (hat) raw(k, 'M' + f1(c[0] - 9) + ' ' + f1(c[1] - 26) + ' L' + f1(c[0]) + ' ' + f1(c[1] - 34) + ' L' + f1(c[0] + 9) + ' ' + f1(c[1] - 26) + ' Z', '#E8C26A', INK, 1.3);
+      else raw(k, 'M' + f1(c[0] - 5) + ' ' + f1(c[1] - 24) + ' a5 5 0 0 1 10 0 q-5 -2 -10 0 Z', '#2B1A12', INK, 1);
+    };
+    const boat = (x, y, sail) => {
+      const c = P(x, y, 0), k = y + 100;
+      ell(k - 0.01, c[0], c[1] + 2, 30, 5, '#2B7FA6', null, 0, 0.35);
+      raw(k, 'M' + f1(c[0] - 30) + ' ' + f1(c[1] - 10) + ' Q' + f1(c[0] - 18) + ' ' + f1(c[1] + 4) + ' ' + f1(c[0]) + ' ' + f1(c[1] + 3) + ' Q' + f1(c[0] + 18) + ' ' + f1(c[1] + 4) + ' ' + f1(c[0] + 30) + ' ' + f1(c[1] - 12) + ' Q' + f1(c[0]) + ' ' + f1(c[1] - 4) + ' ' + f1(c[0] - 30) + ' ' + f1(c[1] - 10) + ' Z', '#8B4A22', INK, 1.6);
+      line(k, [[c[0] - 24, c[1] - 6], [c[0] + 24, c[1] - 7]], '#E9C27A', 1.6);
+      raw(k, 'M' + f1(c[0] - 12) + ' ' + f1(c[1] - 6) + ' Q' + f1(c[0]) + ' ' + f1(c[1] - 22) + ' ' + f1(c[0] + 12) + ' ' + f1(c[1] - 6) + ' Z', '#C99A55', INK, 1.4);
+      for (let i = -8; i <= 8; i += 4) line(k, [[c[0] + i, c[1] - 7], [c[0] + i * 0.8, c[1] - 15]], '#8A6230', 1);
+      if (sail) {
+        line(k, [[c[0] + 16, c[1] - 8], [c[0] + 16, c[1] - 48]], INK, 2.2);
+        raw(k, 'M' + f1(c[0] + 17) + ' ' + f1(c[1] - 46) + ' Q' + f1(c[0] + 36) + ' ' + f1(c[1] - 34) + ' ' + f1(c[0] + 30) + ' ' + f1(c[1] - 14) + ' L' + f1(c[0] + 17) + ' ' + f1(c[1] - 14) + ' Z', sail, INK, 1.5);
+        line(k, [[c[0] + 18, c[1] - 30], [c[0] + 32, c[1] - 28]], 'rgba(0,0,0,0.25)', 1.4);
+      }
+      person(x - 0.75, y - 0.35, '#FFFFFF', '#2E5FA8', true);
+      L[L.length - 1].k = k + 0.01;
+      for (let j = 1; j <= 7; j++) L[L.length - j].k = k + 0.01;
+    };
+    const hutX = (x, y, w, d, h, o) => {
+      const k = o.k == null ? y + d : o.k, ov = 0.22, rh = o.rh || 0.75, ym = y + d / 2;
+      shadow(k - 0.02, x + w / 2 + 0.35, y + d + 0.1, w * SX * 0.6, 10);
+      if (o.plinth !== false) box(x - 0.15, y - 0.1, 0, w + 0.3, d + 0.3, 0.22, '#D4A866', '#B0834A', k);
+      const z0 = o.plinth === false ? 0 : 0.22;
+      faceRect(k, x, x + w, y + d, z0, h, o.wall);
+      if (o.mat) for (let xx = x + 0.12; xx < x + w; xx += 0.22) line(k, [P(xx, y + d, z0 + 0.04), P(xx, y + d, h - 0.04)], 'rgba(120,80,30,0.25)', 1);
+      (o.wins || []).forEach((wx) => { faceRect(k, wx, wx + 0.42, y + d, h * 0.45, h * 0.78, '#4A3020'); line(k, [P(wx + 0.21, y + d, h * 0.45), P(wx + 0.21, y + d, h * 0.78)], '#C48A4E', 1.4); });
+      if (o.door != null) { faceRect(k, o.door, o.door + 0.48, y + d, z0, h * 0.8, o.doorCol || '#2FA7A0'); line(k, [P(o.door + 0.24, y + d, z0), P(o.door + 0.24, y + d, h * 0.8)], INK, 1.2); }
+      poly(k, [P(x - ov, y - ov, h), P(x + w + ov, y - ov, h), P(x + w + ov, ym, h + rh), P(x - ov, ym, h + rh)], o.roofDk);
+      poly(k, [P(x - ov, ym, h + rh), P(x + w + ov, ym, h + rh), P(x + w + ov, y + d + ov, h - 0.05), P(x - ov, y + d + ov, h - 0.05)], o.roof);
+      for (let xx = x - ov + 0.14; xx < x + w + ov - 0.05; xx += 0.2) line(k, [P(xx, ym, h + rh), P(xx, y + d + ov, h - 0.05)], o.rib || 'rgba(255,255,255,0.35)', 1.2);
+      line(k, [P(x - ov, ym, h + rh), P(x + w + ov, ym, h + rh)], INK, 2.4);
+      line(k, [P(x - ov, y + d + ov, h - 0.05), P(x + w + ov, y + d + ov, h - 0.05)], INK, 2.2);
+    };
+    const hutY = (x, y, w, d, h, o) => {
+      const k = y + d, ov = 0.22, rh = o.rh || 0.95, xm = x + w / 2;
+      shadow(k - 0.02, x + w / 2 + 0.35, y + d + 0.1, w * SX * 0.62, 10);
+      box(x - 0.15, y - 0.1, 0, w + 0.3, d + 0.3, 0.22, '#D4A866', '#B0834A', k);
+      poly(k, [P(x, y + d, 0.22), P(x + w, y + d, 0.22), P(x + w, y + d, h), P(xm, y + d, h + rh), P(x, y + d, h)], o.wall);
+      if (o.mat) for (let xx = x + 0.12; xx < x + w; xx += 0.22) { const zt = h + rh * (1 - Math.abs(xx - xm) / (w / 2)) - 0.06; line(k, [P(xx, y + d, 0.26), P(xx, y + d, zt)], 'rgba(120,80,30,0.25)', 1); }
+      ell(k, P(xm, y + d, h + rh * 0.42)[0], P(xm, y + d, h + rh * 0.42)[1], 4.5, 4.5, '#4A3020', INK, 1.2);
+      faceRect(k, xm - 0.26, xm + 0.26, y + d, 0.22, h * 0.84, o.doorCol || '#E2553A');
+      line(k, [P(xm, y + d, 0.22), P(xm, y + d, h * 0.84)], INK, 1.2);
+      (o.wins || []).forEach((wx) => { faceRect(k, wx, wx + 0.36, y + d, h * 0.42, h * 0.74, '#4A3020'); });
+      poly(k, [P(x - ov, y - ov, h - 0.05), P(xm, y - ov, h + rh), P(xm, y + d + ov, h + rh), P(x - ov, y + d + ov, h - 0.05)], o.roof);
+      poly(k, [P(xm, y - ov, h + rh), P(x + w + ov, y - ov, h - 0.05), P(x + w + ov, y + d + ov, h - 0.05), P(xm, y + d + ov, h + rh)], o.roofDk);
+      for (let yy = y - ov + 0.18; yy < y + d + ov - 0.05; yy += 0.26) { line(k, [P(x - ov, yy, h - 0.05), P(xm, yy, h + rh)], 'rgba(255,255,255,0.35)', 1.1); line(k, [P(xm, yy, h + rh), P(x + w + ov, yy, h - 0.05)], 'rgba(0,0,0,0.12)', 1.1); }
+      line(k, [P(x - ov, y + d + ov, h - 0.05), P(xm, y + d + ov, h + rh), P(x + w + ov, y + d + ov, h - 0.05)], INK, 2.4);
+      line(k, [P(xm, y - ov, h + rh), P(xm, y + d + ov, h + rh)], INK, 2);
+    };
+    const hill = (x, y, rw, rh, k) => {
+      const b = P(x, y, 0);
+      raw(k, 'M' + f1(b[0] - rw) + ' ' + f1(b[1]) + ' C' + f1(b[0] - rw * 0.8) + ' ' + f1(b[1] - rh * 1.2) + ' ' + f1(b[0] + rw * 0.8) + ' ' + f1(b[1] - rh * 1.2) + ' ' + f1(b[0] + rw) + ' ' + f1(b[1]) + ' Q' + f1(b[0]) + ' ' + f1(b[1] + 10) + ' ' + f1(b[0] - rw) + ' ' + f1(b[1]) + ' Z', '#5DAE4A', INK, 1.8);
+      raw(k, 'M' + f1(b[0] + rw * 0.15) + ' ' + f1(b[1] - rh * 0.88) + ' C' + f1(b[0] + rw * 0.7) + ' ' + f1(b[1] - rh * 0.8) + ' ' + f1(b[0] + rw * 0.9) + ' ' + f1(b[1] - rh * 0.3) + ' ' + f1(b[0] + rw * 0.98) + ' ' + f1(b[1] - 2) + ' Q' + f1(b[0] + rw * 0.4) + ' ' + f1(b[1] + 6) + ' ' + f1(b[0]) + ' ' + f1(b[1] + 4) + ' Z', '#43923C', null, 0, 0.8);
+      ell(k, b[0] - rw * 0.35, b[1] - rh * 0.62, rw * 0.28, rh * 0.18, '#8BD46A', null, 0, 0.8);
+      for (let i = 0; i < 6; i++) { const tx = b[0] - rw * 0.6 + rnd() * rw * 1.2, ty = b[1] - rh * 0.2 - rnd() * rh * 0.55; ell(k, tx, ty, 7, 6, '#2F7F3A', INK, 1.2); ell(k, tx - 1.5, ty - 2, 4, 3, '#4DA848'); }
+    };
+
+    // ---------- ground ----------
+    raw(-1000, 'M0 0 H390 V844 H0 Z', '#9BCB5B');
+    for (let i = 0; i < 70; i++) { const x = rnd() * 390, y = rnd() * 844, r = 18 + rnd() * 30; ell(-990, x, y, r, r * 0.55, rnd() < 0.5 ? '#8EC24F' : '#A9D669', null, 0, 0.9); }
+    for (let i = 0; i < 260; i++) { const x = rnd() * 390, y = rnd() * 844; raw(-980, 'M' + f1(x - 4) + ' ' + f1(y - 5) + ' L' + f1(x - 1) + ' ' + f1(y) + ' L' + f1(x + 1) + ' ' + f1(y - 6) + ' L' + f1(x + 3) + ' ' + f1(y) + ' L' + f1(x + 6) + ' ' + f1(y - 4), 'none', '#5F9A36', 1.4); }
+    for (let i = 0; i < 70; i++) { const x = rnd() * 390, y = rnd() * 844, c = ['#FFFFFF', '#FFE45C', '#FF8FB1'][i % 3]; ell(-975, x, y, 2.2, 2, c, '#5F9A36', 0.6); }
+    for (let i = 0; i < 26; i++) { const x = rnd() * 390, y = rnd() * 844; ell(-974, x, y, 3.5, 2.4, '#C9C2B2', '#8D8574', 1); }
+
+    // dirt paths
+    const dirt = (pts, w) => { const sp = pts.map((p) => P(p[0], p[1], 0)); raw(-960, smooth(sp), 'none', '#C9A060', w + 5); raw(-959, smooth(sp), 'none', '#E9C887', w); };
+    dirt([[4.9, 12.8], [4.6, 15.4], [3.6, 17.2], [4.4, 19.6], [5.4, 21.0]], 16);
+    dirt([[0, 13.2], [3, 13.1], [8.8, 13.0], [9.6, 12.4]], 14);
+    dirt([[-1, 36.5], [5, 36.4], [16, 36.6]], 24);
+    dirt([[6.0, 33.8], [7.2, 30], [7.0, 25.6]], 12);
+
+    // paddy fields
+    const field = (x, y, w, d, ripe) => {
+      const a = [P(x, y, 0), P(x + w, y, 0), P(x + w, y + d, 0), P(x, y + d, 0)];
+      poly(-950, a, ripe ? '#E8CF5A' : '#B7DB5C', '#9C7A42', 4);
+      for (let yy = y + 0.3; yy < y + d - 0.1; yy += 0.42) for (let xx = x + 0.22; xx < x + w - 0.1; xx += 0.34) { const p = P(xx, yy, 0); raw(-949, 'M' + f1(p[0] - 3) + ' ' + f1(p[1]) + ' L' + f1(p[0] - 1) + ' ' + f1(p[1] - 6) + ' M' + f1(p[0]) + ' ' + f1(p[1]) + ' L' + f1(p[0]) + ' ' + f1(p[1] - 7) + ' M' + f1(p[0] + 3) + ' ' + f1(p[1]) + ' L' + f1(p[0] + 1) + ' ' + f1(p[1] - 6), 'none', ripe ? '#C49A2C' : '#5E9E34', 1.3); }
+    };
+    field(0.2, 25.4, 3.4, 2.4, false); field(3.9, 25.4, 2.9, 2.4, true);
+    field(0.2, 28.3, 2.8, 2.3, true);
+    field(0.2, 31.0, 5.4, 2.6, false);
+
+    // river
+    const riverPts = [[12.5, 5.6], [12.3, 9], [11.8, 13], [10.8, 17], [8.6, 20.6], [5, 22.6], [1, 23.6], [-2.5, 24]].map((p) => P(p[0], p[1], 0));
+    const rd = smooth(riverPts);
+    raw(-905, rd, 'none', '#7AAE47', 120); raw(-904, rd, 'none', '#EED39A', 110); raw(-903, rd, 'none', '#D7B676', 98);
+    raw(-902, rd, 'none', '#3F98BF', 90); raw(-901, rd, 'none', '#5DB9DC', 84); raw(-900, rd, 'none', '#7FCBE6', 32, 0.5);
+    for (let i = 0; i < riverPts.length - 1; i++) for (let t = 0.15; t < 1; t += 0.34) {
+      const a = riverPts[i], b = riverPts[i + 1], px = a[0] + (b[0] - a[0]) * t, py = a[1] + (b[1] - a[1]) * t, off = (rnd() - 0.5) * 50;
+      raw(-899, 'M' + f1(px + off - 6) + ' ' + f1(py + off * 0.3) + ' q6 -4 12 0', 'none', '#FFFFFF', 2, 0.8);
+    }
+    // Kaptai lake and hills (top right)
+    { const c = P(12.4, 2.4, 0); ell(-898, c[0], c[1], 104, 50, '#EED39A', '#7AAE47', 3); ell(-897, c[0], c[1], 94, 42, '#3F98BF'); ell(-896, c[0], c[1] - 2, 88, 37, '#5DB9DC'); ell(-895, c[0] - 20, c[1] - 8, 26, 7, '#9ADAF0', null, 0, 0.7); }
+    hill(8.8, 1.0, 56, 46, 1.0); hill(15.4, 2.2, 60, 54, 2.2); hill(11.6, -0.6, 70, 40, -0.6);
+    box(10.6, 4.6, 0, 3.7, 0.7, 0.75, '#D8D2C4', '#BDB5A5', 5.3);
+    for (let i = 0; i < 5; i++) faceRect(5.31, 10.85 + i * 0.68, 11.3 + i * 0.68, 5.3, 0.1, 0.55, '#6F7E88', INK, 1.2);
+    for (let i = 0; i < 5; i++) { const p = P(11.07 + i * 0.68, 5.3, 0); raw(5.32, 'M' + f1(p[0] - 5) + ' ' + f1(p[1]) + ' q5 10 10 0', 'none', '#FFFFFF', 2.4, 0.9); }
+    // pond with ghat
+    { const c = P(2.3, 18.6, 0); ell(-890, c[0], c[1], 44, 24, '#D7B676', '#7AAE47', 3); ell(-889, c[0], c[1], 38, 19, '#3F98BF'); ell(-888, c[0], c[1] - 1, 34, 16, '#5DB9DC'); ell(-887, c[0] - 10, c[1] - 5, 12, 3.5, '#9ADAF0', null, 0, 0.8);
+      [[-14, 2], [10, -4], [16, 6]].forEach((d) => { ell(-886, c[0] + d[0], c[1] + d[1], 4.5, 3, '#FFFFFF', INK, 1.2); ell(-886, c[0] + d[0] - 4, c[1] + d[1] - 3, 2.6, 2.4, '#FFFFFF', INK, 1.1); raw(-886, 'M' + f1(c[0] + d[0] - 7) + ' ' + f1(c[1] + d[1] - 3) + ' l-3 1 l3 1 Z', '#F2A03D', INK, 0.8); });
+      [[-22, -8], [6, 9]].forEach((d) => { ell(-886, c[0] + d[0], c[1] + d[1], 5, 2.6, '#4DB34A', INK, 0.9); ell(-886, c[0] + d[0] + 1, c[1] + d[1] - 1.5, 2, 1.8, '#FF8FB1'); });
+      box(3.5, 18.2, -0.05, 0.8, 0.9, 0.2, '#C9714A', '#A65A38', -885); }
+
+    // ---------- forest behind factory (top left) ----------
+    [[0.6, 1.2], [2.4, 0.6], [4.4, 1.0], [6.4, 0.4], [1.4, 2.8], [3.4, 2.4], [5.6, 2.6], [7.4, 2.2], [0.4, 4.6], [2.4, 4.2], [4.6, 4.4], [6.6, 4.0]].forEach((t, i) => tree(t[0], t[1], 0.9 + (i % 3) * 0.08, 'sal'));
+
+    // ---------- Ghorasal fertiliser factory ----------
+    { const a = [P(0.2, 6.0, 0), P(8.7, 6.0, 0), P(8.7, 12.6, 0), P(0.2, 12.6, 0)]; poly(-880, a, '#D6D0C2', '#A79F90', 2.4); for (let x = 0.2; x < 8.7; x += 1.1) line(-879, [P(x, 6.0, 0), P(x, 12.6, 0)], 'rgba(120,110,95,0.18)', 1); for (let y = 6.0; y < 12.6; y += 1.1) line(-879, [P(0.2, y, 0), P(8.7, y, 0)], 'rgba(120,110,95,0.18)', 1); }
+    cyl(7.62, 1.5, 7.6, 0.34, 0, 4.9, '#F7F4EE', '#B9B2A5', [[1.2, 1.7, '#E2553A'], [2.7, 3.2, '#E2553A'], [4.2, 4.7, '#E2553A']]);
+    cyl(7.42, 2.7, 7.4, 0.28, 0, 4.1, '#F7F4EE', '#B9B2A5', [[1.4, 1.8, '#E2553A'], [3.0, 3.4, '#E2553A']]);
+    { const t = P(1.5, 7.6, 4.9); puffs(700, t[0], t[1] - 6, [[0, 0, 8], [8, -12, 10], [18, -26, 12], [30, -38, 13]]); const u = P(2.7, 7.4, 4.1); puffs(700, u[0], u[1] - 5, [[0, 0, 7], [8, -11, 9], [18, -22, 10]]); }
+    // prilling tower
+    box(5.2, 7.2, 0, 1.4, 1.2, 5.2, '#FFFFFF', '#E9E3D6', 8.4);
+    faceRect(8.41, 5.2, 6.6, 8.4, 4.5, 4.85, '#E2553A');
+    for (let z = 0.8; z < 4.2; z += 0.75) { faceRect(8.42, 5.5, 5.75, 8.4, z, z + 0.32, '#5B8FB9', INK, 1.2); faceRect(8.42, 6.05, 6.3, 8.4, z, z + 0.32, '#5B8FB9', INK, 1.2); }
+    box(5.5, 7.4, 5.2, 0.8, 0.7, 0.45, '#D9D3C6', '#C2BBAC', 8.43);
+    // main shed
+    hutX(0.7, 9.0, 4.1, 2.4, 1.9, { roof: '#4F8FD0', roofDk: '#3B72AE', wall: '#F2EADA', plinth: false, door: 2.5, doorCol: '#8E9AA4', wins: [1.0, 1.6, 3.4, 4.0], rh: 0.7 });
+    for (let z = 0.15; z < 1.5; z += 0.18) line(11.45, [P(2.52, 11.4, z), P(2.96, 11.4, z)], 'rgba(0,0,0,0.25)', 1);
+    // ammonia sphere
+    { const c = P(7.4, 10.4, 1.35), r = 25; shadow(10.9, 7.75, 10.9, 30, 10); [[-14, 6], [14, 6], [-6, 9], [6, 9]].forEach((l) => line(11.2, [[c[0] + l[0], c[1] + 10], [c[0] + l[0], c[1] + 30]], INK, 3.4)); ell(11.3, c[0], c[1], r, r, '#F4F7FA', INK, 1.8); ell(11.31, c[0] + 7, c[1] + 6, r * 0.62, r * 0.6, '#D9E2EA'); ell(11.32, c[0] - 8, c[1] - 9, 7, 5, '#FFFFFF'); raw(11.33, 'M' + f1(c[0] - r) + ' ' + f1(c[1]) + ' A' + f1(r) + ' 8 0 0 0 ' + f1(c[0] + r) + ' ' + f1(c[1]), 'none', '#4F8FD0', 3); }
+    // pipe rack
+    line(11.6, [P(4.8, 11.0, 1.3), P(5.6, 11.0, 1.3), P(5.6, 11.0, 0.9), P(6.6, 11.0, 0.9)], INK, 7); line(11.61, [P(4.8, 11.0, 1.3), P(5.6, 11.0, 1.3), P(5.6, 11.0, 0.9), P(6.6, 11.0, 0.9)], '#FFC93C', 4.4);
+    // urea sacks
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 4 - r; c++) box(5.4 + c * 0.62 + r * 0.31, 11.5, r * 0.32, 0.56, 0.6, 0.32, '#FFFFFF', '#ECE7DC', 12.1 + r * 0.01 + c * 0.001);
+    // fence
+    for (let x = 0.2; x <= 8.71; x += 0.5) { if (x > 4.3 && x < 5.5) continue; line(12.65, [P(x, 12.6, 0), P(x, 12.6, 0.55)], INK, 3.6); line(12.66, [P(x, 12.6, 0), P(x, 12.6, 0.55)], '#B98A55', 2); }
+    line(12.67, [P(0.2, 12.6, 0.42), P(4.3, 12.6, 0.42)], '#8A5A30', 2.2); line(12.67, [P(5.5, 12.6, 0.42), P(8.7, 12.6, 0.42)], '#8A5A30', 2.2);
+
+    // ---------- village ----------
+    hutX(0.4, 13.7, 2.6, 1.5, 1.25, { roof: '#E2553A', roofDk: '#B8432C', wall: '#E9C58C', mat: true, door: 1.4, wins: [0.6, 2.3] });
+    hutY(4.4, 14.7, 2.0, 1.5, 1.2, { roof: '#2FA7A0', roofDk: '#20837D', wall: '#F2DEB0', mat: true, wins: [] });
+    hutX(6.8, 14.2, 2.2, 1.3, 1.15, { roof: '#B9C3CB', roofDk: '#8F9BA5', wall: '#E9C58C', mat: true, door: 7.7, doorCol: '#E2553A', rib: 'rgba(255,255,255,0.55)' });
+    palm(3.6, 13.4, 1); bamboo(9.5, 12.8, 0.9); banana(3.8, 16.6, 1); banana(0.6, 16.9, 0.9);
+    hay(7.4, 16.6, 1); hay(8.3, 16.9, 0.85);
+    tree(0.2, 20.6, 1, 'mango'); tree(5.6, 18.4, 0.95, 'mango');
+    cow(6.4, 19.6, true); cow(4.0, 20.6, false);
+    person(3.7, 19.2, '#FFFFFF', '#2E5FA8'); person(4.3, 19.5, '#FFFFFF', '#2E5FA8'); person(1.2, 15.9, '#E2553A', '#3B6E3A');
+    { const p = P(3.2, 15.8, 0); line(15.8, [[p[0] - 16, p[1] - 22], [p[0] + 20, p[1] - 22]], '#7A5230', 1.4); [['#FF8FB1', -10], ['#FFE45C', -2], ['#62C7FF', 6], ['#FFFFFF', 13]].forEach((c) => raw(15.81, 'M' + f1(p[0] + c[1] - 3) + ' ' + f1(p[1] - 22) + ' h6 l1 8 h-8 Z', c[0], INK, 1)); }
+
+    // ---------- Padma bridge across the river (locked) ----------
+    [10.9, 12.7].forEach((x) => box(x, 12.05, -0.1, 0.4, 0.4, 1.4, '#CFC8BA', '#B5AD9D', 12.45));
+    box(9.3, 11.95, 1.3, 6.0, 0.7, 0.26, '#C9CFD4', '#A9B1B8', 12.7);
+    { const top = 2.3, base = 1.56; const pts = []; for (let i = 0; i <= 15; i++) pts.push(P(9.3 + i * 0.4, 12.65, i % 2 ? top : base)); line(12.71, pts, INK, 4.4); line(12.72, pts, '#E07A3A', 2.4); line(12.71, [P(9.3, 12.65, top), P(15.3, 12.65, top)], INK, 4.6); line(12.72, [P(9.3, 12.65, top), P(15.3, 12.65, top)], '#E07A3A', 2.6); }
+
+    // right bank greenery
+    tree(14.6, 8.2, 0.9, 'mango'); palm(14.5, 16.8, 0.95); tree(14.7, 20.8, 1, 'mango'); banana(13.6, 22.0, 0.9);
+
+    // boats on the river
+    boat(2.8, 23.4, '#E2553A'); boat(7.6, 21.5, '#FFD24A'); boat(12.0, 9.6, null); boat(11.3, 16.2, '#FFFFFF');
+
+    // ---------- farm south of the river ----------
+    hutY(3.5, 28.3, 2.0, 1.4, 1.15, { roof: '#B9C3CB', roofDk: '#8F9BA5', wall: '#E9C58C', mat: true, doorCol: '#2FA7A0' });
+    hay(6.4, 29.8, 1); palm(6.9, 25.4, 0.95); banana(5.9, 30.8, 0.85);
+    person(1.6, 27.2, '#FFFFFF', '#3B6E3A', true); person(4.6, 26.8, '#2FA7A0', '#3B2A1E', true);
+    cow(1.6, 30.3, true);
+
+    // ---------- Rooppur nuclear power plant ----------
+    { const a = [P(7.6, 24.8, 0), P(15.2, 24.8, 0), P(15.2, 33.4, 0), P(7.6, 33.4, 0)]; poly(-870, a, '#D6D0C2', '#A79F90', 2.4); }
+    const ctower = (x, y) => {
+      const k = y + 1.3, b = P(x, y + 1.25, 0), t = P(x, y + 1.25, 4.2), w = P(x, y + 1.25, 2.6), rb = 33, rw = 21, rt = 24;
+      shadow(k - 0.02, x + 0.5, y + 1.45, 40, 12);
+      raw(k, 'M' + f1(b[0] - rb) + ' ' + f1(b[1]) + ' Q' + f1(w[0] - rw) + ' ' + f1(w[1]) + ' ' + f1(t[0] - rt) + ' ' + f1(t[1]) + ' L' + f1(t[0] + rt) + ' ' + f1(t[1]) + ' Q' + f1(w[0] + rw) + ' ' + f1(w[1]) + ' ' + f1(b[0] + rb) + ' ' + f1(b[1]) + ' A' + rb + ' 11 0 0 1 ' + f1(b[0] - rb) + ' ' + f1(b[1]) + ' Z', '#F4F1EA', INK, 1.8);
+      raw(k, 'M' + f1(t[0] + rt * 0.35) + ' ' + f1(t[1] + 8) + ' L' + f1(t[0] + rt) + ' ' + f1(t[1]) + ' Q' + f1(w[0] + rw) + ' ' + f1(w[1]) + ' ' + f1(b[0] + rb) + ' ' + f1(b[1]) + ' L' + f1(b[0] + rb * 0.35) + ' ' + f1(b[1] + 10) + ' Q' + f1(w[0] + rw * 0.35) + ' ' + f1(w[1] + 7) + ' ' + f1(t[0] + rt * 0.35) + ' ' + f1(t[1] + 8) + ' Z', '#000000', null, 0, 0.1);
+      raw(k, 'M' + f1(b[0] - rb + 2) + ' ' + f1(b[1] - 9) + ' A' + rb + ' 11 0 0 0 ' + f1(b[0] + rb - 2) + ' ' + f1(b[1] - 9), 'none', '#E2553A', 5);
+      line(k, [[w[0] - rw * 0.5, w[1] - 16], [w[0] - rw * 0.5, w[1] + 12]], '#FFFFFF', 3, 0.7);
+      ell(k, t[0], t[1], rt, 8, '#B9B2A5', INK, 1.8); ell(k, t[0], t[1] + 1, rt * 0.8, 5.5, '#6F695F');
+      puffs(650, t[0], t[1] - 10, [[-4, 0, 13], [6, -14, 15], [-2, -30, 16], [10, -44, 14]]);
+    };
+    ctower(9.6, 26.2); ctower(13.0, 26.8);
+    cyl(32.4, 9.4, 31.4, 0.95, 0, 1.3, '#F4F1EA', '#E6E1D6', [[0.2, 0.42, '#2FA7A0']]);
+    { const t = P(9.4, 31.4, 1.3); raw(32.41, 'M' + f1(t[0] - 24.7) + ' ' + f1(t[1]) + ' A24.7 22 0 0 1 ' + f1(t[0] + 24.7) + ' ' + f1(t[1]) + ' A24.7 18 0 0 1 ' + f1(t[0] - 24.7) + ' ' + f1(t[1]) + ' Z', '#E6E1D6', INK, 1.8); ell(32.42, t[0] - 8, t[1] - 12, 6, 4, '#FFFFFF'); }
+    hutX(11.2, 30.8, 3.4, 1.6, 1.4, { roof: '#2FA7A0', roofDk: '#20837D', wall: '#F2EADA', plinth: false, wins: [11.6, 12.3, 13.4, 14.0], door: 12.8, doorCol: '#8E9AA4', rh: 0.55 });
+    line(33.0, [P(10.35, 32.0, 0.9), P(11.2, 32.0, 0.9)], INK, 6); line(33.01, [P(10.35, 32.0, 0.9), P(11.2, 32.0, 0.9)], '#FFC93C', 3.6);
+
+    // ---------- Dhaka metro (elevated) ----------
+    for (let x = -0.4; x < 15.5; x += 2.6) box(x, 34.7, 0, 0.42, 0.42, 1.75, '#D3D7DA', '#B5BBC0', 35.0);
+    box(-1, 34.5, 1.75, 17.5, 0.9, 0.3, '#DADFE2', '#BCC3C8', 35.4);
+    for (let c = 0; c < 3; c++) {
+      const x0 = 1.0 + c * 2.35;
+      box(x0, 34.6, 2.05, 2.2, 0.7, 0.85, '#F4F6F7', '#FFFFFF', 35.5 + c * 0.01);
+      faceRect(35.51 + c * 0.01, x0, x0 + 2.2, 35.3, 2.15, 2.27, '#2E9E4F', 'none', 0);
+      faceRect(35.51 + c * 0.01, x0, x0 + 2.2, 35.3, 2.27, 2.37, '#E2553A', 'none', 0);
+      for (let w = 0; w < 4; w++) faceRect(35.52 + c * 0.01, x0 + 0.18 + w * 0.5, x0 + 0.5 + w * 0.5, 35.3, 2.45, 2.75, '#5EB8E8', INK, 1.1);
+    }
+
+    // ---------- clouds over the locked Kaptai area ----------
+    const cloud = (cx, cy, s) => [[-30, 6, 24, 16], [0, -6, 28, 20], [28, 5, 24, 16], [-10, 13, 30, 14], [16, 14, 28, 13]].forEach((c) => { ell(800, cx + c[0] * s, cy + c[1] * s + 3, c[2] * s + 2, c[3] * s + 2, '#C9D6DD', null, 0, 0.85); });
+    const cloudTop = (cx, cy, s) => [[-30, 6, 24, 16], [0, -6, 28, 20], [28, 5, 24, 16], [-10, 13, 30, 14], [16, 14, 28, 13]].forEach((c) => ell(801, cx + c[0] * s, cy + c[1] * s, c[2] * s, c[3] * s, '#FFFFFF', null, 0, 0.92));
+    [[318, 96, 0.72], [250, 70, 0.6]].forEach((c) => { cloud(c[0], c[1], c[2]); cloudTop(c[0], c[1], c[2]); });
+
+    L.sort((a, b) => a.k - b.k || a.i - b.i);
+    const shapes = L.map((s) => ({ d: s.d, f: s.f, s: s.s, w: s.w, o: s.o }));
+    const pin = (label, x, y, z, state) => {
+      const p = P(x, y, z);
+      return { label, locked: state === 'locked', done: state === 'done',
+        wrap: 'position: absolute; left: ' + f1(p[0] - 60) + 'px; top: ' + f1(p[1] - 30) + 'px; width: 120px; display: flex; flex-direction: column; align-items: center; pointer-events: none',
+        chip: 'display: flex; align-items: center; gap: 4px; border-radius: 9px; padding: 1px 8px 1px 5px; font-size: 13px; font-weight: 800; white-space: nowrap' + (state === 'locked' ? '; background: #E6DCC6; color: #6E6252' : '') };
+    };
+    const pins = [
+      pin('কাপ্তাই বাঁধ', 12.4, 6.4, 0.2, 'locked'),
+      pin('পদ্মা সেতু', 11.6, 12.6, 3.0, 'locked'),
+      pin('রূপপুর', 11.3, 27.6, 7.3, 'done'),
+      pin('মেট্রো রেল', 8.6, 35.0, 3.3, 'done')
+    ];
+    const q = P(4.4, 9.4, 4.3);
+    return { shapes, pins, questStyle: 'position: absolute; left: ' + f1(q[0] - 90) + 'px; top: ' + f1(q[1] - 48) + 'px; width: 180px; display: flex; flex-direction: column; align-items: center; text-decoration: none' };
+  }
+}
+
+Screen.mount(Component);
+</script>
+</body>
+</html>

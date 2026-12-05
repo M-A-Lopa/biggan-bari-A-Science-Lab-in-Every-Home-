@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · শিক্ষকের এক পাতার রিপোর্ট</title>
+<meta name="description" content="Biggan Bari: one-page teacher report. Static Round 1 mockup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+#stage { background: #4C6670 repeating-linear-gradient(0deg, #547180 0 38px, #4C6670 38px 41px); }
+.sheet { position: absolute; left: 12px; right: 12px; top: 70px; bottom: 92px; border-radius: 10px; border: 3px solid #3B2A1E; background: #FFFDF5; box-shadow: 0 4px 0 #3B2A1E; overflow: hidden; display: flex; flex-direction: column; }
+.head { padding: 8px 10px 6px; border-bottom: 2.5px solid #3B2A1E; background: #F7E7C4; }
+.head h1 { margin: 0; font-size: 19px; line-height: 1.15; font-weight: 800; color: #B4441F; }
+.head .sub { font-size: 11.5px; font-weight: 700; color: #3B2A1E; margin-top: 1px; }
+.head .row { display: flex; align-items: center; gap: 8px; }
+.pdf { margin-left: auto; height: 32px; border-radius: 10px; border: 2.5px solid #3B2A1E; background: #FFFFFF; font-weight: 800; font-size: 13px; padding: 0 9px; cursor: pointer; box-shadow: 0 3px 0 #3B2A1E; display: flex; align-items: center; gap: 4px; color: #3B2A1E; font-family: inherit; }
+.body { flex: 1; overflow-y: auto; padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 9px; }
+.label { font-size: 12px; font-weight: 800; color: #1F7A74; letter-spacing: .2px; }
+.topic { display: flex; align-items: center; gap: 7px; margin-top: 5px; }
+.topic .nm { flex: 1; font-size: 13px; font-weight: 700; line-height: 1.2; }
+.bar { width: 104px; height: 13px; border: 2px solid #3B2A1E; border-radius: 7px; overflow: hidden; background: #E8E2D4; display: flex; }
+.bar i { display: block; height: 100%; }
+.pc { width: 38px; text-align: right; font-size: 13px; font-weight: 800; }
+.legend { display: flex; gap: 9px; margin-top: 7px; font-size: 11px; font-weight: 700; }
+.legend span { display: flex; align-items: center; gap: 3px; }
+.dot { width: 10px; height: 10px; border: 1.6px solid #3B2A1E; border-radius: 3px; display: inline-block; }
+.mis { border: 2.5px solid #3B2A1E; border-radius: 10px; background: #FFFFFF; padding: 6px 8px 7px; box-shadow: 0 3px 0 #3B2A1E; }
+.mis .t { display: flex; align-items: baseline; gap: 6px; }
+.mis .n { font-size: 13.5px; font-weight: 800; line-height: 1.3; flex: 1; }
+.cnt { border: 2px solid #3B2A1E; border-radius: 8px; background: #FFE0D6; font-size: 11.5px; font-weight: 800; padding: 0 6px; white-space: nowrap; }
+.act { margin-top: 4px; font-size: 12.5px; font-weight: 700; line-height: 1.35; color: #1F5E2E; }
+.act b { color: #3B2A1E; }
+.qr { display: flex; align-items: center; gap: 9px; border: 2.5px dashed #3B2A1E; border-radius: 10px; padding: 7px 9px; background: #F2F6F7; }
+.qr .txt { font-size: 12px; font-weight: 700; line-height: 1.35; }
+.note { font-size: 11.5px; font-weight: 700; color: #6B4A2A; line-height: 1.35; }
+@media print {
+  body { background: #FFFFFF; overflow: visible; }
+  .frame { position: static; display: block; }
+  .stage-box { width: auto !important; height: auto !important; }
+  #stage { position: static; transform: none !important; width: auto; height: auto; box-shadow: none; background: #FFFFFF; }
+  .hotbar, .topbar, .pdf { display: none !important; }
+  .sheet { position: static; box-shadow: none; border: 0; background: #FFFFFF; }
+  .body { overflow: visible; }
+}
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage">
+  <div class="topbar">
+    <a href="index.html" class="wood back" aria-label="মানচিত্রে ফিরে যাও"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#3B2A1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5 L8 12 L15 19" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <div class="plank title"><b>শিক্ষকের রিপোর্ট</b><small>এক পাতা · ১০ দিনের বিল্ডে আছে</small></div>
+  </div>
+
+  <div class="sheet">
+    <div class="head">
+      <div class="row">
+        <div>
+          <h1>নবম শ্রেণি · ক শাখা · ৩৮ জন</h1>
+          <div class="sub">রসায়ন অধ্যায় ৬ · মোল ও রাসায়নিক গণনা · এই সপ্তাহ</div>
+        </div>
+        <button type="button" class="pdf" onclick="window.print()" aria-label="রিপোর্ট PDF হিসেবে নামাও"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24"><path d="M12 3 V15 M7 10 L12 15 L17 10 M4 20 H20" fill="none" stroke="#3B2A1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>PDF</button>
+      </div>
+    </div>
+
+    <div class="body">
+      <div>
+        <div class="label">বিষয়ভিত্তিক দক্ষতা</div>
+
+        <div class="topic">
+          <span class="nm">মোল অনুপাত</span>
+          <span class="bar" role="img" aria-label="১৪ জন সম্পূর্ণ, ১৮ জন শিখছে, ৬ জনের সাহায্য দরকার"><i style="width:37%;background:#5DBB46"></i><i style="width:47%;background:#FFC93C"></i><i style="width:16%;background:#E2553A"></i></span>
+          <span class="pc">৬২%</span>
+        </div>
+
+        <div class="topic">
+          <span class="nm">সীমাবদ্ধ বিক্রিয়ক</span>
+          <span class="bar" role="img" aria-label="৯ জন সম্পূর্ণ, ১৬ জন শিখছে, ১৩ জনের সাহায্য দরকার"><i style="width:24%;background:#5DBB46"></i><i style="width:42%;background:#FFC93C"></i><i style="width:34%;background:#E2553A"></i></span>
+          <span class="pc">৪১%</span>
+        </div>
+
+        <div class="topic">
+          <span class="nm">দোলকের দোলনকাল</span>
+          <span class="bar" role="img" aria-label="২৬ জন সম্পূর্ণ, ৯ জন শিখছে, ৩ জনের সাহায্য দরকার"><i style="width:68%;background:#5DBB46"></i><i style="width:24%;background:#FFC93C"></i><i style="width:8%;background:#E2553A"></i></span>
+          <span class="pc">৭৮%</span>
+        </div>
+
+        <div class="legend">
+          <span><i class="dot" style="background:#5DBB46"></i>সম্পূর্ণ ৮০%+</span>
+          <span><i class="dot" style="background:#FFC93C"></i>শিখছে ৫০–৭৯%</span>
+          <span><i class="dot" style="background:#E2553A"></i>সাহায্য দরকার</span>
+        </div>
+        <div class="note" style="margin-top:5px">এগুলো অস্থায়ী স্কোর। এক সপ্তাহ পরের রিভিউয়ের পর চূড়ান্ত হবে।</div>
+      </div>
+
+      <div>
+        <div class="label">ক্লাসের সবচেয়ে বেশি হওয়া ভুল ও একটি করণীয়</div>
+
+        <div class="mis" style="margin-top:5px">
+          <div class="t"><span class="n">১. দুই গ্যাসের ভর যোগ করে ইউরিয়ার ভর বের করা</span><span class="cnt">২২ জন</span></div>
+          <div class="act"><b>করণীয়:</b> বোর্ডে ২ : ১ অনুপাত ছোট সংখ্যায় দেখান, তারপর একই প্রশ্ন বড় সংখ্যায় করান।</div>
+        </div>
+
+        <div class="mis">
+          <div class="t"><span class="n">২. মোলে না বদলে সরাসরি ভর তুলনা করা</span><span class="cnt">১৭ জন</span></div>
+          <div class="act"><b>করণীয়:</b> n = m ÷ M ধাপটি আলাদা করে লেখান, উত্তর চাওয়ার আগে।</div>
+        </div>
+
+        <div class="mis">
+          <div class="t"><span class="n">৩. উত্তর ঠিক, কিন্তু কারণ ভুল</span><span class="cnt">১২ জন</span></div>
+          <div class="act"><b>করণীয়:</b> এই ১২ জনকে মৌখিকভাবে শুধু কারণটা জিজ্ঞেস করুন, সংখ্যা নয়।</div>
+        </div>
+
+        <div class="mis">
+          <div class="t"><span class="n">৪. ভারী বল দ্রুত দোলে বলে ধরে নেওয়া</span><span class="cnt">৯ জন</span></div>
+          <div class="act"><b>করণীয়:</b> ল্যাবে একই সুতায় দুই ভরে সময় মাপতে বলুন।</div>
+        </div>
+
+        <div class="mis">
+          <div class="t"><span class="n">৫. পূর্ণ সমাধান দেখে পরের ধাপে যাওয়া</span><span class="cnt">৭ জন</span></div>
+          <div class="act"><b>করণীয়:</b> এদের নতুন সংখ্যায় একটি প্রশ্ন দিন, সাহায্য ছাড়া।</div>
+        </div>
+      </div>
+
+      <div class="qr">
+        <svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56"><rect width="56" height="56" rx="6" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="2.5"/><g fill="#3B2A1E"><rect x="7" y="7" width="13" height="13" rx="2" fill="none" stroke="#3B2A1E" stroke-width="3"/><rect x="36" y="7" width="13" height="13" rx="2" fill="none" stroke="#3B2A1E" stroke-width="3"/><rect x="7" y="36" width="13" height="13" rx="2" fill="none" stroke="#3B2A1E" stroke-width="3"/><rect x="11" y="11" width="5" height="5"/><rect x="40" y="11" width="5" height="5"/><rect x="11" y="40" width="5" height="5"/><rect x="25" y="8" width="4" height="4"/><rect x="25" y="16" width="4" height="4"/><rect x="25" y="24" width="4" height="4"/><rect x="33" y="24" width="4" height="4"/><rect x="41" y="24" width="4" height="4"/><rect x="8" y="25" width="4" height="4"/><rect x="16" y="25" width="4" height="4"/><rect x="25" y="33" width="4" height="4"/><rect x="33" y="33" width="4" height="4"/><rect x="41" y="41" width="4" height="4"/><rect x="33" y="41" width="4" height="4"/><rect x="25" y="45" width="4" height="4"/></g></svg>
+        <div class="txt">ইন্টারনেট না থাকলে এই QR কোড স্ক্যান করে রিপোর্ট অন্য ফোনে নিন। কোনো নাম সার্ভারে যায় না।</div>
+      </div>
+
+      <div class="note">পূর্ণ শিক্ষক ড্যাশবোর্ড (শ্রেণিভিত্তিক গ্রিড, সময়ের সাথে পরিবর্তন) ১০ দিনের বিল্ডের পরে আসছে।</div>
+    </div>
+  </div>
+
+  <nav class="wood hotbar" aria-label="প্রধান মেনু">
+    <a href="index.html" class="slot"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 28 28"><path d="M3 6 L10 3 L18 6 L25 3 V22 L18 25 L10 22 L3 25 Z" fill="#F7E7C4" stroke="#3B2A1E" stroke-width="2" stroke-linejoin="round"/><path d="M10 3 V22 M18 6 V25" stroke="#3B2A1E" stroke-width="1.6"/><path d="M5 15 Q9 11 13 15 T22 13" fill="none" stroke="#3F98BF" stroke-width="2.2"/></svg><span>মানচিত্র</span></a>
+    <a href="lab.html" class="slot"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><path d="M9 2h6v6l5 9a3 3 0 0 1-2.6 4.5H6.6A3 3 0 0 1 4 17l5-9z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 15h11l1.2 2.2a1.6 1.6 0 0 1-1.4 2.3H6.7a1.6 1.6 0 0 1-1.4-2.3z" fill="#5DBB46"/></svg><span>ল্যাব</span></a>
+    <a href="notebook.html" class="slot"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 0 1 3 3v14H7a3 3 0 0 1-3-3z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8"/><path d="M8 9h6M8 13h4" stroke="#E2553A" stroke-width="2" stroke-linecap="round"/></svg><span>ভুলের খাতা</span></a>
+    <a href="journey.html" class="slot"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5" fill="#E8B48A" stroke="#3B2A1E" stroke-width="1.8"/><path d="M3.5 21c1.5-4.5 4.5-6.5 8.5-6.5s7 2 8.5 6.5z" fill="#2FA7A0" stroke="#3B2A1E" stroke-width="1.8" stroke-linejoin="round"/></svg><span>বিজ্ঞানী</span></a>
+    <div class="slot on" aria-current="page"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8"/><path d="M6 8h8M6 11h11M6 14h6" stroke="#1F7A74" stroke-width="1.9" stroke-linecap="round"/><path d="M8 20h8" stroke="#3B2A1E" stroke-width="2" stroke-linecap="round"/></svg><span>শিক্ষক</span></div>
+  </nav>
+</div></div></div>
+<script src="assets/js/stage.js"></script>
+</body>
+</html>

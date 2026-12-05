@@ -1,0 +1,46 @@
+/* Biggan Bari mockup: shared game look (wood, parchment, chunky buttons) */
+html, body { margin: 0; height: 100%; }
+body {
+  background: #24361F radial-gradient(circle at 50% 30%, #3E6A2E 0%, #24361F 70%);
+  font-family: 'Baloo Da 2', 'Hind Siliguri', sans-serif;
+  color: #3B2A1E;
+  overflow: hidden;
+}
+.frame { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+.stage-box { position: relative; flex: none; }
+#stage {
+  position: absolute; left: 0; top: 0; width: 390px; height: 844px;
+  transform-origin: 0 0; overflow: hidden; background: #9BCB5B;
+  border-radius: 18px; box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+}
+@media (max-width: 500px) { #stage { border-radius: 0; box-shadow: none; } }
+
+a { color: #3B2A1E; }
+.plank { background: #F7E7C4; border: 3px solid #3B2A1E; box-shadow: inset 0 -3px 0 #E2C98F, 0 3px 0 #3B2A1E; }
+.wood { background: #9A6534; border: 3px solid #3B2A1E; box-shadow: inset 0 0 0 2px #C48A4E, 0 3px 0 #3B2A1E; }
+.ol { color: #FFFFFF; text-shadow: 0 2px 0 #3B2A1E, 2px 0 0 #3B2A1E, -2px 0 0 #3B2A1E, 0 -2px 0 #3B2A1E, 1.5px 1.5px 0 #3B2A1E, -1.5px 1.5px 0 #3B2A1E, 1.5px -1.5px 0 #3B2A1E, -1.5px -1.5px 0 #3B2A1E; }
+.rb { width: 40px; height: 40px; border-radius: 50%; border: 3px solid #3B2A1E; font-family: inherit; font-size: 24px; font-weight: 800; line-height: 1; color: #3B2A1E; display: flex; align-items: center; justify-content: center; padding: 0 0 3px; cursor: pointer; box-shadow: inset 0 -5px 0 rgba(0,0,0,0.18), inset 0 3px 0 rgba(255,255,255,0.5), 0 3px 0 #3B2A1E; }
+.big-btn { height: 54px; border-radius: 14px; background: #5DBB46; border: 3px solid #3B2A1E; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-weight: 800; font-size: 19px; text-decoration: none; cursor: pointer; box-shadow: inset 0 -6px 0 #3E9A34, inset 0 3px 0 #8FE070, 0 4px 0 #3B2A1E; width: 100%; box-sizing: border-box; }
+.big-btn.gold { background: #FFC93C; box-shadow: inset 0 -6px 0 #E0A92A, inset 0 3px 0 #FFE590, 0 4px 0 #3B2A1E; }
+.big-btn.red { background: #E2553A; box-shadow: inset 0 -6px 0 #B8432C, inset 0 3px 0 #FF8A6E, 0 4px 0 #3B2A1E; }
+.big-btn:active, .rb:active, .slot:active { transform: translateY(2px); }
+
+/* top bar used on inner screens */
+.topbar { position: absolute; left: 10px; top: 10px; right: 10px; display: flex; align-items: center; gap: 8px; z-index: 5; }
+.back { width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none; }
+.title { flex: 1; border-radius: 12px; padding: 2px 10px 3px; text-align: center; }
+.title b { display: block; font-size: 15px; font-weight: 800; line-height: 1.15; }
+.title small { display: block; font-size: 11.5px; font-weight: 700; line-height: 1.15; color: #B4441F; }
+.chip { display: inline-flex; align-items: center; gap: 4px; border-radius: 10px; padding: 0 8px; height: 28px; font-size: 14px; font-weight: 800; flex: none; }
+
+/* bottom item bar */
+.hotbar { position: absolute; left: 8px; right: 8px; bottom: 12px; display: flex; gap: 5px; border-radius: 14px; padding: 5px; z-index: 5; }
+.slot { flex: 1; height: 60px; background: #F7E7C4; border: 2.5px solid #3B2A1E; border-radius: 9px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; box-shadow: inset 0 -4px 0 #E2C98F; }
+.slot span { font-size: 12px; font-weight: 800; line-height: 1.1; color: #3B2A1E; }
+.slot.on { background: #FFD24A; box-shadow: inset 0 -4px 0 #E0A92A, 0 0 0 2px #FFFFFF; }
+
+.card { border-radius: 14px; padding: 10px 12px; }
+.label { font-size: 12px; font-weight: 800; color: #2FA7A0; line-height: 1.2; }
+.lcd { border-radius: 8px; background: #24361F; border: 2.5px solid #3B2A1E; color: #B8F28A; font-weight: 800; }
+button { font-family: inherit; }
+:focus-visible { outline: 3px solid #FFC93C; outline-offset: 2px; }

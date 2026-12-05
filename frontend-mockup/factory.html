@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · ঘোড়াশাল সার কারখানা</title>
+<meta name="description" content="Biggan Bari: offline, Bangla-first science learning for SSC students. Static Round 1 mockup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+
+a{color:#3B2A1E}a:hover{color:#3B2A1E}
+.plank{background:#F7E7C4;border:3px solid #3B2A1E;box-shadow:inset 0 -3px 0 #E2C98F,0 3px 0 #3B2A1E}
+.wood{background:#9A6534;border:3px solid #3B2A1E;box-shadow:inset 0 0 0 2px #C48A4E,0 3px 0 #3B2A1E}
+.ol{color:#FFFFFF;text-shadow:0 2px 0 #3B2A1E,2px 0 0 #3B2A1E,-2px 0 0 #3B2A1E,0 -2px 0 #3B2A1E,1.5px 1.5px 0 #3B2A1E,-1.5px 1.5px 0 #3B2A1E,1.5px -1.5px 0 #3B2A1E,-1.5px -1.5px 0 #3B2A1E}
+.rb{width:40px;height:40px;border-radius:50%;border:3px solid #3B2A1E;font-family:inherit;font-size:24px;font-weight:800;line-height:1;color:#3B2A1E;display:flex;align-items:center;justify-content:center;padding:0 0 3px;cursor:pointer;box-shadow:inset 0 -5px 0 rgba(0,0,0,0.18),inset 0 3px 0 rgba(255,255,255,0.5),0 3px 0 #3B2A1E}
+.flow{fill:none;stroke-dasharray:3 11;stroke-linecap:round;animation:flow 0.7s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion: reduce){.flow{animation:none}}
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage"></div></div></div>
+<template id="screen">
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #9BCB5B; font-family: 'Baloo Da 2', sans-serif; color: #3B2A1E">
+  <svg aria-hidden="true" width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0">
+    <sc-for list="{{shapes}}" as="s" hint-placeholder-count="0">
+      <path d="{{s.d}}" fill="{{s.f}}" stroke="{{s.s}}" stroke-width="{{s.w}}" opacity="{{s.o}}" stroke-linejoin="round" stroke-linecap="round"></path>
+    </sc-for>
+    <path class="flow" d="{{flowA}}" stroke="#FFF6C2" stroke-width="3"></path>
+    <path class="flow" d="{{flowB}}" stroke="#FFFFFF" stroke-width="3"></path>
+  </svg>
+
+  <sc-for list="{{plates}}" as="pl" hint-placeholder-count="0">
+    <div class="plank" style="{{pl.style}}">{{pl.text}}</div>
+  </sc-for>
+
+  <sc-for list="{{stations}}" as="st" hint-placeholder-count="2">
+    <div class="wood" style="{{st.box}}">
+      <button type="button" class="rb" onClick="{{st.down}}" aria-label="{{st.downAria}}" style="background: #F7E7C4">−</button>
+      <div style="flex: 1; height: 30px; border-radius: 7px; background: #24361F; border: 2.5px solid #3B2A1E; display: flex; align-items: center; justify-content: center; color: #B8F28A; font-weight: 800; font-size: 14px; white-space: nowrap">{{st.val}} t</div>
+      <button type="button" class="rb" onClick="{{st.up}}" aria-label="{{st.upAria}}" style="background: #FFC93C">+</button>
+    </div>
+  </sc-for>
+
+  <sc-if value="{{hasGolem}}" hint-placeholder-val="{{true}}">
+    <div class="plank" style="{{wasteStyle}}">অপচয় {{leftText}} t</div>
+  </sc-if>
+
+  <div class="plank" style="{{bubbleStyle}}">
+    <div style="font-size: 12px; font-weight: 800; color: #2FA7A0; line-height: 1.2">বন্ধু বট</div>
+    <div style="font-size: 14px; font-weight: 700; line-height: 1.35">{{botSays}}</div>
+  </div>
+
+  <div style="position: absolute; left: 10px; top: 10px; right: 10px; display: flex; align-items: center; gap: 8px">
+    <a href="index.html" class="wood" aria-label="মানচিত্রে ফিরে যাও" style="width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#3B2A1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5 L8 12 L15 19" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <div class="plank" style="flex: 1; border-radius: 12px; padding: 2px 10px 3px; text-align: center">
+      <div style="font-size: 15px; font-weight: 800; line-height: 1.15">ঘোড়াশাল সার কারখানা</div>
+      <div style="font-size: 11.5px; font-weight: 700; line-height: 1.15; color: #B4441F">মিশন ১ · মোল অনুপাত · রসায়ন অধ্যায় ৬</div>
+    </div>
+    <div class="plank" style="display: flex; align-items: center; gap: 4px; border-radius: 10px; padding: 0 8px 0 4px; height: 30px; flex: none">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#FFC93C" stroke="#3B2A1E" stroke-width="3"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#D9921B" stroke-width="2.6"/></svg>
+      <span style="font-size: 15px; font-weight: 800">২৪০</span>
+    </div>
+  </div>
+
+  <div class="wood" style="position: absolute; left: 8px; right: 8px; bottom: 12px; border-radius: 16px; padding: 8px 8px 10px">
+    <div class="plank" style="border-radius: 10px; padding: 3px 8px; text-align: center; font-weight: 800; font-size: 17px; line-height: 1.3">2NH₃ + CO₂ → CO(NH₂)₂ + H₂O</div>
+    <div class="ol" style="display: flex; justify-content: space-between; margin: 8px 4px 4px; font-weight: 800; font-size: 15px; line-height: 1.2"><span>আজকের ইউরিয়া</span><span>{{ureaText}} / ২,৮২৪ t</span></div>
+    <div style="height: 18px; background: #4A2E18; border: 2.5px solid #3B2A1E; border-radius: 10px; overflow: hidden"><div style="{{barStyle}}"></div></div>
+    <a href="predict.html" class="ol" style="margin-top: 10px; height: 54px; border-radius: 14px; background: #5DBB46; border: 3px solid #3B2A1E; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; font-size: 19px; text-decoration: none; box-shadow: inset 0 -6px 0 #3E9A34, inset 0 3px 0 #8FE070, 0 4px 0 #3B2A1E">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="2" stroke-linejoin="round"/></svg>আগে অনুমান, তারপর চালাও</a>
+  </div>
+</div>
+</template>
+<script src="assets/js/stage.js"></script>
+<script src="assets/js/screen-runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { nh3: 1600, co2: 1800 };
+  }
+  renderVals() {
+    const SX = 30, SD = 22, SH = 26, oy = 80;
+    const INK = '#3B2A1E';
+    const P = (x, y, z) => [x * SX, oy + y * SD - (z || 0) * SH];
+    const f1 = (v) => (Math.round(v * 10) / 10).toString();
+    const L = []; let n = 0;
+    const pathOf = (a) => 'M' + a.map((p) => f1(p[0]) + ' ' + f1(p[1])).join(' L');
+    const raw = (k, d, f, s, w, o) => L.push({ k, i: n++, d, f: f || 'none', s: s || 'none', w: w || 0, o: o == null ? 1 : o });
+    const poly = (k, a, f, s, w, o) => raw(k, pathOf(a) + ' Z', f, s === undefined ? INK : s, w == null ? 1.6 : w, o);
+    const line = (k, a, s, w, o) => raw(k, pathOf(a), 'none', s, w, o);
+    const E = (cx, cy, rx, ry) => 'M' + f1(cx - rx) + ' ' + f1(cy) + ' a' + f1(rx) + ' ' + f1(ry) + ' 0 1 0 ' + f1(2 * rx) + ' 0 a' + f1(rx) + ' ' + f1(ry) + ' 0 1 0 ' + f1(-2 * rx) + ' 0 Z';
+    const ell = (k, cx, cy, rx, ry, f, s, w, o) => raw(k, E(cx, cy, rx, ry), f, s, w, o);
+    const shadow = (k, x, y, rx, ry) => { const p = P(x, y, 0); ell(k, p[0], p[1], rx, ry, '#2E4A1A', null, 0, 0.22); };
+    let seed = 11;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const smooth = (pts) => {
+      let d = 'M' + f1(pts[0][0]) + ' ' + f1(pts[0][1]);
+      for (let i = 0; i < pts.length - 1; i++) {
+        const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+        d += ' C' + f1(p1[0] + (p2[0] - p0[0]) / 6) + ' ' + f1(p1[1] + (p2[1] - p0[1]) / 6) + ' ' + f1(p2[0] - (p3[0] - p1[0]) / 6) + ' ' + f1(p2[1] - (p3[1] - p1[1]) / 6) + ' ' + f1(p2[0]) + ' ' + f1(p2[1]);
+      }
+      return d;
+    };
+    // front face (facing camera) and top face
+    const box = (x, y, z, w, d, h, top, front, k) => {
+      poly(k, [P(x, y + d, z), P(x + w, y + d, z), P(x + w, y + d, z + h), P(x, y + d, z + h)], front);
+      poly(k, [P(x, y, z + h), P(x + w, y, z + h), P(x + w, y + d, z + h), P(x, y + d, z + h)], top);
+    };
+    const faceRect = (k, x0, x1, yy, z0, z1, f, s, w) => poly(k, [P(x0, yy, z0), P(x1, yy, z0), P(x1, yy, z1), P(x0, yy, z1)], f, s, w);
+    const cyl = (k, x, y, r, z0, h, side, top, bands) => {
+      const b = P(x, y, z0), t = P(x, y, z0 + h), rx = r * SX, ry = r * SD;
+      raw(k, 'M' + f1(b[0] - rx) + ' ' + f1(t[1]) + ' L' + f1(b[0] - rx) + ' ' + f1(b[1]) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(b[1]) + ' L' + f1(b[0] + rx) + ' ' + f1(t[1]) + ' Z', side, INK, 1.6);
+      (bands || []).forEach((bd) => { const ya = P(x, y, z0 + bd[1])[1], yb = P(x, y, z0 + bd[0])[1]; raw(k, 'M' + f1(b[0] - rx) + ' ' + f1(ya) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(ya) + ' L' + f1(b[0] + rx) + ' ' + f1(yb) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 1 ' + f1(b[0] - rx) + ' ' + f1(yb) + ' Z', bd[2], INK, 1.2); });
+      raw(k, 'M' + f1(b[0] + rx * 0.4) + ' ' + f1(t[1] + ry * 0.92) + ' L' + f1(b[0] + rx * 0.4) + ' ' + f1(b[1] + ry * 0.92) + ' A' + f1(rx) + ' ' + f1(ry) + ' 0 0 0 ' + f1(b[0] + rx) + ' ' + f1(b[1]) + ' L' + f1(b[0] + rx) + ' ' + f1(t[1]) + ' Z', '#000000', null, 0, 0.13);
+      line(k, [[b[0] - rx * 0.55, t[1] + ry + 2], [b[0] - rx * 0.55, b[1] + ry * 0.6]], '#FFFFFF', 2.4, 0.5);
+      ell(k, t[0], t[1], rx, ry, top, INK, 1.6);
+    };
+    const puffs = (k, x0, y0, list) => list.forEach((c) => { ell(k, x0 + c[0], y0 + c[1], c[2] + 1.5, c[2] * 0.85 + 1.5, '#C9D3D8', null, 0, 0.9); ell(k, x0 + c[0] - 1, y0 + c[1] - 1.5, c[2], c[2] * 0.85, '#FFFFFF', null, 0, 0.95); });
+    const canopy = (k, cx, cy, s, blobs, dark, mid, light) => {
+      blobs.forEach((b) => ell(k, cx + b[0] * s, cy + b[1] * s, b[2] * s, b[2] * s * 0.9, dark, INK, 3.4));
+      blobs.forEach((b) => ell(k, cx + b[0] * s, cy + b[1] * s, b[2] * s, b[2] * s * 0.9, dark));
+      blobs.forEach((b) => ell(k, cx + b[0] * s - 2 * s, cy + b[1] * s - 3 * s, b[2] * s * 0.74, b[2] * s * 0.62, mid));
+      blobs.forEach((b) => ell(k, cx + b[0] * s - 4.5 * s, cy + b[1] * s - 6 * s, b[2] * s * 0.28, b[2] * s * 0.22, light, null, 0, 0.9));
+    };
+    const tree = (x, y, s, kind) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.35, y + 0.15, 22 * s, 8 * s);
+      raw(k, 'M' + f1(b[0] - 4 * s) + ' ' + f1(b[1]) + ' L' + f1(b[0] - 3 * s) + ' ' + f1(b[1] - 26 * s) + ' L' + f1(b[0] + 3 * s) + ' ' + f1(b[1] - 26 * s) + ' L' + f1(b[0] + 4 * s) + ' ' + f1(b[1]) + ' Z', '#8A5A30', INK, 1.5);
+      const blobs = [[-11, 2, 12], [11, 2, 12], [0, -9, 14], [-5, 8, 11], [7, 8, 11]];
+      if (kind === 'mango') canopy(k, b[0], b[1] - 36 * s, s, blobs, '#2C8A3E', '#3FAE48', '#8FE070');
+      else if (kind === 'sal') canopy(k, b[0], b[1] - 34 * s, s, [[-8, 2, 11], [8, 2, 11], [0, -8, 12]], '#3A8F3A', '#56B54A', '#A7E57A');
+      else canopy(k, b[0], b[1] - 36 * s, s, blobs, '#2F7F45', '#46A055', '#9BD98A');
+      if (kind === 'mango') [[-8, -2], [6, 4], [2, -12]].forEach((m) => { ell(k, b[0] + m[0] * s, b[1] - 36 * s + m[1] * s, 2.6 * s, 3.2 * s, '#FFB531', INK, 1); });
+    };
+    const palm = (x, y, s) => {
+      const b = P(x, y, 0), k = y, t = [b[0] + 8 * s, b[1] - 70 * s];
+      shadow(k - 0.01, x + 0.6, y + 0.15, 20 * s, 6 * s);
+      raw(k, 'M' + f1(b[0] - 3.5 * s) + ' ' + f1(b[1]) + ' Q' + f1(b[0] - 2 * s) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(t[0] - 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(t[0] + 2.5 * s) + ' ' + f1(t[1]) + ' Q' + f1(b[0] + 3 * s) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(b[0] + 3.5 * s) + ' ' + f1(b[1]) + ' Z', '#A47448', INK, 1.5);
+      for (let i = 1; i < 7; i++) { const yy = b[1] - i * 10 * s, xx = b[0] + (i * i) * 0.2 * s; line(k, [[xx - 3 * s, yy], [xx + 3 * s, yy]], '#7A5230', 1.2); }
+      [[-26, 8], [-20, -10], [-4, -16], [14, -12], [26, 4], [18, 14], [-12, 16]].forEach((v) => {
+        raw(k, 'M' + f1(t[0]) + ' ' + f1(t[1]) + ' Q' + f1(t[0] + v[0] * 0.45 * s) + ' ' + f1(t[1] + (v[1] - 12) * s) + ' ' + f1(t[0] + v[0] * s) + ' ' + f1(t[1] + v[1] * s) + ' Q' + f1(t[0] + v[0] * 0.5 * s) + ' ' + f1(t[1] + v[1] * 0.2 * s) + ' ' + f1(t[0]) + ' ' + f1(t[1]) + ' Z', '#3DA64A', INK, 1.4);
+        line(k, [[t[0], t[1]], [t[0] + v[0] * 0.8 * s, t[1] + (v[1] * 0.8 - 3) * s]], '#2B7F38', 1);
+      });
+      [[-3, 4], [3, 5], [0, 7]].forEach((c) => ell(k, t[0] + c[0] * s, t[1] + c[1] * s, 3 * s, 3 * s, '#6B8E23', INK, 1));
+    };
+    const banana = (x, y, s) => {
+      const b = P(x, y, 0), k = y, t = [b[0], b[1] - 26 * s];
+      shadow(k - 0.01, x + 0.3, y + 0.1, 16 * s, 5 * s);
+      raw(k, 'M' + f1(b[0] - 3 * s) + ' ' + f1(b[1]) + ' L' + f1(t[0] - 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(t[0] + 2.5 * s) + ' ' + f1(t[1]) + ' L' + f1(b[0] + 3 * s) + ' ' + f1(b[1]) + ' Z', '#9DB44E', INK, 1.3);
+      [[-22, -4], [-14, -22], [2, -26], [16, -18], [22, -2]].forEach((v) => {
+        raw(k, 'M' + f1(t[0]) + ' ' + f1(t[1]) + ' Q' + f1(t[0] + v[0] * 0.35 * s) + ' ' + f1(t[1] + (v[1] - 9) * s) + ' ' + f1(t[0] + v[0] * s) + ' ' + f1(t[1] + v[1] * s) + ' Q' + f1(t[0] + v[0] * 0.75 * s) + ' ' + f1(t[1] + v[1] * 0.4 * s) + ' ' + f1(t[0]) + ' ' + f1(t[1]) + ' Z', '#67C24A', INK, 1.3);
+        line(k, [[t[0], t[1]], [t[0] + v[0] * 0.9 * s, t[1] + v[1] * 0.9 * s]], '#3E9A38', 1);
+      });
+    };
+    const bamboo = (x, y, s) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.3, y + 0.15, 22 * s, 7 * s);
+      [[-12, 64, -6], [-6, 74, -2], [0, 80, 2], [6, 72, 5], [12, 62, 8]].forEach((c) => {
+        line(k, [[b[0] + c[0] * s, b[1]], [b[0] + (c[0] + c[2]) * s, b[1] - c[1] * s]], INK, 4.6);
+        line(k, [[b[0] + c[0] * s, b[1]], [b[0] + (c[0] + c[2]) * s, b[1] - c[1] * s]], '#9CC34A', 2.6);
+        for (let j = 1; j < 5; j++) { const yy = b[1] - j * c[1] / 5 * s, xx = b[0] + (c[0] + c[2] * j / 5) * s; line(k, [[xx - 2, yy], [xx + 2, yy]], '#5E7F2A', 1.2); }
+      });
+      canopy(k, b[0], b[1] - 74 * s, s, [[-14, 4, 10], [12, 6, 10], [0, -4, 12]], '#4E9A3A', '#6CBF4A', '#B9EA86');
+    };
+    const hay = (x, y, s) => {
+      const b = P(x, y, 0), k = y;
+      shadow(k - 0.01, x + 0.3, y + 0.1, 16 * s, 6 * s);
+      raw(k, 'M' + f1(b[0] - 13 * s) + ' ' + f1(b[1]) + ' C' + f1(b[0] - 15 * s) + ' ' + f1(b[1] - 22 * s) + ' ' + f1(b[0] - 6 * s) + ' ' + f1(b[1] - 34 * s) + ' ' + f1(b[0]) + ' ' + f1(b[1] - 34 * s) + ' C' + f1(b[0] + 6 * s) + ' ' + f1(b[1] - 34 * s) + ' ' + f1(b[0] + 15 * s) + ' ' + f1(b[1] - 22 * s) + ' ' + f1(b[0] + 13 * s) + ' ' + f1(b[1]) + ' Q' + f1(b[0]) + ' ' + f1(b[1] + 4 * s) + ' ' + f1(b[0] - 13 * s) + ' ' + f1(b[1]) + ' Z', '#F0C45A', INK, 1.5);
+      [[-9, -10, 8, -12], [-10, -20, 2, -24], [-4, -4, 10, -6]].forEach((l) => line(k, [[b[0] + l[0] * s, b[1] + l[1] * s], [b[0] + l[2] * s, b[1] + l[3] * s]], '#C9952E', 1.4));
+      raw(k, 'M' + f1(b[0] - 10 * s) + ' ' + f1(b[1] - 24 * s) + ' Q' + f1(b[0]) + ' ' + f1(b[1] - 40 * s) + ' ' + f1(b[0] + 10 * s) + ' ' + f1(b[1] - 24 * s) + ' Z', '#E2AE3E', INK, 1.3);
+      line(k, [[b[0], b[1] - 34 * s], [b[0], b[1] - 44 * s]], '#7A5230', 2.4);
+    };
+    const cow = (x, y, white) => {
+      const c = P(x, y, 0), k = y, body = white ? '#F4EFE6' : '#B8763E';
+      shadow(k - 0.01, x + 0.1, y + 0.05, 18, 5);
+      [[-11], [-6], [6], [11]].forEach((l) => line(k, [[c[0] + l[0], c[1] - 8], [c[0] + l[0], c[1]]], INK, 3));
+      raw(k, 'M' + f1(c[0] - 15) + ' ' + f1(c[1] - 20) + ' h26 a5 5 0 0 1 5 5 v4 a4 4 0 0 1 -4 4 h-27 a4 4 0 0 1 -4 -4 v-4 a5 5 0 0 1 4 -5 Z', body, INK, 1.6);
+      if (white) ell(k, c[0] + 3, c[1] - 15, 5, 3.5, '#9B6A3E');
+      raw(k, 'M' + f1(c[0] - 24) + ' ' + f1(c[1] - 24) + ' h9 a3 3 0 0 1 3 3 v7 a3 3 0 0 1 -3 3 h-7 a4 4 0 0 1 -4 -4 v-6 a3 3 0 0 1 2 -3 Z', body, INK, 1.6);
+      line(k, [[c[0] - 22, c[1] - 24], [c[0] - 25, c[1] - 29]], INK, 1.8); line(k, [[c[0] - 16, c[1] - 24], [c[0] - 13, c[1] - 29]], INK, 1.8);
+      ell(k, c[0] - 21, c[1] - 15, 3, 2, '#E8A7A0');
+      line(k, [[c[0] + 15, c[1] - 18], [c[0] + 18, c[1] - 10]], INK, 1.6);
+    };
+    const person = (x, y, shirt, pants, hat) => {
+      const c = P(x, y, 0), k = y;
+      ell(k - 0.01, c[0] + 1, c[1], 6, 2.2, '#2E4A1A', null, 0, 0.25);
+      line(k, [[c[0] - 2, c[1] - 7], [c[0] - 2, c[1]]], INK, 2.6); line(k, [[c[0] + 2, c[1] - 7], [c[0] + 2, c[1]]], INK, 2.6);
+      raw(k, 'M' + f1(c[0] - 5) + ' ' + f1(c[1] - 7) + ' h10 v-4 h-10 Z', pants, INK, 1.2);
+      raw(k, 'M' + f1(c[0] - 5.5) + ' ' + f1(c[1] - 10) + ' v-7 a3 3 0 0 1 3 -3 h5 a3 3 0 0 1 3 3 v7 Z', shirt, INK, 1.3);
+      ell(k, c[0], c[1] - 24, 5, 5, '#C98B5B', INK, 1.3);
+      if (hat === 'helmet') raw(k, 'M' + f1(c[0] - 6.5) + ' ' + f1(c[1] - 24) + ' a6.5 6 0 0 1 13 0 h2 v1.5 h-17 v-1.5 Z', '#FFC93C', INK, 1.2);
+      else if (hat) raw(k, 'M' + f1(c[0] - 9) + ' ' + f1(c[1] - 26) + ' L' + f1(c[0]) + ' ' + f1(c[1] - 34) + ' L' + f1(c[0] + 9) + ' ' + f1(c[1] - 26) + ' Z', '#E8C26A', INK, 1.3);
+      else raw(k, 'M' + f1(c[0] - 5) + ' ' + f1(c[1] - 24) + ' a5 5 0 0 1 10 0 q-5 -2 -10 0 Z', '#2B1A12', INK, 1);
+    };
+    const boat = (x, y, sail) => {
+      const c = P(x, y, 0), k = y + 100;
+      ell(k - 0.01, c[0], c[1] + 2, 30, 5, '#2B7FA6', null, 0, 0.35);
+      raw(k, 'M' + f1(c[0] - 30) + ' ' + f1(c[1] - 10) + ' Q' + f1(c[0] - 18) + ' ' + f1(c[1] + 4) + ' ' + f1(c[0]) + ' ' + f1(c[1] + 3) + ' Q' + f1(c[0] + 18) + ' ' + f1(c[1] + 4) + ' ' + f1(c[0] + 30) + ' ' + f1(c[1] - 12) + ' Q' + f1(c[0]) + ' ' + f1(c[1] - 4) + ' ' + f1(c[0] - 30) + ' ' + f1(c[1] - 10) + ' Z', '#8B4A22', INK, 1.6);
+      line(k, [[c[0] - 24, c[1] - 6], [c[0] + 24, c[1] - 7]], '#E9C27A', 1.6);
+      raw(k, 'M' + f1(c[0] - 12) + ' ' + f1(c[1] - 6) + ' Q' + f1(c[0]) + ' ' + f1(c[1] - 22) + ' ' + f1(c[0] + 12) + ' ' + f1(c[1] - 6) + ' Z', '#C99A55', INK, 1.4);
+      for (let i = -8; i <= 8; i += 4) line(k, [[c[0] + i, c[1] - 7], [c[0] + i * 0.8, c[1] - 15]], '#8A6230', 1);
+      if (sail) {
+        line(k, [[c[0] + 16, c[1] - 8], [c[0] + 16, c[1] - 48]], INK, 2.2);
+        raw(k, 'M' + f1(c[0] + 17) + ' ' + f1(c[1] - 46) + ' Q' + f1(c[0] + 36) + ' ' + f1(c[1] - 34) + ' ' + f1(c[0] + 30) + ' ' + f1(c[1] - 14) + ' L' + f1(c[0] + 17) + ' ' + f1(c[1] - 14) + ' Z', sail, INK, 1.5);
+        line(k, [[c[0] + 18, c[1] - 30], [c[0] + 32, c[1] - 28]], 'rgba(0,0,0,0.25)', 1.4);
+      }
+      person(x - 0.75, y - 0.35, '#FFFFFF', '#2E5FA8', true);
+      L[L.length - 1].k = k + 0.01;
+      for (let j = 1; j <= 7; j++) L[L.length - j].k = k + 0.01;
+    };
+    const hutX = (x, y, w, d, h, o) => {
+      const k = o.k == null ? y + d : o.k, ov = 0.22, rh = o.rh || 0.75, ym = y + d / 2;
+      shadow(k - 0.02, x + w / 2 + 0.35, y + d + 0.1, w * SX * 0.6, 10);
+      if (o.plinth !== false) box(x - 0.15, y - 0.1, 0, w + 0.3, d + 0.3, 0.22, '#D4A866', '#B0834A', k);
+      const z0 = o.plinth === false ? 0 : 0.22;
+      faceRect(k, x, x + w, y + d, z0, h, o.wall);
+      if (o.mat) for (let xx = x + 0.12; xx < x + w; xx += 0.22) line(k, [P(xx, y + d, z0 + 0.04), P(xx, y + d, h - 0.04)], 'rgba(120,80,30,0.25)', 1);
+      (o.wins || []).forEach((wx) => { faceRect(k, wx, wx + 0.42, y + d, h * 0.45, h * 0.78, '#4A3020'); line(k, [P(wx + 0.21, y + d, h * 0.45), P(wx + 0.21, y + d, h * 0.78)], '#C48A4E', 1.4); });
+      if (o.door != null) { faceRect(k, o.door, o.door + 0.48, y + d, z0, h * 0.8, o.doorCol || '#2FA7A0'); line(k, [P(o.door + 0.24, y + d, z0), P(o.door + 0.24, y + d, h * 0.8)], INK, 1.2); }
+      poly(k, [P(x - ov, y - ov, h), P(x + w + ov, y - ov, h), P(x + w + ov, ym, h + rh), P(x - ov, ym, h + rh)], o.roofDk);
+      poly(k, [P(x - ov, ym, h + rh), P(x + w + ov, ym, h + rh), P(x + w + ov, y + d + ov, h - 0.05), P(x - ov, y + d + ov, h - 0.05)], o.roof);
+      for (let xx = x - ov + 0.14; xx < x + w + ov - 0.05; xx += 0.2) line(k, [P(xx, ym, h + rh), P(xx, y + d + ov, h - 0.05)], o.rib || 'rgba(255,255,255,0.35)', 1.2);
+      line(k, [P(x - ov, ym, h + rh), P(x + w + ov, ym, h + rh)], INK, 2.4);
+      line(k, [P(x - ov, y + d + ov, h - 0.05), P(x + w + ov, y + d + ov, h - 0.05)], INK, 2.2);
+    };
+    const hutY = (x, y, w, d, h, o) => {
+      const k = y + d, ov = 0.22, rh = o.rh || 0.95, xm = x + w / 2;
+      shadow(k - 0.02, x + w / 2 + 0.35, y + d + 0.1, w * SX * 0.62, 10);
+      box(x - 0.15, y - 0.1, 0, w + 0.3, d + 0.3, 0.22, '#D4A866', '#B0834A', k);
+      poly(k, [P(x, y + d, 0.22), P(x + w, y + d, 0.22), P(x + w, y + d, h), P(xm, y + d, h + rh), P(x, y + d, h)], o.wall);
+      if (o.mat) for (let xx = x + 0.12; xx < x + w; xx += 0.22) { const zt = h + rh * (1 - Math.abs(xx - xm) / (w / 2)) - 0.06; line(k, [P(xx, y + d, 0.26), P(xx, y + d, zt)], 'rgba(120,80,30,0.25)', 1); }
+      ell(k, P(xm, y + d, h + rh * 0.42)[0], P(xm, y + d, h + rh * 0.42)[1], 4.5, 4.5, '#4A3020', INK, 1.2);
+      faceRect(k, xm - 0.26, xm + 0.26, y + d, 0.22, h * 0.84, o.doorCol || '#E2553A');
+      line(k, [P(xm, y + d, 0.22), P(xm, y + d, h * 0.84)], INK, 1.2);
+      (o.wins || []).forEach((wx) => { faceRect(k, wx, wx + 0.36, y + d, h * 0.42, h * 0.74, '#4A3020'); });
+      poly(k, [P(x - ov, y - ov, h - 0.05), P(xm, y - ov, h + rh), P(xm, y + d + ov, h + rh), P(x - ov, y + d + ov, h - 0.05)], o.roof);
+      poly(k, [P(xm, y - ov, h + rh), P(x + w + ov, y - ov, h - 0.05), P(x + w + ov, y + d + ov, h - 0.05), P(xm, y + d + ov, h + rh)], o.roofDk);
+      for (let yy = y - ov + 0.18; yy < y + d + ov - 0.05; yy += 0.26) { line(k, [P(x - ov, yy, h - 0.05), P(xm, yy, h + rh)], 'rgba(255,255,255,0.35)', 1.1); line(k, [P(xm, yy, h + rh), P(x + w + ov, yy, h - 0.05)], 'rgba(0,0,0,0.12)', 1.1); }
+      line(k, [P(x - ov, y + d + ov, h - 0.05), P(xm, y + d + ov, h + rh), P(x + w + ov, y + d + ov, h - 0.05)], INK, 2.4);
+      line(k, [P(xm, y - ov, h + rh), P(xm, y + d + ov, h + rh)], INK, 2);
+    };
+    const hill = (x, y, rw, rh, k) => {
+      const b = P(x, y, 0);
+      raw(k, 'M' + f1(b[0] - rw) + ' ' + f1(b[1]) + ' C' + f1(b[0] - rw * 0.8) + ' ' + f1(b[1] - rh * 1.2) + ' ' + f1(b[0] + rw * 0.8) + ' ' + f1(b[1] - rh * 1.2) + ' ' + f1(b[0] + rw) + ' ' + f1(b[1]) + ' Q' + f1(b[0]) + ' ' + f1(b[1] + 10) + ' ' + f1(b[0] - rw) + ' ' + f1(b[1]) + ' Z', '#5DAE4A', INK, 1.8);
+      raw(k, 'M' + f1(b[0] + rw * 0.15) + ' ' + f1(b[1] - rh * 0.88) + ' C' + f1(b[0] + rw * 0.7) + ' ' + f1(b[1] - rh * 0.8) + ' ' + f1(b[0] + rw * 0.9) + ' ' + f1(b[1] - rh * 0.3) + ' ' + f1(b[0] + rw * 0.98) + ' ' + f1(b[1] - 2) + ' Q' + f1(b[0] + rw * 0.4) + ' ' + f1(b[1] + 6) + ' ' + f1(b[0]) + ' ' + f1(b[1] + 4) + ' Z', '#43923C', null, 0, 0.8);
+      ell(k, b[0] - rw * 0.35, b[1] - rh * 0.62, rw * 0.28, rh * 0.18, '#8BD46A', null, 0, 0.8);
+      for (let i = 0; i < 6; i++) { const tx = b[0] - rw * 0.6 + rnd() * rw * 1.2, ty = b[1] - rh * 0.2 - rnd() * rh * 0.55; ell(k, tx, ty, 7, 6, '#2F7F3A', INK, 1.2); ell(k, tx - 1.5, ty - 2, 4, 3, '#4DA848'); }
+    };
+
+    const { nh3, co2 } = this.state;
+    const bn = (v) => Math.round(v).toLocaleString('bn-BD');
+    const nN = nh3 / 17, nC = co2 / 44, uMol = Math.min(nN / 2, nC), urea = uMol * 60;
+    const nh3Lim = nN / 2 <= nC;
+    const left = nh3Lim ? co2 - uMol * 44 : nh3 - uMol * 34;
+
+    // ground, grass texture
+    raw(-1000, 'M0 0 H390 V844 H0 Z', '#9BCB5B');
+    for (let i = 0; i < 50; i++) { const x = rnd() * 390, y = rnd() * 844, r = 18 + rnd() * 30; ell(-990, x, y, r, r * 0.55, rnd() < 0.5 ? '#8EC24F' : '#A9D669', null, 0, 0.9); }
+    for (let i = 0; i < 200; i++) { const x = rnd() * 390, y = rnd() * 844; raw(-980, 'M' + f1(x - 4) + ' ' + f1(y - 5) + ' L' + f1(x - 1) + ' ' + f1(y) + ' L' + f1(x + 1) + ' ' + f1(y - 6) + ' L' + f1(x + 3) + ' ' + f1(y) + ' L' + f1(x + 6) + ' ' + f1(y - 4), 'none', '#5F9A36', 1.4); }
+    for (let i = 0; i < 50; i++) { const x = rnd() * 390, y = rnd() * 844, c = ['#FFFFFF', '#FFE45C', '#FF8FB1'][i % 3]; ell(-975, x, y, 2.2, 2, c, '#5F9A36', 0.6); }
+    // concrete yard
+    poly(-900, [P(0.25, 2.2, 0), P(12.75, 2.2, 0), P(12.75, 15.2, 0), P(0.25, 15.2, 0)], '#D9D3C6', '#A79F90', 2.6);
+    for (let x = 0.25; x < 12.75; x += 1.25) line(-899, [P(x, 2.2, 0), P(x, 15.2, 0)], 'rgba(120,110,95,0.2)', 1.2);
+    for (let y = 2.2; y < 15.2; y += 1.3) line(-899, [P(0.25, y, 0), P(12.75, y, 0)], 'rgba(120,110,95,0.2)', 1.2);
+    for (let i = 0; i < 14; i++) { const p = P(0.6 + rnd() * 11.8, 2.6 + rnd() * 12.2, 0); ell(-898, p[0], p[1], 6 + rnd() * 8, 2.5 + rnd() * 3, '#B9B2A2', null, 0, 0.35); }
+    // yellow safety lines along the walkway
+    line(-897, [P(5.7, 8.4, 0), P(5.7, 12.4, 0)], '#F2C230', 3); line(-897, [P(7.3, 8.4, 0), P(7.3, 12.4, 0)], '#F2C230', 3);
+    // road
+    poly(-896, [P(-0.2, 15.5, 0), P(13.2, 15.5, 0), P(13.2, 17.6, 0), P(-0.2, 17.6, 0)], '#8A8F94', '#5E6266', 2.4);
+    for (let x = 0.2; x < 13; x += 1.4) line(-895, [P(x, 16.55, 0), P(x + 0.7, 16.55, 0)], '#F4F1E8', 2.6);
+
+    // back: main plant hall, chimneys, prilling tower
+    cyl(-0.65, 1.5, -1.3, 0.4, 0, 4.4, '#F7F4EE', '#B9B2A5', [[2.0, 2.5, '#E2553A'], [3.4, 3.9, '#E2553A']]);
+    cyl(-0.6, 2.7, -1.2, 0.32, 0, 3.8, '#F7F4EE', '#B9B2A5', [[2.2, 2.6, '#E2553A']]);
+    box(10.4, -1.6, 0, 1.6, 1.2, 5.2, '#FFFFFF', '#E9E3D6', -0.4);
+    for (let z = 2.2; z < 5; z += 0.7) { faceRect(-0.39, 10.7, 10.98, -0.4, z, z + 0.3, '#5B8FB9', INK, 1.2); faceRect(-0.39, 11.4, 11.68, -0.4, z, z + 0.3, '#5B8FB9', INK, 1.2); }
+    hutX(0.25, 0.1, 12.5, 2.0, 1.9, { roof: '#4F8FD0', roofDk: '#3B72AE', wall: '#F2EADA', plinth: false, door: 6.1, doorCol: '#8E9AA4', wins: [0.8, 1.6, 2.4, 3.2, 4.0, 8.4, 9.2, 10.0, 10.8, 11.6], rh: 0.55 });
+    for (let z = 0.12; z < 1.5; z += 0.17) line(2.15, [P(6.12, 2.1, z), P(6.56, 2.1, z)], 'rgba(0,0,0,0.25)', 1);
+
+    // tanks on round plinths
+    const tank = (x, y, side, top, liquid, frac, band) => {
+      shadow(y + 1.2, x + 0.5, y + 1.25, 52, 16);
+      cyl(y + 1.25, x, y, 1.45, 0, 0.22, '#C2BBAC', '#D6D0C2');
+      cyl(y + 1.3, x, y, 1.3, 0.22, 3.2, side, top, [[2.6, 2.85, band]]);
+      faceRect(y + 1.31, x - 0.2, x + 0.2, y + 1.3, 0.55, 3.0, '#2B3A40', INK, 1.6);
+      faceRect(y + 1.32, x - 0.14, x + 0.14, y + 1.3, 0.6, 0.6 + 2.35 * frac, liquid, 'none', 0);
+      for (let z = 0.9; z < 3.0; z += 0.4) line(y + 1.33, [P(x + 0.22, y + 1.3, z), P(x + 0.32, y + 1.3, z)], INK, 1.4);
+      line(y + 1.34, [P(x - 0.95, y + 0.95, 0.3), P(x - 0.95, y + 0.95, 3.5)], INK, 1.6); line(y + 1.34, [P(x - 0.75, y + 1.1, 0.3), P(x - 0.75, y + 1.1, 3.5)], INK, 1.6);
+      for (let z = 0.5; z < 3.4; z += 0.32) line(y + 1.35, [P(x - 0.95, y + 0.95, z), P(x - 0.75, y + 1.1, z)], INK, 1.4);
+    };
+    tank(2.6, 5.9, '#FFC93C', '#F2B127', '#FFF3A6', nh3 / 2400, '#E2553A');
+    tank(10.4, 5.9, '#C6D3DD', '#AAB9C6', '#F4FAFF', co2 / 2400, '#4F8FD0');
+
+    // pipes with valve wheels
+    const pipe = (x0, x1, col) => { line(7.35, [P(x0, 6.7, 1.3), P(x1, 6.7, 1.3)], INK, 11); line(7.36, [P(x0, 6.7, 1.3), P(x1, 6.7, 1.3)], col, 7.5); line(7.37, [P(x0, 6.7, 1.42), P(x1, 6.7, 1.42)], 'rgba(255,255,255,0.55)', 2); };
+    pipe(3.85, 5.62, '#F2B127'); pipe(9.15, 7.38, '#AAB9C6');
+    const wheel = (x, rot) => {
+      const c = P(x, 6.7, 2.25), r = 13;
+      line(7.38, [P(x, 6.7, 1.3), P(x, 6.7, 2.25)], INK, 5); line(7.39, [P(x, 6.7, 1.3), P(x, 6.7, 2.25)], '#8E9AA4', 2.6);
+      ell(7.4, c[0], c[1], r, r, 'none', INK, 7); ell(7.41, c[0], c[1], r, r, 'none', '#E2553A', 4);
+      for (let i = 0; i < 3; i++) { const a = rot + i * Math.PI / 3; line(7.41, [[c[0] - Math.cos(a) * r, c[1] - Math.sin(a) * r], [c[0] + Math.cos(a) * r, c[1] + Math.sin(a) * r]], '#B8432C', 2.6); }
+      ell(7.42, c[0], c[1], 3.5, 3.5, '#FFC93C', INK, 1.4);
+    };
+    wheel(4.75, nh3 / 300); wheel(8.25, co2 / 300);
+
+    // urea reactor with dome
+    cyl(8.1, 6.5, 7.15, 1.0, 0, 0.2, '#C2BBAC', '#D6D0C2');
+    cyl(8.15, 6.5, 7.15, 0.92, 0.2, 3.6, '#F7F4EE', '#E6E1D6', [[0.6, 0.85, '#E2553A'], [2.9, 3.15, '#E2553A']]);
+    { const t = P(6.5, 7.15, 3.8), rx = 0.92 * SX; raw(8.16, 'M' + f1(t[0] - rx) + ' ' + f1(t[1]) + ' A' + f1(rx) + ' ' + f1(rx * 0.9) + ' 0 0 1 ' + f1(t[0] + rx) + ' ' + f1(t[1]) + ' A' + f1(rx) + ' ' + f1(0.92 * SD) + ' 0 0 1 ' + f1(t[0] - rx) + ' ' + f1(t[1]) + ' Z', '#E6E1D6', INK, 1.8); ell(8.17, t[0] - 8, t[1] - 14, 6, 4, '#FFFFFF'); line(8.18, [[t[0], t[1] - rx * 0.9], [t[0], t[1] - rx * 0.9 - 12]], INK, 2.4); }
+    { const g = P(6.5, 8.07, 2.1); ell(8.19, g[0], g[1], 10, 10, '#F7F4EE', INK, 1.8); const a = -2.3 + Math.min(1, urea / 2800) * 2.6; line(8.2, [g, [g[0] + Math.cos(a) * 7, g[1] + Math.sin(a) * 7]], '#E2553A', 2.2); }
+
+    // conveyor to the warehouse
+    for (let y = 8.6; y < 12.6; y += 1.1) { box(6.08, y, 0, 0.12, 0.12, 0.45, '#8E9AA4', '#6F7A84', y + 0.12); box(6.8, y, 0, 0.12, 0.12, 0.45, '#8E9AA4', '#6F7A84', y + 0.12); }
+    box(6.0, 8.15, 0.45, 1.0, 4.5, 0.16, '#4A4F55', '#A9B1B8', 12.65);
+    for (let y = 8.4; y < 12.6; y += 0.35) line(12.66, [P(6.04, y, 0.61), P(6.96, y, 0.61)], 'rgba(255,255,255,0.18)', 1.2);
+    const sack = (x, y, z, k) => {
+      box(x, y, z, 0.6, 0.42, 0.3, '#FFFFFF', '#EEE9DE', k);
+      faceRect(k + 0.001, x + 0.06, x + 0.54, y + 0.42, z + 0.1, z + 0.18, '#2E9E4F', 'none', 0);
+    };
+    [8.6, 9.8, 11.0].forEach((y, i) => sack(6.2, y, 0.61, 12.7 + i * 0.01));
+
+    // warehouse with tin roof
+    hutX(4.3, 12.6, 5.2, 2.0, 1.55, { roof: '#B9C3CB', roofDk: '#8F9BA5', wall: '#E9D6B0', door: 6.2, doorCol: '#4A3020', wins: [4.7, 8.5], rib: 'rgba(255,255,255,0.55)' });
+    const bags = Math.max(1, Math.min(10, Math.round(urea / 300)));
+    let placed = 0;
+    for (let r = 0; r < 4 && placed < bags; r++) for (let c = 0; c < 4 - r && placed < bags; c++, placed++) sack(9.7 + c * 0.66 + r * 0.33, 14.0, r * 0.3, 15.0 + r * 0.01 + c * 0.001);
+
+    // leftover gas cylinders and the waste golem
+    const nCyl = Math.max(0, Math.min(12, Math.round(left / 100)));
+    const right = nh3Lim, pileX = right ? 10.2 : 0.7, cylCol = right ? '#AAB9C6' : '#FFC93C';
+    for (let i = 0; i < nCyl; i++) {
+      const r = Math.floor(i / 4), c = i % 4, p = P(pileX + c * 0.52 + r * 0.26, 11.6, r * 0.38 + 0.18);
+      raw(11.7 + r * 0.01 + c * 0.001, 'M' + f1(p[0] - 7) + ' ' + f1(p[1] - 6) + ' h14 a5 6 0 0 1 0 12 h-14 a5 6 0 0 1 0 -12 Z', cylCol, INK, 1.5);
+      ell(11.7 + r * 0.01 + c * 0.001 + 0.0005, p[0] + 7, p[1], 3, 5, right ? '#8FA1B0' : '#E0A92A', INK, 1);
+    }
+    const hasGolem = left >= 40;
+    const gp = P(right ? 11.7 : 1.4, 13.6, 0), gs = 0.6 + Math.min(1, left / 1200) * 0.7;
+    if (hasGolem) {
+      const k = 13.6, X = (v) => f1(gp[0] + v * gs), Y = (v) => f1(gp[1] + v * gs);
+      ell(k - 0.01, gp[0] + 4, gp[1], 26 * gs, 7 * gs, '#2E4A1A', null, 0, 0.25);
+      raw(k, 'M' + X(-22) + ' ' + Y(0) + ' C' + X(-30) + ' ' + Y(-30) + ' ' + X(-18) + ' ' + Y(-58) + ' ' + X(0) + ' ' + Y(-58) + ' C' + X(18) + ' ' + Y(-58) + ' ' + X(30) + ' ' + Y(-30) + ' ' + X(22) + ' ' + Y(0) + ' Z', '#8E7CC3', INK, 2);
+      raw(k, 'M' + X(6) + ' ' + Y(-54) + ' C' + X(22) + ' ' + Y(-50) + ' ' + X(26) + ' ' + Y(-26) + ' ' + X(20) + ' ' + Y(-2) + ' L' + X(10) + ' ' + Y(-2) + ' C' + X(16) + ' ' + Y(-24) + ' ' + X(14) + ' ' + Y(-44) + ' ' + X(6) + ' ' + Y(-54) + ' Z', '#6F5DA8', null, 0, 0.8);
+      raw(k, 'M' + X(-30) + ' ' + Y(-26) + ' q-10 6 -6 16 M' + X(30) + ' ' + Y(-26) + ' q10 6 6 16', 'none', INK, 5 * gs);
+      raw(k, 'M' + X(-30) + ' ' + Y(-26) + ' q-10 6 -6 16 M' + X(30) + ' ' + Y(-26) + ' q10 6 6 16', 'none', '#8E7CC3', 3 * gs);
+      [[-14, -46], [10, -20], [-8, -14]].forEach((c) => raw(k, 'M' + X(c[0] - 7) + ' ' + Y(c[1] - 3.5) + ' h' + f1(14 * gs) + ' a' + f1(2.5 * gs) + ' ' + f1(3.5 * gs) + ' 0 0 1 0 ' + f1(7 * gs) + ' h' + f1(-14 * gs) + ' a' + f1(2.5 * gs) + ' ' + f1(3.5 * gs) + ' 0 0 1 0 ' + f1(-7 * gs) + ' Z', cylCol, INK, 1.2));
+      ell(k, gp[0] - 8 * gs, gp[1] - 36 * gs, 6.5 * gs, 7 * gs, '#FFFFFF', INK, 1.4); ell(k, gp[0] + 8 * gs, gp[1] - 36 * gs, 6.5 * gs, 7 * gs, '#FFFFFF', INK, 1.4);
+      ell(k, gp[0] - 6 * gs, gp[1] - 35 * gs, 3 * gs, 3.4 * gs, INK); ell(k, gp[0] + 6 * gs, gp[1] - 35 * gs, 3 * gs, 3.4 * gs, INK);
+      line(k, [[gp[0] - 15 * gs, gp[1] - 46 * gs], [gp[0] - 3 * gs, gp[1] - 42 * gs]], INK, 2.6 * gs); line(k, [[gp[0] + 15 * gs, gp[1] - 46 * gs], [gp[0] + 3 * gs, gp[1] - 42 * gs]], INK, 2.6 * gs);
+      raw(k, 'M' + X(-9) + ' ' + Y(-24) + ' Q' + X(0) + ' ' + Y(-18) + ' ' + X(9) + ' ' + Y(-24) + ' Z', '#5A2340', INK, 1.4);
+      raw(k, 'M' + X(-5) + ' ' + Y(-23.4) + ' l' + f1(2 * gs) + ' ' + f1(3 * gs) + ' l' + f1(2 * gs) + ' ' + f1(-3 * gs) + ' Z', '#FFFFFF');
+    }
+
+    // truck (Bangladeshi painted truck) on the road
+    shadow(17.0, 10.2, 17.0, 70, 9);
+    box(8.30, 15.75, 0.42, 2.9, 1.0, 1.05, '#3E9A4E', '#E2553A', 17.1);
+    faceRect(17.11, 8.3, 11.2, 16.75, 0.62, 0.74, '#FFC93C', 'none', 0); faceRect(17.11, 8.3, 11.2, 16.75, 1.1, 1.2, '#2FA7A0', 'none', 0);
+    for (let x = 8.55; x < 11.1; x += 0.55) { const p = P(x, 16.75, 0.92); ell(17.12, p[0], p[1], 4, 4, '#FFFFFF', INK, 1); ell(17.13, p[0], p[1], 1.6, 1.6, '#E2553A'); }
+    for (let i = 0; i < 4; i++) sack(8.45 + i * 0.66, 15.85, 1.47, 17.14 + i * 0.001);
+    box(11.20, 15.8, 0.42, 0.95, 0.95, 1.3, '#E07A3A', '#FFC93C', 17.2);
+    faceRect(17.21, 11.35, 12.0, 16.75, 1.0, 1.55, '#9ED8F5', INK, 1.4);
+    raw(17.22, 'M' + f1(P(11.20, 16.75, 1.72)[0]) + ' ' + f1(P(11.20, 16.75, 1.72)[1]) + ' L' + f1(P(12.15, 16.75, 1.72)[0]) + ' ' + f1(P(12.15, 16.75, 1.72)[1]) + ' L' + f1(P(12.00, 16.75, 2.0)[0]) + ' ' + f1(P(12.00, 16.75, 2.0)[1]) + ' L' + f1(P(11.35, 16.75, 2.0)[0]) + ' ' + f1(P(11.35, 16.75, 2.0)[1]) + ' Z', '#2FA7A0', INK, 1.4);
+    [8.8, 10.5, 11.7].forEach((x) => { const p = P(x, 16.75, 0.3); ell(17.3, p[0], p[1], 10, 10, '#2B2B2B', INK, 1.6); ell(17.31, p[0], p[1], 4, 4, '#B9C3CB'); });
+
+    // workers
+    person(5.4, 9.6, '#FF9F43', '#2E5FA8', 'helmet');
+    person(8.6, 14.9, '#FF9F43', '#3B2A1E', 'helmet');
+    person(3.9, 11.0, '#FFFFFF', '#2E5FA8', 'helmet');
+
+    // greenery around the yard
+    palm(12.5, 19.4, 0.95); tree(0.6, 23.6, 1, 'mango'); banana(12.4, 22.6, 1); tree(11.2, 24.6, 0.9, 'other');
+    for (let x = 0.4; x < 13; x += 0.55) { line(15.3, [P(x, 15.25, 0), P(x, 15.25, 0.5)], INK, 3.4); line(15.31, [P(x, 15.25, 0), P(x, 15.25, 0.5)], '#B98A55', 1.8); }
+    line(15.32, [P(0.3, 15.25, 0.38), P(12.8, 15.25, 0.38)], '#8A5A30', 2.2);
+
+    // Bondhu Bot
+    { const b = P(1.15, 21.2, 0), k = 21.2;
+      ell(k - 0.01, b[0] + 3, b[1], 16, 5, '#2E4A1A', null, 0, 0.25);
+      raw(k, 'M' + f1(b[0] - 11) + ' ' + f1(b[1] - 2) + ' h22 l-2 -16 h-18 Z', '#2FA7A0', INK, 1.8);
+      raw(k, 'M' + f1(b[0] - 16) + ' ' + f1(b[1] - 46) + ' h32 a6 6 0 0 1 6 6 v16 a6 6 0 0 1 -6 6 h-32 a6 6 0 0 1 -6 -6 v-16 a6 6 0 0 1 6 -6 Z', '#F7F4EE', INK, 1.8);
+      raw(k, 'M' + f1(b[0] - 12) + ' ' + f1(b[1] - 41) + ' h24 a3 3 0 0 1 3 3 v12 a3 3 0 0 1 -3 3 h-24 a3 3 0 0 1 -3 -3 v-12 a3 3 0 0 1 3 -3 Z', '#24361F', INK, 1.2);
+      raw(k, 'M' + f1(b[0] - 8) + ' ' + f1(b[1] - 33) + ' q3 -4 6 0 M' + f1(b[0] + 2) + ' ' + f1(b[1] - 33) + ' q3 -4 6 0 M' + f1(b[0] - 4) + ' ' + f1(b[1] - 28) + ' q4 3 8 0', 'none', '#B8F28A', 2);
+      line(k, [[b[0], b[1] - 46], [b[0], b[1] - 54]], INK, 2.2); ell(k, b[0], b[1] - 56, 3.5, 3.5, '#E2553A', INK, 1.4);
+      ell(k, b[0] - 22, b[1] - 34, 4, 6, '#FFC93C', INK, 1.4); ell(k, b[0] + 22, b[1] - 34, 4, 6, '#FFC93C', INK, 1.4); }
+
+    L.sort((a, b) => a.k - b.k || a.i - b.i);
+    const shapes = L.map((s) => ({ d: s.d, f: s.f, s: s.s, w: s.w, o: s.o }));
+    const flowA = 'M' + f1(P(3.9, 6.7, 1.3)[0]) + ' ' + f1(P(3.9, 6.7, 1.3)[1]) + ' L' + f1(P(5.6, 6.7, 1.3)[0]) + ' ' + f1(P(5.6, 6.7, 1.3)[1]);
+    const flowB = 'M' + f1(P(9.1, 6.7, 1.3)[0]) + ' ' + f1(P(9.1, 6.7, 1.3)[1]) + ' L' + f1(P(7.4, 6.7, 1.3)[0]) + ' ' + f1(P(7.4, 6.7, 1.3)[1]);
+    const plate = (text, x, y, z, w, extra) => { const p = P(x, y, z); return { text, style: 'position: absolute; left: ' + f1(p[0] - w / 2) + 'px; top: ' + f1(p[1] - 13) + 'px; width: ' + w + 'px; box-sizing: border-box; border-radius: 8px; text-align: center; font-size: 14px; font-weight: 800; line-height: 1.35; pointer-events: none' + (extra || '') }; };
+    const plates = [plate('NH₃', 2.6, 7.2, 2.15, 54, '; background: #FFF3A6'), plate('CO₂', 10.4, 7.2, 2.15, 54, '; background: #EAF2F8'), plate('চুল্লি', 6.5, 8.07, 1.15, 50, '; font-size: 12px')];
+    const station = (val, x, setter, aria) => {
+      const p = P(x, 8.55, 0);
+      return {
+        val: bn(val),
+        box: 'position: absolute; left: ' + f1(p[0] - 74) + 'px; top: ' + f1(p[1] - 6) + 'px; width: 148px; box-sizing: border-box; border-radius: 26px; padding: 4px; display: flex; align-items: center; gap: 4px',
+        down: () => setter(Math.max(800, val - 100)), up: () => setter(Math.min(2400, val + 100)),
+        downAria: aria + ' ১০০ টন কমাও', upAria: aria + ' ১০০ টন বাড়াও'
+      };
+    };
+    const stations = [
+      station(nh3, 2.6, (v) => this.setState({ nh3: v }), 'অ্যামোনিয়া'),
+      station(co2, 10.4, (v) => this.setState({ co2: v }), 'কার্বন ডাই-অক্সাইড')
+    ];
+    let botSays = (nh3Lim ? 'NH₃' : 'CO₂') + ' আগে শেষ হচ্ছে! বাড়তি ' + (nh3Lim ? 'CO₂' : 'NH₃') + ' জমে দানবটা বড় হচ্ছে। ভালভ ঘুরিয়ে অনুপাত মেলাও।';
+    if (!hasGolem) botSays = 'দারুণ! প্রায় কোনো অপচয় নেই। ২ মোল NH₃ আর ১ মোল CO₂ ঠিকঠাক মিলেছে।';
+    const bubbleP = P(2.1, 21.2, 0);
+    const wp = P(right ? 11.7 : 1.4, 13.6, 0);
+    return {
+      shapes, flowA, flowB, plates, stations, botSays, hasGolem,
+      leftText: bn(left), ureaText: bn(urea),
+      wasteStyle: 'position: absolute; left: ' + f1(Math.max(6, Math.min(290, wp[0] - 48))) + 'px; top: ' + f1(wp[1] + 4) + 'px; width: 96px; box-sizing: border-box; border-radius: 8px; text-align: center; font-size: 12.5px; font-weight: 800; line-height: 1.35; background: #E9DDF7; pointer-events: none',
+      bubbleStyle: 'position: absolute; left: ' + f1(bubbleP[0]) + 'px; top: ' + f1(bubbleP[1] - 96) + 'px; width: ' + f1(380 - bubbleP[0]) + 'px; box-sizing: border-box; border-radius: 14px; padding: 6px 10px 7px',
+      barStyle: 'height: 100%; width: ' + f1(Math.min(100, urea / 2800 * 100)) + '%; background: #FFC93C; box-shadow: inset 0 4px 0 #FFE590; border-right: 2.5px solid #3B2A1E'
+    };
+  }
+}
+
+Screen.mount(Component);
+</script>
+</body>
+</html>
