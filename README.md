@@ -17,8 +17,8 @@ Until 11 December 2026, 12:00 PM this repository holds only the static Round 1 f
 | `design/` | Earlier design drafts and visual references |
 | `app/` | Student Android app (added from 11 December) |
 | `backend/` | Sync and class-data server (added from 11 December) |
-| `ai/` | Bondhu Bot: misconception detector and Bangla answer checker (added from 11 December) |
-| `dashboard/` | Teacher dashboard (added from 11 December) |
+| `bondhu_bot/` | Bondhu Bot: misconception detector and Bangla answer checker |
+| `dashboard/` | Teacher dashboard |
 
 ## Mockup screens
 
