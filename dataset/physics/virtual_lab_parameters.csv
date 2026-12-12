@@ -1,0 +1,36 @@
+﻿parameter_id,experiment_id,parameter_name,display_name_bn,role,unit,default_value,min_value,max_value,step_size,editable,calculation_rule,validation_rule,observation_type,note_bn
+PHY_CH01_L01_P01,PHY_CH01_L01,S,প্রধান স্কেলের ক্ষুদ্রতম এক ঘরের মান,constant,mm,1,1,1,,false,,S == 1,,বইয়ের মতো মিলিমিটার দাগ।
+PHY_CH01_L01_P02,PHY_CH01_L01,n,ভার্নিয়ার স্কেলের মোট ভাগসংখ্যা,independent,,10,10,50,,true,,"n in [10, 20, 50]",,বইয়ে n = 10; 20 ও 50 বাড়তি অনুশীলনের জন্য।
+PHY_CH01_L01_P03,PHY_CH01_L01,VC,ভার্নিয়ার ধ্রুবক,dependent,mm,0.1,0.02,0.1,,false,PHY_CH01_F001: S/n,VC == S/n,শিক্ষার্থী নিজে হিসাব করে লিখবে,অ্যাপ এটি দেখাবে না; শিক্ষার্থীর উত্তর যাচাই করবে।
+PHY_CH01_L01_P04,PHY_CH01_L01,true_length,ম্যাচ বাক্সের প্রকৃত দৈর্ঘ্য (লুকানো),constant,mm,52.4,30,80,0.01,false,,30 <= x <= 80,,"সিমুলেশনের জন্য বানানো মান, বাস্তব ম্যাচ বাক্সের মাপ নয়।"
+PHY_CH01_L01_P05,PHY_CH01_L01,true_width,ম্যাচ বাক্সের প্রকৃত প্রস্থ (লুকানো),constant,mm,36.0,20,60,0.01,false,,20 <= x <= 60,,সিমুলেশনের জন্য বানানো মান।
+PHY_CH01_L01_P06,PHY_CH01_L01,true_height,ম্যাচ বাক্সের প্রকৃত উচ্চতা (লুকানো),constant,mm,14.6,8,30,0.01,false,,8 <= x <= 30,,সিমুলেশনের জন্য বানানো মান।
+PHY_CH01_L01_P07,PHY_CH01_L01,M,প্রধান স্কেল পাঠ,measured,mm,,0,150,1,false,k = round(true_dim/VC); M = floor(k*VC/S)*S,M <= k*VC < M + S,দাগ দেখে শিক্ষার্থী পড়বে,"true_dim = মাপা হচ্ছে যে মাপ (L, W বা H)।"
+PHY_CH01_L01_P08,PHY_CH01_L01,V,ভার্নিয়ার সমপাতন,measured,,,0,49,1,false,k = round(true_dim/VC); V = k - round(M/VC),0 <= V < n,যে দাগ মিলে যায় শিক্ষার্থী তা পড়বে,
+PHY_CH01_L01_P09,PHY_CH01_L01,reading,পাঠ M + (V × VC),dependent,mm,,0,150,,false,PHY_CH01_F002: M + V*VC,|reading - true_dim| <= VC/2,শিক্ষার্থী ছকে লিখবে,
+PHY_CH01_L01_P10,PHY_CH01_L01,trials,প্রতিটি মাপের পর্যবেক্ষণ সংখ্যা,independent,,3,1,5,1,true,,trials >= 3 সুপারিশ,,1 নিলে 'একবার মেপেই চূড়ান্ত মান ধরে নেওয়া' সতর্কবার্তা দেখাবে।
+PHY_CH01_L01_P11,PHY_CH01_L01,volume,আয়তন,dependent,mm³,,,,,false,PHY_CH01_F006: mean_L*mean_W*mean_H,relative error vs true volume <= 1.5*VC/min_dim (প্রতিটি পাঠে ±VC/2) + গড়ের জন্য সামান্য ছাড়,শিক্ষার্থী নিজে গুণ করে লিখবে,
+PHY_CH02_L01_P01,PHY_CH02_L01,L,তক্তার দৈর্ঘ্য,controlled,cm,100,50,200,10,true,,50 ≤ L ≤ 200,reading,
+PHY_CH02_L01_P02,PHY_CH02_L01,h,উঁচু প্রান্তের উচ্চতা,independent,cm,10,2,40,1,true,,2 ≤ h < L,reading,বই যোগ করে ঢাল বাড়ানো।
+PHY_CH02_L01_P03,PHY_CH02_L01,sin_theta,ঢাল sinθ,dependent,,0.1,0.01,0.8,,false,h/L,0 < sin_theta < 1,calculated_by_student,শিক্ষার্থী নিজে হিসাব করবে; অ্যাপ শুধু যাচাই করবে।
+PHY_CH02_L01_P04,PHY_CH02_L01,g,অভিকর্ষজ ত্বরণ,constant,m/s²,9.8,,,,false,,,hidden,
+PHY_CH02_L01_P05,PHY_CH02_L01,t,গড়ানোর সময়,measured,s,1.69,0.3,10,0.01,false,sqrt(2*(L/100)/((5/7)*g*(h/L))),t > 0,reading,"সিমুলেটরের তাত্ত্বিক মান: পিছলে না গিয়ে গড়ানো মারবেলের ত্বরণ a = (5/7) g sinθ, t = √(2L/a)। বইয়ে এই সূত্র নেই; কলম/পেনসিল (চোঙ) হলে a = (2/3) g sinθ। প্রদর্শিত সময়ে ±0.05 s এলোমেলো ত্রুটি যোগ করা হবে।"
+PHY_CH02_L01_P06,PHY_CH02_L01,v_avg,গড় দ্রুতি,dependent,m/s,0.59,,,,false,(L/100)/t,v_avg > 0,calculated_by_student,শিক্ষার্থী L/t হিসাব করবে।
+PHY_CH02_L01_P07,PHY_CH02_L01,count_factor,প্রতি সংখ্যা গুনতে সময়,constant,s,0.333,0.2,0.5,0.001,true,,,reading,থামা ঘড়ি না থাকলে: 15 সেকেন্ডে যত সংখ্যা গোনা যায় তা দিয়ে 15 কে ভাগ করে পাওয়া মান।
+PHY_CH02_L02_P01,PHY_CH02_L02,motion_type,দেখানো গতির ধরন,independent,,1,1,5,1,false,,"1=রৈখিক, 2=ঘূর্ণন, 3=চলন, 4=পর্যায়বৃত্ত, 5=সরল স্পন্দন",hidden,এলোমেলো ক্রমে দেখানো হবে।
+PHY_CH02_L02_P02,PHY_CH02_L02,combined_motion,একাধিক গতি একসাথে,independent,,0,0,1,1,false,,0 বা 1,hidden,1 হলে যেমন চলন্ত চাকা — ঘূর্ণন + চলন।
+PHY_CH02_L02_P03,PHY_CH02_L02,student_label,শিক্ষার্থীর বেছে নেওয়া গতি,dependent,,,,,,true,,এক বা একাধিক বিকল্প,choice,
+PHY_CH02_L03_P01,PHY_CH02_L03,step_length,একটি পদক্ষেপের দৈর্ঘ্য,measured,m,0.6,0.4,0.9,0.01,true,,0.4 ≤ step_length ≤ 0.9,reading,দশ পদক্ষেপ মেপে দশ দিয়ে ভাগ।
+PHY_CH02_L03_P02,PHY_CH02_L03,step_count,পদক্ষেপের সংখ্যা,measured,,160,50,300,1,true,,পূর্ণসংখ্যা,reading,
+PHY_CH02_L03_P03,PHY_CH02_L03,L,দুই স্থির বস্তুর মাঝের দূরত্ব,dependent,m,96,20,270,,false,step_length*step_count,L > 0,calculated_by_student,
+PHY_CH02_L03_P04,PHY_CH02_L03,vehicle_speed,যানের প্রকৃত দ্রুতি (লুকানো),independent,km/h,15,3,60,1,false,,"পথচারী ≈ 5, সাইকেল/রিকশা ≈ 10–20, টেম্পো ≈ 25–40",hidden,"কাল্পনিক সিমুলেশন মান, বাস্তব পরিমাপ নয়।"
+PHY_CH02_L03_P05,PHY_CH02_L03,t,অতিক্রমের সময়,measured,s,23,1,200,0.1,false,L/(vehicle_speed*1000/3600),t > 0,reading,প্রদর্শিত সময়ে সংখ্যা গোনার ±0.5 s ত্রুটি যোগ হবে।
+PHY_CH02_L03_P06,PHY_CH02_L03,v_avg,গড় দ্রুতি,dependent,m/s,4.2,,,,false,L/t,v_avg > 0,calculated_by_student,শিক্ষার্থী নিজে হিসাব করবে।
+PHY_CH04_L01_P01,PHY_CH04_L01,student_mass,শিক্ষার্থীর ভর,independent,kg,45,25,90,1,true,,25 <= student_mass <= 90,ওজন মাপার যন্ত্রের পাঠ,"শিক্ষার্থী নিজের ভর ওজন মাপার যন্ত্রে মেপে নিজেই লিখবে। বাংলাদেশি শিক্ষার্থীদের গড় ভরের কোনো যাচাইকৃত উৎস পাওয়া যায়নি, তাই 45 kg শুধু ফাঁকা ঘর এড়ানোর প্রদর্শনী মান।"
+PHY_CH04_L01_P02,PHY_CH04_L01,step_count,সিঁড়ির সংখ্যা,independent,,20,5,60,1,true,,পূর্ণসংখ্যা,গুনে বের করা,
+PHY_CH04_L01_P03,PHY_CH04_L01,step_height,একটি সিঁড়ির উচ্চতা,measured,m,0.15,0.1,0.25,0.01,true,,0.10 <= step_height <= 0.25,মিটার স্কেলের পাঠ,"প্রতিটি সিঁড়ির উচ্চতা রুলার দিয়ে মেপে লিখতে হবে। বাংলাদেশ জাতীয় ইমারত নির্মাণ বিধিমালা (BNBC) থেকে কোনো আদর্শ মান যাচাই করা যায়নি, তাই 0.15 m শুধু প্রদর্শনী মান।"
+PHY_CH04_L01_P04,PHY_CH04_L01,height,মোট উচ্চতা h,dependent,m,3.0,0.5,15,,false,step_count*step_height,,হিসাব: সিঁড়ির সংখ্যা × উচ্চতা,
+PHY_CH04_L01_P05,PHY_CH04_L01,g,অভিকর্ষজ ত্বরণ,constant,m/s²,9.8,9.8,9.8,,false,,,,
+PHY_CH04_L01_P06,PHY_CH04_L01,climb_time,ছাদে ওঠার সময় t,measured,s,12,3,60,0.01,true,,climb_time > 0,থামা ঘড়ির পাঠ,
+PHY_CH04_L01_P07,PHY_CH04_L01,power,ক্ষমতা P,dependent,W,110.25,,,,false,student_mass*g*height/climb_time,power > 0,শিক্ষার্থী নিজে হিসাব করবে,"অ্যাপ এটি শুধু শিক্ষার্থীর উত্তর যাচাইয়ে ব্যবহার করবে, নিজে দেখাবে না।"
+PHY_CH04_L01_P08,PHY_CH04_L01,average_power,গড় ক্ষমতা,dependent,W,,,,,false,,,সবার ক্ষমতার গড়,শ্রেণির সব শিক্ষার্থীর ক্ষমতার যোগফল / সংখ্যা।
