@@ -3,4 +3,26 @@ Thumbs.db
 .netlify/
 node_modules/
 
+# Godot cache
+app/.godot/
 
+# iOS build libraries (94 MB and 83 MB, only needed for iOS builds)
+app/addons/godot-sqlite/bin/libgodot-cpp.ios*/
+
+# Python
+.venv/
+__pycache__/
+
+# Trained AI model (471 MB)
+bondhu_bot/model/e5-small-ft/
+*.safetensors
+
+# Secrets and signing keys
+.env
+.env.*
+*.keystore
+export_credentials.cfg
+
+# Android builds
+*.apk
+*.aab

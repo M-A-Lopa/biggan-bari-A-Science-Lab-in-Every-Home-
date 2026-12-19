@@ -1,0 +1,714 @@
+[
+  {
+    "errata_id": "PHY_CH01_E01",
+    "chapter_id": "PHY_CH01",
+    "book_page": 18,
+    "pdf_page": 18,
+    "location_bn": "১.৫.২ উপসর্গ বা গুণিতক, প্রথম অনুচ্ছেদ",
+    "textbook_says": "পানির আয়তন বোঝানোর জন্য এক লিটারের এক শতাংশ না বলে 10 মিলিমিটার বলি",
+    "correction": "10 মিলিলিটার (10 mL) — আয়তনের একক মিলিলিটার, মিলিমিটার দৈর্ঘ্যের একক",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH01_C006",
+      "PHY_CH01_I021"
+    ],
+    "note": "C006-এর ব্যাখ্যায় সঠিক 10 mL লেখা হয়েছে।"
+  },
+  {
+    "errata_id": "PHY_CH01_E02",
+    "chapter_id": "PHY_CH01",
+    "book_page": 9,
+    "pdf_page": 9,
+    "location_bn": "১.৩.৪ সাম্প্রতিক পদার্থবিজ্ঞান",
+    "textbook_says": "এক্সেলারেটর (Acceleretor)",
+    "correction": "Accelerator",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH01_I010"
+    ],
+    "note": "অংশটি অপ্রয়োজনীয় হিসেবে বাদ, তাই ডেটাসেটে শব্দটি নেই; পর্যালোচকের জন্য লিপিবদ্ধ।"
+  },
+  {
+    "errata_id": "PHY_CH01_E03",
+    "chapter_id": "PHY_CH01",
+    "book_page": 30,
+    "pdf_page": 30,
+    "location_bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৪",
+    "textbook_says": "বিকল্প (ক) 4.07 cm এবং (গ) 4.07 cm — দুটি বিকল্প একই",
+    "correction": "বিকল্প (গ) পরিবর্তন করে 0.47 cm করা হয়েছে; সঠিক উত্তর (ক) 4.07 cm",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH01_Q004",
+      "PHY_CH01_V004"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH01_E04",
+    "chapter_id": "PHY_CH01",
+    "book_page": 23,
+    "pdf_page": 23,
+    "location_bn": "১.৬.২ ব্যালান্স",
+    "textbook_says": "ইলেকট্রনিক ব্যালান্সের (চিত্র ১.০৮) ব্যবহার অনেক বেড়েছে",
+    "correction": "ছবিটি আসলে চিত্র ১.০৯ (ডিজিটাল ভর মাপার যন্ত্র); চিত্র ১.০৮ হলো স্লাইড ক্যালিপার্স ও স্ক্রু-গেইজ",
+    "issue_type": "figure_numbering",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH01_I028"
+    ],
+    "note": "ইনভেন্টরিতে চিত্র ১.০৯ উল্লেখ করা হয়েছে।"
+  },
+  {
+    "errata_id": "PHY_CH01_E05",
+    "chapter_id": "PHY_CH01",
+    "book_page": 31,
+    "pdf_page": 31,
+    "location_bn": "সৃজনশীল প্রশ্ন ২ (ঘ)",
+    "textbook_says": "এই রুলারটি বইয়ের ক্ষেত্রফল মাপার জন্য ঠিক আছে, কিন্তু ঘরের ক্ষেত্রফল মাপার জন্য ঠিক নেই",
+    "correction": "উক্তিটি ব্যবহারিক কারণে (ছোট রুলার বারবার বসাতে হয়, ত্রুটি জমে) সঠিক; কিন্তু শুধু একবারের ±0.5 cm ত্রুটি ধরলে বড় দৈর্ঘ্যে আপেক্ষিক ত্রুটি কম—মডেল উত্তরে দুটো দিকই রাখা হয়েছে",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH01_Q018"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH01_E06",
+    "chapter_id": "PHY_CH01",
+    "book_page": 21,
+    "pdf_page": 21,
+    "location_bn": "চিত্র ও টেবিল নম্বর (পৃষ্ঠা ২১, ২২, ২৫, ২৬)",
+    "textbook_says": "একই অধ্যায়ে চিত্র ১.০৬ / চিত্র 1.06, টেবিল ১.০১ / টেবিল 1.03 / টেবিল 1.06 — বাংলা ও ইংরেজি অঙ্ক মিশিয়ে",
+    "correction": "ডেটাসেটে আইডি ইংরেজিতে (PHY_CH01_T03) এবং শিরোনামে বইয়ের ছাপা রূপ রাখা হয়েছে",
+    "issue_type": "figure_numbering",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH01_T03",
+      "PHY_CH01_I031"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH01_E07",
+    "chapter_id": "PHY_CH01",
+    "book_page": 9,
+    "pdf_page": 9,
+    "location_bn": "১.৩.৪ সাম্প্রতিক পদার্থবিজ্ঞান, শেষ অনুচ্ছেদ",
+    "textbook_says": "2013 সালে পরীক্ষাগারে হিগস বোজনকে শনাক্ত করার এই ঘটনাটিকে…",
+    "correction": "হিগস বোজন শনাক্তের ঘোষণা দেওয়া হয় ৪ জুলাই ২০১২ (CERN); ২০১৩ সালে এটি হিগস বোজন বলে নিশ্চিত করা হয় এবং নোবেল পুরস্কার দেওয়া হয়",
+    "issue_type": "inconsistency",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH01_C016"
+    ],
+    "note": "C016-এর ব্যাখ্যায় ২০১২ লেখা হয়েছে।"
+  },
+  {
+    "errata_id": "PHY_CH01_E08",
+    "chapter_id": "PHY_CH01",
+    "book_page": 11,
+    "pdf_page": 11,
+    "location_bn": "পদার্থবিজ্ঞানের উদ্দেশ্য অংশের শিরোনাম",
+    "textbook_says": "১.৮ পদার্থবিজ্ঞানের উদ্দেশ্য (Objectives of Physics) — অথচ উপ-অংশগুলো ১.৪.১, ১.৪.২, ১.৪.৩",
+    "correction": "অংশ নম্বর ১.৪ হওয়া উচিত; ডেটাসেটে ১.৪ লেখা হয়েছে",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH01_I012"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH01_E09",
+    "chapter_id": "PHY_CH01",
+    "book_page": 23,
+    "pdf_page": 23,
+    "location_bn": "১.৬.২ ব্যালান্স, প্রথম অনুচ্ছেদ",
+    "textbook_says": "বস্তুর ওজন 1 gm বা 1 kg",
+    "correction": "গ্রামের SI প্রতীক g (gm নয়)",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH01_C012",
+      "PHY_CH01_I028"
+    ],
+    "note": "ডেটাসেটে গ্রামের প্রতীক g ব্যবহার করা হয়েছে।"
+  },
+  {
+    "errata_id": "PHY_CH02_E01",
+    "chapter_id": "PHY_CH02",
+    "book_page": 47,
+    "pdf_page": 16,
+    "location_bn": "উদাহরণ: 60 miles/hour বেগের গাড়ি থামে",
+    "textbook_says": "1 mile = 1.6 km = 1600 m; u = 60 × 1.6 × 1000/(60 × 60) = 26.8 m/s; a = −0.089 m/s²",
+    "correction": "1.6 km ধরলে u = 26.67 m/s হয়, 26.8 নয়। আসল মান 1 mile = 1.609 km ব্যবহার করা হয়েছে: u = 26.82 m/s, a = −0.0894 m/s²। বইয়ের 1.6 km ধরে −0.0889 m/s² উত্তরও গ্রহণযোগ্য রাখা হয়েছে।",
+    "issue_type": "calculation",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_Q019",
+      "PHY_CH02_V009"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E02",
+    "chapter_id": "PHY_CH02",
+    "book_page": 48,
+    "pdf_page": 17,
+    "location_bn": "উদাহরণ: বুলেটের মন্দন (পৃষ্ঠা ৪৮) ও খাড়া উপরে ছোড়া বল (পৃষ্ঠা ৫০)",
+    "textbook_says": "পৃষ্ঠা ৪৬ ও ৪৯ এ v² = u² + 2as / v² = u² + 2gh, কিন্তু পৃষ্ঠা ৪৮ ও ৫০ এ ব্যাখ্যা ছাড়াই v² = u² − 2as / v² = u² − 2gh (a, g শুধু মান)",
+    "correction": "সূত্রের চিহ্ন-রীতি স্পষ্ট করে লেখা হয়েছে: আদি গতির দিক ধনাত্মক, মন্দনে a ঋণাত্মক; বইয়ের লেখাটিও গ্রহণযোগ্য বলে উল্লেখ করা হয়েছে। উত্তর যাচাইয়ে দুই রীতিই গ্রহণ করা হয়।",
+    "issue_type": "inconsistency",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_F010",
+      "PHY_CH02_F013",
+      "PHY_CH02_F014",
+      "PHY_CH02_Q020",
+      "PHY_CH02_Q021",
+      "PHY_CH02_V010",
+      "PHY_CH02_V011"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E03",
+    "chapter_id": "PHY_CH02",
+    "book_page": 60,
+    "pdf_page": 29,
+    "location_bn": "বহুনির্বাচনি প্রশ্ন ৪",
+    "textbook_says": "(ii) s = ut + ½at (বর্গ ছাড়া); প্রশ্নে 'স্থির অবস্থান থেকে' লিখে সূত্রে u ব্যবহার",
+    "correction": "(ii) s = ut + ½at² করা হয়েছে এবং প্রশ্ন 'u আদিবেগ নিয়ে' করা হয়েছে; উত্তর (ঘ) i ও ii। ছাপা অবস্থায় শুধু (i) সঠিক হতো।",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_Q004",
+      "PHY_CH02_V004"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E04",
+    "chapter_id": "PHY_CH02",
+    "book_page": 38,
+    "pdf_page": 7,
+    "location_bn": "২.৩ স্কেলার ও ভেক্টর রাশি — শরীরের তাপমাত্রা",
+    "textbook_says": "37° C কিংবা 98.4° F",
+    "correction": "37 °C = 98.6 °F (9/5 × 37 + 32 = 98.6)। ডেটাসেটে শুধু 37 °C ব্যবহার করা হয়েছে।",
+    "issue_type": "calculation",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_C009"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E05",
+    "chapter_id": "PHY_CH02",
+    "book_page": 60,
+    "pdf_page": 29,
+    "location_bn": "সৃজনশীল প্রশ্ন ১ (গ)",
+    "textbook_says": "'প্রথম 5 মিনিটে গাড়িটির অতিক্রান্ত দূরত্ব' — শুরুর বেগ ও প্রথম 5 মিনিটে বেগ কীভাবে বদলায় বলা নেই",
+    "correction": "প্রশ্নে যোগ করা হয়েছে: স্থির অবস্থা থেকে সমত্বরণে 5 মিনিটে 18 km/h; উত্তর 0.75 km।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_Q012",
+      "PHY_CH02_V006"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E06",
+    "chapter_id": "PHY_CH02",
+    "book_page": 61,
+    "pdf_page": 30,
+    "location_bn": "সৃজনশীল প্রশ্ন ২ (গ) ও (ঘ)",
+    "textbook_says": "ব্রেকের আগে বাসটি পুরো পথে একই ত্বরণে চলেছে কিনা এবং ব্রেকের পর মন্দন সুষম কিনা বলা নেই",
+    "correction": "প্রশ্নে যোগ করা হয়েছে: ব্রেকের আগে স্থির অবস্থা থেকে সুষম ত্বরণ, ব্রেকের পর সুষম মন্দন, এবং গরুটি বাসস্ট্যান্ডে (ব্রেক কষার স্থান থেকে 300 m দূরে); উত্তর 400 s, থামার দূরত্ব 280 m < 300 m।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_Q016",
+      "PHY_CH02_Q017",
+      "PHY_CH02_V007"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E07",
+    "chapter_id": "PHY_CH02",
+    "book_page": 59,
+    "pdf_page": 28,
+    "location_bn": "বহুনির্বাচনি প্রশ্ন ২",
+    "textbook_says": "বিকল্প (গ) 'পর্যাবৃত্ত গতি'; ঘড়ির কাঁটার গতি ঘূর্ণন গতিও, কিন্তু সেই বিকল্প নেই",
+    "correction": "বানান 'পর্যায়বৃত্ত গতি' করা হয়েছে; ব্যাখ্যায় উল্লেখ করা হয়েছে যে এটি ঘূর্ণন গতিও।",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_Q002",
+      "PHY_CH02_V002"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E08",
+    "chapter_id": "PHY_CH02",
+    "book_page": 46,
+    "pdf_page": 15,
+    "location_bn": "চিত্রের নম্বর",
+    "textbook_says": "চিত্র ২.০৭ (বাংলা অঙ্ক) কিন্তু চিত্র 2.08, 2.09 (ইংরেজি অঙ্ক)",
+    "correction": "ডেটাসেটে উৎসের লেখা অনুযায়ী চিত্র নম্বর রাখা হয়েছে; অর্থের পরিবর্তন নেই।",
+    "issue_type": "figure_numbering",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH02_E09",
+    "chapter_id": "PHY_CH02",
+    "book_page": 50,
+    "pdf_page": 19,
+    "location_bn": "উদাহরণ: 150 km/hour বেগে উপরে ছোড়া বল",
+    "textbook_says": "h = (41.67)²/(2 × 9.8) = 88.59 m",
+    "correction": "মধ্যবর্তী ধাপে 41.67 এ রাউন্ড করায় 88.59; পূর্ণ নির্ভুলতায় 88.58 m। দুটোই গ্রহণযোগ্য।",
+    "issue_type": "calculation",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH02_Q021",
+      "PHY_CH02_V011"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E01",
+    "chapter_id": "PHY_CH03",
+    "book_page": 68,
+    "pdf_page": 7,
+    "location_bn": "৩.২.২ ও ৩.২.৪ — মৌলিক বলের তুলনামূলক শক্তি (পৃষ্ঠা ৬৮–৬৯)",
+    "textbook_says": "তড়িৎ চৌম্বক বল মহাকর্ষের 10³⁶ গুণ; সবল নিউক্লীয় বল তড়িৎ চৌম্বকের একশ গুণ এবং মহাকর্ষের 10⁴¹ গুণ",
+    "correction": "সংখ্যাগুলো পরস্পরবিরোধী (10³⁶ × 100 = 10³⁸, 10⁴¹ নয়)। ডেটাসেটে সংখ্যাগুলো বাদ; শুধু ক্রম রাখা: সবল নিউক্লীয় > তড়িৎ চৌম্বক > দুর্বল নিউক্লীয় > মহাকর্ষ, এবং পাল্লা (অসীম / ~10⁻¹⁵ m / ~10⁻¹⁸ m)।",
+    "issue_type": "inconsistency",
+    "severity": "minor",
+    "action": "omitted",
+    "affected_ids": [
+      "PHY_CH03_C004",
+      "PHY_CH03_Q009",
+      "PHY_CH03_I008",
+      "PHY_CH03_I010"
+    ],
+    "note": "ধারণাটি ঠিক আছে; শুধু তুলনার সংখ্যা বাদ।"
+  },
+  {
+    "errata_id": "PHY_CH03_E02",
+    "chapter_id": "PHY_CH03",
+    "book_page": 80,
+    "pdf_page": 19,
+    "location_bn": "৩.৭ উদাহরণ — স্পেস স্টেশনে g",
+    "textbook_says": "স্পেস স্টেশনের উচ্চতা আনুমানিক 100 km; g′ = 9.49 m/s²",
+    "correction": "আন্তর্জাতিক স্পেস স্টেশন প্রায় 400 km উঁচুতে ঘোরে; প্রশ্নে 400 km ব্যবহার করে g′ ≈ 8.68 m/s²। বইয়ের হিসাব 100 km এর জন্য সঠিক।",
+    "issue_type": "outdated_or_unrealistic",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH03_Q026"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E03",
+    "chapter_id": "PHY_CH03",
+    "book_page": 80,
+    "pdf_page": 19,
+    "location_bn": "৩.৭ — মহাকাশচারী ওজনহীন অনুভব করেন কেন",
+    "textbook_says": "প্রশ্ন করা হয়েছে কিন্তু উত্তর দেওয়া হয়নি",
+    "correction": "মুক্ত পতনের ব্যাখ্যাসহ উত্তর যোগ করা হয়েছে (Q029)।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH03_Q029"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E04",
+    "chapter_id": "PHY_CH03",
+    "book_page": 90,
+    "pdf_page": 29,
+    "location_bn": "৩.৯.১ উদাহরণ — ঘর্ষণ সহগ",
+    "textbook_says": "কাঠের টুকরো ও মেঝের μs = 0.01; উত্তর দেওয়া নেই",
+    "correction": "μs = 0.01 অবাস্তব রকম কম (কাঠ-মেঝেতে সাধারণত কয়েক দশমাংশ); প্রশ্নে μs = 0.4 ব্যবহার, উত্তর 39.2 N।",
+    "issue_type": "outdated_or_unrealistic",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH03_Q028"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E05",
+    "chapter_id": "PHY_CH03",
+    "book_page": 85,
+    "pdf_page": 24,
+    "location_bn": "৩.৮ — চিত্র নম্বর",
+    "textbook_says": "চিত্র ৩.১২ দুবার (আপেল-পৃথিবী ও হাঁটা); চিত্র ৩.১৩ ও ৩.১৭ নেই",
+    "correction": "ডেটাসেটে চিত্র নম্বর নয়, পৃষ্ঠা নম্বর ব্যবহার করা হয়েছে।",
+    "issue_type": "figure_numbering",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E06",
+    "chapter_id": "PHY_CH03",
+    "book_page": 74,
+    "pdf_page": 13,
+    "location_bn": "৩.৫.২ শিরোনাম",
+    "textbook_says": "Safe journey: Veloeity and Force",
+    "correction": "Safe Journey: Velocity and Force",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH03_I015"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E07",
+    "chapter_id": "PHY_CH03",
+    "book_page": 97,
+    "pdf_page": 36,
+    "location_bn": "পৃষ্ঠার উপরের শিরোনাম (৯৭)",
+    "textbook_says": "গতি",
+    "correction": "বল (তৃতীয় অধ্যায়)",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E08",
+    "chapter_id": "PHY_CH03",
+    "book_page": 91,
+    "pdf_page": 30,
+    "location_bn": "নিজে করো — ঢালু বইয়ের উপর ম্যাচ বাক্স",
+    "textbook_says": "ম্যাচ বাক্সটি গড়িয়ে যাবে / গড়িয়ে পড়তে শুরু করবে",
+    "correction": "ম্যাচ বাক্স গড়ায় না, পিছলে নামে; 'গড়ানো' লিখলে আবর্ত ঘর্ষণের সাথে গুলিয়ে যেতে পারে। আমাদের লেখায় 'পিছলে যাবে'।",
+    "issue_type": "wrong_concept",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH03_F014"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E09",
+    "chapter_id": "PHY_CH03",
+    "book_page": 97,
+    "pdf_page": 36,
+    "location_bn": "সৃজনশীল প্রশ্ন ২",
+    "textbook_says": "5 s পরে বিপরীত দিক থেকে আসা ট্রাকের সাথে সংঘর্ষ",
+    "correction": "'5 s পরে' অস্পষ্ট। ধরা হয়েছে: চলা শুরুর 5 s পরে; 1000 N বল 3 s চলে, তারপর শুধু 200 N ঘর্ষণ কাজ করে → সংঘর্ষের মুহূর্তে কারের বেগ 2.0 m/s।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH03_Q019",
+      "PHY_CH03_Q020"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E10",
+    "chapter_id": "PHY_CH03",
+    "book_page": 96,
+    "pdf_page": 35,
+    "location_bn": "বহুনির্বাচনি প্রশ্ন ৭ — বক্তব্য (iii)",
+    "textbook_says": "ঘর্ষণ বল শূন্য",
+    "correction": "চিত্রের 50 N পেছনমুখী বলটি ঘর্ষণ বা বাতাসের বাধা হতে পারে, তাই (iii) মিথ্যা ধরা হয়েছে; উত্তর (ক)। বইয়ে উত্তরমালা নেই।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH03_Q007"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH03_E11",
+    "chapter_id": "PHY_CH03",
+    "book_page": 83,
+    "pdf_page": 22,
+    "location_bn": "নিজে করো — রাবার ব্যান্ডের ব্যালান্স",
+    "textbook_says": "প্রতিটি পাঁচ টাকার কয়েনের ভর 8 g",
+    "correction": "বাস্তবে পাঁচ টাকার কয়েনের ভর 8.17 g (Numista ও Wikipedia, read-directly); বইয়ের 8 g প্রায় 2% কম, গোল করা মান। এই কাজটি ডেটাসেটে ব্যবহার করা হয়নি।",
+    "issue_type": "outdated_or_unrealistic",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH03_I042"
+    ],
+    "note": "উৎস: research_notes/Bangladesh physics dataset context/everyday_values.md"
+  },
+  {
+    "errata_id": "PHY_CH03_E12",
+    "chapter_id": "PHY_CH03",
+    "book_page": 72,
+    "pdf_page": 11,
+    "location_bn": "৩.৪ ভরবেগ — টেনিস বলের উদাহরণ",
+    "textbook_says": "ভরবেগের পরিবর্তন p − (p′) = mv − (−mv) = 2mv",
+    "correction": "পরিবর্তন সাধারণত 'পরের − আগের' ধরা হয়: Δp = p′ − p = −2mv; মান 2mv। ডেটাসেটে দুটোই গ্রহণ করা হয়েছে।",
+    "issue_type": "inconsistency",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH03_F002",
+      "PHY_CH03_Q021",
+      "PHY_CH03_V011"
+    ],
+    "note": "বইয়ের মান (2 kg m/s) সঠিক; শুধু বিয়োগের ক্রম অন্য অধ্যায়ের Δ ব্যবহারের সাথে মেলে না।"
+  },
+  {
+    "errata_id": "PHY_CH03_E13",
+    "chapter_id": "PHY_CH03",
+    "book_page": 89,
+    "pdf_page": 28,
+    "location_bn": "৩.৯ ঘর্ষণ বল — প্রথম বাক্য (পৃষ্ঠা ৯১ এ আবার)",
+    "textbook_says": "ঘর্ষণ বল সব সময়েই প্রয়োগ করা বলের বিপরীত দিকে কাজ করে",
+    "correction": "ঘর্ষণ বল দুটি তলের মধ্যে আপেক্ষিক গতি বা গতির প্রবণতার বিপরীতে ক্রিয়া করে। (হাঁটার সময় ঘর্ষণ পায়ের ওপর সামনের দিকে কাজ করে।)",
+    "issue_type": "wrong_concept",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_F012",
+      "PHY_CH03_M007"
+    ],
+    "note": "বই নিজেই পৃষ্ঠা ৯২ এ এটি আংশিক শুধরে নিয়েছে।"
+  },
+  {
+    "errata_id": "PHY_CH03_E14",
+    "chapter_id": "PHY_CH03",
+    "book_page": 87,
+    "pdf_page": 26,
+    "location_bn": "৩.৮ উদাহরণ — পাথর ধাক্কা দেওয়া",
+    "textbook_says": "তোমার ওজন 50 kg",
+    "correction": "50 kg হলো ভর; ওজন হতো 50 × 9.8 = 490 N। ডেটাসেটে '50 kg ভরের তুমি' লেখা হয়েছে।",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH03_Q027"
+    ],
+    "note": "ভর ও ওজন গুলিয়ে ফেলার ভুল ধারণা এড়াতে।"
+  },
+  {
+    "errata_id": "PHY_CH03_E15",
+    "chapter_id": "PHY_CH03",
+    "book_page": 72,
+    "pdf_page": 11,
+    "location_bn": "৩.৪ ভরবেগ, উদাহরণ (টেনিস বল) ও অন্যান্য স্থানে",
+    "textbook_says": "100 g",
+    "correction": "100 g (গ্রামের SI প্রতীক g; 'g' প্রতীক নয়)",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [],
+    "note": "Ch1 E09-এর মতো একই সংশোধন; উভয় লেখা উত্তর হিসেবে গ্রহণযোগ্য।"
+  },
+  {
+    "errata_id": "PHY_CH04_E01",
+    "chapter_id": "PHY_CH04",
+    "book_page": 104,
+    "pdf_page": 7,
+    "location_bn": "৪.৩.১ গতিশক্তি, চতুর্থ অনুচ্ছেদ",
+    "textbook_says": "গতিশক্তিতে v টি বর্গ হিসেবে আছে, কাজেই কোনো বস্তুর গতিশক্তিকে দ্বিগুণ বাড়াতে আমাদের চার গুণ বেশি শক্তি দিতে হয়।",
+    "correction": "বেগ দ্বিগুণ করলে গতিশক্তি চার গুণ হয় (চার গুণ শক্তি দিতে হয়); গতিশক্তি দ্বিগুণ করতে দ্বিগুণ শক্তি লাগে।",
+    "issue_type": "wrong_concept",
+    "severity": "major",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH04_C005",
+      "PHY_CH04_Q030",
+      "PHY_CH04_Q023"
+    ],
+    "note": "ধারণাটি উদ্ধারযোগ্য বলে বাদ দেওয়া হয়নি; একই ধারণা ৩য় অধ্যায়ের ৭৪ পৃষ্ঠায় সঠিকভাবে আছে। ভুল বাক্যটি ভুল ধারণা তৈরি করতে পারে।"
+  },
+  {
+    "errata_id": "PHY_CH04_E02",
+    "chapter_id": "PHY_CH04",
+    "book_page": 120,
+    "pdf_page": 23,
+    "location_bn": "৪.৭ ক্ষমতা",
+    "textbook_says": "যদি প্রতি সেকেন্ডে 1 জুল কাজ করা হয় তাহলে আমরা বলি 1 ওয়াট (W) কাজ করা হয়েছে",
+    "correction": "প্রতি সেকেন্ডে 1 J কাজ হলে ক্ষমতা 1 W; ওয়াট কাজের হার, কাজের পরিমাণ নয়।",
+    "issue_type": "wrong_concept",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_F009"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH04_E03",
+    "chapter_id": "PHY_CH04",
+    "book_page": 107,
+    "pdf_page": 10,
+    "location_bn": "৪.৩.২ উদাহরণ, স্প্রিং ধ্রুবক",
+    "textbook_says": "k = 100,000 J/m²",
+    "correction": "k = 100,000 N/m (J/m² এর সমান, তবে স্প্রিং ধ্রুবকের প্রচলিত একক N/m)",
+    "issue_type": "inconsistency",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH04_F004",
+      "PHY_CH04_Q025"
+    ],
+    "note": "উত্তর যাচাইয়ে J/m² লিখলেও গ্রহণযোগ্য।"
+  },
+  {
+    "errata_id": "PHY_CH04_E04",
+    "chapter_id": "PHY_CH04",
+    "book_page": 118,
+    "pdf_page": 21,
+    "location_bn": "৪.৬ ভর ও শক্তির সম্পর্ক",
+    "textbook_says": "প্রকৃতিতে এর পরিমাণ খুব কম।প্রাকৃতিক ইউরোনিয়ামের মাত্র 0.7% এর অর্ধায়ু 703,800,000 (704 মিলিয়ন) বছর।",
+    "correction": "প্রাকৃতিক ইউরেনিয়ামের মাত্র প্রায় 0.7% হলো U-235, যার অর্ধায়ু প্রায় 704 মিলিয়ন বছর।",
+    "issue_type": "typo",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH04_C014"
+    ],
+    "note": "বাক্য জট পাকানো এবং 'ইউরোনিয়াম' বানান ভুল।"
+  },
+  {
+    "errata_id": "PHY_CH04_E05",
+    "chapter_id": "PHY_CH04",
+    "book_page": 111,
+    "pdf_page": 14,
+    "location_bn": "৪.৪.১–৪.৪.২ শক্তির উৎস",
+    "textbook_says": "শক্তির উৎস ... দুই শত বছর চলবে; পৃথিবীর শক্তির পাঁচ ভাগের এক ভাগ নবায়নযোগ্য; বায়ুশক্তির ব্যবহার প্রায় ত্রিশ শতাংশ হারে বাড়ছে",
+    "correction": "এই সংখ্যাগুলো সময়ের সাথে বদলায়; ডেটাসেটে বর্তমান তথ্য হিসেবে ব্যবহার করা হয়নি।",
+    "issue_type": "outdated_or_unrealistic",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH04_I019"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH04_E06",
+    "chapter_id": "PHY_CH04",
+    "book_page": 125,
+    "pdf_page": 28,
+    "location_bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৬",
+    "textbook_says": "শক্তির সংরক্ষণশীলতা নীতি থেকে পাওয়া যায় — (i), (ii), (iii); উত্তরমালা নেই",
+    "correction": "উত্তরমালা না থাকায় এবং (ক)/(ঘ) দুটোই যুক্তিসংগত হওয়ায় প্রশ্নটিকে স্বয়ং-মূল্যায়িত যুক্তিভিত্তিক প্রশ্নে রূপান্তর করা হয়েছে: নীতি থেকে সরাসরি (i), আর (ii)/(iii) ব্যবহারিক ফল।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH04_Q006"
+    ],
+    "note": "স্বয়ংক্রিয় নম্বর দেওয়া হয় না; শিক্ষক চাইলে পরে একটি উত্তর নির্ধারণ করতে পারেন।"
+  },
+  {
+    "errata_id": "PHY_CH04_E07",
+    "chapter_id": "PHY_CH04",
+    "book_page": 125,
+    "pdf_page": 28,
+    "location_bn": "নমুনা প্রশ্ন, সৃজনশীল ১(ঘ)",
+    "textbook_says": "দুজনের ক্ষমতা সমান ছিল কিনা গাণিতিক যুক্তিসহ যাচাই করো — ভবনের উচ্চতা দেওয়া নেই",
+    "correction": "অনুপাত দিয়ে উত্তর: P ∝ m (h ও t সমান), যুবকের ক্ষমতা = 1.5 × বালকের।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH04_Q014"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH04_E08",
+    "chapter_id": "PHY_CH04",
+    "book_page": 125,
+    "pdf_page": 28,
+    "location_bn": "নমুনা প্রশ্ন, সৃজনশীল ২",
+    "textbook_says": "দ্বিতীয় তলার ছাদ / চতুর্থ তলার ছাদ; প্রতি তলার উচ্চতা 10 m",
+    "correction": "উচ্চতা ধরা হলো দ্বিতীয় তলার ছাদ = 2 × 10 m = 20 m, চতুর্থ তলার ছাদ = 40 m (উদ্দীপকে স্পষ্ট লিখে দেওয়া হয়েছে); 1 লিটার পানি = 1 kg।",
+    "issue_type": "ambiguity",
+    "severity": "minor",
+    "action": "corrected",
+    "affected_ids": [
+      "PHY_CH04_Q015",
+      "PHY_CH04_Q016",
+      "PHY_CH04_Q017",
+      "PHY_CH04_Q018"
+    ],
+    "note": "তলা গোনার রীতিভেদে 10 m/30 m-ও ধরা যেত (তখন কর্মদক্ষতা 32.7% ও 49%)। প্রতি তলা 10 m বাস্তবে অস্বাভাবিক (সাধারণত ~3 m), প্রশ্নের মান অপরিবর্তিত রাখা হয়েছে।"
+  },
+  {
+    "errata_id": "PHY_CH04_E09",
+    "chapter_id": "PHY_CH04",
+    "book_page": 102,
+    "pdf_page": 5,
+    "location_bn": "চিত্র ক্রমিক",
+    "textbook_says": "চিত্র 4.01 (ইংরেজি অঙ্ক) কিন্তু চিত্র ৪.০২–৪.০৭ (বাংলা অঙ্ক)",
+    "correction": "চিত্র নম্বর বাংলা অঙ্কে একরকম রাখা হলো: চিত্র ৪.০১।",
+    "issue_type": "figure_numbering",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH04_I006"
+    ],
+    "note": ""
+  },
+  {
+    "errata_id": "PHY_CH04_E10",
+    "chapter_id": "PHY_CH04",
+    "book_page": 112,
+    "pdf_page": 15,
+    "location_bn": "৪.৪.২ সৌরশক্তি",
+    "textbook_says": "মাত্র এক বর্গকিলোমিটার এলাকায় সূর্য থেকে আলো এবং তাপ হিসেবে প্রায় হাজার মেগাওয়াট শক্তি পাওয়া যায়",
+    "correction": "মেগাওয়াট ক্ষমতার একক, শক্তির নয়; এটি দুপুরের সর্বোচ্চ সূর্যালোকের ক্ষমতা (প্রায় 1 kW/m²), সারাদিনের গড় নয়।",
+    "issue_type": "inconsistency",
+    "severity": "minor",
+    "action": "kept_with_note",
+    "affected_ids": [
+      "PHY_CH04_C012"
+    ],
+    "note": "ডেটাসেটে এই সংখ্যাটি ব্যবহার করা হয়নি।"
+  }
+]

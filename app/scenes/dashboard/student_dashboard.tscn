@@ -1,0 +1,270 @@
+[gd_scene load_steps=14 format=3 uid="uid://bbdash00001"]
+
+[ext_resource type="Script" path="res://scenes/dashboard/student_dashboard.gd" id="1_script"]
+[ext_resource type="FontFile" path="res://assets/fonts/BalooDa2-Variable.ttf" id="2_font"]
+[ext_resource type="Shader" path="res://scenes/components/rounded_image.gdshader" id="3_shader"]
+[ext_resource type="Texture2D" path="res://assets/illustrations/dashboard_header.jpg" id="4_header"]
+[ext_resource type="PackedScene" path="res://scenes/components/dashboard_menu_item.tscn" id="5_item"]
+
+[sub_resource type="ShaderMaterial" id="SM_header"]
+shader = ExtResource("3_shader")
+shader_parameter/radius_px = 20.0
+shader_parameter/size_px = Vector2(358, 180)
+
+[sub_resource type="StyleBoxFlat" id="SB_profile"]
+bg_color = Color(1, 0.992, 0.969, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 2
+border_color = Color(0.904, 0.788, 0.530, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+shadow_color = Color(0.137, 0.169, 0.220, 0.1)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="SB_avatar"]
+bg_color = Color(0.722, 0.357, 0.263, 1)
+corner_radius_top_left = 999
+corner_radius_top_right = 999
+corner_radius_bottom_right = 999
+corner_radius_bottom_left = 999
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="SB_avatar_inner"]
+bg_color = Color(1, 0.976, 0.933, 1)
+corner_radius_top_left = 999
+corner_radius_top_right = 999
+corner_radius_bottom_right = 999
+corner_radius_bottom_left = 999
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="SB_toast"]
+bg_color = Color(0.125, 0.216, 0.364, 0.96)
+corner_radius_top_left = 999
+corner_radius_top_right = 999
+corner_radius_bottom_right = 999
+corner_radius_bottom_left = 999
+content_margin_left = 20.0
+content_margin_top = 10.0
+content_margin_right = 20.0
+content_margin_bottom = 10.0
+shadow_color = Color(0.094, 0.137, 0.220, 0.35)
+shadow_size = 12
+shadow_offset = Vector2(0, 6)
+
+[node name="StudentDashboard" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="BgRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.945, 0.874, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+
+[node name="MainVBox" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="HeaderMargin" type="MarginContainer" parent="ScrollContainer/MainVBox"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 0
+
+[node name="HeaderImage" type="TextureRect" parent="ScrollContainer/MainVBox/HeaderMargin"]
+unique_name_in_owner = true
+material = SubResource("SM_header")
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+texture = ExtResource("4_header")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ProfileMargin" type="MarginContainer" parent="ScrollContainer/MainVBox"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_right = 16
+
+[node name="ProfileCard" type="PanelContainer" parent="ScrollContainer/MainVBox/ProfileMargin"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_profile")
+
+[node name="ProfileRow" type="HBoxContainer" parent="ScrollContainer/MainVBox/ProfileMargin/ProfileCard"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="AvatarRing" type="PanelContainer" parent="ScrollContainer/MainVBox/ProfileMargin/ProfileCard/ProfileRow"]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_avatar")
+
+[node name="AvatarInner" type="PanelContainer" parent="ScrollContainer/MainVBox/ProfileMargin/ProfileCard/ProfileRow/AvatarRing"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_avatar_inner")
+
+[node name="AvatarLabel" type="Label" parent="ScrollContainer/MainVBox/ProfileMargin/ProfileCard/ProfileRow/AvatarRing/AvatarInner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.420, 0.258, 0.149, 1)
+text = "ম"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameClassLabel" type="Label" parent="ScrollContainer/MainVBox/ProfileMargin/ProfileCard/ProfileRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.125, 0.165, 0.220, 1)
+text = "শিক্ষার্থী"
+
+[node name="MenuMargin" type="MarginContainer" parent="ScrollContainer/MainVBox"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 20
+
+[node name="MenuVBox" type="VBoxContainer" parent="ScrollContainer/MainVBox/MenuMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ProgressItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "amber"
+title_text = "আমার অগ্রগতি"
+subtitle_text = "তোমার শেখার অগ্রগতি দেখো"
+icon_text = "📊"
+
+[node name="MissionItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "peach"
+title_text = "পারলে ঠেকাও!"
+subtitle_text = "চ্যাপ্টার মিশন"
+icon_text = "🔖"
+
+[node name="LabItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "sky"
+title_text = "ল্যাবের লঙ্কাকাণ্ড"
+subtitle_text = "ভার্চুয়াল ল্যাব"
+icon_text = "🧪"
+
+[node name="AdventureItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "indigo"
+title_text = "বিজ্ঞানীর অভিযাত্রা"
+subtitle_text = "বিজ্ঞানের মজার অভিযান"
+icon_text = "🧭"
+
+[node name="MailboxItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "rose"
+title_text = "ডাকবাক্স"
+subtitle_text = "শিক্ষকের নোটিশ ও ফিডব্যাক"
+icon_text = "✉"
+
+[node name="MistakesItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "mint"
+title_text = "ভুলের ঝুলি"
+subtitle_text = "ভুলগুলো থেকে আবার শেখো"
+icon_text = "📓"
+
+[node name="BondhuItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "teal"
+title_text = "বিজ্ঞানী টং"
+subtitle_text = "তোমার বন্ধু বট"
+icon_text = "🤖"
+
+[node name="SettingsItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "sand"
+title_text = "আমার সেটিংস"
+subtitle_text = "অ্যাকাউন্ট ও অ্যাপ সেটিংস"
+icon_text = "⚙"
+
+[node name="LogoutItem" parent="ScrollContainer/MainVBox/MenuMargin/MenuVBox" instance=ExtResource("5_item")]
+unique_name_in_owner = true
+layout_mode = 2
+menu_theme = "logout"
+title_text = "বের হয়ে যাও"
+subtitle_text = ""
+icon_text = "⎋"
+
+[node name="ToastHolder" type="CenterContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -80.0
+offset_right = 140.0
+offset_bottom = -30.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="ToastPanel" type="PanelContainer" parent="ToastHolder"]
+mouse_filter = 2
+theme_override_styles/panel = SubResource("SB_toast")
+
+[node name="ToastLabel" type="Label" parent="ToastHolder/ToastPanel"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.976, 0.933, 1)
+text = "শীঘ্রই আসছে"

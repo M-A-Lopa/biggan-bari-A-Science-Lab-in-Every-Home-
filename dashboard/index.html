@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>বিজ্ঞান বাড়ি · শিক্ষকের ড্যাশবোর্ড</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">বি</span>
+    <div>
+      <div class="title">বিজ্ঞান বাড়ি · শিক্ষকের ড্যাশবোর্ড</div>
+      <div class="subtitle">পদার্থবিজ্ঞান ৯-১০ · পাইলট</div>
+    </div>
+  </div>
+  <nav class="topnav" id="topnav" hidden>
+    <a href="#/" data-route="/">শ্রেণির ওভারভিউ</a>
+    <a href="#/students" data-route="/students">শিক্ষার্থী তালিকা</a>
+    <a href="#/aggregates" data-route="/aggregates">সামগ্রিক পরিসংখ্যান</a>
+    <a href="#/assign" data-route="/assign" class="cta">+ নতুন কাজ</a>
+    <a href="#/submissions" data-route="/submissions">ল্যাব জমা <span id="submissionsBadge" class="badge" hidden></span></a>
+    <a href="#/admin/approvals" data-route="/admin/approvals" id="adminNavLink" hidden>অনুমোদন <span id="pendingBadge" class="badge" hidden></span></a>
+    <a href="#/admin/teachers" data-route="/admin/teachers" id="adminTeachersLink" hidden>শিক্ষক-শিক্ষার্থী</a>
+    <span class="who" id="who"></span>
+    <button id="logoutBtn" class="btn btn-ghost" type="button">লগআউট</button>
+  </nav>
+</header>
+
+<main id="view" class="view"></main>
+
+<template id="tpl-login">
+  <section class="login-card">
+    <h1>শিক্ষক লগইন</h1>
+    <p class="muted">বিজ্ঞান বাড়ির অ্যাকাউন্ট দিয়ে প্রবেশ করো। শিক্ষক অ্যাকাউন্টটি অনুমোদিত হতে হবে।</p>
+    <form id="loginForm" class="form">
+      <label>ইমেইল<input type="email" name="email" required autocomplete="email"></label>
+      <label>পাসওয়ার্ড<input type="password" name="password" required autocomplete="current-password"></label>
+      <button class="btn btn-primary" type="submit">লগইন করো</button>
+      <div class="status" id="loginStatus"></div>
+    </form>
+    <p class="muted small">
+      নতুন? <a href="#/register">এখানে নিবন্ধন করো</a>
+    </p>
+  </section>
+</template>
+
+<template id="tpl-register">
+  <section class="login-card">
+    <h1>নিবন্ধন</h1>
+    <p class="muted">শিক্ষক হিসেবে নিবন্ধন করলে অ্যাডমিন অনুমোদনের পরই ড্যাশবোর্ড ব্যবহার করতে পারবে। শিক্ষার্থীরা মোবাইল অ্যাপ থেকে শিখবে।</p>
+    <form id="registerForm" class="form">
+      <label>ভূমিকা
+        <select name="requested_role" id="regRole" required>
+          <option value="teacher">শিক্ষক</option>
+          <option value="student">শিক্ষার্থী</option>
+        </select>
+      </label>
+      <label>পূর্ণ নাম<input type="text" name="full_name" required maxlength="140"></label>
+      <label>স্কুলের নাম<input type="text" name="school_name" required maxlength="200"></label>
+      <label id="regClassLabel"><span id="regClassLabelText">শ্রেণি (তুমি যে শ্রেণিতে পড়ো)</span>
+        <select name="class_grade">
+          <option value="9">৯ম শ্রেণি</option>
+          <option value="10">১০ম শ্রেণি</option>
+        </select>
+      </label>
+      <label>ইমেইল<input type="email" name="email" required autocomplete="email"></label>
+      <label>পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর)<input type="password" name="password" required minlength="6" autocomplete="new-password"></label>
+      <label>পাসওয়ার্ড নিশ্চিত করো<input type="password" name="confirm" required minlength="6" autocomplete="new-password"></label>
+      <button class="btn btn-primary" type="submit">নিবন্ধন করো</button>
+      <div class="status" id="regStatus"></div>
+    </form>
+    <p class="muted small">আগে থেকে অ্যাকাউন্ট আছে? <a href="#/login">লগইন পাতায় যাও</a></p>
+  </section>
+</template>
+
+<template id="tpl-pending">
+  <section class="login-card pending-card">
+    <h1>অনুমোদনের অপেক্ষায়</h1>
+    <p>তোমার শিক্ষক অ্যাকাউন্টটি তৈরি হয়েছে। স্কুলের অ্যাডমিন অনুমোদন দেওয়ার পরই ড্যাশবোর্ড খোলা যাবে।</p>
+    <p class="muted" id="pendingWho"></p>
+    <button id="pendingLogout" class="btn btn-ghost" type="button">লগআউট</button>
+  </section>
+</template>
+
+<template id="tpl-student-only">
+  <section class="login-card deny-card">
+    <h1>এটি শুধু শিক্ষকদের জন্য</h1>
+    <p>তোমার অ্যাকাউন্টটি শিক্ষার্থীর। শেখার জন্য বিজ্ঞান বাড়ি মোবাইল অ্যাপ ব্যবহার করো।</p>
+    <button id="stuOnlyLogout" class="btn btn-primary" type="button">লগআউট</button>
+  </section>
+</template>
+
+<template id="tpl-submissions">
+  <section>
+    <h1>ল্যাব জমা</h1>
+    <p class="muted">শিক্ষার্থীদের জমা দেওয়া ল্যাব। মন্তব্য লিখে "পর্যালোচিত" চিহ্নিত করো।</p>
+    <div class="toolbar">
+      <label>দেখাও:
+        <select id="subsFilter">
+          <option value="unreviewed">শুধু অপর্যালোচিত</option>
+          <option value="all">সব</option>
+        </select>
+      </label>
+    </div>
+    <div id="subsList"></div>
+  </section>
+</template>
+
+<template id="tpl-admin-teachers">
+  <section>
+    <h1>শিক্ষক-শিক্ষার্থী মানচিত্র</h1>
+    <p class="muted">প্রতিটি শিক্ষককে তাদের স্কুলের শিক্ষার্থীদের সঙ্গে সংযুক্ত করো। শিক্ষক শুধু তাদেরই দেখতে পারবেন যাদের এখানে যোগ করা হবে।</p>
+    <div id="teachersList"></div>
+  </section>
+</template>
+
+<template id="tpl-approvals">
+  <section>
+    <h1>নিবন্ধনের অনুমোদন</h1>
+    <p class="muted">যেসব শিক্ষার্থী বা শিক্ষক তাদের ভূমিকা পরিবর্তনের অনুরোধ করেছে।</p>
+    <div class="card" id="approvalsList"></div>
+  </section>
+</template>
+
+<template id="tpl-overview">
+  <section>
+    <h1>শ্রেণির ওভারভিউ</h1>
+    <div class="grid-4" id="kpiRow"></div>
+    <h2>অধ্যায়ভিত্তিক দক্ষতা (ক্লাস গড়)</h2>
+    <div class="card" id="chapterHeatmap"></div>
+    <h2>সাম্প্রতিক কার্যক্রম</h2>
+    <div class="card" id="recentActivity"></div>
+  </section>
+</template>
+
+<template id="tpl-students">
+  <section>
+    <h1>শিক্ষার্থী তালিকা</h1>
+    <div class="toolbar">
+      <input type="search" id="studentFilter" placeholder="নাম বা স্কুল দিয়ে খোঁজো…">
+      <span class="muted" id="studentCount"></span>
+    </div>
+    <div class="card scroll-x">
+      <table class="data">
+        <thead>
+          <tr>
+            <th>শিক্ষার্থী</th>
+            <th>শ্রেণি</th>
+            <th>স্কুল</th>
+            <th>সম্মতি</th>
+            <th>অধ্যায় ১</th>
+            <th>অধ্যায় ২</th>
+            <th>অধ্যায় ৩</th>
+            <th>অধ্যায় ৪</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="studentRows"></tbody>
+      </table>
+    </div>
+  </section>
+</template>
+
+<template id="tpl-student">
+  <section>
+    <a href="#/students" class="back-link">← তালিকায় ফিরো</a>
+    <h1 id="stuName">শিক্ষার্থী</h1>
+    <div class="muted" id="stuMeta"></div>
+    <div class="card teacher-actions" id="stuActions"></div>
+    <h2>অধ্যায়ভিত্তিক দক্ষতা</h2>
+    <div class="card" id="stuChapters"></div>
+    <h2>সাম্প্রতিক ভুল</h2>
+    <div class="card" id="stuErrors"></div>
+    <h2>AI যা চিহ্নিত করেছে</h2>
+    <div class="card" id="stuDetections"></div>
+    <h2>সাম্প্রতিক প্রচেষ্টা</h2>
+    <div class="card" id="stuAttempts"></div>
+  </section>
+</template>
+
+<template id="tpl-assign">
+  <section>
+    <h1>নতুন কাজ দাও</h1>
+    <p class="muted">টেক্সটবুকের অনুসন্ধান কার্যক্রম থেকে একটি পরীক্ষণ বেছে নিয়ে শিক্ষার্থীদের বরাদ্দ করো। সবাই তাদের মেইলবক্সে এই কাজের জন্য একটি নোটিশ পাবে।</p>
+    <form id="assignForm" class="form card">
+      <label>পরীক্ষণ
+        <select name="experiment_id" id="assignExp" required></select>
+      </label>
+      <label>শিরোনাম (বাংলা)
+        <input type="text" name="title_bn" id="assignTitle" required maxlength="140">
+      </label>
+      <label>নির্দেশনা (বাংলা)
+        <textarea name="instructions_bn" id="assignInstr" rows="4" placeholder="কীভাবে করতে হবে, কী পর্যবেক্ষণ লিখতে হবে, জমা দেওয়ার শেষ সময়..." required></textarea>
+      </label>
+      <label>শেষ তারিখ (ঐচ্ছিক)
+        <input type="date" name="due_at" id="assignDue">
+      </label>
+      <div>
+        <div class="label-row">
+          <span class="field-label">কাকে দেবে</span>
+          <span class="muted small"><a href="#" id="assignAll">সবাইকে বাছাই করো</a> · <a href="#" id="assignNone">সবাইকে বাদ দাও</a></span>
+        </div>
+        <div class="checklist" id="assignStudents"></div>
+      </div>
+      <div class="status" id="assignStatus"></div>
+      <div class="actions-row">
+        <button type="submit" class="btn btn-primary">কাজ পাঠাও</button>
+        <a href="#/students" class="btn btn-ghost">বাতিল</a>
+      </div>
+    </form>
+    <h2>আগের বরাদ্দকৃত কাজ</h2>
+    <div class="card" id="assignList"></div>
+  </section>
+</template>
+
+<template id="tpl-aggregates">
+  <section>
+    <h1>সামগ্রিক পরিসংখ্যান</h1>
+    <h2>AI বিশ্লেষণ</h2>
+    <p class="muted small">শিক্ষার্থীদের নিজের লেখা থেকে পাওয়া সম্ভাব্য ভুল ধারণা। AI ভুল করতে পারে, তাই লেখাটা নিজে দেখে নাও। এতে কারো নম্বর বদলায় না।</p>
+    <div class="card" id="aiInsights"></div>
+    <h2>সবচেয়ে সাধারণ ভুল ধারণা</h2>
+    <div class="card" id="topMisconceptions"></div>
+    <h2>সবচেয়ে কঠিন অধ্যায়</h2>
+    <div class="card" id="toughChapters"></div>
+    <h2>ত্রুটির ধরন</h2>
+    <div class="card" id="errorCategories"></div>
+  </section>
+</template>
+
+<template id="tpl-denied">
+  <section class="deny-card">
+    <h1>প্রবেশাধিকার নেই</h1>
+    <p>এই অ্যাকাউন্টের ভূমিকা শিক্ষক নয়। এই ড্যাশবোর্ড শুধু শিক্ষকদের জন্য।</p>
+    <p class="muted small" id="denyDetail"></p>
+    <button id="denyLogout" class="btn btn-primary" type="button">অন্য অ্যাকাউন্টে লগইন করো</button>
+  </section>
+</template>
+
+<div id="toast" class="toast" hidden></div>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
