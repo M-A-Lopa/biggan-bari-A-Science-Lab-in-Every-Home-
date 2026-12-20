@@ -1,0 +1,182 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/shared/stage1_typography_test.gd" id="1_script"]
+[ext_resource type="FontFile" path="res://assets/fonts/BalooDa2-Variable.ttf" id="2_font"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_plank"]
+bg_color = Color(0.968627, 0.905882, 0.768627, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 6
+border_color = Color(0.231373, 0.164706, 0.117647, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_wood"]
+bg_color = Color(0.603922, 0.396078, 0.203922, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 5
+border_color = Color(0.231373, 0.164706, 0.117647, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+
+[node name="Stage1TypographyTest" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="GrassBg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.607843, 0.796078, 0.356863, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="HeaderPanel" type="PanelContainer" parent="ScrollContainer/VBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_wood")
+
+[node name="HeaderTitle" type="Label" parent="ScrollContainer/VBox/HeaderPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.231373, 0.164706, 0.117647, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "বিজ্ঞান বাড়ি · ধাপ ১ (ভিত্তি পরীক্ষা)"
+horizontal_alignment = 1
+
+[node name="DatasetCard" type="PanelContainer" parent="ScrollContainer/VBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_plank")
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer/VBox/DatasetCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="ScrollContainer/VBox/DatasetCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.184314, 0.654902, 0.627451, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "কনটেন্ট লোডার ও ডেটাবেস"
+
+[node name="SummaryLabel" type="Label" parent="ScrollContainer/VBox/DatasetCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.231373, 0.164706, 0.117647, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "লোড হচ্ছে..."
+autowrap_mode = 3
+
+[node name="DbStatusLabel" type="Label" parent="ScrollContainer/VBox/DatasetCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.231373, 0.164706, 0.117647, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "SQLite..."
+autowrap_mode = 3
+
+[node name="TypographyCard" type="PanelContainer" parent="ScrollContainer/VBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_plank")
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer/VBox/TypographyCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="ScrollContainer/VBox/TypographyCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.184314, 0.654902, 0.627451, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "বাংলা টাইপোগ্রাফি ও যুক্তবর্ণ পরীক্ষা"
+
+[node name="SampleText" type="Label" parent="ScrollContainer/VBox/TypographyCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.231373, 0.164706, 0.117647, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "যুক্তবর্ণ ও কার-ফলা: বিজ্ঞান, পদার্থবিজ্ঞান, ত্বরণ, প্রস্থচ্ছেদ, ব্রহ্মপুত্র, চট্টগ্রাম, ক্ষ, জ্ঞ, ঞ্চ, হ্ম।
+মিশ্র বাংলা-ইংরেজি: পদ্মা সেতুর দৈর্ঘ্য ৬.১৫ km ও ১৫০ m স্প্যান; বেগ v = s/t, ত্বরণ a = 9.8 m/s²।"
+autowrap_mode = 3
+
+[node name="FormulaSampleLabel" type="Label" parent="ScrollContainer/VBox/TypographyCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.705882, 0.266667, 0.121569, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "v = s/t (m/s)"
+autowrap_mode = 3
+
+[node name="ConverterCard" type="PanelContainer" parent="ScrollContainer/VBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_plank")
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer/VBox/ConverterCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="ScrollContainer/VBox/ConverterCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.184314, 0.654902, 0.627451, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "সংখ্যা রূপান্তর (৩৪০০ ↔ 3400)"
+
+[node name="ConvertInput" type="LineEdit" parent="ScrollContainer/VBox/ConverterCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 15
+placeholder_text = "যেমন: ৩৪০০ মিটার বা 9.8 m/s²"
+
+[node name="ConvertResultLabel" type="Label" parent="ScrollContainer/VBox/ConverterCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.231373, 0.164706, 0.117647, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = ""
+autowrap_mode = 3

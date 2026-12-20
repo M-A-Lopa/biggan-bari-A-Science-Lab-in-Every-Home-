@@ -1,0 +1,305 @@
+[gd_scene load_steps=8 format=3 uid="uid://bbauth00001"]
+
+[ext_resource type="Script" path="res://scenes/authentication/auth_screen.gd" id="1_auth"]
+[ext_resource type="FontFile" path="res://assets/fonts/BalooDa2-Variable.ttf" id="2_font"]
+[ext_resource type="Shader" path="res://scenes/welcome/parallax_backdrop.gdshader" id="3_shader"]
+[ext_resource type="Texture2D" path="res://assets/illustrations/auth_bg.jpg" id="4_bg"]
+[ext_resource type="PackedScene" path="res://scenes/components/biggan_bari_logo.tscn" id="5_logo"]
+
+[sub_resource type="ShaderMaterial" id="SM_auth_backdrop"]
+shader = ExtResource("3_shader")
+shader_parameter/pointer = Vector2(0.5, 0.5)
+shader_parameter/tilt_strength = 0.05
+shader_parameter/zoom = 1.06
+shader_parameter/tint_color = Color(1, 0.945, 0.874, 1)
+shader_parameter/tint_amount = 0.0
+shader_parameter/highlight_amount = 0.15
+shader_parameter/vignette_amount = 0.2
+
+[sub_resource type="StyleBoxFlat" id="SB_card"]
+bg_color = Color(1, 0.992, 0.969, 0.68)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 2
+border_color = Color(0.349, 0.294, 0.239, 0.22)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+content_margin_left = 18.0
+content_margin_top = 18.0
+content_margin_right = 18.0
+content_margin_bottom = 18.0
+shadow_color = Color(0.349, 0.294, 0.239, 0.22)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[node name="AuthScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_auth")
+
+[node name="Backdrop" type="TextureRect" parent="."]
+unique_name_in_owner = true
+material = SubResource("SM_auth_backdrop")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = -14.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="Logo" parent="ScrollContainer/VBox" instance=ExtResource("5_logo")]
+custom_minimum_size = Vector2(240, 140)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 240.0
+offset_bottom = 140.0
+
+[node name="RoleRow" type="HBoxContainer" parent="ScrollContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RoleStudentBtn" type="Button" parent="ScrollContainer/VBox/RoleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 46)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 15
+text = "শিক্ষার্থী"
+
+[node name="RoleTeacherBtn" type="Button" parent="ScrollContainer/VBox/RoleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 46)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 15
+text = "শিক্ষক / অভিভাবক"
+
+[node name="FormCard" type="PanelContainer" parent="ScrollContainer/VBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_card")
+
+[node name="FormVBox" type="VBoxContainer" parent="ScrollContainer/VBox/FormCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TabRow" type="HBoxContainer" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TabLoginBtn" type="Button" parent="ScrollContainer/VBox/FormCard/FormVBox/TabRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 42)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 15
+text = "লগইন"
+
+[node name="TabRegisterBtn" type="Button" parent="ScrollContainer/VBox/FormCard/FormVBox/TabRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 42)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 15
+text = "নতুন নিবন্ধন"
+
+[node name="RegisterFields" type="VBoxContainer" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="FullNameLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "পূর্ণ নাম"
+
+[node name="FullNameEdit" type="LineEdit" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "যেমন: নুসরাত জাহান"
+
+[node name="SchoolLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "স্কুলের নাম"
+
+[node name="SchoolEdit" type="LineEdit" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "যেমন: মিরপুর সরকারি উচ্চ বিদ্যালয়"
+
+[node name="ClassWrap" type="VBoxContainer" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ClassLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields/ClassWrap"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "শ্রেণি"
+
+[node name="ClassOption" type="OptionButton" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields/ClassWrap"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="GuardianLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "অভিভাবকের যোগাযোগ (লগইন ইমেইল থেকে আলাদা)"
+autowrap_mode = 3
+
+[node name="GuardianEdit" type="LineEdit" parent="ScrollContainer/VBox/FormCard/FormVBox/RegisterFields"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "অভিভাবকের নাম ও ফোন/ইমেইল"
+
+[node name="EmailLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "লগইন ইমেইল"
+
+[node name="EmailHint" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.502, 0.435, 0.360, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 11
+text = "সতর্কতা: অ্যাকাউন্ট যাচাই ও পাসওয়ার্ড রিসেটের মেইল এই ইমেইলেই যাবে।"
+autowrap_mode = 3
+
+[node name="EmailEdit" type="LineEdit" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "example@gmail.com"
+
+[node name="PassLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর)"
+
+[node name="PasswordEdit" type="LineEdit" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "******"
+secret = true
+
+[node name="ConfirmWrap" type="VBoxContainer" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ConfirmLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox/ConfirmWrap"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "পাসওয়ার্ড নিশ্চিত করো"
+
+[node name="ConfirmPasswordEdit" type="LineEdit" parent="ScrollContainer/VBox/FormCard/FormVBox/ConfirmWrap"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "আবার পাসওয়ার্ড লেখো"
+secret = true
+
+[node name="PrivacyBox" type="PanelContainer" parent="ScrollContainer/VBox/FormCard/FormVBox/ConfirmWrap"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="PrivacyNote" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox/ConfirmWrap/PrivacyBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 11
+text = "গোপনীয়তা নোট: তোমার নাম, স্কুল, শ্রেণি ও যোগাযোগ তথ্য সংরক্ষিত হবে। উত্তর ও ভুলের ঝুলি ফোনেই থাকবে; স্কুলের মাধ্যমে অভিভাবকের লিখিত সম্মতি শিক্ষক অনুমোদন না করা পর্যন্ত ক্লাউডে যাবে না। বন্ধু বটকে লেখা প্রশ্ন আর 'কেন?' ঘরের লেখা তোমার নাম ছাড়া আমাদের AI সার্ভারে যাচাই হয়, সেখানে জমা থাকে না।"
+autowrap_mode = 3
+
+[node name="PrivacyCheck" type="CheckBox" parent="ScrollContainer/VBox/FormCard/FormVBox/ConfirmWrap"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.349, 0.294, 0.239, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "আমি গোপনীয়তা নোট পড়েছি ও সম্মত আছি"
+
+[node name="StatusLabel" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = ""
+autowrap_mode = 3
+
+[node name="SubmitBtn" type="Button" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 54)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 18
+text = "লগইন করো"
+
+[node name="ResetBtn" type="Button" parent="ScrollContainer/VBox/FormCard/FormVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.502, 0.435, 0.360, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "পাসওয়ার্ড ভুলে গেছি?"
+flat = true
+
+[node name="BackLink" type="Button" parent="ScrollContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.980, 0.898, 1)
+theme_override_colors/font_outline_color = Color(0.098, 0.070, 0.047, 0.9)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "← স্বাগতম স্ক্রিনে ফিরে যাও"
+flat = true

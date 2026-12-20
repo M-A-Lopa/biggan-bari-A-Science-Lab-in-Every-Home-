@@ -1,0 +1,159 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scenes/chapter_missions/folafol_screen.gd" id="1_fol"]
+[ext_resource type="FontFile" path="res://assets/fonts/HindSiliguri-Bold.ttf" id="2_font"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_plank"]
+bg_color = Color(0.968627, 0.905882, 0.768627, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 5
+border_color = Color(0.231373, 0.164706, 0.117647, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+
+[node name="FolafolScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fol")
+
+[node name="Page" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.945, 0.875, 1)
+
+[node name="MainVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+
+[node name="TopBarRow" type="HBoxContainer" parent="MainVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BackBtn" type="Button" parent="MainVBox/TopBarRow"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(72, 46)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "ফিরে যাও"
+
+[node name="TitlePlank" type="PanelContainer" parent="MainVBox/TopBarRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBox_plank")
+
+[node name="TitleVBox" type="VBoxContainer" parent="MainVBox/TopBarRow/TitlePlank"]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="HeaderTitle" type="Label" parent="MainVBox/TopBarRow/TitlePlank/TitleVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.231373, 0.164706, 0.117647, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "ফলাফল যাচাই"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="HeaderSubtitle" type="Label" parent="MainVBox/TopBarRow/TitlePlank/TitleVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.705882, 0.266667, 0.121569, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "অধ্যায় ১"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="CountChip" type="PanelContainer" parent="MainVBox/TopBarRow"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_plank")
+
+[node name="CountLabel" type="Label" parent="MainVBox/TopBarRow/CountChip"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.184314, 0.654902, 0.627451, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "১/১২"
+vertical_alignment = 1
+
+[node name="BodyScroll" type="ScrollContainer" parent="MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BodyVBox" type="VBoxContainer" parent="MainVBox/BodyScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="FooterBox" type="VBoxContainer" parent="MainVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="NavRow" type="HBoxContainer" parent="MainVBox/FooterBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="PrevBtn" type="Button" parent="MainVBox/FooterBox/NavRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 42)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "আগের প্রশ্ন"
+
+[node name="NextBtn" type="Button" parent="MainVBox/FooterBox/NavRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 42)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "পরের প্রশ্ন"
+
+[node name="PrimaryBtn" type="Button" parent="MainVBox/FooterBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 17
+text = "জমা দাও"
+
+[node name="SecondaryBtn" type="Button" parent="MainVBox/FooterBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "আবার চেষ্টা করি"

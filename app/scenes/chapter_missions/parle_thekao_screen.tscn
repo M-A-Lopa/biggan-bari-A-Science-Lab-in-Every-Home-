@@ -1,0 +1,177 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scenes/chapter_missions/parle_thekao_screen.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/illustrations/parle_thekao/header.webp" id="2_header"]
+[ext_resource type="Texture2D" path="res://assets/illustrations/parle_thekao/footer.webp" id="3_footer"]
+[ext_resource type="PackedScene" path="res://scenes/components/biggan_bari_logo.tscn" id="4_logo"]
+[ext_resource type="PackedScene" path="res://scenes/components/bondhu_bot_float.tscn" id="5_bot"]
+[ext_resource type="FontFile" path="res://assets/fonts/HindSiliguri-Bold.ttf" id="6_bold"]
+
+[node name="ParleThekaoScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.996, 0.965, 0.89, 1)
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="Page" type="VBoxContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="Header" type="Control" parent="Scroll/Page"]
+custom_minimum_size = Vector2(0, 216)
+layout_mode = 2
+mouse_filter = 1
+
+[node name="Scenery" type="TextureRect" parent="Scroll/Page/Header"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 249.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = ExtResource("2_header")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="LogoHolder" type="Control" parent="Scroll/Page/Header"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -139.0
+offset_top = 14.0
+offset_right = 139.0
+offset_bottom = 170.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="Logo" parent="Scroll/Page/Header/LogoHolder" instance=ExtResource("4_logo")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+float_amplitude = 4.0
+
+[node name="Ribbon" type="PanelContainer" parent="Scroll/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_top = -48.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="RibbonLabel" type="Label" parent="Scroll/Page/Header/Ribbon"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.18, 0.09, 1)
+theme_override_fonts/font = ExtResource("6_bold")
+theme_override_font_sizes/font_size = 19
+text = "পারলে ঠেকাও!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackBtn" type="Button" parent="Scroll/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 54.0
+offset_bottom = 54.0
+accessibility_name = "ফিরে যাও"
+
+[node name="Body" type="MarginContainer" parent="Scroll/Page"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 6
+
+[node name="Row" type="HBoxContainer" parent="Scroll/Page/Body"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Cards" type="VBoxContainer" parent="Scroll/Page/Body/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 11
+
+[node name="BotSlot" type="Control" parent="Scroll/Page/Body/Row"]
+custom_minimum_size = Vector2(88, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BondhuBot" parent="Scroll/Page/Body/Row/BotSlot" instance=ExtResource("5_bot")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(88, 270)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 100.0
+offset_right = 0.0
+offset_bottom = 370.0
+grow_horizontal = 2
+messages = PackedStringArray("চলো,\nঅভিযান\nশুরু করি!", "না বুঝলে\nআমাকে\nবলো! 💙")
+bot_height = 132.0
+keep_on_screen = false
+
+[node name="Gap" type="Control" parent="Scroll/Page"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Footer" type="TextureRect" parent="Scroll/Page"]
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("3_footer")
+expand_mode = 1
+
+[node name="FooterLabel" type="Label" parent="Scroll/Page/Footer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.11, 0.2, 0.33, 1)
+theme_override_font_sizes/font_size = 13
+text = "একসাথে শিখি, একসাথে এগিয়ে যাই 🧡"
+horizontal_alignment = 1
+vertical_alignment = 1

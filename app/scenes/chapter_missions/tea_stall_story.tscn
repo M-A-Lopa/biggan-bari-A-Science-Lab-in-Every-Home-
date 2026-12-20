@@ -1,0 +1,152 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/chapter_missions/tea_stall_story.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/illustrations/tea_stall/stall.webp" id="2_stall"]
+[ext_resource type="FontFile" path="res://assets/fonts/HindSiliguri-Bold.ttf" id="6_bold"]
+[ext_resource type="Script" path="res://scenes/components/typing_dots.gd" id="7_dots"]
+
+[node name="TeaStallStory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Ground" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(1, 0.945, 0.875, 1)
+
+[node name="Stall" type="TextureRect" parent="."]
+texture_filter = 4
+layout_mode = 0
+offset_right = 390.0
+offset_bottom = 706.0
+mouse_filter = 2
+texture = ExtResource("2_stall")
+expand_mode = 1
+
+[node name="Lights" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 390.0
+offset_bottom = 706.0
+mouse_filter = 2
+
+[node name="SceneTap" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 390.0
+offset_bottom = 690.0
+accessibility_name = "গল্প এগিয়ে নাও"
+
+[node name="Tail" type="Polygon2D" parent="."]
+unique_name_in_owner = true
+polygon = PackedVector2Array(-10, 0, 10, 0, 4, 17)
+
+[node name="TailEdge" type="Line2D" parent="Tail"]
+points = PackedVector2Array(-10, 1, 4, 17, 10, 1)
+width = 2.0
+joint_mode = 2
+antialiased = true
+
+[node name="Bubble" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 20.0
+offset_top = 90.0
+offset_right = 370.0
+offset_bottom = 180.0
+mouse_filter = 2
+
+[node name="Words" type="Label" parent="Bubble"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("6_bold")
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+visible_characters_behavior = 1
+
+[node name="Dots" type="Control" parent="Bubble"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("7_dots")
+
+[node name="Reply" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+mouse_filter = 2
+
+[node name="ReplyText" type="Label" parent="Reply"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_bold")
+theme_override_font_sizes/font_size = 15
+
+[node name="BackBtn" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 54.0
+offset_bottom = 54.0
+accessibility_name = "ফিরে যাও"
+
+[node name="SkipBtn" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -130.0
+offset_top = 12.0
+offset_right = -10.0
+offset_bottom = 52.0
+grow_horizontal = 0
+text = "গল্প এড়িয়ে যাও"
+
+[node name="Panel" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -150.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Col" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="MissionTitle" type="Label" parent="Panel/Col"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_bold")
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+
+[node name="Steps" type="Control" parent="Panel/Col"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Action" type="Button" parent="Panel/Col"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_bold")

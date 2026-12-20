@@ -1,0 +1,83 @@
+[gd_scene load_steps=3 format=3 uid="uid://bbmenuitem01"]
+
+[ext_resource type="Script" path="res://scenes/components/dashboard_menu_item.gd" id="1_script"]
+[ext_resource type="FontFile" path="res://assets/fonts/BalooDa2-Variable.ttf" id="2_font"]
+
+[node name="DashboardMenuItem" type="Button"]
+custom_minimum_size = Vector2(0, 76)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 1
+clip_text = true
+script = ExtResource("1_script")
+
+[node name="Row" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = 10.0
+offset_right = -14.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="IconFrame" type="PanelContainer" parent="Row"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="IconLabel" type="Label" parent="Row/IconFrame"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 24
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextVBox" type="VBoxContainer" parent="Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="TitleLabel" type="Label" parent="Row/TextVBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 17
+text = "শিরোনাম"
+
+[node name="SubtitleLabel" type="Label" parent="Row/TextVBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "উপশিরোনাম"
+
+[node name="BadgeLabel" type="Label" parent="Row"]
+visible = false
+custom_minimum_size = Vector2(28, 26)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 13
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChevronLabel" type="Label" parent="Row"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "›"
+horizontal_alignment = 1
+vertical_alignment = 1

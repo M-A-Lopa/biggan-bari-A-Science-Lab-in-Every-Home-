@@ -1,0 +1,114 @@
+[gd_scene load_steps=5 format=3 uid="uid://bbwelcome001"]
+
+[ext_resource type="Script" path="res://scenes/welcome/welcome_screen.gd" id="1_welcome"]
+[ext_resource type="Shader" path="res://scenes/welcome/parallax_backdrop.gdshader" id="2_shader"]
+[ext_resource type="Texture2D" path="res://assets/illustrations/welcome_bg.jpg" id="3_bg"]
+[ext_resource type="FontFile" path="res://assets/fonts/BalooDa2-Variable.ttf" id="4_font"]
+[ext_resource type="PackedScene" path="res://scenes/components/biggan_bari_logo.tscn" id="5_logo_scene"]
+
+[sub_resource type="ShaderMaterial" id="SM_backdrop"]
+shader = ExtResource("2_shader")
+shader_parameter/pointer = Vector2(0.5, 0.5)
+shader_parameter/tilt_strength = 0.09
+shader_parameter/zoom = 1.12
+shader_parameter/tint_color = Color(1, 0.92, 0.75, 1)
+shader_parameter/tint_amount = 0.0
+shader_parameter/highlight_amount = 0.2
+shader_parameter/vignette_amount = 0.22
+
+[node name="WelcomeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_welcome")
+
+[node name="Backdrop" type="TextureRect" parent="."]
+unique_name_in_owner = true
+material = SubResource("SM_backdrop")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Logo" parent="." instance=ExtResource("5_logo_scene")]
+unique_name_in_owner = true
+anchors_preset = 10
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 24.0
+offset_right = 0.0
+offset_bottom = 220.0
+grow_horizontal = 2
+
+[node name="BottomVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = -244.0
+offset_right = -28.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 14
+
+[node name="IntroLabel" type="Label" parent="BottomVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.980392, 0.898039, 1)
+theme_override_colors/font_outline_color = Color(0.098, 0.070, 0.047, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 14
+text = "পড়ো, বুঝো, গবেষণা করো — নিজের ঘরেই।"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ContinueBtn" type="Button" parent="BottomVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+custom_minimum_size = Vector2(0, 58)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 19
+text = "চালিয়ে যাও"
+
+[node name="RegisterBtn" type="Button" parent="BottomVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 56)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 19
+text = "নতুন নিবন্ধন"
+
+[node name="LoginBtn" type="Button" parent="BottomVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 50)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 17
+text = "ইতিমধ্যে অ্যাকাউন্ট আছে — লগইন"
+
+[node name="TeacherLink" type="Button" parent="BottomVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.964706, 0.878431, 1)
+theme_override_colors/font_outline_color = Color(0.098, 0.070, 0.047, 0.9)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 13
+text = "শিক্ষক / অভিভাবক? এখানে লগইন করো"
+flat = true

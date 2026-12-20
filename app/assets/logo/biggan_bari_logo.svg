@@ -1,0 +1,60 @@
+<svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="textPeach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE8C2"/>
+      <stop offset="100%" stop-color="#FFC982"/>
+    </linearGradient>
+    <linearGradient id="textBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF7FF"/>
+      <stop offset="100%" stop-color="#B9DCFF"/>
+    </linearGradient>
+    <linearGradient id="roofSlope" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6C89E"/>
+      <stop offset="100%" stop-color="#DF9A6A"/>
+    </linearGradient>
+    <linearGradient id="roofEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8B082"/>
+      <stop offset="100%" stop-color="#C98254"/>
+    </linearGradient>
+    <linearGradient id="wallLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFF4E3"/>
+    </linearGradient>
+    <linearGradient id="wallShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7EAD6"/>
+      <stop offset="100%" stop-color="#EAD6BA"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#594B3D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)">
+    <path d="M110,360 C110,335 140,320 170,325 C190,295 245,295 270,315 C295,290 355,295 380,318 C415,310 465,320 480,348 C500,362 490,390 455,392 L145,392 C115,390 105,375 110,360 Z" fill="#FFF8EB" stroke="#D6B892" stroke-width="5" stroke-linejoin="round"/>
+    <g transform="translate(212, 34)">
+      <polygon points="18,74 74,40 130,74 130,148 18,148" fill="url(#wallLight)" stroke="#7A624B" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="130,74 188,88 188,154 130,148" fill="url(#wallShade)" stroke="#7A624B" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="26" y="122" width="14" height="7" rx="2" fill="#F2E2CC"/>
+      <rect x="106" y="112" width="16" height="7" rx="2" fill="#F2E2CC"/>
+      <rect x="140" y="128" width="14" height="6" rx="2" fill="#E3CEB2"/>
+      <polygon points="18,74 74,40 130,74 130,84 74,50 18,84" fill="#D9BFA2" opacity="0.45"/>
+      <polygon points="74,34 138,48 196,86 130,76" fill="url(#roofSlope)" stroke="#7A624B" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="6,74 74,28 142,74 135,84 74,42 13,84" fill="url(#roofEdge)" stroke="#7A624B" stroke-width="4" stroke-linejoin="round"/>
+      <line x1="74" y1="31" x2="138" y2="48" stroke="#7A624B" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="74" cy="74" r="14" fill="#E8B082" stroke="#7A624B" stroke-width="3.5"/>
+      <circle cx="74" cy="74" r="10" fill="#DCEEFF" stroke="#7A624B" stroke-width="2"/>
+      <line x1="74" y1="64" x2="74" y2="84" stroke="#7A624B" stroke-width="2.2"/>
+      <line x1="64" y1="74" x2="84" y2="74" stroke="#7A624B" stroke-width="2.2"/>
+      <path d="M40,148 L40,114 A16,16 0 0,1 72,114 L72,148 Z" fill="#C9A885" stroke="#7A624B" stroke-width="3.5"/>
+      <path d="M45,148 L45,116 A11,11 0 0,1 67,116 L67,148 Z" fill="#FFE0B2" stroke="#7A624B" stroke-width="2.5"/>
+      <rect x="86" y="108" width="28" height="24" rx="5" fill="#DCEEFF" stroke="#7A624B" stroke-width="3.5"/>
+    </g>
+    <g font-family="Hind Siliguri, Baloo Da 2, sans-serif" font-weight="700" font-size="112" text-anchor="middle">
+      <text x="300" y="254" fill="#8C6A4A" stroke="#594B3D" stroke-width="14" stroke-linejoin="round">বিজ্ঞান</text>
+      <text x="300" y="244" fill="url(#textPeach)" stroke="#594B3D" stroke-width="6" stroke-linejoin="round" paint-order="stroke fill">বিজ্ঞান</text>
+    </g>
+    <g font-family="Hind Siliguri, Baloo Da 2, sans-serif" font-weight="700" font-size="108" text-anchor="middle">
+      <text x="300" y="366" fill="#5D7B91" stroke="#594B3D" stroke-width="14" stroke-linejoin="round">বাড়ি</text>
+      <text x="300" y="356" fill="url(#textBlue)" stroke="#594B3D" stroke-width="6" stroke-linejoin="round" paint-order="stroke fill">বাড়ি</text>
+    </g>
+  </g>
+</svg>

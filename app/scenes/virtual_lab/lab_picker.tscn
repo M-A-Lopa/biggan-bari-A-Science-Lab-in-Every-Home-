@@ -1,0 +1,123 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scenes/virtual_lab/lab_picker.gd" id="1_picker"]
+[ext_resource type="Texture2D" path="res://assets/illustrations/virtual_lab/lab_bg.jpg" id="2_bg"]
+[ext_resource type="PackedScene" path="res://scenes/components/biggan_bari_logo.tscn" id="3_logo"]
+
+[sub_resource type="Gradient" id="Gradient_tint"]
+colors = PackedColorArray(1, 0.945, 0.875, 0.18, 1, 0.945, 0.875, 0.55)
+
+[sub_resource type="GradientTexture2D" id="GradientTex_tint"]
+gradient = SubResource("Gradient_tint")
+width = 4
+height = 64
+fill_to = Vector2(0, 1)
+
+[node name="LabPicker" type="ScrollContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+script = ExtResource("1_picker")
+
+[node name="Page" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Header" type="Control" parent="Page"]
+clip_contents = true
+custom_minimum_size = Vector2(0, 264)
+layout_mode = 2
+mouse_filter = 1
+
+[node name="Photo" type="TextureRect" parent="Page/Header"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Tint" type="TextureRect" parent="Page/Header"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTex_tint")
+expand_mode = 1
+
+[node name="LogoHolder" type="Control" parent="Page/Header"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -135.0
+offset_top = 56.0
+offset_right = 135.0
+offset_bottom = 208.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="Logo" parent="Page/Header/LogoHolder" instance=ExtResource("3_logo")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+float_amplitude = 4.0
+
+[node name="Ribbon" type="PanelContainer" parent="Page/Header"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_top = -50.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="RibbonLabel" type="Label" parent="Page/Header/Ribbon"]
+layout_mode = 2
+text = "ল্যাবের লঙ্কাকাণ্ড (ভার্চুয়াল ল্যাব)"
+
+[node name="BackBtn" type="Button" parent="Page/Header"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 126.0
+offset_bottom = 58.0
+text = "← ফিরে যাও"
+
+[node name="Margin" type="MarginContainer" parent="Page"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 20
+
+[node name="Main" type="VBoxContainer" parent="Page/Margin"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
