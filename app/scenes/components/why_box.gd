@@ -14,6 +14,8 @@ const ASK := "কেন? কারণটা এক লাইনে লেখো"
 const ASK_AGAIN := "আরেকবার কারণটা লিখবে?"
 const MAX_LETTERS := 200
 
+## The misconception in the last reason, or "". Set before replied is emitted.
+var misconception_id := ""
 var input: LineEdit
 var send: Button
 
@@ -87,6 +89,7 @@ func submit() -> void:
 		close()
 	else:
 		_ready_for(ASK_AGAIN)
+	misconception_id = str(result["misconception_id"])
 	replied.emit(str(result["text"]), str(result["label"]))
 
 

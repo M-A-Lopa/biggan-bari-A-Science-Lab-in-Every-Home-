@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · আগে অনুমান করো</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+.scene { position: absolute; inset: 0; background: url(assets/img/factory-scene.png) center / cover; filter: blur(3px) brightness(0.55); transform: scale(1.04); }
+.sheet { position: absolute; left: 12px; right: 12px; top: 74px; bottom: 12px; border-radius: 18px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.q { font-size: 16px; font-weight: 800; line-height: 1.35; }
+.opts { display: flex; flex-direction: column; gap: 8px; }
+.opt { display: flex; align-items: center; gap: 10px; border-radius: 12px; padding: 7px 10px; background: #FFF8E6; border: 2.5px solid #3B2A1E; box-shadow: 0 3px 0 #3B2A1E; cursor: pointer; font-size: 15px; font-weight: 800; text-align: left; color: #3B2A1E; }
+.opt[aria-pressed="true"] { background: #FFD24A; box-shadow: inset 0 -4px 0 #E0A92A, 0 3px 0 #3B2A1E; }
+.tankicon { width: 30px; height: 34px; flex: none; }
+.amount { display: flex; align-items: center; gap: 6px; }
+.amount .lcd { flex: 1; height: 44px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+.tip { border-radius: 10px; padding: 6px 10px; font-size: 13px; font-weight: 700; line-height: 1.35; background: #E9F6DC; }
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage">
+  <div class="scene" aria-hidden="true"></div>
+
+  <div class="topbar">
+    <a href="factory.html" class="wood back" aria-label="কারখানায় ফিরে যাও"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#3B2A1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5 L8 12 L15 19" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <div class="plank title"><b>আগে অনুমান করো</b><small>চালানোর আগে তোমার অনুমান সেভ হবে</small></div>
+  </div>
+
+  <div class="plank sheet">
+    <div>
+      <div class="label">প্রশ্ন ১</div>
+      <div class="q">কারখানায় দিনে NH₃ আসছে ১,৬০০ টন আর CO₂ আসছে ১,৮০০ টন। কোনটি আগে শেষ হবে?</div>
+    </div>
+    <div class="opts" role="group" aria-label="কোনটি আগে শেষ হবে">
+      <button type="button" class="opt" data-v="NH₃" aria-pressed="false"><svg class="tankicon" aria-hidden="true" viewBox="0 0 30 34"><path d="M3 7 V29 A12 4 0 0 0 27 29 V7" fill="#FFC93C" stroke="#3B2A1E" stroke-width="2.2"/><ellipse cx="15" cy="7" rx="12" ry="4" fill="#F2B127" stroke="#3B2A1E" stroke-width="2.2"/></svg>NH₃ আগে শেষ হবে</button>
+      <button type="button" class="opt" data-v="CO₂" aria-pressed="false"><svg class="tankicon" aria-hidden="true" viewBox="0 0 30 34"><path d="M3 7 V29 A12 4 0 0 0 27 29 V7" fill="#C6D3DD" stroke="#3B2A1E" stroke-width="2.2"/><ellipse cx="15" cy="7" rx="12" ry="4" fill="#AAB9C6" stroke="#3B2A1E" stroke-width="2.2"/></svg>CO₂ আগে শেষ হবে</button>
+      <button type="button" class="opt" data-v="দুটোই" aria-pressed="false"><svg class="tankicon" aria-hidden="true" viewBox="0 0 30 34"><path d="M2 9 V29 A6 3 0 0 0 14 29 V9" fill="#FFC93C" stroke="#3B2A1E" stroke-width="2"/><path d="M16 9 V29 A6 3 0 0 0 28 29 V9" fill="#C6D3DD" stroke="#3B2A1E" stroke-width="2"/></svg>দুটো একসাথে শেষ হবে</button>
+    </div>
+
+    <div>
+      <div class="label">প্রশ্ন ২</div>
+      <div class="q">কত টন ইউরিয়া হবে বলে মনে করো?</div>
+    </div>
+    <div class="amount">
+      <button type="button" class="rb" id="minus" style="background:#F7E7C4" aria-label="১০০ টন কমাও">−</button>
+      <div class="lcd" id="amt" aria-live="polite">৩,৪০০ t</div>
+      <button type="button" class="rb" id="plus" style="background:#FFC93C" aria-label="১০০ টন বাড়াও">+</button>
+    </div>
+    <div class="tip">সূত্র মনে রাখো: মোল n = ভর m ÷ মোলার ভর M · NH₃ = ১৭, CO₂ = ৪৪</div>
+    <div class="tip" style="background:#FFF3C9">ঠিক অনুমান + ঠিক কারণ = দক্ষতা বাড়ে। ভুল হলেও ক্ষতি নেই, এখান থেকেই শেখা।</div>
+
+    <div style="flex:1"></div>
+    <button type="button" class="big-btn ol" id="go"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="2" stroke-linejoin="round"/></svg>জমা দাও ও কারখানা চালাও</button>
+  </div>
+</div></div></div>
+<script src="assets/js/stage.js"></script>
+<script>
+(function () {
+  var bn = function (v) { return Number(v).toLocaleString('bn-BD'); };
+  var amt = 2800, pick = '';
+  var show = function () { document.getElementById('amt').textContent = bn(amt) + ' t'; };
+  document.getElementById('minus').onclick = function () { amt = Math.max(500, amt - 100); show(); };
+  document.getElementById('plus').onclick = function () { amt = Math.min(5000, amt + 100); show(); };
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.onclick = function () {
+      document.querySelectorAll('.opt').forEach(function (o) { o.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true'); pick = b.dataset.v;
+    };
+  });
+  document.getElementById('go').onclick = function () {
+    if (!pick) { alertBox(); return; }
+    try { localStorage.setItem('bigganbari-guess', JSON.stringify({ pick: pick, amt: amt })); } catch (e) {}
+    location.href = 'result.html';
+  };
+  function alertBox() {
+    var g = document.querySelector('.opts');
+    g.style.outline = '3px solid #E2553A'; g.style.outlineOffset = '4px'; g.style.borderRadius = '12px';
+    setTimeout(function () { g.style.outline = ''; }, 1200);
+  }
+})();
+</script>
+</body>
+</html>

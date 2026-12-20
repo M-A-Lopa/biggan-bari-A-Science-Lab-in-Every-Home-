@@ -1,0 +1,1111 @@
+[
+  {
+    "scene_id": "PHY_CH01_SC01",
+    "mission_id": "PHY_CH01_MS1",
+    "chapter_id": "PHY_CH01",
+    "mission_title_bn": "মাপজোকের মিশন: পদ্মা থেকে পতেঙ্গা",
+    "scene_order": 1,
+    "scene_type": "main",
+    "scene_name_bn": "পদ্মা সেতুর স্প্যান গোনা",
+    "infrastructure_name_bn": "পদ্মা বহুমুখী সেতু",
+    "infrastructure_name_en": "Padma Multipurpose Bridge",
+    "location_bn": "মুন্সীগঞ্জের মাওয়া ও শরীয়তপুরের জাজিরার মাঝে পদ্মা নদী",
+    "environment_type": "bridge",
+    "storyline_bn": "নুসরাত মাওয়া প্রান্তে দাঁড়িয়ে পদ্মা সেতু দেখছে। সেতুর গাইড চাচা জানালেন, পুরো সেতু একই মাপের অনেকগুলো খণ্ড বা 'স্প্যান' জুড়ে তৈরি। নুসরাতের কাজ — স্প্যানের মাপ থেকে পুরো সেতুর দৈর্ঘ্য বের করা এবং ঠিক এককে লেখা।",
+    "scene_description_bn": "নদীর ওপর দোতলা ইস্পাতের সেতু — ওপরে সড়ক, নিচে রেললাইন। খুঁটিগুলো সমান দূরে দূরে। পাশে একটি তথ্যবোর্ডে স্প্যানের দৈর্ঘ্য লেখা।",
+    "real_world_facts": [
+      {
+        "fact_bn": "পদ্মা সেতুর মূল অংশের দৈর্ঘ্য",
+        "value": "6.15",
+        "unit": "km",
+        "source": "https://www.crecg.com/zgztywz/cs11/10210606/2025021110100572275/index.html",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "প্রতিটি স্প্যানের দৈর্ঘ্য",
+        "value": "150",
+        "unit": "m",
+        "source": "https://www.crecg.com/zgztywz/cs11/10210606/2025021110100572275/index.html",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "স্প্যানের সংখ্যা (৪২টি খুঁটি)",
+        "value": "41",
+        "unit": "",
+        "source": "https://www.banglajol.info/index.php/MIJST/article/download/63367/43056/181277",
+        "access": "search-summary"
+      }
+    ],
+    "simulation_values_note_bn": "সেতুর দৈর্ঘ্য ও স্প্যানের মাপ বাস্তব (উৎস দেওয়া হলো); স্প্যানের সংখ্যা শুধু সার্চের সারাংশে পাওয়া, তবে 41 × 150 m = 6.15 km মিলে যায়।",
+    "learning_objectives_bn": [
+      "দৈর্ঘ্যের SI একক ও উপসর্গ ব্যবহার করে মান প্রকাশ করতে পারবে",
+      "মিটার থেকে কিলোমিটারে রূপান্তর করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C006",
+      "PHY_CH01_C002"
+    ],
+    "formula_ids": [],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": "পদ্মা সেতুর পাশ থেকে দৃশ্য, স্প্যান গোনার জন্য ট্যাপযোগ্য খুঁটি, তথ্যবোর্ড, চরিত্র: নুসরাত ও গাইড চাচা",
+    "godot_asset_ref": "res://missions/phy_ch01/sc01",
+    "difficulty_level": "basic",
+    "book_pages": [
+      14,
+      15,
+      17,
+      18
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH01_SC02",
+    "mission_id": "PHY_CH01_MS1",
+    "chapter_id": "PHY_CH01",
+    "mission_title_bn": "মাপজোকের মিশন: পদ্মা থেকে পতেঙ্গা",
+    "scene_order": 2,
+    "scene_type": "main",
+    "scene_name_bn": "মেঘনার পাড়ে নৌকার তক্তা",
+    "infrastructure_name_bn": "",
+    "infrastructure_name_en": "",
+    "location_bn": "চাঁদপুরে মেঘনা নদীর পাড়ের একটি নৌকা তৈরির ঘাট",
+    "environment_type": "boatyard",
+    "storyline_bn": "রহিম মিস্ত্রি নতুন নৌকার জন্য তক্তা বাছাই করছেন। তক্তা খুব পাতলা হলে নৌকা ফেটে যাবে। তাঁর মেয়ে সুমি স্কুলের ল্যাব থেকে একটি স্লাইড ক্যালিপার্স এনেছে। সুমির সাথে তুমিও তক্তার পুরুত্ব মাপবে।",
+    "scene_description_bn": "কাঠের গুঁড়ো, অর্ধেক বানানো নৌকা, বেঞ্চের ওপর তক্তা আর একটি স্লাইড ক্যালিপার্স। জুম করলে প্রধান স্কেল ও ভার্নিয়ার স্কেলের দাগ পরিষ্কার দেখা যায়।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের মাপ ও পাঠগুলো শেখার জন্য বানানো, বাস্তব যন্ত্রের মাপ নয়।",
+    "learning_objectives_bn": [
+      "ভার্নিয়ার ধ্রুবক নির্ণয় করতে পারবে",
+      "প্রধান স্কেল পাঠ ও সমপাতন থেকে সঠিক পাঠ নিতে পারবে",
+      "কয়েকবার মেপে গড় নেওয়ার গুরুত্ব বুঝবে"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C009",
+      "PHY_CH01_C010",
+      "PHY_CH01_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F001",
+      "PHY_CH01_F002"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": "নৌকার ঘাটের পটভূমি, জুমযোগ্য স্লাইড ক্যালিপার্স, চরিত্র: রহিম মিস্ত্রি ও সুমি",
+    "godot_asset_ref": "res://missions/phy_ch01/sc02",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      20,
+      21,
+      25
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH01_SC03",
+    "mission_id": "PHY_CH01_MS1",
+    "chapter_id": "PHY_CH01",
+    "mission_title_bn": "মাপজোকের মিশন: পদ্মা থেকে পতেঙ্গা",
+    "scene_order": 3,
+    "scene_type": "main",
+    "scene_name_bn": "জাহাজ কারখানার ইস্পাতের পাত",
+    "infrastructure_name_bn": "",
+    "infrastructure_name_en": "",
+    "location_bn": "চট্টগ্রামের পতেঙ্গার কাছে একটি জাহাজ নির্মাণ কারখানা",
+    "environment_type": "shipyard",
+    "storyline_bn": "কারখানার প্রকৌশলী আপা বললেন, জাহাজের খোলের জন্য যে ইস্পাতের পাত এসেছে তার পুরুত্ব ঠিক আছে কি না যাচাই করতে হবে। স্লাইড ক্যালিপার্সের চেয়েও সূক্ষ্ম মাপের জন্য এবার স্ক্রু-গেইজ লাগবে।",
+    "scene_description_bn": "বিশাল জাহাজের খোল, ক্রেন, কাজের টেবিলে ইস্পাতের পাত আর একটি স্ক্রু-গেইজ। বৃত্তাকার স্কেল ঘোরানো যায়।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের মাপ ও পাঠগুলো শেখার জন্য বানানো, বাস্তব যন্ত্রের মাপ নয়।",
+    "learning_objectives_bn": [
+      "স্ক্রু-গেইজের পিচ ও ন্যূনাঙ্ক নির্ণয় করতে পারবে",
+      "স্ক্রু-গেইজের পাঠ নিতে পারবে",
+      "উপসর্গ ব্যবহার করে mm থেকে m-এ রূপান্তর করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C011",
+      "PHY_CH01_C006"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": "জাহাজ কারখানার পটভূমি, ঘোরানো যায় এমন স্ক্রু-গেইজ, চরিত্র: প্রকৌশলী আপা",
+    "godot_asset_ref": "res://missions/phy_ch01/sc03",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      22,
+      17,
+      18
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH01_SC04",
+    "mission_id": "PHY_CH01_MS1",
+    "chapter_id": "PHY_CH01",
+    "mission_title_bn": "মাপজোকের মিশন: পদ্মা থেকে পতেঙ্গা",
+    "scene_order": 4,
+    "scene_type": "exit",
+    "scene_name_bn": "স্কুলমাঠের মাপ ও ত্রুটি",
+    "infrastructure_name_bn": "",
+    "infrastructure_name_en": "",
+    "location_bn": "নুসরাতদের গ্রামের মাধ্যমিক বিদ্যালয়ের মাঠ",
+    "environment_type": "school",
+    "storyline_bn": "স্কুলের বার্ষিক ক্রীড়ার আগে প্রধান শিক্ষক জানতে চান মাঠের ক্ষেত্রফল কত। হাতে আছে শুধু এক মিটার পরপর গিঁট দেওয়া একটি দড়ি। নুসরাত, সুমি আর তুমি মিলে মাপবে — আর বলবে মাপটা কতটা নির্ভুল।",
+    "scene_description_bn": "সবুজ বর্গাকার মাঠ, কোণে বাঁশের খুঁটি, গিঁট দেওয়া দড়ি, পাশে স্কুলের পুকুর।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "মাঠের মাপ শেখার জন্য বানানো, কোনো বাস্তব স্কুলমাঠের মাপ নয়।",
+    "learning_objectives_bn": [
+      "চূড়ান্ত ও আপেক্ষিক ত্রুটি নির্ণয় করতে পারবে",
+      "দৈর্ঘ্যের ত্রুটি থেকে ক্ষেত্রফলের ত্রুটি হিসাব করতে পারবে",
+      "কাজ অনুযায়ী উপযুক্ত মাপার যন্ত্র বাছাই করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C013",
+      "PHY_CH01_C014",
+      "PHY_CH01_C008"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": "স্কুলমাঠের পটভূমি, গিঁট দেওয়া দড়ির অ্যানিমেশন, চরিত্র: নুসরাত, সুমি, প্রধান শিক্ষক",
+    "godot_asset_ref": "res://missions/phy_ch01/sc04",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      26,
+      27,
+      28
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH02_SC01",
+    "mission_id": "PHY_CH02_MS1",
+    "chapter_id": "PHY_CH02",
+    "mission_title_bn": "গতির খোঁজে বাংলাদেশ: মেট্রো, নদীপাড় আর রেলসেতু",
+    "scene_order": 1,
+    "scene_type": "entry",
+    "scene_name_bn": "প্রবেশ দৃশ্য: মেট্রো স্টেশনের মানচিত্রে এককের ধাঁধা",
+    "infrastructure_name_bn": "ঢাকা মেট্রোরেল (এমআরটি লাইন-৬)",
+    "infrastructure_name_en": "Dhaka Metro Rail MRT Line-6",
+    "location_bn": "উত্তরা উত্তর স্টেশন, ঢাকা",
+    "environment_type": "railway_station",
+    "storyline_bn": "রুমানা প্রথমবার মেট্রোরেলে চড়বে। স্টেশনের দেয়ালে লাইনের মানচিত্রে লেখা 20.1 km। তার ছোট ভাই জানতে চায়, 'এটা কত মিটার?' গতির হিসাব শুরু করার আগে রুমানাকে প্রথম অধ্যায়ের একক আর উপসর্গ মনে করতে হবে।",
+    "scene_description_bn": "উঁচু স্টেশনের প্ল্যাটফর্ম, দেয়ালে লাইনের মানচিত্র ও দূরত্ব লেখা, পাশে টিকিট কাউন্টার।",
+    "real_world_facts": [
+      {
+        "fact_bn": "লাইন-৬ এর চালু অংশ উত্তরা উত্তর থেকে মতিঝিল পর্যন্ত লম্বা",
+        "value": "20.1",
+        "unit": "km",
+        "source": "https://en.wikipedia.org/wiki/MRT_Line_6_(Dhaka_Metro_Rail)",
+        "access": "read-directly"
+      }
+    ],
+    "simulation_values_note_bn": "দূরত্বটি বাস্তব তথ্য; অন্য কোনো মান বানানো নয়।",
+    "learning_objectives_bn": [
+      "কিলো উপসর্গ ব্যবহার করে km কে m এ রূপান্তর করতে পারবে",
+      "SI এককের উপসর্গের মান মনে করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "formula_ids": [],
+    "previous_chapter_dependencies": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C006"
+    ],
+    "asset_requirements_bn": [
+      "রুমানা ও ছোট ভাইয়ের চরিত্র",
+      "মেট্রো স্টেশনের প্ল্যাটফর্ম পটভূমি",
+      "লাইনের মানচিত্রের পোস্টার"
+    ],
+    "godot_asset_ref": "res://missions/phy_ch02/sc01.tscn",
+    "difficulty_level": "basic",
+    "book_pages": [
+      17,
+      18
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH02_SC02",
+    "mission_id": "PHY_CH02_MS1",
+    "chapter_id": "PHY_CH02",
+    "mission_title_bn": "গতির খোঁজে বাংলাদেশ: মেট্রো, নদীপাড় আর রেলসেতু",
+    "scene_order": 2,
+    "scene_type": "main",
+    "scene_name_bn": "মেট্রোরেল: উত্তরা থেকে মতিঝিল",
+    "infrastructure_name_bn": "ঢাকা মেট্রোরেল (এমআরটি লাইন-৬)",
+    "infrastructure_name_en": "Dhaka Metro Rail MRT Line-6",
+    "location_bn": "উত্তরা উত্তর থেকে মতিঝিল, ঢাকা",
+    "environment_type": "metro_rail",
+    "storyline_bn": "ট্রেন ছাড়ল। রুমানা জানালা দিয়ে দেখছে, নিচের রাস্তায় বাস প্রায় নড়ছেই না। ঘোষণা হলো: পুরো পথে প্রায় 40 মিনিট লাগবে, মাঝে 14টি স্টেশনে থামবে। ট্রেনের সর্বোচ্চ বেগ 100 km/h। রুমানা ভাবছে, তাহলে গড়ে কত জোরে যাচ্ছি?",
+    "scene_description_bn": "মেট্রোর কামরার ভেতর, জানালা দিয়ে ঢাকার রাস্তা দেখা যায়; দরজার ওপর পরের স্টেশনের নাম।",
+    "real_world_facts": [
+      {
+        "fact_bn": "উত্তরা থেকে মতিঝিল যেতে মেট্রোর সময় লাগে প্রায়",
+        "value": "40",
+        "unit": "minute",
+        "source": "https://www.tbsnews.net/supplement/metro-rail-line-6-alone-save-tk3500cr-travel-time-vehicle-operation-cost-yearly-558822",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "পথে মাঝের স্টেশনে থামে",
+        "value": "14",
+        "unit": "টি স্টেশন",
+        "source": "https://www.tbsnews.net/supplement/metro-rail-line-6-alone-save-tk3500cr-travel-time-vehicle-operation-cost-yearly-558822",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "মেট্রোর চলার (সর্বোচ্চ) বেগ",
+        "value": "100",
+        "unit": "km/h",
+        "source": "https://en.wikipedia.org/wiki/MRT_Line_6_(Dhaka_Metro_Rail)",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "ট্রেন প্রতি সেকেন্ডে বেগ বাড়াতে বা কমাতে পারে",
+        "value": "3.5",
+        "unit": "km/h প্রতি সেকেন্ডে",
+        "source": "https://en.wikipedia.org/wiki/MRT_Line_6_(Dhaka_Metro_Rail)",
+        "access": "read-directly"
+      }
+    ],
+    "simulation_values_note_bn": "40 মিনিট ও 100 km/h তথ্য টিবিএস ও উইকিপিডিয়া থেকে নেওয়া; 3.5 km/h প্রতি সেকেন্ডে ত্বরণটি উইকিপিডিয়া-ভিত্তিক (DMTCL মূল সূত্র যাচাই বাকি)।",
+    "learning_objectives_bn": [
+      "মোট দূরত্ব ও মোট সময় থেকে গড় দ্রুতি নির্ণয় করতে পারবে",
+      "গড় দ্রুতি ও সর্বোচ্চ বেগের পার্থক্য ব্যাখ্যা করতে পারবে",
+      "km/h থেকে m/s এ রূপান্তর করে ত্বরণ নির্ণয় করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C013",
+      "PHY_CH02_C017"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F003",
+      "PHY_CH02_F005"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "মেট্রো কামরার ভেতরের দৃশ্য",
+      "জানালার বাইরে চলমান শহর (প্যারালাক্স স্তর)",
+      "স্টেশনের ঘোষণার ডিসপ্লে"
+    ],
+    "godot_asset_ref": "res://missions/phy_ch02/sc02.tscn",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      40,
+      41,
+      43
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH02_SC03",
+    "mission_id": "PHY_CH02_MS1",
+    "chapter_id": "PHY_CH02",
+    "mission_title_bn": "গতির খোঁজে বাংলাদেশ: মেট্রো, নদীপাড় আর রেলসেতু",
+    "scene_order": 3,
+    "scene_type": "main",
+    "scene_name_bn": "নদীপাড়ের আঁকাবাঁকা পথে স্কুলে",
+    "infrastructure_name_bn": "",
+    "infrastructure_name_en": "",
+    "location_bn": "চরাঞ্চলের একটি গ্রাম (কাল্পনিক)",
+    "environment_type": "village_road",
+    "storyline_bn": "চরের মেয়ে শাপলা প্রতিদিন নদীর বাঁধ ধরে আঁকাবাঁকা পথে হেঁটে স্কুলে যায়। পথটা 1.2 km লম্বা, কিন্তু স্কুলটা তার বাড়ি থেকে সোজা পূর্ব দিকে মাত্র 0.6 km দূরে — মাঝে একটা খাল থাকায় সোজা যাওয়া যায় না। আজ শাপলা হিসাব করবে, তার দূরত্ব আর সরণ আসলে কত।",
+    "scene_description_bn": "নদীর বাঁধ ধরে আঁকাবাঁকা মাটির রাস্তা, মাঝে খাল, দূরে টিনের চালের স্কুল; ওপরে একটা কম্পাস-চিহ্ন।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের গ্রাম, পথের দৈর্ঘ্য ও সময় শেখার জন্য বানানো, বাস্তব মাপ নয়।",
+    "learning_objectives_bn": [
+      "দূরত্ব ও সরণের পার্থক্য বুঝতে পারবে",
+      "গড় দ্রুতি ও গড় বেগ আলাদাভাবে নির্ণয় করতে পারবে",
+      "যাওয়া-আসায় মোট সরণ শূন্য হয় তা ব্যাখ্যা করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C012",
+      "PHY_CH02_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F003",
+      "PHY_CH02_F004"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "শাপলার চরিত্র",
+      "চরের গ্রামের পটভূমি (বাঁধ, খাল, স্কুল)",
+      "পথের ওপর আঁকা যায় এমন তীর-চিহ্ন"
+    ],
+    "godot_asset_ref": "res://missions/phy_ch02/sc03.tscn",
+    "difficulty_level": "basic",
+    "book_pages": [
+      39,
+      40,
+      41
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH02_SC04",
+    "mission_id": "PHY_CH02_MS1",
+    "chapter_id": "PHY_CH02",
+    "mission_title_bn": "গতির খোঁজে বাংলাদেশ: মেট্রো, নদীপাড় আর রেলসেতু",
+    "scene_order": 4,
+    "scene_type": "main",
+    "scene_name_bn": "যমুনা রেলসেতু: নতুন আর পুরোনো পার হওয়া",
+    "infrastructure_name_bn": "যমুনা রেলসেতু",
+    "infrastructure_name_en": "Jamuna Railway Bridge",
+    "location_bn": "যমুনা নদী, সিরাজগঞ্জ ও টাঙ্গাইলের মাঝে",
+    "environment_type": "railway_bridge",
+    "storyline_bn": "রুমানার নানাবাড়ি উত্তরবঙ্গে। আগে পুরোনো যমুনা সেতুতে ট্রেন খুব ধীরে, মাত্র 20 km/h বেগে চলত। এখন নতুন যমুনা রেলসেতুতে ট্রেন 100 km/h পর্যন্ত বেগে চলে। সেতুর দৈর্ঘ্য 4.8 km। স্টেশন ছেড়ে ট্রেনটা কীভাবে বেগ বাড়ায়, সেটাও রুমানা মাপতে চায়।",
+    "scene_description_bn": "নদীর ওপর লম্বা ইস্পাতের ট্রাস সেতু, পাশে পুরোনো সড়ক-রেল সেতু; ট্রেনের জানালা থেকে নদী দেখা যায়।",
+    "real_world_facts": [
+      {
+        "fact_bn": "নতুন যমুনা রেলসেতুর দৈর্ঘ্য",
+        "value": "4.8",
+        "unit": "km",
+        "source": "https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "নতুন রেলসেতুতে চলার বেগসীমা",
+        "value": "100",
+        "unit": "km/h",
+        "source": "https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "পুরোনো যমুনা সেতুতে যাত্রীবাহী ট্রেনের বেগসীমা ছিল",
+        "value": "20",
+        "unit": "km/h",
+        "source": "https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "নতুন সেতুতে নদী পার হতে সময় লাগে",
+        "value": "< 3",
+        "unit": "minute",
+        "source": "https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231",
+        "access": "read-directly"
+      }
+    ],
+    "simulation_values_note_bn": "সেতুর দৈর্ঘ্য ও বেগসীমা বাস্তব। পুরোনো সেতুতে বাস্তবে প্রায় 30 মিনিট লাগত (অপেক্ষা ও ধীর প্রবেশসহ); এখানে শুধু সেতুর ওপর চলার সময় হিসাব করা হয়েছে। স্টেশন ছাড়ার সময়ের বেগ ও সময় শেখার জন্য বানানো।",
+    "learning_objectives_bn": [
+      "সমবেগে অতিক্রান্ত দূরত্ব থেকে সময় নির্ণয় করতে পারবে",
+      "স্থির অবস্থা থেকে ত্বরণ নির্ণয় করতে পারবে",
+      "s = ut + ½at² ব্যবহার করে অতিক্রান্ত দূরত্ব নির্ণয় করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C013",
+      "PHY_CH02_C017"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F007",
+      "PHY_CH02_F005",
+      "PHY_CH02_F009"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "নতুন ও পুরোনো যমুনা সেতুর পাশাপাশি দৃশ্য",
+      "ট্রেনের ভেতর ও স্পিডোমিটার-প্রদর্শনী",
+      "নদীর দৃশ্য"
+    ],
+    "godot_asset_ref": "res://missions/phy_ch02/sc04.tscn",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      44,
+      45,
+      46
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH02_SC05",
+    "mission_id": "PHY_CH02_MS1",
+    "chapter_id": "PHY_CH02",
+    "mission_title_bn": "গতির খোঁজে বাংলাদেশ: মেট্রো, নদীপাড় আর রেলসেতু",
+    "scene_order": 5,
+    "scene_type": "exit",
+    "scene_name_bn": "শেষ দৃশ্য: স্কুল মাঠে আম আর ক্রিকেট বল",
+    "infrastructure_name_bn": "",
+    "infrastructure_name_en": "",
+    "location_bn": "একটি গ্রামের স্কুল মাঠ (কাল্পনিক)",
+    "environment_type": "school_field",
+    "storyline_bn": "বাড়ি ফিরে রুমানা আর শাপলা স্কুল মাঠে খেলছে। মাঠের কোণে আমগাছ থেকে একটা পাকা আম টুপ করে পড়ল। এরপর শাপলা ক্রিকেট বলটা খাড়া উপরে ছুড়ল। পড়ন্ত বস্তুর সূত্র দিয়ে আজকের অভিযান শেষ করতে হবে।",
+    "scene_description_bn": "স্কুলের মাঠ, কোণে বড় আমগাছ, দুই বন্ধু ক্রিকেট বল নিয়ে; ওপরে উচ্চতা মাপার স্কেল-রেখা।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "আমের উচ্চতা ও বলের বেগ শেখার জন্য বানানো; বাতাসের বাধা উপেক্ষা করা হয়েছে, g = 9.8 m/s²।",
+    "learning_objectives_bn": [
+      "মুক্তভাবে পড়ন্ত বস্তুর শেষ বেগ নির্ণয় করতে পারবে",
+      "খাড়া উপরে ছোড়া বস্তুর সর্বোচ্চ উচ্চতা নির্ণয় করতে পারবে",
+      "সর্বোচ্চ বিন্দুতে বেগ ও ত্বরণের পার্থক্য ব্যাখ্যা করতে পারবে"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C019",
+      "PHY_CH02_C020",
+      "PHY_CH02_C017"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F013",
+      "PHY_CH02_F014",
+      "PHY_CH02_F011"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "স্কুল মাঠের পটভূমি",
+      "আমগাছ ও পড়ন্ত আমের অ্যানিমেশন",
+      "খাড়া উপরে ওঠা-নামা করা বলের পথ"
+    ],
+    "godot_asset_ref": "res://missions/phy_ch02/sc05.tscn",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      45,
+      48,
+      49,
+      50
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH03_SC01",
+    "mission_id": "PHY_CH03_MS1",
+    "chapter_id": "PHY_CH03",
+    "mission_title_bn": "পথে-ঘাটে বলের খোঁজ",
+    "scene_order": 1,
+    "scene_type": "entry",
+    "scene_name_bn": "যাত্রার আগে: বাসস্ট্যান্ডে হিসাব",
+    "infrastructure_name_bn": "",
+    "infrastructure_name_en": "",
+    "location_bn": "মাওয়াগামী বাসের কাউন্টার, যাত্রাবাড়ী, ঢাকা",
+    "environment_type": "bus_terminal",
+    "storyline_bn": "রিমা আর তার ছোট ভাই তুহিন মাওয়া যাবে। বাস ছাড়ার আগে কন্ডাক্টর মামা মজা করে বললেন, 'আগের দুই অধ্যায় মনে আছে তো? বাসের বেগ আর ত্বরণ বের করতে পারলে সামনের সিট!' — বলের অভিযান শুরুর আগে একটু ঝালিয়ে নেওয়া।",
+    "scene_description_bn": "বাস কাউন্টারের বোর্ডে লেখা বাসের গতিসীমা; একটি বাস ধীরে ধীরে ছাড়ছে; স্পিডোমিটারের কাঁটা km/h এ।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের ভর, বেগ, সময় ও বলের মানগুলো শেখার জন্য বানানো, বাস্তব মাপ নয়।",
+    "learning_objectives_bn": [
+      "km/h থেকে m/s এ রূপান্তর মনে করা",
+      "v = u + at থেকে ত্বরণ বের করা"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "formula_ids": [],
+    "previous_chapter_dependencies": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C006",
+      "PHY_CH02_C017",
+      "PHY_CH02_F005",
+      "PHY_CH02_F006"
+    ],
+    "asset_requirements_bn": [
+      "বাস কাউন্টার",
+      "চলন্ত বাস",
+      "স্পিডোমিটার",
+      "রিমা ও তুহিন চরিত্র",
+      "কন্ডাক্টর চরিত্র"
+    ],
+    "godot_asset_ref": "res://scenes/missions/phy_ch03/sc01",
+    "difficulty_level": "basic",
+    "book_pages": [
+      40,
+      43,
+      44
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH03_SC02",
+    "mission_id": "PHY_CH03_MS1",
+    "chapter_id": "PHY_CH03",
+    "mission_title_bn": "পথে-ঘাটে বলের খোঁজ",
+    "scene_order": 2,
+    "scene_type": "main",
+    "scene_name_bn": "এক্সপ্রেসওয়েতে মুখোমুখি বিপদ",
+    "infrastructure_name_bn": "ঢাকা–মাওয়া এক্সপ্রেসওয়ে",
+    "infrastructure_name_en": "Dhaka–Mawa Expressway",
+    "location_bn": "ঢাকা–মাওয়া মহাসড়ক",
+    "environment_type": "expressway",
+    "storyline_bn": "বাস এক্সপ্রেসওয়েতে উঠতেই উল্টো দিকের লেনে একটা ট্রাককে অনেক জোরে আসতে দেখা গেল। তুহিন জিজ্ঞেস করল, 'আপু, ট্রাক আর সিএনজির ধাক্কা লাগলে কে কাকে বেশি জোরে মারে?' রিমা ঠিক করল, ভরবেগ আর তৃতীয় সূত্র দিয়ে উত্তরটা বের করবে — আর বুঝবে কেন গতিসীমা মানতে হয়।",
+    "scene_description_bn": "চার লেনের মহাসড়ক, পাশে গতিসীমার সাইনবোর্ড; একটি মালবোঝাই ট্রাক ও একটি সিএনজি অটোরিকশা (সংঘর্ষ দেখানো হবে না, শুধু হিসাব)।",
+    "real_world_facts": [
+      {
+        "fact_bn": "বিআরটিএ গতিসীমা নির্দেশিকা ২০২৪ অনুযায়ী মহাসড়কে কার, বাস ও মিনিবাসের সর্বোচ্চ গতি",
+        "value": "80",
+        "unit": "km/h",
+        "source": "https://www.dhakatribune.com/bangladesh/government-affairs/345951/new-speed-limit-policy-for-all-types-of-vehicles",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "একই নির্দেশিকায় মহাসড়কে ট্রাকের সর্বোচ্চ গতি",
+        "value": "50",
+        "unit": "km/h",
+        "source": "https://www.dhakatribune.com/bangladesh/government-affairs/345951/new-speed-limit-policy-for-all-types-of-vehicles",
+        "access": "read-directly"
+      }
+    ],
+    "simulation_values_note_bn": "এই দৃশ্যের ভর, বেগ, সময় ও বলের মানগুলো শেখার জন্য বানানো, বাস্তব মাপ নয়। গতিসীমা দুটি বিআরটিএ ২০২৪ নির্দেশিকার সাধারণ মহাসড়ক-সীমা; এই এক্সপ্রেসওয়ের জন্য আলাদাভাবে যাচাই করা হয়নি।",
+    "learning_objectives_bn": [
+      "ভরবেগ p = mv হিসাব করা",
+      "সংঘর্ষে দুই বস্তুর ওপর বল সমান — তৃতীয় সূত্র প্রয়োগ",
+      "বেগ দ্বিগুণ হলে গতিশক্তি চার গুণ — গতিসীমার যুক্তি"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C006",
+      "PHY_CH03_C009",
+      "PHY_CH03_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F001",
+      "PHY_CH03_F006"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "মহাসড়ক ও সাইনবোর্ড",
+      "ট্রাক মডেল",
+      "সিএনজি অটোরিকশা মডেল",
+      "বাসের জানালা থেকে দৃশ্য"
+    ],
+    "godot_asset_ref": "res://scenes/missions/phy_ch03/sc02",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      71,
+      74,
+      75,
+      84
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH03_SC03",
+    "mission_id": "PHY_CH03_MS1",
+    "chapter_id": "PHY_CH03",
+    "mission_title_bn": "পথে-ঘাটে বলের খোঁজ",
+    "scene_order": 3,
+    "scene_type": "main",
+    "scene_name_bn": "চট্টগ্রাম বন্দরে টাগবোটের টান",
+    "infrastructure_name_bn": "চট্টগ্রাম বন্দর",
+    "infrastructure_name_en": "Chattogram Port",
+    "location_bn": "কর্ণফুলী নদীর মোহনা, চট্টগ্রাম",
+    "environment_type": "port",
+    "storyline_bn": "চাচার কাছে বেড়াতে গিয়ে রিমা চট্টগ্রাম বন্দরে দেখল, ছোট্ট একটা টাগবোট দড়ি দিয়ে বিশাল একটা বার্জকে টেনে জেটিতে ভেড়াচ্ছে। জেটিতে শ্রমিকেরা চাকাওয়ালা কনটেইনার-ট্রলি ঠেলছেন। ছোট নৌকা বড় জাহাজ টানে কী করে? F = ma আর তৃতীয় সূত্রই উত্তর।",
+    "scene_description_bn": "নদীতে টাগবোট ও দড়িতে বাঁধা বার্জ; জেটিতে চাকাওয়ালা কনটেইনার-ট্রলি, শ্রমিকেরা ঠেলছেন; বলের তীর-চিহ্ন দেখানোর ব্যবস্থা।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের ভর, বেগ, সময় ও বলের মানগুলো শেখার জন্য বানানো, বাস্তব মাপ নয়।",
+    "learning_objectives_bn": [
+      "লব্ধি বল ও ভর থেকে ত্বরণ নির্ণয়",
+      "দড়ির দুই প্রান্তের বল সমান ও বিপরীত — কেন কাটাকাটি হয় না",
+      "ঘর্ষণ বাদ দিয়ে লব্ধি বল বের করা"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C005",
+      "PHY_CH03_C010",
+      "PHY_CH03_C013",
+      "PHY_CH03_C014"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "নদী ও জেটি",
+      "টাগবোট",
+      "বার্জ",
+      "দড়ি",
+      "কনটেইনার-ট্রলি",
+      "শ্রমিক চরিত্র",
+      "বলের তীর-চিহ্ন"
+    ],
+    "godot_asset_ref": "res://scenes/missions/phy_ch03/sc03",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      69,
+      76,
+      84,
+      88
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH03_SC04",
+    "mission_id": "PHY_CH03_MS1",
+    "chapter_id": "PHY_CH03",
+    "mission_title_bn": "পথে-ঘাটে বলের খোঁজ",
+    "scene_order": 4,
+    "scene_type": "main",
+    "scene_name_bn": "মিরপুর স্টেডিয়ামে ক্যাচ",
+    "infrastructure_name_bn": "শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়াম, মিরপুর",
+    "infrastructure_name_en": "Sher-e-Bangla National Cricket Stadium, Mirpur",
+    "location_bn": "মিরপুর, ঢাকা",
+    "environment_type": "stadium",
+    "storyline_bn": "অনুশীলনে বাংলাদেশ দলের এক ফিল্ডার উঁচু ক্যাচ ধরার সময় হাত পেছনে টেনে নিলেন। কোচ রিমাকে বললেন, 'হাত না টানলে তালু জ্বলে যেত — কেন বলো তো?' ভরবেগের পরিবর্তন আর বলের সম্পর্ক দিয়ে রহস্য খোলা।",
+    "scene_description_bn": "সবুজ মাঠ, ফিল্ডার ক্যাচ ধরছেন; ধীরগতিতে হাত পেছনে টানার অ্যানিমেশন; বলের বেগ ও থামার সময়ের স্লাইডার।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের ভর, বেগ, সময় ও বলের মানগুলো শেখার জন্য বানানো, বাস্তব মাপ নয়।",
+    "learning_objectives_bn": [
+      "থামানো বলের ভরবেগের পরিবর্তন বের করা",
+      "সময় বাড়ালে একই ভরবেগ পরিবর্তনে বল কমে — দ্বিতীয় সূত্র (ভরবেগের পরিবর্তনের হার)"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C006",
+      "PHY_CH03_C010"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F001",
+      "PHY_CH03_F006"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "স্টেডিয়াম মাঠ",
+      "ফিল্ডার চরিত্র",
+      "ক্রিকেট বল",
+      "কোচ চরিত্র",
+      "স্লাইডার UI"
+    ],
+    "godot_asset_ref": "res://scenes/missions/phy_ch03/sc04",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      71,
+      75,
+      76
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH03_SC05",
+    "mission_id": "PHY_CH03_MS1",
+    "chapter_id": "PHY_CH03",
+    "mission_title_bn": "পথে-ঘাটে বলের খোঁজ",
+    "scene_order": 5,
+    "scene_type": "main",
+    "scene_name_bn": "বর্ষার কাদা-পথে রিকশাভ্যান",
+    "infrastructure_name_bn": "",
+    "infrastructure_name_en": "",
+    "location_bn": "গ্রামের কাঁচা রাস্তা, বরিশাল অঞ্চল (কাল্পনিক)",
+    "environment_type": "village_road",
+    "storyline_bn": "বর্ষায় নানুবাড়ির কাঁচা রাস্তা কাদায় ভরা। রিকশাভ্যানে ধানের বস্তা নিয়ে যেতে হবে, কিন্তু চাকা পিছলে যাচ্ছে। ভ্যানচালক রহিম চাচা বললেন, 'ঘর্ষণ না থাকলে এক পা-ও এগোনো যায় না!' রিমা ঘর্ষণের হিসাব কষে দেখবে কখন বস্তা পিছলাবে আর কীভাবে পিছলানো কমানো যায়।",
+    "scene_description_bn": "কাদাময় গ্রামের রাস্তা, রিকশাভ্যানের কাঠের পাটাতনে ধানের বস্তা; পিচ্ছিল জায়গায় চাকা ঘুরছে কিন্তু এগোচ্ছে না।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের ভর, বেগ, সময় ও বলের মানগুলো শেখার জন্য বানানো, বাস্তব মাপ নয়।",
+    "learning_objectives_bn": [
+      "সর্বোচ্চ স্থিতি ঘর্ষণ fs = μsN হিসাব করা",
+      "কাদায় ঘর্ষণ কমে কেন চাকা পিছলায় তা ব্যাখ্যা করা",
+      "হাঁটা ও চলার জন্য ঘর্ষণ যে সামনের দিকে কাজ করে তা বোঝা"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_C015",
+      "PHY_CH03_C016"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F012",
+      "PHY_CH03_F010"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "কাঁচা রাস্তা ও কাদা",
+      "রিকশাভ্যান",
+      "ধানের বস্তা",
+      "রহিম চাচা চরিত্র",
+      "বৃষ্টির প্রভাব"
+    ],
+    "godot_asset_ref": "res://scenes/missions/phy_ch03/sc05",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      88,
+      89,
+      92,
+      93
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH03_SC06",
+    "mission_id": "PHY_CH03_MS1",
+    "chapter_id": "PHY_CH03",
+    "mission_title_bn": "পথে-ঘাটে বলের খোঁজ",
+    "scene_order": 6,
+    "scene_type": "exit",
+    "scene_name_bn": "গাজীপুরে মহাকাশ সংযোগ: রকেটের ধাক্কা",
+    "infrastructure_name_bn": "বাংলাদেশ স্যাটেলাইট-১ গ্রাউন্ড স্টেশন, গাজীপুর",
+    "infrastructure_name_en": "Bangladesh Satellite-1 Ground Station, Gazipur",
+    "location_bn": "গাজীপুর (উৎক্ষেপণ ফুটেজ: কেনেডি স্পেস সেন্টার, ফ্লোরিডা)",
+    "environment_type": "satellite_ground_station",
+    "storyline_bn": "অভিযানের শেষে রিমা আর তুহিন গাজীপুরের বাংলাদেশ স্যাটেলাইট-১ গ্রাউন্ড স্টেশনের কন্ট্রোল রুমে আসে। বড় পর্দায় তারা ২০১৮ সালের মে মাসে যুক্তরাষ্ট্রের কেনেডি স্পেস সেন্টার থেকে ফ্যালকন-৯ রকেটে স্যাটেলাইটটি উৎক্ষেপণের রেকর্ড করা ভিডিও দেখে। তুহিন অবাক হয়ে বলে, 'মহাকাশে তো বাতাস নেই, তাহলে রকেট নিচের দিকে ধাক্কা দিয়ে ওপরে উঠল কীভাবে?'",
+    "scene_description_bn": "গাজীপুর গ্রাউন্ড স্টেশনের কন্ট্রোল রুম, অ্যান্টেনা ট্র্যাকিং মনিটর ও বড় পর্দায় ২০১৮ সালের উৎক্ষেপণের রেকর্ড করা ভিডিও (বইয়ের নিউটনের তৃতীয় সূত্র ও ভরবেগের সংরক্ষণ)।",
+    "real_world_facts": [
+      {
+        "fact_bn": "বাংলাদেশ স্যাটেলাইট-১ (মার্চ ২০২৫-এ নামকরণ) পরিচালনাকারী সংস্থা",
+        "value": "BSCL",
+        "unit": "প্রাথমিক গ্রাউন্ড স্টেশন: গাজীপুর",
+        "source": "https://bscl.gov.bd/",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "উৎক্ষেপণ তারিখ ও রকেট (কেনেডি স্পেস সেন্টার LC-39A, ফ্লোরিডা)",
+        "value": "১২ মে ২০১৮ (UTC)",
+        "unit": "Falcon 9 Block 5",
+        "source": "https://www.spacex.com/launches/bangabandhu-satellite-1/",
+        "access": "read-directly"
+      }
+    ],
+    "simulation_values_note_bn": "রকেটের ভর ও নির্গত গ্যাসের বেগের মানগুলো শেখার অঙ্কের জন্য বানানো; গ্রাউন্ড স্টেশন ও উৎক্ষেপণের তারিখ-স্থান বাস্তব তথ্য।",
+    "learning_objectives_bn": [
+      "নিউটনের তৃতীয় সূত্র দিয়ে রকেটের ধাক্কা ব্যাখ্যা করা",
+      "ভরবেগের সংরক্ষণ সূত্র থেকে রকেটের বেগ নির্ণয় করা"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C013",
+      "PHY_CH03_C006",
+      "PHY_CH03_C007"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F001",
+      "PHY_CH03_F003"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "গাজীপুর গ্রাউন্ড স্টেশনের কন্ট্রোল রুম",
+      "বড় পর্দায় ২০১৮ উৎক্ষেপণের রেকর্ড করা ফুটেজ",
+      "রকেটের গ্যাস নির্গমন ও প্রতিক্রিয়া বলের তীরচিহ্ন",
+      "অ্যান্টেনা ও টেলিমেট্রি স্ক্রিন"
+    ],
+    "godot_asset_ref": "res://scenes/missions/phy_ch03/sc06",
+    "difficulty_level": "advanced",
+    "book_pages": [
+      67,
+      72,
+      75
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH04_SC01",
+    "mission_id": "PHY_CH04_MS1",
+    "chapter_id": "PHY_CH04",
+    "mission_title_bn": "মিতুর বিদ্যুৎ-যাত্রা: শক্তি আসে কোথা থেকে?",
+    "scene_order": 1,
+    "scene_type": "entry",
+    "scene_name_bn": "চিলমারী ঘাটে বস্তা তোলা",
+    "infrastructure_name_bn": "চিলমারী নৌঘাট",
+    "infrastructure_name_en": "Chilmari river ghat",
+    "location_bn": "কুড়িগ্রামের চিলমারী, ব্রহ্মপুত্রের পাড়",
+    "environment_type": "river_ghat",
+    "storyline_bn": "কুড়িগ্রামের চরে থাকে মিতু। তাদের বাড়িতে সৌর প্যানেলের বাতি জ্বলে, কিন্তু শহরের বিদ্যুৎ কোথা থেকে আসে সে জানে না। চাচার সাথে নৌকায় শহরে যাওয়ার আগে ঘাটে চাল-ডালের বস্তা তোলার সময় তাকে আগের অধ্যায়ের দুটো হিসাব মনে করতে হয়।",
+    "scene_description_bn": "নদীর ঘাট, কাঠের নৌকা, মাঝি বস্তা টেনে তুলছে, পাশে নৌকার গতি লেখা একটা বোর্ড।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের চ্যালেঞ্জে ব্যবহৃত ভর, উচ্চতা, সময় ও ক্ষমতার মানগুলো শেখার জন্য বানানো, বাস্তব মাপ নয়।",
+    "learning_objectives_bn": [
+      "বল = ভর × ত্বরণ (৩য় অধ্যায়) মনে করা",
+      "km/h থেকে m/s এ রূপান্তর (২য় অধ্যায়) মনে করা"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C001"
+    ],
+    "formula_ids": [],
+    "previous_chapter_dependencies": [
+      "PHY_CH03_C010",
+      "PHY_CH03_F006",
+      "PHY_CH02_C013",
+      "PHY_CH01_C006"
+    ],
+    "asset_requirements_bn": [
+      "নদীর ঘাটের পটভূমি",
+      "কাঠের নৌকা",
+      "চালের বস্তা",
+      "মিতু ও চাচার চরিত্র"
+    ],
+    "godot_asset_ref": "res://missions/physics/ch04/sc01",
+    "difficulty_level": "basic",
+    "book_pages": [
+      76,
+      41
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH04_SC02",
+    "mission_id": "PHY_CH04_MS1",
+    "chapter_id": "PHY_CH04",
+    "mission_title_bn": "মিতুর বিদ্যুৎ-যাত্রা: শক্তি আসে কোথা থেকে?",
+    "scene_order": 2,
+    "scene_type": "main",
+    "scene_name_bn": "চরের সৌরঘর",
+    "infrastructure_name_bn": "সোলার হোম সিস্টেম",
+    "infrastructure_name_en": "Solar home system",
+    "location_bn": "কুড়িগ্রামের একটি চর",
+    "environment_type": "village_home",
+    "storyline_bn": "মিতুর বাড়ির চালে একটা সৌর প্যানেল। রাতে একটা LED বাতি জ্বলে, মিতু পড়ে। মা জানতে চান, একই বিদ্যুৎ গ্রিড থেকে কিনলে মাসে কত টাকা লাগত। মিতু শক্তি, কর্মদক্ষতা আর বিলের হিসাব শুরু করে।",
+    "scene_description_bn": "টিনের চালে সৌর প্যানেল, ঘরে একটি LED বাতি, ব্যাটারি বাক্স, বইখাতা খোলা একটা চৌকি।",
+    "real_world_facts": [
+      {
+        "fact_bn": "জুন 2026 থেকে আবাসিক প্রথম ধাপের (0–75 ইউনিট) বিদ্যুতের দাম প্রতি কিলোওয়াট-ঘণ্টা",
+        "value": "5.26",
+        "unit": "টাকা/kWh",
+        "source": "https://www.thedailystar.net/news/environment/natural-resources/energy/news/berc-withdraws-electricity-price-hike-low-use-residential-consumers-4190646",
+        "access": "read-directly"
+      }
+    ],
+    "simulation_values_note_bn": "বাতির ক্ষমতা, সময় ও প্যানেলে পড়া সূর্যালোকের মান শেখার জন্য বানানো; বিদ্যুতের দাম বাস্তব (সূত্র দেওয়া আছে)।",
+    "learning_objectives_bn": [
+      "ক্ষমতা ও সময় থেকে শক্তি (J ও kWh) হিসাব করা",
+      "কর্মদক্ষতা নির্ণয় করা",
+      "শক্তির হিসাবকে টাকায় রূপান্তর করা"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C016",
+      "PHY_CH04_C012",
+      "PHY_CH04_C009"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F009",
+      "PHY_CH04_F010"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "টিনের ঘর ও চর",
+      "সৌর প্যানেল",
+      "LED বাতি",
+      "ব্যাটারি বাক্স"
+    ],
+    "godot_asset_ref": "res://missions/physics/ch04/sc02",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      112,
+      120,
+      121
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH04_SC03",
+    "mission_id": "PHY_CH04_MS1",
+    "chapter_id": "PHY_CH04",
+    "mission_title_bn": "মিতুর বিদ্যুৎ-যাত্রা: শক্তি আসে কোথা থেকে?",
+    "scene_order": 3,
+    "scene_type": "main",
+    "scene_name_bn": "কাপ্তাই হ্রদের পানির শক্তি",
+    "infrastructure_name_bn": "কাপ্তাই জলবিদ্যুৎ কেন্দ্র",
+    "infrastructure_name_en": "Kaptai Hydroelectric Power Station",
+    "location_bn": "রাঙামাটি, কর্ণফুলী নদী",
+    "environment_type": "hydro_power_plant",
+    "storyline_bn": "শহরে যাওয়ার পথে মিতু টিভিতে কাপ্তাই জলবিদ্যুৎ কেন্দ্রের খবর দেখে। উঁচু হ্রদের পানি নিচে নেমে টারবাইন ঘোরায়। মিতু ভাবে, স্থির পানিতে শক্তি আসে কোথা থেকে?",
+    "scene_description_bn": "বাঁধ, উঁচু হ্রদ, নিচে নেমে আসা পানির নল, ঘুরন্ত টারবাইন, জেনারেটর ঘর।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "পানি পড়ার উচ্চতা (30 m) ও ভর শেখার জন্য বানানো; কাপ্তাই কেন্দ্রের ক্ষমতা ও উচ্চতার যাচাইকৃত মূল উৎস এখনো সংযুক্ত হয়নি বলে ছাত্র-তথ্য থেকে বাদ রাখা হয়েছে।",
+    "learning_objectives_bn": [
+      "বিভব শক্তি mgh হিসাব করা",
+      "বিভব শক্তি থেকে গতিশক্তিতে রূপান্তর দেখা",
+      "জলবিদ্যুৎ কেন্দ্রে শক্তির রূপান্তরের ধাপ চেনা"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C006",
+      "PHY_CH04_C005",
+      "PHY_CH04_C009",
+      "PHY_CH04_C010",
+      "PHY_CH04_C012"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F006",
+      "PHY_CH04_F007"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "বাঁধ ও হ্রদ",
+      "পানির নল",
+      "টারবাইন",
+      "জেনারেটর"
+    ],
+    "godot_asset_ref": "res://missions/physics/ch04/sc03",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      108,
+      111,
+      115
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH04_SC04",
+    "mission_id": "PHY_CH04_MS1",
+    "chapter_id": "PHY_CH04",
+    "mission_title_bn": "মিতুর বিদ্যুৎ-যাত্রা: শক্তি আসে কোথা থেকে?",
+    "scene_order": 4,
+    "scene_type": "main",
+    "scene_name_bn": "রূপপুরের প্রথম বিদ্যুৎ",
+    "infrastructure_name_bn": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র",
+    "infrastructure_name_en": "Rooppur Nuclear Power Plant",
+    "location_bn": "ঈশ্বরদী, পাবনা, পদ্মা নদীর পাড়",
+    "environment_type": "nuclear_power_plant",
+    "storyline_bn": "17 নভেম্বর 2026 তারিখে রূপপুরের প্রথম ইউনিট পরীক্ষামূলকভাবে জাতীয় গ্রিডে বিদ্যুৎ দিয়েছে — খবরটা শুনে মিতু অবাক। খুব অল্প ভর থেকে কীভাবে এত শক্তি আসে, আর 'মেগাওয়াট' কথাটার আসল মানে কী — সে বের করতে চায়।",
+    "scene_description_bn": "কুলিং টাওয়ার, রিঅ্যাক্টর ভবন, টারবাইন হল, পদ্মা নদী, গ্রিডের বিদ্যুৎ লাইন।",
+    "real_world_facts": [
+      {
+        "fact_bn": "রূপপুরের প্রতিটি ইউনিটের ক্ষমতা",
+        "value": "1200",
+        "unit": "MWe",
+        "source": "https://www.world-nuclear-news.org/articles/bangladeshs-rooppur-1-nuclear-supplies-countrys-first-nuclear-energy",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "প্রথম ইউনিটের প্রথম পরীক্ষামূলক গ্রিড সংযোগ, 17 নভেম্বর 2026, উৎপাদন",
+        "value": "350",
+        "unit": "MWe",
+        "source": "https://www.world-nuclear-news.org/articles/bangladeshs-rooppur-1-nuclear-supplies-countrys-first-nuclear-energy",
+        "access": "read-directly"
+      },
+      {
+        "fact_bn": "10 মাসের পরীক্ষামূলক চালনার পর পূর্ণ ক্ষমতায় নিয়মিত বাণিজ্যিক সরবরাহ শুরু হবে",
+        "value": "10",
+        "unit": "মাস",
+        "source": "https://www.world-nuclear-news.org/articles/bangladeshs-rooppur-1-nuclear-supplies-countrys-first-nuclear-energy",
+        "access": "read-directly"
+      }
+    ],
+    "simulation_values_note_bn": "350 MW ও 1,200 MW বাস্তব মান (সূত্র দেওয়া আছে); 1 ঘণ্টা সময় আর 1 g ভর শেখার জন্য বানানো। কেন্দ্রটি এখনো পূর্ণ ক্ষমতায় চলছে না।",
+    "learning_objectives_bn": [
+      "ক্ষমতা ও সময় থেকে মোট শক্তি হিসাব করা",
+      "E = mc² দিয়ে ভর থেকে শক্তির পরিমাণ বোঝা",
+      "ক্ষমতা (হার) আর শক্তি (পরিমাণ) আলাদা করা"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C014",
+      "PHY_CH04_C015",
+      "PHY_CH04_C011",
+      "PHY_CH04_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F008",
+      "PHY_CH04_F009"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "কুলিং টাওয়ার ও রিঅ্যাক্টর ভবন",
+      "পদ্মা নদী",
+      "গ্রিড লাইন",
+      "খবরের টিভি পর্দা"
+    ],
+    "godot_asset_ref": "res://missions/physics/ch04/sc04",
+    "difficulty_level": "advanced",
+    "book_pages": [
+      117,
+      118,
+      119,
+      120
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH04_SC05",
+    "mission_id": "PHY_CH04_MS1",
+    "chapter_id": "PHY_CH04",
+    "mission_title_bn": "মিতুর বিদ্যুৎ-যাত্রা: শক্তি আসে কোথা থেকে?",
+    "scene_order": 5,
+    "scene_type": "main",
+    "scene_name_bn": "খালার বাসার পানির পাম্প",
+    "infrastructure_name_bn": "আবাসিক ভবনের পানির পাম্প",
+    "infrastructure_name_en": "Apartment water pump",
+    "location_bn": "ঢাকার মিরপুরের একটি ছয়তলা বাসা",
+    "environment_type": "apartment_building",
+    "storyline_bn": "ঢাকায় খালার বাসায় পৌঁছে মিতু দেখে, নিচের ট্যাংক থেকে মোটর দিয়ে পানি ছাদের ট্যাংকে তোলা হয়। মোটর কতটা কাজ করে, কত দ্রুত করে, আর কতটা বিদ্যুৎ অপচয় হয় — খালু হিসাব করতে বলেন।",
+    "scene_description_bn": "ছয়তলা ভবন, নিচে পাম্প ঘর, পাইপ দিয়ে ছাদের ট্যাংকে পানি উঠছে, পাম্পের গায়ে '1000 W' লেখা।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "এই দৃশ্যের চ্যালেঞ্জে ব্যবহৃত ভর, উচ্চতা, সময় ও ক্ষমতার মানগুলো শেখার জন্য বানানো, বাস্তব মাপ নয়।",
+    "learning_objectives_bn": [
+      "পানি তুলতে করা কাজ (mgh) নির্ণয়",
+      "প্রাপ্ত ক্ষমতা নির্ণয় (P = W/t)",
+      "মোটরের কর্মদক্ষতা নির্ণয়"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C001",
+      "PHY_CH04_C006",
+      "PHY_CH04_C015",
+      "PHY_CH04_C016"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F006",
+      "PHY_CH04_F009",
+      "PHY_CH04_F010"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "ছয়তলা ভবন",
+      "পাম্প ঘর ও মোটর",
+      "পাইপ",
+      "ছাদের ট্যাংক"
+    ],
+    "godot_asset_ref": "res://missions/physics/ch04/sc05",
+    "difficulty_level": "intermediate",
+    "book_pages": [
+      108,
+      120,
+      121
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "scene_id": "PHY_CH04_SC06",
+    "mission_id": "PHY_CH04_MS1",
+    "chapter_id": "PHY_CH04",
+    "mission_title_bn": "মিতুর বিদ্যুৎ-যাত্রা: শক্তি আসে কোথা থেকে?",
+    "scene_order": 6,
+    "scene_type": "exit",
+    "scene_name_bn": "স্কুলের সিঁড়িতে ক্ষমতা মাপা",
+    "infrastructure_name_bn": "স্কুলের সিঁড়ি",
+    "infrastructure_name_en": "School staircase",
+    "location_bn": "মিতুর চরের মাধ্যমিক বিদ্যালয়",
+    "environment_type": "school",
+    "storyline_bn": "চরে ফিরে মিতু ক্লাসের বন্ধুদের নিয়ে সিঁড়ি বেয়ে দোতলায় ওঠার প্রতিযোগিতা নয়, মাপজোখ করে — কে কত ক্ষমতা ব্যবহার করল। নিজের ভর নিজে মেপে নিতে হবে।",
+    "scene_description_bn": "দোতলা স্কুল ভবন, সিঁড়ি, মিটার স্কেল হাতে মিতু, থামা ঘড়ি।",
+    "real_world_facts": [],
+    "simulation_values_note_bn": "বন্ধুর ভর, উচ্চতা ও সময় শেখার জন্য বানানো; ভার্চুয়াল ল্যাবে নিজের ভর ও মাপা উচ্চতা ব্যবহার করবে।",
+    "learning_objectives_bn": [
+      "শারীরিক ক্ষমতা P = mgh/t নির্ণয়",
+      "একই কাজ দ্রুত করলে ক্ষমতা বেশি — বোঝা"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C001"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F012"
+    ],
+    "previous_chapter_dependencies": [],
+    "asset_requirements_bn": [
+      "স্কুল ভবন ও সিঁড়ি",
+      "থামা ঘড়ি",
+      "বন্ধুদের চরিত্র"
+    ],
+    "godot_asset_ref": "res://missions/physics/ch04/sc06",
+    "difficulty_level": "basic",
+    "book_pages": [
+      120,
+      122
+    ],
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  }
+]

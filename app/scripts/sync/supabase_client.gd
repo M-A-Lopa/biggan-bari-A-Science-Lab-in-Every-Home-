@@ -13,8 +13,11 @@ signal session_expired
 signal sync_batch_completed(pushed: int, failed: int, remaining: int)
 ## Teacher mail or assignments changed (new copy from the server, or read marks).
 signal inbox_updated
+## Work done on another phone has been saved on this one.
+signal progress_downloaded
 signal _refresh_finished
 
+const ProgressDownload := preload("res://scripts/sync/progress_download.gd")
 const SYNC_MAX_RETRIES := 10
 ## How often a signed-in student's app sends waiting work and looks for teacher mail.
 const STUDENT_SYNC_SECONDS := 120.0
@@ -28,6 +31,9 @@ var cached_lab_reviews: Array = []
 var _flushing: bool = false
 var _refreshing: bool = false
 var _student_syncing: bool = false
+var _downloading: bool = false
+## Students whose saved work was already brought here since the app was last opened.
+var _downloaded: Dictionary = {}
 
 
 func _ready() -> void:
@@ -42,6 +48,7 @@ func _ready() -> void:
 func _notification(what: int) -> void:
 	# Back from another app: new mail may be waiting.
 	if what == NOTIFICATION_APPLICATION_RESUMED:
+		_downloaded.clear()
 		sync_student()
 
 
@@ -53,9 +60,23 @@ func sync_student() -> void:
 	if await ensure_fresh_session():
 		# The teacher may have marked (or taken back) guardian consent since the last login.
 		await fetch_my_profile()
+		await download_progress()
 		await flush_sync_queue()
 		await fetch_my_mail_and_assignments()
 	_student_syncing = false
+
+
+## Brings the student's saved work to this phone, once per login or app start.
+func download_progress() -> void:
+	var p: Dictionary = LocalDB.get_profile()
+	var user_id := str(p.get("user_id", ""))
+	if _downloading or _downloaded.has(user_id) or str(p.get("access_token", "")) == "" or str(p.get("role", "student")) != "student":
+		return
+	_downloading = true
+	if await ProgressDownload.new(self, user_id, str(p["access_token"])).run():
+		_downloaded[user_id] = true
+	_downloading = false
+	progress_downloaded.emit()
 
 
 ## Access tokens last about an hour. Renews one that has run out or is about to.
@@ -191,6 +212,7 @@ func _sign_up_internal(
 		expires_at = int(Time.get_unix_time_from_system()) + int(data.get("expires_in", 3600))
 
 	if user_id != "":
+		_clear_inbox()
 		LocalDB.upsert_profile({
 			"user_id": user_id,
 			"full_name": full_name.strip_edges(),
@@ -248,16 +270,20 @@ func sign_in_student(email: String, password: String) -> Dictionary:
 	var meta: Dictionary = user_obj.get("user_metadata", {})
 
 	# Another student signing in on this phone must not see the last one's mail.
-	if str(LocalDB.get_profile().get("user_id", "")) != user_id:
+	# Nor may they inherit that student's details or guardian consent.
+	var known: Dictionary = LocalDB.get_profile()
+	if str(known.get("user_id", "")) != user_id:
 		_clear_inbox()
+		known = {}
 	LocalDB.upsert_profile({
 		"user_id": user_id,
-		"full_name": str(meta.get("full_name", LocalDB.get_profile().get("full_name", ""))),
+		"full_name": str(meta.get("full_name", known.get("full_name", ""))),
 		"login_email": email.strip_edges(),
-		"guardian_contact": str(meta.get("guardian_contact", LocalDB.get_profile().get("guardian_contact", ""))),
-		"school_name": str(meta.get("school_name", LocalDB.get_profile().get("school_name", ""))),
-		"class_grade": int(meta.get("class_grade", LocalDB.get_profile().get("class_grade", 9))),
+		"guardian_contact": str(meta.get("guardian_contact", known.get("guardian_contact", ""))),
+		"school_name": str(meta.get("school_name", known.get("school_name", ""))),
+		"class_grade": int(meta.get("class_grade", known.get("class_grade", 9))),
 		"role": "student",
+		"consent_marked": int(known.get("consent_marked", 0)),
 		"access_token": access_token,
 		"refresh_token": refresh_token,
 		"token_expires_at": expires_at,
@@ -267,6 +293,8 @@ func sign_in_student(email: String, password: String) -> Dictionary:
 	is_online = true
 	online_state_changed.emit(true)
 	await fetch_my_profile()
+	_downloaded.erase(user_id)
+	await download_progress()
 	auth_completed.emit(true, "লগইন সফল হয়েছে!", false)
 	sync_student.call_deferred()
 	_schedule_background_flush()
@@ -374,6 +402,8 @@ func _refresh_session() -> bool:
 		_headers(),
 		{"refresh_token": refresh_token}
 	)
+	if str(LocalDB.get_profile().get("refresh_token", "")) != refresh_token:
+		return false  # signed out or switched account while waiting: drop the answer
 	if not res["ok"]:
 		var code := int(res.get("code", 0))
 		if code in [400, 401, 403]:
@@ -409,6 +439,8 @@ func fetch_my_profile() -> Dictionary:
 		return p
 	var url := SUPABASE_URL + "/rest/v1/profiles?id=eq." + user_id + "&select=id,full_name,login_email,guardian_contact,school_name,class_grade,role,consent_marked,privacy_accepted"
 	var res := await _http_json(HTTPClient.METHOD_GET, url, _headers(token))
+	if LocalDB.current_student_id() != user_id:
+		return LocalDB.get_profile()  # switched account while waiting: drop the answer
 	if res["ok"] and res["data"] is Array and res["data"].size() > 0:
 		var remote: Dictionary = res["data"][0]
 		LocalDB.upsert_profile({
@@ -566,15 +598,21 @@ func flush_sync_queue() -> Dictionary:
 		return {"ok": false, "pushed": 0, "failed": 0, "remaining": 0, "reason": "consent_not_marked"}
 
 	_flushing = true
+	if str(p.get("role", "student")) == "student":
+		ProgressDownload.queue_journey()
 	var events: Array = LocalDB.get_pending_sync_events(true)
+	if events.any(func(e): return str(e["event_type"]) in ["chapter_progress_updated", "mission_progress_updated"]):
+		if not await ProgressDownload.new(self, user_id, token).pull_chapters():
+			_flushing = false
+			return {"ok": false, "pushed": 0, "failed": 0, "remaining": events.size(), "reason": "offline"}
 	var pushed := 0
 	var failed := 0
 	var session_bad := false
 	for ev in events:
 		if int(ev.get("retry_count", 0)) >= SYNC_MAX_RETRIES:
 			continue
-		if str(ev.get("student_id", "")) not in ["", user_id]:
-			continue  # another student's work on this phone: keep it until they sign in again
+		if LocalDB.current_student_id() != user_id:
+			break  # switched account while sending
 		var res := await _dispatch_sync_event(ev, user_id, token)
 		var code := int(res.get("code", 0))
 		if res["ok"]:
@@ -737,7 +775,9 @@ func _push_assessment(payload: Dictionary, user_id: String, token: String) -> Di
 	return _normalize_insert_result(ans_res)
 
 
+## Sends the progress as it is now, not as it was when the event was queued.
 func _push_chapter_progress(payload: Dictionary, user_id: String, token: String) -> Dictionary:
+	payload = payload.merged(LocalDB.get_chapter_progress(str(payload.get("chapter_id", ""))), true)
 	var row := {
 		"student_id": user_id,
 		"chapter_id": str(payload.get("chapter_id", "")),
@@ -759,6 +799,9 @@ func _push_chapter_progress(payload: Dictionary, user_id: String, token: String)
 
 
 func _push_mission_progress(payload: Dictionary, user_id: String, token: String) -> Dictionary:
+	for row in LocalDB.get_all_mission_progress():
+		if str(row["scene_id"]) == str(payload.get("scene_id", "")):
+			payload = payload.merged(row, true)
 	var row := {
 		"student_id": user_id,
 		"scene_id": str(payload.get("scene_id", "")),

@@ -30,31 +30,6 @@ static func error_label_bn(error_category: String) -> String:
 	return ERROR_TITLE_BN.get(error_category, "পুনরায় চেষ্টা করো")
 
 
-static func get_progressive_hints(challenge: Dictionary, error_category: String, misconception_id: String = "") -> Array[String]:
-	var cl := _tree_node("ContentLoader")
-	var ch_id := str(challenge.get("challenge_id", ""))
-	var scene_id := str(challenge.get("scene_id", ""))
-	var chapter_id := ch_id.substr(0, 8) if ch_id.length() >= 8 else scene_id.substr(0, 8)
-
-	if cl != null and misconception_id != "" and error_category != "":
-		for b in cl.bot_by_chapter.get(chapter_id, []):
-			if str(b.get("misconception_id", "")) == misconception_id and str(b.get("category", "")) == error_category:
-				var b_hints: Array = b.get("hints_bn", [])
-				if b_hints.size() == 3:
-					return [str(b_hints[0]), str(b_hints[1]), str(b_hints[2])]
-
-	if cl != null:
-		var base_hints: Array[String] = cl.get_hints_for_challenge(ch_id)
-		if base_hints.size() == 3:
-			return base_hints
-
-	return [
-		str(challenge.get("hint_1_bn", "প্রশ্নে কী দেওয়া আছে এবং কী বের করতে হবে তা আলাদা করে দেখো।")),
-		str(challenge.get("hint_2_bn", "সংশ্লিষ্ট সূত্র ও এককগুলো মিলিয়ে নাও।")),
-		str(challenge.get("hint_3_bn", "একক ঠিক রেখে মানগুলো সূত্রে বসাও।")),
-	]
-
-
 static func get_concept_and_solution(challenge: Dictionary, verification: Dictionary) -> Dictionary:
 	var cl := _tree_node("ContentLoader")
 	var bu := _tree_node("BanglaUtils")

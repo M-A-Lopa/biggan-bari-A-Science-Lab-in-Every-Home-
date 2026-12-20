@@ -7,7 +7,18 @@ extends Node
 ## seamlessly on desktop while using real SQLite on Android.
 
 const DEFAULT_DB_PATH := "user://biggan_bari.db"
-const SCHEMA_VERSION := 1
+const SCHEMA_VERSION := 2
+const JOURNEY_SAVE := "user://scientist_journey.json"
+
+## Progress tables and the column that, with student_id, names a row. Several students may
+## share one phone, so every read and write below is for the signed-in student only.
+const STUDENT_TABLES := {
+	"chapter_progress": "chapter_id",
+	"mission_progress": "scene_id",
+	"experiment_progress": "experiment_id",
+	"student_misconceptions": "misconception_id",
+	"topic_revisions": "topic_id",
+}
 
 const SCHEMA_STATEMENTS := [
 	"""
@@ -37,7 +48,8 @@ const SCHEMA_STATEMENTS := [
 	""",
 	"""
 	CREATE TABLE IF NOT EXISTS chapter_progress (
-		chapter_id TEXT PRIMARY KEY,
+		student_id TEXT NOT NULL DEFAULT '',
+		chapter_id TEXT NOT NULL,
 		chapter_number INTEGER NOT NULL,
 		unlocked INTEGER NOT NULL DEFAULT 0,
 		mission_started INTEGER NOT NULL DEFAULT 0,
@@ -46,17 +58,20 @@ const SCHEMA_STATEMENTS := [
 		folafol_passed INTEGER NOT NULL DEFAULT 0,
 		best_score_pct REAL NOT NULL DEFAULT 0.0,
 		mastery_pct REAL NOT NULL DEFAULT 0.0,
-		updated_at TEXT NOT NULL DEFAULT ''
+		updated_at TEXT NOT NULL DEFAULT '',
+		PRIMARY KEY (student_id, chapter_id)
 	);
 	""",
 	"""
 	CREATE TABLE IF NOT EXISTS mission_progress (
-		scene_id TEXT PRIMARY KEY,
+		student_id TEXT NOT NULL DEFAULT '',
+		scene_id TEXT NOT NULL,
 		chapter_id TEXT NOT NULL,
 		completed INTEGER NOT NULL DEFAULT 0,
 		challenges_done INTEGER NOT NULL DEFAULT 0,
 		total_challenges INTEGER NOT NULL DEFAULT 0,
-		updated_at TEXT NOT NULL DEFAULT ''
+		updated_at TEXT NOT NULL DEFAULT '',
+		PRIMARY KEY (student_id, scene_id)
 	);
 	""",
 	"""
@@ -116,11 +131,13 @@ const SCHEMA_STATEMENTS := [
 	""",
 	"""
 	CREATE TABLE IF NOT EXISTS experiment_progress (
-		experiment_id TEXT PRIMARY KEY,
+		student_id TEXT NOT NULL DEFAULT '',
+		experiment_id TEXT NOT NULL,
 		chapter_id TEXT NOT NULL DEFAULT '',
 		status TEXT NOT NULL DEFAULT 'not_started',
 		completed INTEGER NOT NULL DEFAULT 0,
-		updated_at TEXT NOT NULL DEFAULT ''
+		updated_at TEXT NOT NULL DEFAULT '',
+		PRIMARY KEY (student_id, experiment_id)
 	);
 	""",
 	"""
@@ -148,20 +165,24 @@ const SCHEMA_STATEMENTS := [
 	""",
 	"""
 	CREATE TABLE IF NOT EXISTS student_misconceptions (
-		misconception_id TEXT PRIMARY KEY,
+		student_id TEXT NOT NULL DEFAULT '',
+		misconception_id TEXT NOT NULL,
 		status TEXT NOT NULL DEFAULT 'suspected',
 		occurrence_count INTEGER NOT NULL DEFAULT 1,
-		updated_at TEXT NOT NULL DEFAULT ''
+		updated_at TEXT NOT NULL DEFAULT '',
+		PRIMARY KEY (student_id, misconception_id)
 	);
 	""",
 	"""
 	CREATE TABLE IF NOT EXISTS topic_revisions (
-		topic_id TEXT PRIMARY KEY,
+		student_id TEXT NOT NULL DEFAULT '',
+		topic_id TEXT NOT NULL,
 		chapter_id TEXT NOT NULL DEFAULT '',
 		revised INTEGER NOT NULL DEFAULT 0,
 		revise_count INTEGER NOT NULL DEFAULT 0,
 		revised_at TEXT NOT NULL DEFAULT '',
-		updated_at TEXT NOT NULL DEFAULT ''
+		updated_at TEXT NOT NULL DEFAULT '',
+		PRIMARY KEY (student_id, topic_id)
 	);
 	""",
 	"""
@@ -214,6 +235,7 @@ func open_database(path: String = DEFAULT_DB_PATH) -> bool:
 				db = inst
 				storage_backend = "sqlite"
 				is_open = true
+				_migrate_sqlite_to_v2()
 				_ensure_sqlite_schema()
 				_seed_default_chapters()
 				return true
@@ -260,6 +282,7 @@ func _load_fallback_store() -> void:
 					_store["topic_revisions"] = {}
 				if not _store.has("ai_detections"):
 					_store["ai_detections"] = []
+				_migrate_fallback_to_v2()
 				return
 	_store = {
 		"schema_version": SCHEMA_VERSION,
@@ -300,8 +323,108 @@ func _ensure_sqlite_schema() -> void:
 	)
 
 
+## Version 1 kept one shared progress for the whole phone. Gives it to the student who made it.
+func _migrate_sqlite_to_v2() -> void:
+	var old_columns := {}
+	for table in STUDENT_TABLES:
+		if db.call("query", "PRAGMA table_info(%s);" % table):
+			var names: Array = db.get("query_result").map(func(c): return str(c["name"]))
+			if not names.is_empty() and not "student_id" in names:
+				old_columns[table] = names
+	if old_columns.is_empty():
+		return
+	var owner_id := ""
+	if db.call("query", "SELECT student_id FROM (SELECT student_id FROM attempts UNION ALL SELECT student_id FROM sync_queue) WHERE student_id <> '' GROUP BY student_id ORDER BY COUNT(*) DESC LIMIT 1;"):
+		var rows: Array = db.get("query_result")
+		if rows.size() > 0:
+			owner_id = str(rows[0]["student_id"])
+	if owner_id == "" and str(get_profile().get("role", "")) == "student":
+		owner_id = current_student_id()
+
+	var ok := bool(db.call("query", "BEGIN IMMEDIATE;"))
+	for table in old_columns:
+		ok = ok and bool(db.call("query", "ALTER TABLE %s RENAME TO %s_v1;" % [table, table]))
+	for sql in SCHEMA_STATEMENTS:
+		ok = ok and bool(db.call("query", sql))
+	for table in old_columns:
+		var cols := ", ".join(old_columns[table])
+		ok = ok and bool(db.call("query_with_bindings", "INSERT INTO %s (student_id, %s) SELECT ?, %s FROM %s_v1;" % [table, cols, cols, table], [owner_id]))
+		ok = ok and bool(db.call("query", "DROP TABLE %s_v1;" % table))
+	ok = ok and bool(db.call("query_with_bindings", "UPDATE app_cache SET cache_key = cache_key || '@' || ? WHERE cache_key = 'scientist_journey' OR cache_key LIKE 'last_folafol_qids_%';", [owner_id]))
+	ok = ok and bool(db.call("query", "COMMIT;"))
+	if not ok:
+		push_error("LocalDB: could not move progress to its student: " + str(db.get("error_message")))
+		db.call("query", "ROLLBACK;")
+		return
+	_give_journey_save_to(owner_id)
+
+
+func _migrate_fallback_to_v2() -> void:
+	if int(_store.get("schema_version", 1)) >= 2:
+		return
+	var counts := {}
+	for row in _store.get("attempts", []) + _store.get("sync_queue", []):
+		var sid := str(row.get("student_id", ""))
+		if sid != "":
+			counts[sid] = int(counts.get(sid, 0)) + 1
+	var owner_id := ""
+	for sid in counts:
+		if owner_id == "" or counts[sid] > counts[owner_id]:
+			owner_id = sid
+	var saved_profile: Dictionary = _store.get("profile", {})
+	if owner_id == "" and str(saved_profile.get("role", "")) == "student":
+		owner_id = str(saved_profile.get("user_id", ""))
+	for table in STUDENT_TABLES:
+		var moved := {}
+		for key in _store.get(table, {}):
+			var row: Dictionary = _store[table][key]
+			row["student_id"] = owner_id
+			moved[owner_id + "|" + str(key)] = row
+		_store[table] = moved
+	var cache: Dictionary = _store.get("app_cache", {})
+	for key in cache.keys():
+		if str(key) == "scientist_journey" or str(key).begins_with("last_folafol_qids_"):
+			cache[str(key) + "@" + owner_id] = cache[key]
+			cache.erase(key)
+	_store["schema_version"] = SCHEMA_VERSION
+	_save_fallback_store()
+	_give_journey_save_to(owner_id)
+
+
+## The Scientist Journey save is a file of its own. Test databases leave it alone.
+func _give_journey_save_to(owner_id: String) -> void:
+	if db_path != DEFAULT_DB_PATH or owner_id == "" or not FileAccess.file_exists(JOURNEY_SAVE):
+		return
+	var target := journey_save_path(owner_id)
+	if not FileAccess.file_exists(target):
+		DirAccess.rename_absolute(JOURNEY_SAVE, target)
+
+
+# --- Who is signed in ---
+
+func current_student_id() -> String:
+	return str(get_profile().get("user_id", ""))
+
+
+## Cache key for something that belongs to the signed-in person, not to the phone.
+func personal_key(cache_key: String) -> String:
+	return cache_key + "@" + current_student_id()
+
+
+func journey_save_path(student_id: String = current_student_id()) -> String:
+	return JOURNEY_SAVE if student_id == "" else JOURNEY_SAVE.replace(".json", "_" + student_id.validate_filename() + ".json")
+
+
+## Fallback store: the signed-in student's rows of one progress table.
+func _my_rows(table: String) -> Array:
+	var sid := current_student_id()
+	return _store.get(table, {}).values().filter(func(r): return str(r.get("student_id", "")) == sid).map(func(r): return r.duplicate(true))
+
+
+## Every student starts with Chapter 1 open.
 func _seed_default_chapters() -> void:
 	var now := _now_iso()
+	var sid := current_student_id()
 	var defaults := [
 		["PHY_CH01", 1, 1],
 		["PHY_CH02", 2, 0],
@@ -312,15 +435,16 @@ func _seed_default_chapters() -> void:
 		for row in defaults:
 			db.call(
 				"query_with_bindings",
-				"INSERT OR IGNORE INTO chapter_progress (chapter_id, chapter_number, unlocked, updated_at) VALUES (?, ?, ?, ?);",
-				[row[0], row[1], row[2], now]
+				"INSERT OR IGNORE INTO chapter_progress (student_id, chapter_id, chapter_number, unlocked, updated_at) VALUES (?, ?, ?, ?, ?);",
+				[sid, row[0], row[1], row[2], now]
 			)
 	else:
 		var cp: Dictionary = _store["chapter_progress"]
 		for row in defaults:
 			var ch_id: String = row[0]
-			if not cp.has(ch_id):
-				cp[ch_id] = {
+			if not cp.has(sid + "|" + ch_id):
+				cp[sid + "|" + ch_id] = {
+					"student_id": sid,
 					"chapter_id": ch_id,
 					"chapter_number": row[1],
 					"unlocked": row[2],
@@ -379,8 +503,9 @@ func upsert_profile(data: Dictionary) -> bool:
 		"created_at": created,
 		"updated_at": now,
 	}
+	var new_person := str(record["user_id"]) != str(existing.get("user_id", ""))
 	if storage_backend == "sqlite":
-		return bool(db.call(
+		var ok := bool(db.call(
 			"query_with_bindings",
 			"""
 			INSERT INTO profile (
@@ -411,8 +536,13 @@ func upsert_profile(data: Dictionary) -> bool:
 				record["created_at"], record["updated_at"],
 			]
 		))
+		if ok and new_person:
+			_seed_default_chapters()
+		return ok
 	_store["profile"] = record
 	_save_fallback_store()
+	if new_person:
+		_seed_default_chapters()
 	return true
 
 
@@ -452,12 +582,10 @@ func get_all_chapter_progress() -> Array:
 	if not is_open:
 		return []
 	if storage_backend == "sqlite":
-		if not db.call("query", "SELECT * FROM chapter_progress ORDER BY chapter_number ASC;"):
+		if not db.call("query_with_bindings", "SELECT * FROM chapter_progress WHERE student_id = ? ORDER BY chapter_number ASC;", [current_student_id()]):
 			return []
 		return db.get("query_result").duplicate(true)
-	var out: Array = []
-	for ch in _store["chapter_progress"].values():
-		out.append(ch.duplicate(true))
+	var out := _my_rows("chapter_progress")
 	out.sort_custom(func(a, b): return int(a["chapter_number"]) < int(b["chapter_number"]))
 	return out
 
@@ -466,20 +594,23 @@ func get_chapter_progress(chapter_id: String) -> Dictionary:
 	if not is_open:
 		return {}
 	if storage_backend == "sqlite":
-		if not db.call("query_with_bindings", "SELECT * FROM chapter_progress WHERE chapter_id = ? LIMIT 1;", [chapter_id]):
+		if not db.call("query_with_bindings", "SELECT * FROM chapter_progress WHERE student_id = ? AND chapter_id = ? LIMIT 1;", [current_student_id(), chapter_id]):
 			return {}
 		var res: Array = db.get("query_result")
 		return res[0] if res.size() > 0 else {}
-	return _store["chapter_progress"].get(chapter_id, {}).duplicate(true)
+	return _store["chapter_progress"].get(current_student_id() + "|" + chapter_id, {}).duplicate(true)
 
 
-func update_chapter_progress(chapter_id: String, fields: Dictionary) -> bool:
+## queue = false for progress that came from the server.
+func update_chapter_progress(chapter_id: String, fields: Dictionary, queue: bool = true) -> bool:
 	if not is_open:
 		return false
 	var current := get_chapter_progress(chapter_id)
 	if current.is_empty():
 		return false
+	var sid := current_student_id()
 	var updated := {
+		"student_id": sid,
 		"chapter_id": chapter_id,
 		"chapter_number": int(current["chapter_number"]),
 		"unlocked": int(fields.get("unlocked", current["unlocked"])),
@@ -499,20 +630,21 @@ func update_chapter_progress(chapter_id: String, fields: Dictionary) -> bool:
 				unlocked = ?, mission_started = ?, mission_completed = ?,
 				current_scene_order = ?, folafol_passed = ?, best_score_pct = ?,
 				mastery_pct = ?, updated_at = ?
-			WHERE chapter_id = ?;
+			WHERE student_id = ? AND chapter_id = ?;
 			""",
 			[
 				updated["unlocked"], updated["mission_started"], updated["mission_completed"],
 				updated["current_scene_order"], updated["folafol_passed"], updated["best_score_pct"],
-				updated["mastery_pct"], updated["updated_at"], chapter_id,
+				updated["mastery_pct"], updated["updated_at"], sid, chapter_id,
 			]
 		))
-		if ok:
+		if ok and queue:
 			_enqueue_chapter_progress_sync(chapter_id, updated)
 		return ok
-	_store["chapter_progress"][chapter_id] = updated
+	_store["chapter_progress"][sid + "|" + chapter_id] = updated
 	_save_fallback_store()
-	_enqueue_chapter_progress_sync(chapter_id, updated)
+	if queue:
+		_enqueue_chapter_progress_sync(chapter_id, updated)
 	return true
 
 
@@ -529,29 +661,31 @@ func _enqueue_chapter_progress_sync(chapter_id: String, updated: Dictionary) -> 
 	})
 
 
-func upsert_mission_scene_progress(scene_id: String, chapter_id: String, completed: bool, challenges_done: int, total_challenges: int) -> bool:
+func upsert_mission_scene_progress(scene_id: String, chapter_id: String, completed: bool, challenges_done: int, total_challenges: int, queue: bool = true) -> bool:
 	if not is_open:
 		return false
 	var now := _now_iso()
+	var sid := current_student_id()
 	if storage_backend == "sqlite":
 		var ok := bool(db.call(
 			"query_with_bindings",
 			"""
-			INSERT INTO mission_progress (scene_id, chapter_id, completed, challenges_done, total_challenges, updated_at)
-			VALUES (?, ?, ?, ?, ?, ?)
-			ON CONFLICT(scene_id) DO UPDATE SET
+			INSERT INTO mission_progress (student_id, scene_id, chapter_id, completed, challenges_done, total_challenges, updated_at)
+			VALUES (?, ?, ?, ?, ?, ?, ?)
+			ON CONFLICT(student_id, scene_id) DO UPDATE SET
 				completed = MAX(mission_progress.completed, excluded.completed),
 				challenges_done = MAX(mission_progress.challenges_done, excluded.challenges_done),
 				total_challenges = excluded.total_challenges,
 				updated_at = excluded.updated_at;
 			""",
-			[scene_id, chapter_id, 1 if completed else 0, challenges_done, total_challenges, now]
+			[sid, scene_id, chapter_id, 1 if completed else 0, challenges_done, total_challenges, now]
 		))
-		if ok:
+		if ok and queue:
 			_enqueue_mission_progress_sync(scene_id, chapter_id, completed, challenges_done, total_challenges, now)
 		return ok
-	var prev: Dictionary = _store["mission_progress"].get(scene_id, {})
-	_store["mission_progress"][scene_id] = {
+	var prev: Dictionary = _store["mission_progress"].get(sid + "|" + scene_id, {})
+	_store["mission_progress"][sid + "|" + scene_id] = {
+		"student_id": sid,
 		"scene_id": scene_id,
 		"chapter_id": chapter_id,
 		"completed": max(int(prev.get("completed", 0)), 1 if completed else 0),
@@ -560,7 +694,8 @@ func upsert_mission_scene_progress(scene_id: String, chapter_id: String, complet
 		"updated_at": now,
 	}
 	_save_fallback_store()
-	_enqueue_mission_progress_sync(scene_id, chapter_id, completed, challenges_done, total_challenges, now)
+	if queue:
+		_enqueue_mission_progress_sync(scene_id, chapter_id, completed, challenges_done, total_challenges, now)
 	return true
 
 
@@ -720,29 +855,32 @@ func record_error(entry: Dictionary) -> String:
 func get_errors(chapter_id: String = "", error_category: String = "") -> Array:
 	if not is_open:
 		return []
+	var sid := current_student_id()
 	if storage_backend == "sqlite":
-		var clauses: Array[String] = []
-		var bindings: Array = []
+		var clauses: Array[String] = ["student_id = ?"]
+		var bindings: Array = [sid]
 		if chapter_id != "":
 			clauses.append("chapter_id = ?")
 			bindings.append(chapter_id)
 		if error_category != "":
 			clauses.append("error_category = ?")
 			bindings.append(error_category)
-		var where_sql := (" WHERE " + " AND ".join(clauses)) if clauses.size() > 0 else ""
-		var sql := "SELECT * FROM errors" + where_sql + " ORDER BY id DESC;"
+		var where_sql := " WHERE " + " AND ".join(clauses)
+		var sql := "SELECT * FROM errors" + where_sql + " ORDER BY created_at DESC, id DESC;"
 		if not db.call("query_with_bindings", sql, bindings):
 			return []
 		return db.get("query_result").duplicate(true)
 
 	var out: Array = []
 	for e in _store["errors"]:
+		if str(e.get("student_id", "")) != sid:
+			continue
 		if chapter_id != "" and str(e["chapter_id"]) != chapter_id:
 			continue
 		if error_category != "" and str(e["error_category"]) != error_category:
 			continue
 		out.append(e.duplicate(true))
-	out.reverse()
+	out.sort_custom(func(a, b): return [str(a["created_at"]), int(a["id"])] > [str(b["created_at"]), int(b["id"])])
 	return out
 
 
@@ -805,6 +943,7 @@ func enqueue_sync_event(event_type: String, activity_id: String, payload: Dictio
 	return uuid
 
 
+## Only the signed-in student's waiting work. Everyone else's stays until they sign in again.
 func get_pending_sync_events(require_consent: bool = true) -> Array:
 	if not is_open:
 		return []
@@ -812,13 +951,14 @@ func get_pending_sync_events(require_consent: bool = true) -> Array:
 		var profile := get_profile()
 		if int(profile.get("consent_marked", 0)) != 1:
 			return []
+	var sid := current_student_id()
 	if storage_backend == "sqlite":
-		if not db.call("query", "SELECT * FROM sync_queue WHERE sync_status IN ('pending', 'failed') ORDER BY id ASC;"):
+		if not db.call("query_with_bindings", "SELECT * FROM sync_queue WHERE student_id = ? AND sync_status IN ('pending', 'failed') ORDER BY id ASC;", [sid]):
 			return []
 		return db.get("query_result").duplicate(true)
 	var out: Array = []
 	for s in _store["sync_queue"]:
-		if str(s["sync_status"]) in ["pending", "failed"]:
+		if str(s.get("student_id", "")) == sid and str(s["sync_status"]) in ["pending", "failed"]:
 			out.append(s.duplicate(true))
 	return out
 
@@ -948,16 +1088,18 @@ func upsert_experiment_progress(experiment_id: String, chapter_id: String, statu
 		return false
 	var now := _now_iso()
 	var comp_int := 1 if completed else 0
+	var sid := current_student_id()
 	if storage_backend == "sqlite":
 		return bool(db.call(
 			"query_with_bindings",
-			"INSERT INTO experiment_progress (experiment_id, chapter_id, status, completed, updated_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(experiment_id) DO UPDATE SET status = excluded.status, completed = MAX(experiment_progress.completed, excluded.completed), updated_at = excluded.updated_at;",
-			[experiment_id, chapter_id, status, comp_int, now]
+			"INSERT INTO experiment_progress (student_id, experiment_id, chapter_id, status, completed, updated_at) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(student_id, experiment_id) DO UPDATE SET status = excluded.status, completed = MAX(experiment_progress.completed, excluded.completed), updated_at = excluded.updated_at;",
+			[sid, experiment_id, chapter_id, status, comp_int, now]
 		))
 	if not _store.has("experiment_progress"):
 		_store["experiment_progress"] = {}
-	var prev: Dictionary = _store["experiment_progress"].get(experiment_id, {})
-	_store["experiment_progress"][experiment_id] = {
+	var prev: Dictionary = _store["experiment_progress"].get(sid + "|" + experiment_id, {})
+	_store["experiment_progress"][sid + "|" + experiment_id] = {
+		"student_id": sid,
 		"experiment_id": experiment_id,
 		"chapter_id": chapter_id,
 		"status": status,
@@ -972,7 +1114,7 @@ func get_experiment_progress(experiment_id: String) -> Dictionary:
 	if not is_open:
 		return {}
 	if storage_backend == "sqlite":
-		if not db.call("query_with_bindings", "SELECT experiment_id, chapter_id, status, completed, updated_at FROM experiment_progress WHERE experiment_id = ? LIMIT 1;", [experiment_id]):
+		if not db.call("query_with_bindings", "SELECT experiment_id, chapter_id, status, completed, updated_at FROM experiment_progress WHERE student_id = ? AND experiment_id = ? LIMIT 1;", [current_student_id(), experiment_id]):
 			return {}
 		var rows: Array = db.get("query_result")
 		if rows.is_empty():
@@ -980,20 +1122,19 @@ func get_experiment_progress(experiment_id: String) -> Dictionary:
 		var r: Dictionary = rows[0]
 		r["completed"] = bool(int(r.get("completed", 0)))
 		return r
-	var store_map: Dictionary = _store.get("experiment_progress", {})
-	return store_map.get(experiment_id, {}).duplicate(true) if store_map.has(experiment_id) else {}
+	return _store.get("experiment_progress", {}).get(current_student_id() + "|" + experiment_id, {}).duplicate(true)
 
 
 func get_completed_experiments_count() -> int:
 	if not is_open:
 		return 0
 	if storage_backend == "sqlite":
-		if not db.call("query", "SELECT COUNT(*) AS cnt FROM experiment_progress WHERE completed = 1;"):
+		if not db.call("query_with_bindings", "SELECT COUNT(*) AS cnt FROM experiment_progress WHERE student_id = ? AND completed = 1;", [current_student_id()]):
 			return 0
 		var res: Array = db.get("query_result")
 		return int(res[0].get("cnt", 0)) if res.size() > 0 else 0
 	var count := 0
-	for row in _store.get("experiment_progress", {}).values():
+	for row in _my_rows("experiment_progress"):
 		if int(row.get("completed", 0)) == 1:
 			count += 1
 	return count
@@ -1122,15 +1263,18 @@ func save_assessment_result(summary: Dictionary) -> Dictionary:
 func get_assessment_attempts(chapter_id: String = "") -> Array:
 	if not is_open:
 		return []
+	var sid := current_student_id()
 	if storage_backend == "sqlite":
 		if chapter_id != "":
-			if not db.call("query_with_bindings", "SELECT * FROM assessment_attempts WHERE chapter_id = ? ORDER BY id DESC;", [chapter_id]):
+			if not db.call("query_with_bindings", "SELECT * FROM assessment_attempts WHERE student_id = ? AND chapter_id = ? ORDER BY id DESC;", [sid, chapter_id]):
 				return []
-		elif not db.call("query", "SELECT * FROM assessment_attempts ORDER BY id DESC;"):
+		elif not db.call("query_with_bindings", "SELECT * FROM assessment_attempts WHERE student_id = ? ORDER BY id DESC;", [sid]):
 			return []
 		return db.get("query_result").duplicate(true)
 	var out: Array = []
 	for row in _store.get("assessment_attempts", []):
+		if str(row.get("student_id", "")) != sid:
+			continue
 		if chapter_id != "" and str(row.get("chapter_id", "")) != chapter_id:
 			continue
 		out.append(row.duplicate(true))
@@ -1142,19 +1286,20 @@ func record_misconception_observation(misconception_id: String, resolved: bool =
 	if not is_open or misconception_id == "":
 		return ""
 	var now := _now_iso()
+	var sid := current_student_id()
 	var prev_status := ""
 	var prev_count := 0
 	if storage_backend == "sqlite":
-		if db.call("query_with_bindings", "SELECT status, occurrence_count FROM student_misconceptions WHERE misconception_id = ? LIMIT 1;", [misconception_id]):
+		if db.call("query_with_bindings", "SELECT status, occurrence_count FROM student_misconceptions WHERE student_id = ? AND misconception_id = ? LIMIT 1;", [sid, misconception_id]):
 			var res: Array = db.get("query_result")
 			if res.size() > 0:
 				prev_status = str(res[0].get("status", ""))
 				prev_count = int(res[0].get("occurrence_count", 0))
 	else:
 		var m_map: Dictionary = _store.get("student_misconceptions", {})
-		if m_map.has(misconception_id):
-			prev_status = str(m_map[misconception_id].get("status", ""))
-			prev_count = int(m_map[misconception_id].get("occurrence_count", 0))
+		var prev: Dictionary = m_map.get(sid + "|" + misconception_id, {})
+		prev_status = str(prev.get("status", ""))
+		prev_count = int(prev.get("occurrence_count", 0))
 
 	var new_count := prev_count if resolved else (prev_count + 1)
 	var new_status := prev_status
@@ -1172,13 +1317,14 @@ func record_misconception_observation(misconception_id: String, resolved: bool =
 	if storage_backend == "sqlite":
 		db.call(
 			"query_with_bindings",
-			"INSERT INTO student_misconceptions (misconception_id, status, occurrence_count, updated_at) VALUES (?, ?, ?, ?) ON CONFLICT(misconception_id) DO UPDATE SET status = excluded.status, occurrence_count = excluded.occurrence_count, updated_at = excluded.updated_at;",
-			[misconception_id, new_status, new_count, now]
+			"INSERT INTO student_misconceptions (student_id, misconception_id, status, occurrence_count, updated_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(student_id, misconception_id) DO UPDATE SET status = excluded.status, occurrence_count = excluded.occurrence_count, updated_at = excluded.updated_at;",
+			[sid, misconception_id, new_status, new_count, now]
 		)
 	else:
 		if not _store.has("student_misconceptions"):
 			_store["student_misconceptions"] = {}
-		_store["student_misconceptions"][misconception_id] = {
+		_store["student_misconceptions"][sid + "|" + misconception_id] = {
+			"student_id": sid,
 			"misconception_id": misconception_id,
 			"status": new_status,
 			"occurrence_count": new_count,
@@ -1233,11 +1379,12 @@ func record_ai_detection(text: String, context: Dictionary, found: Dictionary) -
 func get_ai_detections() -> Array:
 	if not is_open:
 		return []
+	var sid := current_student_id()
 	if storage_backend == "sqlite":
-		if not db.call("query", "SELECT * FROM ai_detections ORDER BY rowid DESC;"):
+		if not db.call("query_with_bindings", "SELECT * FROM ai_detections WHERE student_id = ? ORDER BY created_at DESC, rowid DESC;", [sid]):
 			return []
 		return db.get("query_result").duplicate(true)
-	var out: Array = _store["ai_detections"].duplicate(true)
+	var out: Array = _store["ai_detections"].filter(func(d): return str(d.get("student_id", "")) == sid).duplicate(true)
 	out.reverse()
 	return out
 
@@ -1246,13 +1393,84 @@ func get_student_misconceptions() -> Array:
 	if not is_open:
 		return []
 	if storage_backend == "sqlite":
-		if not db.call("query", "SELECT * FROM student_misconceptions ORDER BY updated_at DESC;"):
+		if not db.call("query_with_bindings", "SELECT * FROM student_misconceptions WHERE student_id = ? ORDER BY updated_at DESC;", [current_student_id()]):
 			return []
 		return db.get("query_result").duplicate(true)
-	var out: Array = []
-	for v in _store.get("student_misconceptions", {}).values():
-		out.append(v.duplicate(true))
-	return out
+	return _my_rows("student_misconceptions")
+
+
+# --- Work that came from the server (see progress_download.gd) ---
+
+## Server times ("2026-12-18T12:39:46.1+00:00") in the form this database uses.
+static func _local_time(server_time: String) -> String:
+	return server_time.left(19).replace("T", " ") + "Z"
+
+
+## Adds mistakes this phone does not have yet. Returns the ids of the new ones.
+func add_server_errors(rows: Array) -> Array:
+	return _add_server_rows("errors", "error_uuid", rows, ["error_uuid", "attempt_uuid", "activity_id", "chapter_id",
+		"concept_id", "student_answer", "accepted_answer", "error_category", "misconception_id", "explanation_bn"], {"reviewed": 0, "synced": 1})
+
+
+func add_server_detections(rows: Array) -> Array:
+	return _add_server_rows("ai_detections", "detection_uuid", rows, ["detection_uuid", "source", "activity_id", "chapter_id",
+		"input_text", "status", "misconception_id", "error_category", "concept_id", "reasoning_label", "confidence", "model_version", "answer_correct"], {})
+
+
+func _add_server_rows(table: String, id_column: String, rows: Array, columns: Array, extra: Dictionary) -> Array:
+	var added: Array = []
+	if not is_open or rows.is_empty():
+		return added
+	var known := {}
+	var sid := current_student_id()
+	if storage_backend == "sqlite":
+		db.call("query", "SELECT %s FROM %s;" % [id_column, table])
+		for r in db.get("query_result"):
+			known[str(r[id_column])] = true
+	else:
+		for r in _store[table]:
+			known[str(r[id_column])] = true
+	for server_row in rows:
+		var id := str(server_row[id_column])
+		if known.has(id):
+			continue
+		var row := extra.duplicate()
+		for c in columns:
+			var v: Variant = server_row.get(c)
+			row[c] = v if v != null or c == "answer_correct" else ""
+		if row.get("answer_correct") is bool:
+			row["answer_correct"] = 1 if row["answer_correct"] else 0
+		row["student_id"] = sid
+		row["created_at"] = _local_time(str(server_row["created_at"]))
+		if storage_backend == "sqlite":
+			if not db.call("insert_row", table, row):
+				push_error("LocalDB: could not save a downloaded row: " + str(db.get("error_message")))
+				continue
+		else:
+			if _store["next_id"].has(table):
+				row["id"] = int(_store["next_id"][table])
+				_store["next_id"][table] = row["id"] + 1
+			_store[table].append(row)
+		known[id] = true
+		added.append(id)
+	if storage_backend != "sqlite":
+		_save_fallback_store()
+	return added
+
+
+## p: the payload of a "topic_revised" event.
+func save_server_topic(p: Dictionary) -> void:
+	var at := str(p.get("client_updated_at", ""))
+	var revised := bool(p.get("revised", false))
+	_save_topic_row({
+		"student_id": current_student_id(),
+		"topic_id": str(p["topic_id"]),
+		"chapter_id": str(p.get("chapter_id", "")),
+		"revised": 1 if revised else 0,
+		"revise_count": int(p.get("revise_count", 0)),
+		"revised_at": at if revised else "",
+		"updated_at": at,
+	})
 
 
 # --- Mission scene progress (read) ---
@@ -1261,13 +1479,10 @@ func get_all_mission_progress() -> Array:
 	if not is_open:
 		return []
 	if storage_backend == "sqlite":
-		if not db.call("query", "SELECT * FROM mission_progress;"):
+		if not db.call("query_with_bindings", "SELECT * FROM mission_progress WHERE student_id = ?;", [current_student_id()]):
 			return []
 		return db.get("query_result").duplicate(true)
-	var out: Array = []
-	for v in _store.get("mission_progress", {}).values():
-		out.append(v.duplicate(true))
-	return out
+	return _my_rows("mission_progress")
 
 
 # --- Revision tracker (পুনরায় শেখা) ---
@@ -1280,12 +1495,12 @@ func get_topic_revisions() -> Dictionary:
 	if not is_open:
 		return out
 	if storage_backend == "sqlite":
-		if db.call("query", "SELECT * FROM topic_revisions;"):
+		if db.call("query_with_bindings", "SELECT * FROM topic_revisions WHERE student_id = ?;", [current_student_id()]):
 			for row in db.get("query_result"):
 				out[str(row["topic_id"])] = row.duplicate(true)
 		return out
-	for k in _store.get("topic_revisions", {}).keys():
-		out[str(k)] = _store["topic_revisions"][k].duplicate(true)
+	for row in _my_rows("topic_revisions"):
+		out[str(row["topic_id"])] = row
 	return out
 
 
@@ -1301,7 +1516,9 @@ func set_topic_revised(topic_id: String, chapter_id: String, error_uuids: Array,
 		count += 1
 	else:
 		count = maxi(0, count - 1)
+	var sid := current_student_id()
 	var row := {
+		"student_id": sid,
 		"topic_id": topic_id,
 		"chapter_id": chapter_id,
 		"revised": 1 if revised else 0,
@@ -1311,19 +1528,8 @@ func set_topic_revised(topic_id: String, chapter_id: String, error_uuids: Array,
 	}
 	for uuid in error_uuids:
 		mark_error_reviewed(str(uuid), revised)
-	if storage_backend == "sqlite":
-		var ok := bool(db.call(
-			"query_with_bindings",
-			"INSERT INTO topic_revisions (topic_id, chapter_id, revised, revise_count, revised_at, updated_at) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(topic_id) DO UPDATE SET chapter_id = excluded.chapter_id, revised = excluded.revised, revise_count = excluded.revise_count, revised_at = excluded.revised_at, updated_at = excluded.updated_at;",
-			[topic_id, chapter_id, row["revised"], count, row["revised_at"], now]
-		))
-		if not ok:
-			return false
-	else:
-		if not _store.has("topic_revisions"):
-			_store["topic_revisions"] = {}
-		_store["topic_revisions"][topic_id] = row
-		_save_fallback_store()
+	if not _save_topic_row(row):
+		return false
 	# No table needed on Supabase: unknown event types go to sync_events (jsonb payload).
 	enqueue_sync_event("topic_revised", topic_id, {
 		"topic_id": topic_id,
@@ -1336,12 +1542,26 @@ func set_topic_revised(topic_id: String, chapter_id: String, error_uuids: Array,
 	return true
 
 
+func _save_topic_row(row: Dictionary) -> bool:
+	if storage_backend == "sqlite":
+		return bool(db.call(
+			"query_with_bindings",
+			"INSERT INTO topic_revisions (student_id, topic_id, chapter_id, revised, revise_count, revised_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(student_id, topic_id) DO UPDATE SET chapter_id = excluded.chapter_id, revised = excluded.revised, revise_count = excluded.revise_count, revised_at = excluded.revised_at, updated_at = excluded.updated_at;",
+			[row["student_id"], row["topic_id"], row["chapter_id"], row["revised"], row["revise_count"], row["revised_at"], row["updated_at"]]
+		))
+	if not _store.has("topic_revisions"):
+		_store["topic_revisions"] = {}
+	_store["topic_revisions"][row["student_id"] + "|" + row["topic_id"]] = row
+	_save_fallback_store()
+	return true
+
+
 # --- Scientist Journey milestones ---
 ## The journey itself is not built yet (roadmap step 12). Its scenes should call
 ## mark_journey_milestone() when a part is finished; the progress page reads this.
 
 func get_journey_completed() -> Array:
-	var v: Variant = get_cache_json("scientist_journey", {})
+	var v: Variant = get_cache_json(personal_key("scientist_journey"), {})
 	if v is Dictionary:
 		var done: Variant = v.get("completed", [])
 		if done is Array:
@@ -1354,4 +1574,4 @@ func mark_journey_milestone(milestone_id: String) -> bool:
 	if milestone_id in done:
 		return true
 	done.append(milestone_id)
-	return set_cache_json("scientist_journey", {"completed": done, "updated_at": _now_iso()})
+	return set_cache_json(personal_key("scientist_journey"), {"completed": done, "updated_at": _now_iso()})

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · ভুলের খাতা</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+#stage { background: #7A4A26 repeating-linear-gradient(0deg, #8A5A30 0 38px, #7A4A26 38px 41px); }
+.book { position: absolute; left: 12px; right: 12px; top: 70px; bottom: 92px; border-radius: 6px 14px 14px 6px; border: 3px solid #3B2A1E; background: #FFFDF5 repeating-linear-gradient(180deg, transparent 0 25px, #B9D3EA 25px 26px); box-shadow: -6px 0 0 #2E5FA8, -6px 3px 0 #3B2A1E, 0 4px 0 #3B2A1E; overflow: hidden; display: flex; flex-direction: column; }
+.book::before { content: ''; position: absolute; left: 34px; top: 0; bottom: 0; width: 2px; background: #F2A0A0; }
+.head { padding: 8px 10px 6px 44px; display: flex; align-items: center; gap: 8px; }
+.head h1 { margin: 0; font-size: 22px; line-height: 1.1; font-weight: 800; color: #B4441F; }
+.head .sub { font-size: 11.5px; font-weight: 700; color: #2E7D32; }
+.pdf { margin-left: auto; height: 34px; border-radius: 10px; border: 2.5px solid #3B2A1E; background: #F7E7C4; font-weight: 800; font-size: 14px; padding: 0 10px; cursor: pointer; box-shadow: 0 3px 0 #3B2A1E; display: flex; align-items: center; gap: 4px; color: #3B2A1E; }
+.quiz { margin: 2px 10px 6px 44px; border-radius: 12px; padding: 7px 10px; display: flex; align-items: center; gap: 8px; }
+.quiz b { font-size: 15px; display: block; line-height: 1.2; }
+.quiz span { font-size: 12px; font-weight: 700; }
+.tabs { display: flex; gap: 6px; padding: 0 10px 6px 44px; }
+.tab { height: 30px; border-radius: 15px; border: 2.5px solid #3B2A1E; background: #F7E7C4; font-weight: 800; font-size: 13px; padding: 0 10px; cursor: pointer; color: #3B2A1E; }
+.tab[aria-pressed="true"] { background: #FFC93C; }
+.list { flex: 1; overflow-y: auto; padding: 0 10px 10px 44px; display: flex; flex-direction: column; gap: 8px; }
+.entry { border-radius: 10px; border: 2.5px solid #3B2A1E; background: rgba(255,253,245,0.92); padding: 6px 9px 8px; box-shadow: 0 3px 0 #3B2A1E; font-size: 13.5px; font-weight: 600; line-height: 1.4; }
+.entry .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; }
+.tag { border-radius: 8px; padding: 0 7px; font-size: 12px; font-weight: 800; border: 2px solid #3B2A1E; }
+.date { font-size: 12px; font-weight: 700; }
+.k { font-weight: 800; }
+.fix { color: #2E7D32; }
+.retry { margin-top: 6px; display: inline-flex; height: 32px; align-items: center; border-radius: 9px; border: 2.5px solid #3B2A1E; background: #E2553A; padding: 0 10px; font-weight: 800; font-size: 13px; text-decoration: none; box-shadow: inset 0 -4px 0 #B8432C, 0 3px 0 #3B2A1E; }
+.done { margin-top: 4px; color: #2E7D32; font-weight: 800; }
+@media print {
+  body { background: #FFFFFF; overflow: visible; }
+  .frame { position: static; display: block; }
+  .stage-box { width: auto !important; height: auto !important; }
+  #stage { position: static; transform: none !important; width: auto; height: auto; box-shadow: none; background: #FFFFFF; }
+  .hotbar, .topbar, .quiz, .tabs, .pdf, .retry { display: none !important; }
+  .book { position: static; box-shadow: none; border: 0; background: #FFFFFF; }
+  .book::before { display: none; }
+  .list { overflow: visible; padding: 0; }
+  .head { padding-left: 0; }
+}
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage">
+  <div class="topbar">
+    <a href="index.html" class="wood back" aria-label="মানচিত্রে ফিরে যাও"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#3B2A1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5 L8 12 L15 19" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <div class="plank title"><b>আমার খাতা</b><small>প্রতিটা ভুল এখানে, কারণ আর সমাধানসহ</small></div>
+  </div>
+
+  <div class="book">
+    <div class="head">
+      <div><h1>ভুলের খাতা</h1><div class="sub">✓ ফোনে সংরক্ষিত · ইন্টারনেট লাগবে না</div></div>
+      <button type="button" class="pdf" onclick="window.print()" aria-label="খাতা PDF হিসেবে নামাও"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M12 3 V15 M7 10 L12 15 L17 10 M4 20 H20" fill="none" stroke="#3B2A1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>PDF</button>
+    </div>
+    <div class="wood quiz">
+      <div class="ol" style="flex:1"><b>এই সপ্তাহে ভুল ঠিক করো</b><span>তোমার নিজের ভুল থেকে ৫টি প্রশ্ন · ১০ মিনিট</span></div>
+      <a href="result.html" class="big-btn gold" style="width:auto;height:40px;padding:0 14px;font-size:15px;color:#3B2A1E">শুরু</a>
+    </div>
+    <div class="tabs" role="group" aria-label="বিষয় বাছাই">
+      <button type="button" class="tab" data-f="all" aria-pressed="true">সব (২)</button>
+      <button type="button" class="tab" data-f="phy" aria-pressed="false">পদার্থ</button>
+      <button type="button" class="tab" data-f="chem" aria-pressed="false">রসায়ন</button>
+      
+    </div>
+    <div class="list">
+      <div class="entry" data-s="chem">
+        <div class="top"><span class="tag" style="background:#FFE3D9">রসায়ন অ. ৬ · সীমাবদ্ধ বিক্রিয়ক</span><span class="date">৩ ডিসেম্বর</span></div>
+        <div><span class="k">যা করেছিলাম:</span> দুটো গ্যাসই একসাথে বাড়িয়েছিলাম</div>
+        <div><span class="k">ভুল ধারণা:</span> সব বেশি দিলে বেশি ইউরিয়া হবে</div>
+        <div class="fix"><span class="k">সঠিক ধারণা:</span> যেটা আগে শেষ হয়, উৎপাদন সেটাই ঠিক করে</div>
+        <a class="retry ol" href="factory.html">আবার চেষ্টা: ঘোড়াশাল</a>
+      </div>
+      <div class="entry" data-s="phy">
+        <div class="top"><span class="tag" style="background:#DDEBFA">পদার্থ · দোলক</span><span class="date">৩ ডিসেম্বর</span></div>
+        <div><span class="k">যা করেছিলাম:</span> ভেবেছিলাম ভারী বল দ্রুত দুলবে</div>
+        <div><span class="k">ভুল ধারণা:</span> দোলনকাল বলের ভরের উপর নির্ভর করে</div>
+        <div class="fix"><span class="k">সঠিক ধারণা:</span> দোলনকাল শুধু সুতার দৈর্ঘ্যের উপর নির্ভর করে: T = 2π√(L/g)</div>
+        <a class="retry ol" href="lab.html">আবার চেষ্টা: ল্যাবে যাও</a>
+      </div>
+      
+      
+      </div>
+    </div>
+  </div>
+
+  <nav class="wood hotbar" aria-label="প্রধান মেনু">
+    <a href="index.html" class="slot"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><path d="M3 6 L10 3 L18 6 L25 3 V22 L18 25 L10 22 L3 25 Z" fill="#F7E7C4" stroke="#3B2A1E" stroke-width="2" stroke-linejoin="round"/><path d="M10 3 V22 M18 6 V25" stroke="#3B2A1E" stroke-width="1.6"/><path d="M5 15 Q9 11 13 15 T22 13" fill="none" stroke="#3F98BF" stroke-width="2.2"/></svg><span>মানচিত্র</span></a>
+    <a href="lab.html" class="slot"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M9 2h6v6l5 9a3 3 0 0 1-2.6 4.5H6.6A3 3 0 0 1 4 17l5-9z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 15h11l1.2 2.2a1.6 1.6 0 0 1-1.4 2.3H6.7a1.6 1.6 0 0 1-1.4-2.3z" fill="#5DBB46"/></svg><span>ল্যাব</span></a>
+    <div class="slot on" aria-current="page"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 0 1 3 3v14H7a3 3 0 0 1-3-3z" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8"/><path d="M8 9h6M8 13h4" stroke="#E2553A" stroke-width="2" stroke-linecap="round"/></svg><span>ভুলের খাতা</span></div>
+    <a href="journey.html" class="slot"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5" fill="#E8B48A" stroke="#3B2A1E" stroke-width="1.8"/><path d="M3.5 21c1.5-4.5 4.5-6.5 8.5-6.5s7 2 8.5 6.5z" fill="#2FA7A0" stroke="#3B2A1E" stroke-width="1.8" stroke-linejoin="round"/></svg><span>বিজ্ঞানী</span></a>
+    <a href="teacher.html" class="slot"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="1.8"/><path d="M6 8h8M6 11h11M6 14h6" stroke="#1F7A74" stroke-width="1.9" stroke-linecap="round"/><path d="M8 20h8" stroke="#3B2A1E" stroke-width="2" stroke-linecap="round"/></svg><span>শিক্ষক</span></a>
+  </nav>
+</div></div></div>
+<script src="assets/js/stage.js"></script>
+<script>
+document.querySelectorAll('.tab').forEach(function (t) {
+  t.onclick = function () {
+    document.querySelectorAll('.tab').forEach(function (o) { o.setAttribute('aria-pressed', 'false'); });
+    t.setAttribute('aria-pressed', 'true');
+    var f = t.dataset.f;
+    document.querySelectorAll('.entry').forEach(function (e) { e.style.display = (f === 'all' || e.dataset.s === f) ? '' : 'none'; });
+  };
+});
+</script>
+</body>
+</html>

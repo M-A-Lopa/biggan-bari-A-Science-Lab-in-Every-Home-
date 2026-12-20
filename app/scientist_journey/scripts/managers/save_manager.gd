@@ -1,7 +1,8 @@
 extends Node
 ## Saves the player's progress on the phone. Writes a temporary file first, so a crash cannot spoil the save.
 
-var path := "user://scientist_journey.json"
+## Each student on a shared phone has a save of their own.
+var path: String = LocalDB.journey_save_path()
 
 
 func load_game() -> Dictionary:

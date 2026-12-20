@@ -1,0 +1,1913 @@
+[
+  {
+    "ladder_id": "PHY_CH01_CH001_191",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH001",
+    "wrong_value": "191",
+    "misconception_id": "",
+    "hints_bn": [
+      "41টা স্প্যানের প্রতিটাই 150 m। এগুলো পরপর বসালে 150 কয়বার আসবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH001_6000",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH001",
+    "wrong_value": "6000",
+    "misconception_id": "",
+    "hints_bn": [
+      "প্রশ্নে স্প্যান কয়টা বলা আছে, আরেকবার দেখো। খুঁটির সংখ্যা আর স্প্যানের সংখ্যা এক নয়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH002_6150000",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH002",
+    "wrong_value": "6150000",
+    "misconception_id": "",
+    "hints_bn": [
+      "6150 মিটার পথ হেঁটে যাওয়া যায়। তোমার উত্তর কি তার চেয়ে অনেক বড় পথ বোঝাচ্ছে না?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH002_61.5",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH002",
+    "wrong_value": "61.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "কিলো মানে কি 100, নাকি আরও বেশি? 1 কিলোগ্রামে কত গ্রাম, মনে করো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH003_ক",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH003",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "এই সারির সময়ের এককটা দেখো। স্টপওয়াচ কোন একক ধরে গোনে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH003_গ",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH003",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "এই সারির ভরের এককটা দেখো। চালের বস্তার গায়ে ভরের কোন একক লেখা থাকে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH004_10",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH004",
+    "wrong_value": "10",
+    "misconception_id": "",
+    "hints_bn": [
+      "ভার্নিয়ার দিয়ে 1 mm এর চেয়েও ছোট অংশ মাপা হয়। 10 mm কি ছোট অংশ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH004_1",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH004",
+    "wrong_value": "1",
+    "misconception_id": "",
+    "hints_bn": [
+      "1 mm তো প্রধান স্কেলের এক ঘর। ভার্নিয়ারের 10টি ভাগ তুমি কোথায় কাজে লাগালে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH005_31",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH005",
+    "wrong_value": "31",
+    "misconception_id": "",
+    "hints_bn": [
+      "প্রতিটি দাগ 0.1 mm বোঝালে 7টা দাগ মিলে কি 7 mm হতে পারে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH005_24.07",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH005",
+    "wrong_value": "24.07",
+    "misconception_id": "",
+    "hints_bn": [
+      "তোমার ধাপগুলো ঠিক আছে। শুধু 7 × 0.1 গুণটায় দশমিকের ঘর আবার গুনে দেখো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH006_ক",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH006",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "একই তক্তা তিন জায়গায় মাপলে তিনটা মাপ কি হুবহু এক হবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH007_1",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH007",
+    "wrong_value": "1",
+    "misconception_id": "",
+    "hints_bn": [
+      "1 mm হলো পুরো এক পাকের হিসাব। প্রশ্নটা এক পাক নিয়ে, নাকি এক ঘর নিয়ে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH007_100",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH007",
+    "wrong_value": "100",
+    "misconception_id": "",
+    "hints_bn": [
+      "পুরো এক পাকে স্ক্রু এগোয় মাত্র 1 mm। তাহলে এক ঘর ঘোরালে কি 100 mm এগোতে পারে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH008_45",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH008",
+    "wrong_value": "45",
+    "misconception_id": "",
+    "hints_bn": [
+      "একটা পাত কি 45 mm, মানে প্রায় তিন আঙুল পুরু হয়? 42 সংখ্যাটা mm, নাকি ঘরের নম্বর?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH008_3.042",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH008",
+    "wrong_value": "3.042",
+    "misconception_id": "",
+    "hints_bn": [
+      "ধাপ ঠিক আছে। 42 × 0.01 করলে দশমিকের পরে কয়টা ঘর থাকে, আবার গুনে দেখো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH009_0.0342",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH009",
+    "wrong_value": "0.0342",
+    "misconception_id": "",
+    "hints_bn": [
+      "সেন্টি আর মিলি কি গুলিয়ে গেল? মিলি মানে কত ভাগের এক ভাগ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH009_3420",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH009",
+    "wrong_value": "3420",
+    "misconception_id": "",
+    "hints_bn": [
+      "3420 m মানে কয়েক কিলোমিটার! একটা পাত কি এত পুরু হতে পারে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH010_0.025",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH010",
+    "wrong_value": "0.025",
+    "misconception_id": "",
+    "hints_bn": [
+      "ভাগটা ঠিক করেছ। প্রশ্নে শতকরা চেয়েছে, সেই শেষ ধাপটা বাকি।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH010_40",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH010",
+    "wrong_value": "40",
+    "misconception_id": "",
+    "hints_bn": [
+      "ত্রুটি তো মাপের ছোট একটা অংশ। ভাগে কোনটা উপরে রাখলে ছোট মান আসবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH011_2.5",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH011",
+    "wrong_value": "2.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "2.5% হলো বাহুর ত্রুটি। ক্ষেত্রফল বের করতে বাহু কয়বার গুণ হয়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH011_4.94",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH011",
+    "wrong_value": "4.94",
+    "misconception_id": "",
+    "hints_bn": [
+      "তুমি ছোট বাহুটা ধরেছ। প্রশ্নে কোন ক্ষেত্রফল চেয়েছে, সর্বোচ্চ না সর্বনিম্ন?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH012_ক",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH012",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "স্ক্রু-গেইজের ফাঁকে বড়জোর একটা তার বা পাত ঢোকে। পুকুর কি ঢুকবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_CH012_ঘ",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH012",
+    "wrong_value": "ঘ",
+    "misconception_id": "",
+    "hints_bn": [
+      "থামা ঘড়ি কী মাপে, দূরত্ব না সময়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH001_2010",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH001",
+    "wrong_value": "2010",
+    "misconception_id": "",
+    "hints_bn": [
+      "1 km যেতে 100 মিটারের দৌড় কয়বার দিতে হয়? তাহলে 1 km এ কত মিটার?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH001_0.0201",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH001",
+    "wrong_value": "0.0201",
+    "misconception_id": "",
+    "hints_bn": [
+      "20 km এর বেশি লম্বা লাইন কি 1 মিটারের চেয়েও ছোট হতে পারে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH002_গ",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH002",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "10⁶ মানে দশ লাখ। 1 কিলোগ্রামে কি দশ লাখ গ্রাম?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH002_ঘ",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH002",
+    "wrong_value": "ঘ",
+    "misconception_id": "",
+    "hints_bn": [
+      "10⁻³ মানে হাজার ভাগের এক ভাগ, মানে ছোট করা। কিলো কি ছোট করে, না বড় করে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH003_0.5025",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH003",
+    "wrong_value": "0.5025",
+    "misconception_id": "",
+    "hints_bn": [
+      "তোমার উত্তরটা আসলে km/min এককে এসেছে। প্রশ্নে কোন একক চেয়েছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH003_502.5",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH003",
+    "wrong_value": "502.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "দূরত্ব ঠিক বদলেছ। এবার সময়টা দেখো, ওটা কি এখনো মিনিটে আছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH003_27.78",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH003",
+    "wrong_value": "27.78",
+    "misconception_id": "",
+    "hints_bn": [
+      "100 km/h হলো সবচেয়ে বেশি বেগ। পুরো পথটা কি ট্রেন ওই বেগেই চলেছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH004_গ",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH004",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "দশটা সংখ্যার গড় কি কখনো সবচেয়ে বড় সংখ্যাটার চেয়েও বেশি হয়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH005_3.5",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH005",
+    "wrong_value": "3.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "3.5 সংখ্যাটার সাথে কোন একক ছিল? উত্তর চাওয়া হয়েছে m/s² এককে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH005_12.6",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH005",
+    "wrong_value": "12.6",
+    "misconception_id": "",
+    "hints_bn": [
+      "1 m/s মানে 3.6 km/h। তাহলে km/h থেকে m/s এ গেলে সংখ্যাটা বাড়বে, না কমবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH006_0.06",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH006",
+    "wrong_value": "0.06",
+    "misconception_id": "",
+    "hints_bn": [
+      "0.06 এসেছে km/min এককে। পথটা মিটারে আর সময়টা সেকেন্ডে নিলে কী হয়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH006_0.5",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH006",
+    "wrong_value": "0.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "শাপলা সত্যি কতটা পথ হেঁটেছে: সোজা 0.6 km, নাকি আঁকাবাঁকা পুরো পথটা?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH007_1",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH007",
+    "wrong_value": "1",
+    "misconception_id": "",
+    "hints_bn": [
+      "1.2 km হলো হাঁটা পথ। গড় বেগে লাগে বাড়ি থেকে স্কুলের সোজা দূরত্ব, সেটা কত?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH007_0.03",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH007",
+    "wrong_value": "0.03",
+    "misconception_id": "",
+    "hints_bn": [
+      "0.03 এসেছে km/min এককে। পথ আর সময়, দুটোর এককই কি বদলেছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH008_গ",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH008",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "2.4 km হলো সারাদিনের মোট হাঁটা পথ। দিনের শেষে শাপলা শুরুর জায়গা থেকে কত দূরে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH008_খ",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH008",
+    "wrong_value": "খ",
+    "misconception_id": "",
+    "hints_bn": [
+      "1.2 km তো শুধু একবার যাওয়ার পথ। বিকেলে শাপলা কোথায় ফিরল?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH009_0.048",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH009",
+    "wrong_value": "0.048",
+    "misconception_id": "",
+    "hints_bn": [
+      "ভাগটা ঠিক, তবে ফলটা ঘণ্টায় এসেছে। প্রশ্নে সময় কোন এককে চেয়েছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH009_480",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH009",
+    "wrong_value": "480",
+    "misconception_id": "",
+    "hints_bn": [
+      "480 মিনিট মানে 8 ঘণ্টা! 4.8 km সেতু পার হতে ট্রেনের কি এত সময় লাগে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH010_80",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH010",
+    "wrong_value": "80",
+    "misconception_id": "",
+    "hints_bn": [
+      "তুমি বেগের পার্থক্য পেয়েছ। প্রশ্নে চেয়েছে সময়ের পার্থক্য।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH010_27.12",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH010",
+    "wrong_value": "27.12",
+    "misconception_id": "",
+    "hints_bn": [
+      "30 মিনিট সংখ্যাটা বাস্তবের সময়। শুধু 4.8 km চলতে 20 km/h বেগে কত সময় লাগে, আগে সেটা বের করো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH011_1.44",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH011",
+    "wrong_value": "1.44",
+    "misconception_id": "",
+    "hints_bn": [
+      "72 সংখ্যাটা কি m/s এককে আছে, নাকি km/h এ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH011_2.5",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH011",
+    "wrong_value": "2.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "ত্বরণ মানে প্রতি সেকেন্ডে বেগ কত বাড়ে। ভাগে কোনটা উপরে থাকবে, বেগ না সময়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH012_10",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH012",
+    "wrong_value": "10",
+    "misconception_id": "",
+    "hints_bn": [
+      "সূত্রে সময়ের ওপর একটা বর্গ আছে। তুমি কি 50 কে একবারই নিয়েছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH012_1000",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH012",
+    "wrong_value": "1000",
+    "misconception_id": "",
+    "hints_bn": [
+      "প্রায় হয়ে গেছে! সূত্রের ½ অংশটা কি বসিয়েছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH013_98",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH013",
+    "wrong_value": "98",
+    "misconception_id": "",
+    "hints_bn": [
+      "98 হলো v² এর মান। প্রশ্নে চেয়েছে v, তাহলে কোন ধাপটা বাকি?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH013_49",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH013",
+    "wrong_value": "49",
+    "misconception_id": "",
+    "hints_bn": [
+      "49 এসেছে 9.8 × 5 থেকে। v² এর সূত্রে এর সাথে আর কোন সংখ্যা গুণ হয়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH014_20",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH014",
+    "wrong_value": "20",
+    "misconception_id": "",
+    "hints_bn": [
+      "তুমি 196 কে শুধু g দিয়ে ভাগ করেছ। সূত্রে নিচে g এর সাথে আর কী আছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH014_0.71",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH014",
+    "wrong_value": "0.71",
+    "misconception_id": "",
+    "hints_bn": [
+      "14 m/s বেগে ছোড়া বল কি 1 মিটারও উঠবে না? সূত্রে উপরে u আছে, নাকি u এর বর্গ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH015_ক",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH015",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "ত্বরণ সত্যিই শূন্য হলে বলটা কি আবার নিচে নামতে পারত?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_CH015_ঘ",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH015",
+    "wrong_value": "ঘ",
+    "misconception_id": "",
+    "hints_bn": [
+      "পৃথিবী বলটাকে কোন দিকে টানে, উপরে না নিচে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH001_54",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH001",
+    "wrong_value": "54",
+    "misconception_id": "",
+    "hints_bn": [
+      "54 লেখা আছে km/h এককে, প্রশ্নে চেয়েছে m/s। একক বদলালে কি সংখ্যা একই থাকে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH001_194.4",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH001",
+    "wrong_value": "194.4",
+    "misconception_id": "",
+    "hints_bn": [
+      "194 m/s মানে এক সেকেন্ডে প্রায় দুইটা ফুটবল মাঠ পার! বাস কি এত জোরে চলে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH002_150",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH002",
+    "wrong_value": "150",
+    "misconception_id": "",
+    "hints_bn": [
+      "10 সেকেন্ডে বেগ বেড়েছে 15 m/s। তাহলে 1 সেকেন্ডে কি তার চেয়ে বেশি বাড়বে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH002_1.5 m/s",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH002",
+    "wrong_value": "1.5 m/s",
+    "misconception_id": "",
+    "hints_bn": [
+      "সংখ্যাটা ঠিক আছে! বেগকে আবার সেকেন্ড দিয়ে ভাগ করলে এককটা কী দাঁড়ায়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH003_ক",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH003",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "দেয়ালে জোরে ঘুষি দিলে হাতেও ব্যথা লাগে। দেয়াল কি তাহলে হাতকে কম বল দিল?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH003_ঘ",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH003",
+    "wrong_value": "ঘ",
+    "misconception_id": "",
+    "hints_bn": [
+      "ধাক্কার পরে ট্রাকের সামনেও তো টোল পড়ে। সেই বলটা দিল কে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH004_288000",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH004",
+    "wrong_value": "288000",
+    "misconception_id": "",
+    "hints_bn": [
+      "36 সংখ্যাটা km/h এককে। ভরবেগের একক kg m/s, তাহলে বেগ কোন এককে বসবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH004_400000",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH004",
+    "wrong_value": "400000",
+    "misconception_id": "",
+    "hints_bn": [
+      "½ আর বর্গ কোন রাশির সূত্রে থাকে? ভরবেগের সূত্রে কি ওগুলো আছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH005_2",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH005",
+    "wrong_value": "2",
+    "misconception_id": "",
+    "hints_bn": [
+      "বেগ দ্বিগুণ হয়েছে, ঠিক। গতিশক্তির সূত্রে v এর মাথায় কোন ঘাত আছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH006_5",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH006",
+    "wrong_value": "5",
+    "misconception_id": "",
+    "hints_bn": [
+      "5 এসেছে ভর ÷ বল থেকে। F = ma থেকে a একা রাখলে কোনটা উপরে থাকে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH006_0.2 m/s",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH006",
+    "wrong_value": "0.2 m/s",
+    "misconception_id": "",
+    "hints_bn": [
+      "সংখ্যাটা ঠিক! কিন্তু m/s তো বেগের একক। লব্ধি বল থেকে যে রাশিটা পাই, তার একক কী?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH007_ক",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH007",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "গল্পে তো দুটোই এগোচ্ছে। তাহলে বল দুটো কি একই জিনিসের ওপর কাজ করছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH007_গ",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH007",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "টাগবোট টানছে বলে কি তার বল বেশি? তৃতীয় সূত্রে দুই বলের মান নিয়ে কী বলা আছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH007_ঘ",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH007",
+    "wrong_value": "ঘ",
+    "misconception_id": "",
+    "hints_bn": [
+      "ভারী বার্জের বল সত্যিই বেশি হলে দুটো কোন দিকে যেত, সামনে না পেছনে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH008_0.5",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH008",
+    "wrong_value": "0.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "500 N তো শ্রমিকদের ঠেলা। চাকা গড়ানোর বাধাটা কি হিসাবে ধরেছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH008_0.696",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH008",
+    "wrong_value": "0.696",
+    "misconception_id": "",
+    "hints_bn": [
+      "বাধা কি ঠেলাকে সাহায্য করে, নাকি আটকায়? তাহলে যোগ হবে, না বিয়োগ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH009_9.6",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH009",
+    "wrong_value": "9.6",
+    "misconception_id": "",
+    "hints_bn": [
+      "বলটা কি হাত থেকে ফিরে গেছে, নাকি থেমে গেছে? শেষ বেগটা তাহলে কত?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH009_0",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH009",
+    "wrong_value": "0",
+    "misconception_id": "",
+    "hints_bn": [
+      "থামার আগে বলটার কি ভরবেগ ছিল? থামার পরে সেটা কত হলো?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH010_0.096",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH010",
+    "wrong_value": "0.096",
+    "misconception_id": "",
+    "hints_bn": [
+      "বল যত কম সময়ে থামে, হাতে তত বেশি লাগে। সময় দিয়ে গুণ করলে কি তা-ই আসে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH010_24",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH010",
+    "wrong_value": "24",
+    "misconception_id": "",
+    "hints_bn": [
+      "ভাগ করাটা ঠিক। কিন্তু 0.02 আর 0.2 এক নয়, দশমিকের ঘর আবার দেখো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH011_ক",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH011",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "ভরবেগের পরিবর্তন একই, ঠিক। কিন্তু সেটা ঘটতে কি আগের সমান সময় লাগল?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH011_গ",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH011",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "হাত পেছনে টেনে ক্যাচ ধরলে ব্যথা কি বেশি লাগে, নাকি কম?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH012_20",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH012",
+    "wrong_value": "20",
+    "misconception_id": "",
+    "hints_bn": [
+      "50 হলো kg, নিউটন নয়। পাটাতন বস্তাটাকে কত নিউটন বলে ঠেলে রাখে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH012_19.6",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH012",
+    "wrong_value": "19.6",
+    "misconception_id": "",
+    "hints_bn": [
+      "সূত্র ঠিক আছে। আগে 0.4 × 50 করো, তারপর 9.8 দিয়ে গুণ করে দশমিক মিলিয়ে নাও।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH013_ক",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH013",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "পিচ্ছিল কাদায় পা দিলে পা জমে থাকে, নাকি পিছলে যায়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH013_ঘ",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH013",
+    "wrong_value": "ঘ",
+    "misconception_id": "",
+    "hints_bn": [
+      "কাদায় দাঁড়ালে কি তোমার ওজন কমে যায়? পৃথিবীর টান কি রাস্তা দেখে বদলায়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH014_ক",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH014",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "সাইকেলের চেইনে তেল দিই কেন, ঘর্ষণ বাড়াতে না কমাতে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH014_গ",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH014",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "জুতার তলার খাঁজ ক্ষয়ে গেলে জুতা বেশি পিছলায়, না কম?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH015_-5",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH015",
+    "wrong_value": "-5",
+    "misconception_id": "",
+    "hints_bn": [
+      "মানটা ঠিক, চিহ্নটা দেখো। গ্যাস যায় নিচে, তাহলে রকেট যাবে কোন দিকে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH015_600",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH015",
+    "wrong_value": "600",
+    "misconception_id": "",
+    "hints_bn": [
+      "600 হলো গ্যাসের ভরবেগ। রকেটের বেগ পেতে রকেটের কোন রাশিটা লাগবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH016_ক",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH016",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "প্রশ্নেই বলা আছে, সেখানে বাতাস নেই। রকেট তাহলে কাকে ধাক্কা দিচ্ছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_CH016_গ",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH016",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "মহাকর্ষ শূন্য হলে চাঁদ পৃথিবীকে ঘিরে ঘুরত কেন?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH001_25",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH001",
+    "wrong_value": "25",
+    "misconception_id": "",
+    "hints_bn": [
+      "একই ত্বরণে ভারী বস্তা টানতে বল বেশি লাগে, না কম? ভাগ করলে কি তা মেলে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH001_490",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH001",
+    "wrong_value": "490",
+    "misconception_id": "",
+    "hints_bn": [
+      "490 N হলো বস্তার ওজন, নিচের দিকে। প্রশ্নটা সামনের দিকে টানার বল নিয়ে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH002_64800",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH002",
+    "wrong_value": "64800",
+    "misconception_id": "",
+    "hints_bn": [
+      "নৌকা কি এক সেকেন্ডে 64 কিলোমিটার যেতে পারে? 3600 দিয়ে গুণ হবে, না ভাগ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH002_18000",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH002",
+    "wrong_value": "18000",
+    "misconception_id": "",
+    "hints_bn": [
+      "km কে m করেছ, দারুণ। কিন্তু 18000 মিটার যেতে সময় লাগে এক ঘণ্টা, নাকি এক সেকেন্ড?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH003_50",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH003",
+    "wrong_value": "50",
+    "misconception_id": "",
+    "hints_bn": [
+      "10 W মানে প্রতি সেকেন্ডে 10 J। 5 ঘণ্টায় কত সেকেন্ড, সেটা কি ধরেছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH003_2",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH003",
+    "wrong_value": "2",
+    "misconception_id": "",
+    "hints_bn": [
+      "বাতি যত বেশি সময় জ্বলে, শক্তি তত বেশি লাগে। ভাগ করলে কি তা-ই আসে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH004_666.67",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH004",
+    "wrong_value": "666.67",
+    "misconception_id": "",
+    "hints_bn": [
+      "প্যানেল পায় 500 J, দেয় 75 J। সে কি যা পায় তার চেয়ে বেশি দিচ্ছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH004_85",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH004",
+    "wrong_value": "85",
+    "misconception_id": "",
+    "hints_bn": [
+      "এটা হলো যেটুকু নষ্ট হলো তার হিসাব। প্রশ্নে চেয়েছে যেটুকু কাজে লাগল।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH005_0.26",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH005",
+    "wrong_value": "0.26",
+    "misconception_id": "",
+    "hints_bn": [
+      "এটা এক রাতের খরচ। প্রশ্নে কত দিনের হিসাব চেয়েছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH005_1.5",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH005",
+    "wrong_value": "1.5",
+    "misconception_id": "",
+    "hints_bn": [
+      "1.5 হলো মোট kWh। টাকার হিসাব পেতে আর কোন সংখ্যাটা লাগবে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH006_30",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH006",
+    "wrong_value": "30",
+    "misconception_id": "",
+    "hints_bn": [
+      "1 kg পানির ওজন কি 1 N? ভর থেকে ওজন পেতে কী দিয়ে গুণ করতে হয়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH006_3.06",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH006",
+    "wrong_value": "3.06",
+    "misconception_id": "",
+    "hints_bn": [
+      "বিভব শক্তির সূত্রে g কি গুণ হয়, নাকি ভাগ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH007_588",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH007",
+    "wrong_value": "588",
+    "misconception_id": "",
+    "hints_bn": [
+      "588 হলো v² এর মান। v পেতে আর কোন ধাপ বাকি?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH007_17.15",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH007",
+    "wrong_value": "17.15",
+    "misconception_id": "",
+    "hints_bn": [
+      "½mv² = mgh থেকে v² একা রাখলে gh এর সাথে আর কোন সংখ্যা আসে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH008_ঘ",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH008",
+    "wrong_value": "ঘ",
+    "misconception_id": "",
+    "hints_bn": [
+      "বাঁধের পানি শুরুতে স্থির, নাকি চলছে? আর টারবাইন ঘুরলে যে তাপ আর শব্দ হয়, সেটা এল কোথা থেকে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH008_খ",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH008",
+    "wrong_value": "খ",
+    "misconception_id": "",
+    "hints_bn": [
+      "কাপ্তাইয়ে কি কিছু পোড়ানো হয়, নাকি পানি উঁচু থেকে নামে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH009_350",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH009",
+    "wrong_value": "350",
+    "misconception_id": "",
+    "hints_bn": [
+      "MW হলো প্রতি সেকেন্ডের হিসাব। এক ঘণ্টায় কত সেকেন্ড?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH009_1.26e6",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH009",
+    "wrong_value": "1.26e6",
+    "misconception_id": "",
+    "hints_bn": [
+      "সময়ের গুণ ঠিক আছে। 'মেগা' মানে কত, সেটা কি বসিয়েছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH010_3e5",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH010",
+    "wrong_value": "3e5",
+    "misconception_id": "",
+    "hints_bn": [
+      "সূত্রে c এর মাথায় একটা ছোট 2 আছে। সেটা কি ধরেছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH010_9e16",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH010",
+    "wrong_value": "9e16",
+    "misconception_id": "",
+    "hints_bn": [
+      "1 g কি 1 kg এর সমান? SI এককে ভর কীভাবে লেখা হয়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH011_ক",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH011",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "MW বলে প্রতি সেকেন্ডের হিসাব। সারা জীবনের মোট শক্তি কি সেটা দিয়ে বোঝানো যায়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH011_গ",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH011",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "ওয়াট দিয়ে কি কাজ মাপা হয়? কাজের এককটা কী, মনে করো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH012_10000",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH012",
+    "wrong_value": "10000",
+    "misconception_id": "",
+    "hints_bn": [
+      "500 kg পানির ওজন কত নিউটন? ভরকেই কি সরাসরি বল ধরে ফেলেছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH012_4900",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH012",
+    "wrong_value": "4900",
+    "misconception_id": "",
+    "hints_bn": [
+      "4900 N হলো পানির ওজন। সেই পানি কত উঁচুতে উঠল, সেটা হিসাবে কোথায়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH013_13720000",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH013",
+    "wrong_value": "13720000",
+    "misconception_id": "",
+    "hints_bn": [
+      "140 সেকেন্ডের পুরো কাজটা জানো। এক সেকেন্ডের কাজ কি তার চেয়ে বেশি হবে, না কম?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH013_11.67",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH013",
+    "wrong_value": "11.67",
+    "misconception_id": "",
+    "hints_bn": [
+      "140 তো আগে থেকেই সেকেন্ডে আছে। একক বদলানোর দরকার আছে কি?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH014_142.86",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH014",
+    "wrong_value": "142.86",
+    "misconception_id": "",
+    "hints_bn": [
+      "মোটর কি 1000 W নিয়ে তার চেয়ে বেশি কাজ দিতে পারে? ভাগে কোনটা উপরে রেখেছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH014_30",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH014",
+    "wrong_value": "30",
+    "misconception_id": "",
+    "hints_bn": [
+      "এটা হলো যা অপচয় হলো। প্রশ্নে চেয়েছে যা কাজে লাগল।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH015_1176",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH015",
+    "wrong_value": "1176",
+    "misconception_id": "",
+    "hints_bn": [
+      "1176 J হলো রনির পুরো কাজ। ক্ষমতা জানতে কত সময়ে করল, সেটাও লাগবে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH015_20",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH015",
+    "wrong_value": "20",
+    "misconception_id": "",
+    "hints_bn": [
+      "রনির ভর 40 kg। সিঁড়িতে সে নিজের ওজন তোলে, সেটা কত নিউটন?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH016_গ",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH016",
+    "wrong_value": "গ",
+    "misconception_id": "",
+    "hints_bn": [
+      "একই বই ধীরে তাকে তুললে কি কাজ বেশি হয়? বইটা তো একই উঁচুতেই উঠল।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_CH016_ক",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH016",
+    "wrong_value": "ক",
+    "misconception_id": "",
+    "hints_bn": [
+      "দুজনের ভর সমান, উঠেছেও সমান উঁচুতে। তাহলে দৌড়ালে কি কাজ দ্বিগুণ হয়?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M001",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M001",
+    "hints_bn": [
+      "বেগের একক কয়েক রকম হতে পারে। মাত্রাও কি কয়েক রকম হয়?",
+      "একক হলো মাপার মাপকাঠি, আর মাত্রা বলে কোন মৌলিক রাশি কত ঘাতে আছে। তোমার উত্তরটা কোনটা?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M002",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M002",
+    "hints_bn": [
+      "স্প্রিং নিক্তি পৃথিবীর টান মাপে। সেটা ভর, নাকি ওজন?",
+      "ভর মাপি কেজিতে, সব জায়গায় একই থাকে। ওজন একটা বল, মাপি নিউটনে, আর W = mg।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M003",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M003",
+    "hints_bn": [
+      "ভার্নিয়ারের দাগের নম্বর আর মিলিমিটার কি এক জিনিস?",
+      "দাগের নম্বরকে আগে ভার্নিয়ার ধ্রুবক দিয়ে গুণ করতে হয়, তারপর প্রধান স্কেলের পাঠের সাথে যোগ।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M004",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M004",
+    "hints_bn": [
+      "ভার্নিয়ার ধ্রুবক প্রধান স্কেলের এক ঘরের চেয়ে ছোট হওয়ার কথা। তোমারটা কি ছোট?",
+      "ভার্নিয়ার ধ্রুবক = প্রধান স্কেলের এক ঘর ÷ ভার্নিয়ারের ভাগসংখ্যা। গুণ নয়, ভাগ।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M005",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M005",
+    "hints_bn": [
+      "পিচ হলো এক পাকের হিসাব, ন্যূনাঙ্ক হলো এক ঘরের হিসাব। তুমি কোনটা লিখেছ?",
+      "এক পাকে স্ক্রু যতটা এগোয়, তাকে বৃত্তাকার স্কেলের ঘরসংখ্যা দিয়ে ভাগ করলে ন্যূনাঙ্ক পাবে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M006",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M006",
+    "hints_bn": [
+      "বর্গ এককে দৈর্ঘ্য কয়বার থাকে? তাহলে উপসর্গটা কয়বার বদলাতে হবে?",
+      "বর্গ এককে উপসর্গের মান দুবার গুণ হয়, ঘন এককে তিনবার।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M007",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M007",
+    "hints_bn": [
+      "যন্ত্রের সবচেয়ে ছোট দাগের চেয়েও ছোট অংশ কি নিশ্চিত হয়ে বলা যায়?",
+      "সব মাপেই একটু অনিশ্চয়তা থাকে। সেটা কমাতে একবার মাপব, নাকি কয়েকবার?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M008",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M008",
+    "hints_bn": [
+      "ক্ষেত্রফলে দুটো বাহু গুণ হয়। তাহলে ত্রুটি কি একবারই ঢোকে?",
+      "আগে সবচেয়ে বড় ক্ষেত্রফল বের করো, সেখান থেকে মাপা ক্ষেত্রফল বাদ দাও, তারপর মাপা ক্ষেত্রফল দিয়ে ভাগ।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M009",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M009",
+    "hints_bn": [
+      "বৃত্তাকার স্কেলের এক ঘর কি পুরো এক মিলিমিটার?",
+      "বৃত্তাকার স্কেলের ঘরের সংখ্যাকে ন্যূনাঙ্ক দিয়ে গুণ করলে তবেই mm পাওয়া যায়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH01_M010",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH01_M010",
+    "hints_bn": [
+      "বড় এককে লিখলে সংখ্যাটা ছোট হবে, না বড়?",
+      "ছোট একক থেকে বড় এককে গেলে ভাগ, বড় থেকে ছোট এককে গেলে গুণ। তুমি কোন দিকে যাচ্ছ?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M001",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M001",
+    "hints_bn": [
+      "পুরো পথের দৈর্ঘ্য, নাকি শুরু থেকে শেষের সোজা দূরত্ব: প্রশ্নে কোনটা লাগবে?",
+      "দ্রুতিতে লাগে দূরত্ব, মানে পুরো পথ। বেগে লাগে সরণ, মানে শুরু থেকে শেষের সোজা তীর।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M002",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M002",
+    "hints_bn": [
+      "বাঁকা পথে দ্রুতি এক থাকলেও আর কী বদলাতে পারে?",
+      "বেগের মান আর দিক দুটোই আছে। দিক বদলালেই বেগ বদলায়, আর বেগ বদলালে ত্বরণ থাকে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M003",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M003",
+    "hints_bn": [
+      "বেগ শূন্য মানে বস্তু ওই মুহূর্তে থেমেছে। কিন্তু বেগের বদলানো কি থেমেছে?",
+      "ত্বরণ বলে বেগ কত তাড়াতাড়ি বদলাচ্ছে। উপরে ছোড়া বলের ওপর পৃথিবীর টান সব সময় থাকে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M004",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M004",
+    "hints_bn": [
+      "একই বেগে চলা বাসে বসে কি পেছনের দিকে হেলে পড়ো?",
+      "ত্বরণ = বেগের পরিবর্তন ÷ সময়। বেগ অনেক হলেও না বদলালে ত্বরণ শূন্য।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M005",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M005",
+    "hints_bn": [
+      "বাতাসের বাধা না থাকলে হালকা আর ভারী জিনিস কীভাবে পড়ত?",
+      "পড়ন্ত বস্তুর সূত্রে ভর নেই। তফাত হয় বাতাসের বাধায়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M006",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M006",
+    "hints_bn": [
+      "লেখচিত্রের x আর y অক্ষে কোন কোন রাশি আছে?",
+      "লেখচিত্র পথের ছবি নয়। উচ্চতা বলে রাশিটার মান, আর ঢাল বলে সেটা কত তাড়াতাড়ি বদলাচ্ছে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M007",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M007",
+    "hints_bn": [
+      "প্রশ্নের প্রতিটি সংখ্যার পাশে তার এককটা লেখো। সবগুলো কি একসাথে মেলে?",
+      "হিসাবের আগে এককগুলো মিলিয়ে নাও (1 km = 1000 m, 1 h = 60 min = 3600 s)। শেষে দেখো, উত্তরটা প্রশ্নের এককে আছে কি না।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M008",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M008",
+    "hints_bn": [
+      "বেগ বাড়ছে, না কমছে? আগে সেটা ঠিক করো।",
+      "চলার দিক ধনাত্মক ধরলে বেগ কমার সময় ত্বরণ ঋণাত্মক বসবে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M009",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M009",
+    "hints_bn": [
+      "নৌকার যাত্রীর কাছে নৌকাটা কি চলছে? আর পাড়ের মানুষের কাছে?",
+      "কোনো কিছু স্থির না গতিশীল, তা প্রসঙ্গ বিন্দুর ওপর নির্ভর করে। আগে প্রসঙ্গ বিন্দু ঠিক করো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH02_M010",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH02_M010",
+    "hints_bn": [
+      "দুই অংশে চলতে কি সমান সময় লেগেছে?",
+      "গড় দ্রুতি = মোট দূরত্ব ÷ মোট সময়। দ্রুতিগুলোর গড় নয়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M001",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M001",
+    "hints_bn": [
+      "ক্যারমের গুটি ছোঁয়ার পরেও চলতে থাকে। তখন আঙুল কি ঠেলছে?",
+      "লব্ধি বল শূন্য হলে চলন্ত বস্তু সমবেগে চলে। থামায় ঘর্ষণের মতো উল্টো দিকের বল।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M002",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M002",
+    "hints_bn": [
+      "একই বলে অনেকক্ষণ ঠেললে বেগ কি একই থাকে, নাকি বাড়তে থাকে?",
+      "F = ma, মানে লব্ধি বল ঠিক করে ত্বরণ, বেগ নয়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M003",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M003",
+    "hints_bn": [
+      "দুটো বস্তুর ধাক্কায় বল আলাদা হয়, নাকি বলের ফল আলাদা হয়?",
+      "ক্রিয়া আর প্রতিক্রিয়ার মান সব সময় সমান, ভর যা-ই হোক। ভর কম হলে ত্বরণ বেশি হয়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M004",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M004",
+    "hints_bn": [
+      "দুটো বলের পাশে লেখো: কে দিল, কার ওপর কাজ করল। একই বস্তু কি?",
+      "কাটাকাটি হয় শুধু একই বস্তুর ওপর দুটো বল থাকলে। ক্রিয়া আর প্রতিক্রিয়া থাকে আলাদা দুটো বস্তুর ওপর।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M005",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M005",
+    "hints_bn": [
+      "জড়তার একক কি নিউটন?",
+      "জড়তা বল নয়, নিজের অবস্থা ধরে রাখার ধর্ম। সেটা ভরের ওপর নির্ভর করে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M006",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M006",
+    "hints_bn": [
+      "চাঁদ এত দূরে থেকেও কীসের টানে পৃথিবীকে ঘিরে ঘোরে?",
+      "মহাকাশেও মাধ্যাকর্ষণ আছে। ভেসে থাকার কারণ মুক্ত পতন, টানের অভাব নয়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M007",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M007",
+    "hints_bn": [
+      "ঘর্ষণ কাকে আটকায়: চলাকে, নাকি পিছলানোকে?",
+      "ঘর্ষণ কাজ করে পিছলানোর উল্টো দিকে। পা বা চাকা পেছনে পিছলাতে চাইলে ঘর্ষণ সামনে ঠেলে।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M008",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M008",
+    "hints_bn": [
+      "আগের ভরবেগ আর পরের ভরবেগ আলাদা করে লেখো। দুটো কি একই?",
+      "পরিবর্তন = শেষ ভরবেগ − আদি ভরবেগ। দিক উল্টালে চিহ্নও উল্টায়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH03_M009",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH03_M009",
+    "hints_bn": [
+      "আস্তে ঠেললে আর জোরে ঠেললে, বাক্স না নড়লে ঘর্ষণ কি সমান থাকে?",
+      "না নড়া পর্যন্ত স্থিতি ঘর্ষণ তোমার ঠেলার সমান থাকে। μsN হলো তার সর্বোচ্চ মান।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M001",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M001",
+    "hints_bn": [
+      "অনেক জোরে দেয়াল ঠেললে দেয়াল কতটুকু সরে?",
+      "কাজ = বল × বলের দিকে সরণ। সরণ না থাকলে কাজও নেই।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M002",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M002",
+    "hints_bn": [
+      "শক্তিটা কি হারিয়ে গেল, নাকি অন্য রূপ নিল?",
+      "শক্তি ধ্বংস হয় না। তাপ, শব্দ, আলো: কোন কোন রূপে গেল, খুঁজে দেখো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M003",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M003",
+    "hints_bn": [
+      "বল, কাজ আর ক্ষমতার এককগুলো পাশাপাশি লেখো। সব কি এক?",
+      "কাজ = বল × সরণ, আর ক্ষমতা = কাজ ÷ সময়। প্রশ্নে কোনটা চেয়েছে?"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M004",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M004",
+    "hints_bn": [
+      "প্রশ্নে চেয়েছে মোট শক্তি, নাকি প্রতি সেকেন্ডের হিসাব?",
+      "শক্তি = ক্ষমতা × সময়, আর ক্ষমতা = কাজ ÷ সময়। 1 W মানে প্রতি সেকেন্ডে 1 J।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M005",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M005",
+    "hints_bn": [
+      "বেগ বাড়লে v² কি একই হারে বাড়ে, নাকি আরও দ্রুত?",
+      "গতিশক্তি বেগের বর্গের সমানুপাতিক। বেগ কত গুণ হলো দেখো, তারপর সেটাকে বর্গ করো।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M006",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M006",
+    "hints_bn": [
+      "টানা গুলতি স্থির, তবু ছাড়লে ঢিল ছোটে। শক্তিটা কোথায় ছিল?",
+      "স্থির বস্তুতেও শক্তি জমা থাকতে পারে। উঁচুতে থাকলে বিভব শক্তি = mgh।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M007",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M007",
+    "hints_bn": [
+      "যা দেওয়া হলো তার চেয়ে বেশি কি ফেরত পাওয়া যায়?",
+      "কর্মদক্ষতা = প্রাপ্ত ÷ প্রদত্ত। কিছু শক্তি সব সময় তাপ হয়ে যায়, তাই মান 100% এর কম।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M008",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M008",
+    "hints_bn": [
+      "বড় আর ছোট ঢিল একই বেগে ছুড়লে সূত্র থেকে কোন রাশিটা কাটা যায়?",
+      "½mv² = mgh এর দুই পাশ থেকে m কেটে যায়। উচ্চতা ঠিক করে শুধু বেগ।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M009",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M009",
+    "hints_bn": [
+      "ঘর্ষণ চলন্ত বস্তুর শক্তি বাড়ায়, না কমায়?",
+      "বল আর সরণ একই দিকে হলে কাজ ধনাত্মক, উল্টো দিকে হলে ঋণাত্মক।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "ladder_id": "PHY_CH04_M010",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "",
+    "wrong_value": "",
+    "misconception_id": "PHY_CH04_M010",
+    "hints_bn": [
+      "বাঁধ দিলে নদীর মাছ আর আশপাশের জমির কী হয়?",
+      "নবায়নযোগ্য মানে উৎস ফুরায় না। পরিবেশের ক্ষতি একেবারে নেই, তা নয়।"
+    ],
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  }
+]

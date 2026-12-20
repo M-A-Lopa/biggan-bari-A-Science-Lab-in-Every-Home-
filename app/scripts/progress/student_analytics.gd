@@ -170,6 +170,33 @@ static func class_insights(detections: Array, class_size: int) -> Dictionary:
 	return {"misconceptions": rows, "right_but": right_but, "quotes": quotes}
 
 
+## The latest time this misconception showed in another question, or {}. Guesses do not count.
+## Flags on written ফলাফল যাচাই answers are for the teacher, so they are never brought up here.
+## tagged: tag_errors(). skip_activity: the question the student is on now.
+static func past_mistake(mid: String, skip_activity: String, tagged: Array, detections: Array) -> Dictionary:
+	var latest := {}
+	if mid == "":
+		return latest
+	for row in tagged.filter(func(t): return t["tag_id"] == mid and t["tag_source"] != "guess") \
+			+ detections.filter(func(d): return str(d.get("misconception_id", "")) == mid and str(d.get("source", "")) != "self_assessed"):
+		if str(row.get("activity_id", "")) == skip_activity and skip_activity != "":
+			continue
+		if latest.is_empty() or str(row.get("created_at", "")) > str(latest["created_at"]):
+			latest = row
+	return latest
+
+
+## Bondhu Bot's line about a mistake it remembers. now: the question the student is on, or "".
+static func reminder(mid: String, past: Dictionary, now: String, misconceptions: Dictionary) -> String:
+	var then := str(past.get("activity_id", ""))
+	var place := "আগেও"
+	if "_Q" in then:
+		place = "ফলাফল যাচাইয়েও"
+	elif "_CH0" in then.substr(8):
+		place = "আগের একটা প্রশ্নেও" if then.left(8) == now.left(8) else "আগের মিশনেও"
+	return "📌 %s তুমি এই ভুলটা করেছিলে: “%s”। চলো, এবার এটা ঠিক করে ফেলি!" % [place, str(misconceptions.get(mid, {}).get("misconception_name_bn", ""))]
+
+
 static func _note_misconception(seen: Dictionary, sure: Dictionary, mid: String, row: Dictionary, is_sure: bool) -> void:
 	if mid == "":
 		return

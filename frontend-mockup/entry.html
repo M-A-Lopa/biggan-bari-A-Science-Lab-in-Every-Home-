@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · কাকার চায়ের দোকান</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/soft.css">
+<style>
+.steam { animation: steam 2.2s ease-in-out infinite; }
+.steam.b { animation-delay: .8s; }
+@keyframes steam { 0% { opacity: 0; transform: translateY(6px); } 40% { opacity: .8; } 100% { opacity: 0; transform: translateY(-16px); } }
+.kaka { transform-origin: 130px 560px; transition: transform .3s; }
+.kaka.happy { animation: hop .5s 2; }
+@keyframes hop { 50% { transform: translateY(-10px) scale(1.02, .98); } }
+.kaka.choke { animation: shake .35s 3; }
+@keyframes shake { 25% { transform: rotate(-3deg); } 75% { transform: rotate(3deg); } }
+.cat { animation: cat 3.2s ease-in-out infinite; }
+@keyframes cat { 0%,65%,100% { transform: translateX(0); } 80% { transform: translateX(-12px); } }
+@media (prefers-reduced-motion: reduce) { .steam, .cat, .kaka.happy, .kaka.choke { animation: none; } }
+.panel { position: absolute; left: 10px; right: 10px; bottom: 12px; padding: 12px 12px 13px; display: flex; flex-direction: column; gap: 9px; }
+.dots { display: flex; gap: 6px; justify-content: center; }
+.dots i { width: 26px; height: 8px; border-radius: 4px; background: #E6DCC2; }
+.dots i.ok { background: #5CC26B; } .dots i.bad { background: #F06A5A; } .dots i.now { background: #FFC94A; }
+.q { font-size: 16px; font-weight: 800; line-height: 1.35; }
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.opts .pill { min-height: 46px; font-size: 14.5px; }
+.numrow { display: flex; gap: 8px; height: 46px; }
+.numrow .field { flex: 1; font-size: 18px; }
+.next { display: none; }
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage">
+  <svg class="scene" aria-hidden="true" width="390" height="844" viewBox="0 0 390 844">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14203A"/><stop offset=".7" stop-color="#2C4E63"/><stop offset="1" stop-color="#4F7A76"/></linearGradient>
+      <radialGradient id="grass" cx=".5" cy=".05" r=".9"><stop offset="0" stop-color="#7FCF67"/><stop offset=".5" stop-color="#5BAF55"/><stop offset="1" stop-color="#2F7A45"/></radialGradient>
+      <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE98A" stop-opacity=".75"/><stop offset="1" stop-color="#FFE98A" stop-opacity="0"/></radialGradient>
+      <radialGradient id="skin" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#F6C9A0"/><stop offset=".7" stop-color="#D99A6C"/><stop offset="1" stop-color="#B9784F"/></radialGradient>
+      <radialGradient id="eye" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#5A4636"/><stop offset="1" stop-color="#1E1712"/></radialGradient>
+      <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A70"/><stop offset="1" stop-color="#D9503F"/></linearGradient>
+      <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D3A0"/><stop offset="1" stop-color="#D8A86E"/></linearGradient>
+      <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9905A"/><stop offset="1" stop-color="#8E5A33"/></linearGradient>
+      <radialGradient id="ao" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0E2A1A" stop-opacity=".45"/><stop offset="1" stop-color="#0E2A1A" stop-opacity="0"/></radialGradient>
+      <radialGradient id="metal" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C9D3DA"/><stop offset="1" stop-color="#8E9CA6"/></radialGradient>
+      <radialGradient id="orange" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFD39A"/><stop offset="1" stop-color="#E8873A"/></radialGradient>
+      <radialGradient id="teal" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8FE6DF"/><stop offset="1" stop-color="#2E9C96"/></radialGradient>
+      <pattern id="check" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#3F6FC4"/><rect width="14" height="4" fill="#5E8FE0"/><rect width="4" height="14" fill="#5E8FE0"/><rect width="4" height="4" fill="#F06A5A"/></pattern>
+    </defs>
+    <rect width="390" height="844" fill="url(#sky)"/>
+    <g fill="#FFFFFF"><circle cx="40" cy="160" r="1.6"/><circle cx="110" cy="190" r="1.2"/><circle cx="300" cy="170" r="1.8"/><circle cx="350" cy="230" r="1.2"/><circle cx="200" cy="200" r="1"/><circle cx="70" cy="250" r="1.3"/><circle cx="250" cy="260" r="1"/></g>
+    <circle cx="320" cy="215" r="22" fill="#FFF6D6"/><circle cx="330" cy="208" r="20" fill="url(#sky)"/>
+    <!-- tiny planet -->
+    <ellipse cx="195" cy="1120" rx="560" ry="720" fill="url(#grass)"/>
+    <ellipse cx="195" cy="1120" rx="560" ry="720" fill="none" stroke="#B7F08F" stroke-width="3" opacity=".5"/>
+    <!-- glowing flowers -->
+    <g fill="#FFE98A">
+      <circle class="glowdot" cx="30" cy="470" r="5"/><circle class="glowdot" cx="360" cy="480" r="4" style="animation-delay:.6s"/><circle class="glowdot" cx="60" cy="590" r="4" style="animation-delay:1.2s"/><circle class="glowdot" cx="345" cy="600" r="5" style="animation-delay:1.8s"/><circle class="glowdot" cx="220" cy="430" r="3" style="animation-delay:.9s"/><circle class="glowdot" cx="290" cy="560" r="3.5" style="animation-delay:2.2s"/>
+    </g>
+    <!-- tea stall -->
+    <ellipse cx="200" cy="500" rx="190" ry="26" fill="url(#ao)"/>
+    <circle cx="200" cy="380" r="150" fill="url(#lamp)"/>
+    <rect x="50" y="330" width="300" height="170" rx="18" fill="url(#wall)"/>
+    <rect x="50" y="330" width="300" height="20" rx="10" fill="#B57D48" opacity=".35"/>
+    <path d="M24 338 Q200 290 376 338 L362 300 Q200 248 38 300 Z" fill="url(#roof)"/>
+    <path d="M38 300 Q200 248 362 300" fill="none" stroke="#FFC0B0" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <!-- hanging lantern -->
+    <path d="M200 300 v24" stroke="#5A4636" stroke-width="2"/>
+    <ellipse cx="200" cy="336" rx="11" ry="14" fill="#FFE98A"/><ellipse cx="196" cy="331" rx="4" ry="6" fill="#FFFFFF" opacity=".8"/>
+    <!-- sign -->
+    <rect x="118" y="358" width="164" height="30" rx="15" fill="#FBF5E6"/>
+    <text x="200" y="379" text-anchor="middle" font-family="Baloo Da 2" font-weight="800" font-size="15" fill="#D9503F">কাকার টং · চা ৳১০</text>
+    <rect x="262" y="398" width="76" height="34" rx="8" fill="#FFFFFF" opacity=".92"/>
+    <text x="300" y="412" text-anchor="middle" font-family="Baloo Da 2" font-weight="700" font-size="9" fill="#24304A">বাকি চাহিয়া</text>
+    <text x="300" y="425" text-anchor="middle" font-family="Baloo Da 2" font-weight="700" font-size="9" fill="#24304A">লজ্জা দিবেন না</text>
+    <!-- biscuit jars -->
+    <g><rect x="64" y="400" width="30" height="34" rx="10" fill="#DFF3F9" opacity=".85"/><circle cx="79" cy="420" r="7" fill="url(#orange)"/>
+       <rect x="100" y="396" width="30" height="38" rx="10" fill="#DFF3F9" opacity=".85"/><circle cx="115" cy="418" r="7" fill="url(#orange)"/>
+       <rect x="136" y="402" width="30" height="32" rx="10" fill="#DFF3F9" opacity=".85"/><rect x="142" y="414" width="18" height="12" rx="4" fill="url(#orange)"/></g>
+    <!-- radio -->
+    <rect x="176" y="410" width="44" height="26" rx="9" fill="url(#teal)"/><circle cx="189" cy="423" r="7" fill="#24304A"/><path d="M212 410 L224 390" stroke="#5A4636" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="230" y="398" font-family="Baloo Da 2" font-size="15" font-weight="800" fill="#FFE98A">♪</text>
+    <!-- counter -->
+    <rect x="40" y="446" width="270" height="58" rx="14" fill="url(#wood)"/>
+    <rect x="34" y="438" width="282" height="16" rx="8" fill="#E2B07A"/>
+    <!-- kettle -->
+    <ellipse cx="270" cy="438" rx="30" ry="6" fill="#5A4636" opacity=".4"/>
+    <path d="M248 438 q0 -34 22 -34 q22 0 22 34 Z" fill="url(#metal)"/>
+    <path d="M290 424 q14 -4 16 -16" fill="none" stroke="#A6B2BA" stroke-width="6" stroke-linecap="round"/>
+    <path class="steam" d="M306 396 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+    <path class="steam b" d="M270 392 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+    <!-- cat -->
+    <g class="cat"><ellipse cx="345" cy="510" rx="22" ry="5" fill="url(#ao)"/><ellipse cx="348" cy="496" rx="20" ry="13" fill="url(#orange)"/><circle cx="326" cy="484" r="13" fill="url(#orange)"/><path d="M316 476 l2 -12 l8 8 Z M328 472 l6 -10 l3 12 Z" fill="#E8873A"/><circle cx="321" cy="484" r="2.4" fill="#24304A"/><circle cx="330" cy="484" r="2.4" fill="#24304A"/><circle cx="314" cy="494" r="5" fill="#E2B07A"/><path d="M366 494 q14 -14 4 -28" fill="none" stroke="#E8873A" stroke-width="6" stroke-linecap="round"/></g>
+
+    <!-- bench -->
+    <ellipse cx="140" cy="590" rx="110" ry="14" fill="url(#ao)"/>
+    <rect x="50" y="548" width="180" height="16" rx="8" fill="url(#wood)"/>
+    <rect x="62" y="562" width="12" height="26" rx="5" fill="#8E5A33"/><rect x="206" y="562" width="12" height="26" rx="5" fill="#8E5A33"/>
+
+    <!-- Lungi Kaka, soft 3D chibi -->
+    <g class="kaka" id="kaka">
+      <path d="M104 520 q26 -8 52 0 l8 50 q-34 10 -68 0 Z" fill="url(#check)"/>
+      <path d="M104 520 q26 -8 52 0 l8 50 q-34 10 -68 0 Z" fill="url(#ao)" opacity=".4"/>
+      <ellipse cx="114" cy="572" rx="10" ry="6" fill="url(#skin)"/><ellipse cx="148" cy="572" rx="10" ry="6" fill="url(#skin)"/>
+      <path d="M100 482 q30 -14 60 0 l2 44 q-32 8 -64 0 Z" fill="#FFFFFF"/>
+      <path d="M100 482 q30 -14 60 0 l2 44 q-32 8 -64 0 Z" fill="url(#ao)" opacity=".25"/>
+      <path d="M104 484 l50 34" stroke="#F06A5A" stroke-width="10" stroke-linecap="round"/><path d="M104 484 l50 34" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round"/>
+      <ellipse cx="96" cy="506" rx="9" ry="15" fill="url(#skin)"/>
+      <ellipse cx="166" cy="496" rx="9" ry="14" fill="url(#skin)" transform="rotate(-30 166 496)"/>
+      <path d="M170 468 h16 l-2 20 h-12 Z" fill="#E8873A" opacity=".9"/><path d="M170 468 h16 l-1 6 h-14 Z" fill="#FFFFFF" opacity=".5"/>
+      <!-- head -->
+      <ellipse cx="130" cy="486" rx="24" ry="5" fill="url(#ao)"/>
+      <circle cx="130" cy="440" r="42" fill="url(#skin)"/>
+      <path d="M90 430 q4 -36 40 -40 q36 4 40 40 q-8 -16 -40 -20 q-32 4 -40 20 Z" fill="#DADDE2"/>
+      <path d="M96 418 q14 -18 34 -16" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+      <ellipse cx="88" cy="444" rx="7" ry="9" fill="url(#skin)"/><ellipse cx="172" cy="444" rx="7" ry="9" fill="url(#skin)"/>
+      <ellipse cx="116" cy="442" rx="8" ry="10" fill="url(#eye)"/><ellipse cx="144" cy="442" rx="8" ry="10" fill="url(#eye)"/>
+      <circle cx="113" cy="438" r="3.2" fill="#FFFFFF"/><circle cx="141" cy="438" r="3.2" fill="#FFFFFF"/><circle cx="118" cy="446" r="1.5" fill="#FFFFFF"/><circle cx="146" cy="446" r="1.5" fill="#FFFFFF"/>
+      <path d="M106 428 q10 -6 18 0 M136 428 q10 -6 18 0" fill="none" stroke="#8A8F98" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="104" cy="458" rx="8" ry="4.5" fill="#F58C8C" opacity=".5"/><ellipse cx="156" cy="458" rx="8" ry="4.5" fill="#F58C8C" opacity=".5"/>
+      <path d="M110 462 q20 -10 40 0 q-8 9 -20 3 q-12 6 -20 -3 Z" fill="#4A4A52"/>
+      <path id="mouth" d="M124 470 q6 4 12 0" fill="none" stroke="#7A3A30" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Bondhu Bot, soft 3D -->
+    <g class="bob">
+      <ellipse cx="310" cy="600" rx="26" ry="6" fill="url(#ao)"/>
+      <rect x="294" y="566" width="32" height="30" rx="12" fill="url(#teal)"/>
+      <rect x="280" y="524" width="60" height="46" rx="16" fill="url(#metal)"/>
+      <rect x="289" y="532" width="42" height="30" rx="9" fill="#24304A"/>
+      <path d="M298 549 q4 -6 8 0 M314 549 q4 -6 8 0" fill="none" stroke="#9EF0C2" stroke-width="3" stroke-linecap="round"/>
+      <path d="M310 524 v-10" stroke="#8E9CA6" stroke-width="3"/><circle cx="310" cy="511" r="5" fill="#F06A5A"/><circle cx="308" cy="509" r="1.8" fill="#FFFFFF"/>
+      <ellipse cx="277" cy="547" rx="5" ry="8" fill="#FFC94A"/><ellipse cx="343" cy="547" rx="5" ry="8" fill="#FFC94A"/>
+    </g>
+  </svg>
+
+  <div class="topbar">
+    <a href="index.html" class="back" aria-label="মানচিত্রে ফিরে যাও">‹</a>
+    <div class="glass title"><b>কাকার চায়ের দোকান</b><small>প্রবেশ টিকিট · অধ্যায় ১ এর রিভিশন</small></div>
+  </div>
+
+  <div class="panel-soft speech">
+    <div><div class="who">লুঙ্গি কাকা</div><div class="txt" id="kakaSays">আরে, গতির মিশনে যাবে? আগে আমার ৩টা প্রশ্নের উত্তর দাও। ৪০ বছর ধরে চা মাপছি, আমাকে ফাঁকি দিতে পারবে না!</div></div>
+  </div>
+
+  <div class="panel-soft panel">
+    <div class="dots" aria-label="প্রশ্নের অগ্রগতি"><i class="now"></i><i></i><i></i></div>
+    <div class="q" id="q"></div>
+    <div id="area"></div>
+    <div class="bot" aria-live="polite"><span class="botface"></span><span id="bot"><b>বন্ধু বট:</b> ভুল হলে আমি ইশারা দেব, উত্তর না।</span></div>
+    <a href="mission-rickshaw.html" class="go next" id="next">মিশনে চলো: রিকশা বনাম বাস</a>
+  </div>
+</div></div></div>
+<script>(function(){function fit(){var st=document.getElementById("stage"),b=document.querySelector(".stage-box");if(!st||!b)return;var s=Math.min(innerWidth/390,innerHeight/844);if(innerWidth>500)s=Math.min(s*0.96,1.25);st.style.transform="scale("+s+")";b.style.width=390*s+"px";b.style.height=844*s+"px";}addEventListener("resize",fit);fit();})();</script>
+<script>
+(function () {
+  var Q = [
+    { q: '১. ভরের SI একক কোনটি?', type: 'opt', opts: ['গ্রাম (g)', 'কিলোগ্রাম (kg)', 'নিউটন (N)', 'পাউন্ড (lb)'], ok: 1,
+      hints: ['ভর আর ওজন এক নয়। নিউটন কোনটার একক?', 'SI পদ্ধতিতে ভরের মৌলিক একক "কিলো" দিয়ে শুরু।'],
+      right: 'হুম! কিলোগ্রাম। আমার চিনির বস্তাও কেজিতে মাপা।', wrong: 'খক খক! চা গলায় আটকে গেল। আবার ভাবো।' },
+    { q: '২. কাকা ২৫০ গ্রাম চিনি কিনলেন। কত কিলোগ্রাম?', type: 'num', unit: 'kg', ans: 0.25, tol: 0.001,
+      hints: ['১ kg = কত g? সেটা মনে করো।', '১ kg = ১০০০ g। তাই গ্রামকে ১০০০ দিয়ে ভাগ করো।'],
+      right: 'ঠিক, ০.২৫ kg! দোকানদার আমাকে আর ঠকাতে পারবে না।', wrong: 'এত চিনি খেলে তো ডায়াবেটিস! হিসাবটা আবার করো।' },
+    { q: '৩. নিচের কোনটি মৌলিক রাশি?', type: 'opt', opts: ['বেগ', 'বল', 'দৈর্ঘ্য', 'ক্ষেত্রফল'], ok: 2,
+      hints: ['যে রাশিকে অন্য রাশি দিয়ে লিখতে হয় না, সেটাই মৌলিক।', 'ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ। তাহলে কোনটা গোড়ার রাশি?'],
+      right: 'বাহ! দৈর্ঘ্য মৌলিক, বাকিগুলো লব্ধ রাশি।', wrong: 'উঁহু। বেগ = দূরত্ব ÷ সময়, ওটা তো বানানো রাশি!' }
+  ];
+  var i = 0, tries = 0, score = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  var dots = document.querySelectorAll('.dots i');
+  var kaka = $('kaka');
+  var bnToEn = function (s) { return s.replace(/[০-৯]/g, function (d) { return '০১২৩৪৫৬৭৮৯'.indexOf(d); }).replace(/[,\s]/g, ''); };
+  function mood(m) { kaka.classList.remove('happy', 'choke'); void kaka.getBBox(); kaka.classList.add(m); $('mouth').setAttribute('d', m === 'happy' ? 'M122 469 q8 8 16 0' : 'M124 472 q6 -4 12 0'); }
+  function bot(t) { $('bot').innerHTML = '<b>বন্ধু বট:</b> ' + t; }
+  function done(ok) {
+    dots[i].className = ok ? 'ok' : 'bad'; if (ok) score++;
+    $('kakaSays').textContent = ok ? Q[i].right : Q[i].wrong + ' ঠিক উত্তর পরে খাতায় দেখো।';
+    setTimeout(function () { i++; tries = 0; if (i < Q.length) show(); else finish(); }, 1400);
+  }
+  function wrongTry() { mood('choke'); $('kakaSays').textContent = Q[i].wrong; bot(Q[i].hints[Math.min(tries, 1)]); tries++; if (tries > 2) done(false); }
+  function show() {
+    var d = Q[i]; dots[i].className = 'now'; $('q').textContent = d.q; bot('প্রথমে নিজে চেষ্টা করো।');
+    var a = $('area'); a.innerHTML = '';
+    if (d.type === 'opt') {
+      var g = document.createElement('div'); g.className = 'opts';
+      d.opts.forEach(function (o, k) {
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'pill'; b.textContent = o;
+        b.onclick = function () {
+          if (k === d.ok) { b.classList.add('right'); g.querySelectorAll('.pill').forEach(function (x) { x.disabled = true; }); mood('happy'); bot('দারুণ!'); done(true); }
+          else { b.classList.add('wrong'); b.disabled = true; wrongTry(); }
+        };
+        g.appendChild(b);
+      });
+      a.appendChild(g);
+    } else {
+      a.innerHTML = '<div class="numrow"><input class="field" id="num" inputmode="decimal" placeholder="উত্তর লেখো" aria-label="উত্তর"><span class="unit">' + d.unit + '</span><button type="button" class="pill sel" id="chk" style="padding:0 14px">যাচাই</button></div>';
+      $('chk').onclick = function () {
+        var v = parseFloat(bnToEn($('num').value));
+        if (isNaN(v)) { bot('একটা সংখ্যা লেখো।'); return; }
+        if (Math.abs(v - d.ans) <= d.tol) { mood('happy'); $('chk').disabled = true; done(true); }
+        else if (Math.abs(v - 250000) < 1) { bot('তুমি গুণ করেছ! g থেকে kg বড় একক, তাই সংখ্যা ছোট হবে।'); tries++; mood('choke'); }
+        else wrongTry();
+      };
+    }
+  }
+  function finish() {
+    var pass = score >= 2;
+    $('q').textContent = pass ? 'প্রবেশ টিকিট পাস! (' + score.toLocaleString('bn-BD') + '/৩)' : 'আরেকটু রিভিশন দরকার (' + score.toLocaleString('bn-BD') + '/৩)';
+    $('area').innerHTML = ''; $('next').style.display = 'flex';
+    $('kakaSays').textContent = pass ? 'যাও, মিশনে যাও! রিকশাওয়ালা মামা অপেক্ষা করছে।' : 'অধ্যায় ১ আবার একটু দেখে এসো, চা ঠান্ডা হওয়ার আগেই।';
+    if (pass) { mood('happy'); bot('অধ্যায় ১ মনে আছে। এবার গতি শিখব!'); }
+    else { $('next').textContent = 'ভুলের খাতায় যাও'; $('next').href = 'notebook.html'; bot('ভুলগুলো খাতায় রাখা হলো।'); }
+  }
+  show();
+})();
+</script>
+</body>
+</html>

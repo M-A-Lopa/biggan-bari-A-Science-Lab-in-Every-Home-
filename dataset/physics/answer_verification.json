@@ -1,0 +1,6470 @@
+[
+  {
+    "verification_id": "PHY_CH01_V001",
+    "refers_to": "PHY_CH01_Q001",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "খ",
+        "why_bn": "আইনস্টাইন আপেক্ষিক তত্ত্ব দেন; কোয়ান্টাম তত্ত্ব প্রথম দেন প্ল্যাঙ্ক।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ১৯০০ সালে ম্যাক্স প্ল্যাঙ্ক কোয়ান্টাম তত্ত্ব দেন।",
+    "formula_ids": [],
+    "book_page": 29,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V002",
+    "refers_to": "PHY_CH01_Q002",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "জগদীশচন্দ্র বসু বেতার ও উদ্ভিদ নিয়ে কাজ করেছেন; বোজন নাম সত্যেন্দ্রনাথ বসুর নামে।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! সত্যেন্দ্রনাথ বসুর নামে বোজন।",
+    "formula_ids": [],
+    "book_page": 29,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V003",
+    "refers_to": "PHY_CH01_Q003",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "পদার্থের পরিমাণ (একক mol) সাতটি মৌলিক রাশির একটি।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! তাপ মৌলিক রাশি নয়, তাপমাত্রা মৌলিক রাশি।",
+    "formula_ids": [],
+    "book_page": 29,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V004",
+    "refers_to": "PHY_CH01_Q004",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "V × VC = 7 × 0.1 mm = 0.7 mm = 0.07 cm",
+      "L = M + V × VC = 4 cm + 0.07 cm = 4.07 cm"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "খ",
+        "why_bn": "0.7 mm-কে 0.7 cm ধরে যোগ করা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "ঘ",
+        "why_bn": "M = 4 cm-কে 4 mm ধরা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! সমপাতনকে VC দিয়ে গুণ করে একক মিলিয়ে যোগ করেছ।",
+    "formula_ids": [
+      "PHY_CH01_F002"
+    ],
+    "book_page": 30,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V005",
+    "refers_to": "PHY_CH01_Q005",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "ঘ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "আপেক্ষিক ত্রুটি = 0.5/15 = 0.0333",
+      "শতকরা = 0.0333 × 100% = 3.33%"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "গ",
+        "why_bn": "15 − 0.5 = 14.5 দিয়ে ভাগ করা হয়েছে (0.5/14.5 ≈ 3.45%, বিকল্প গ-এর 3.44%)—পরিমাপ করা মান 15 cm দিয়ে ভাগ করতে হবে।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "ক",
+        "why_bn": "ত্রুটি যোগ করে দৈর্ঘ্যকেই শতাংশ ধরা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 0.5/15 × 100% = 3.33%।",
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "book_page": 30,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V006",
+    "refers_to": "PHY_CH01_Q006",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "ব্লক: V = 7 × 4 × 6 = 168 cm³",
+      "গোলক: V = (4/3) × π × 3³ = 113.1 cm³",
+      "113.1/168 = 0.673 → 1 : 0.673"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "দশমিকের অঙ্ক উলটপালট হয়েছে (0.673 এর বদলে 0.637)।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "খ",
+        "why_bn": "গোলকের সূত্রে 4/3 এর বদলে অন্য গুণক বা দশমিক স্থান ভুল।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 113.1/168 = 0.673।",
+    "formula_ids": [
+      "PHY_CH01_F006"
+    ],
+    "book_page": 30,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V007",
+    "refers_to": "PHY_CH01_Q013",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.95,
+    "expected_unit": "mm",
+    "answer_value_si": 0.00095,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.95 ভাগ",
+      "19/20 ভাগ",
+      "0.95",
+      "০.৯৫"
+    ],
+    "tolerance": 0.005,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "S": 1,
+        "VC_cm": 0.005
+      },
+      "expr": "S - VC_cm*10",
+      "unit": "mm"
+    },
+    "solution_steps": [
+      "VC = 0.005 cm = 0.05 mm",
+      "n = S/VC = 1 mm/0.05 mm = 20",
+      "ভার্নিয়ারের 20 ভাগ = প্রধান স্কেলের 19 ভাগ",
+      "এক ভার্নিয়ার ভাগ = S − VC = 1 − 0.05 = 0.95 mm = প্রধান স্কেলের 0.95 ভাগ"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "শুধু n = 20 বের করলে ১; VC-এর একক রূপান্তর ঠিক থাকলে আরও ১।",
+    "common_wrong": [
+      {
+        "value": "20",
+        "why_bn": "ভাগসংখ্যা n বের করে থেমে গেছে; প্রশ্নে এক ভাগের মান চাওয়া হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "0.995",
+        "why_bn": "VC = 0.005 cm-কে 0.005 mm ধরা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "1.05",
+        "why_bn": "VC বিয়োগের বদলে যোগ করা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ভার্নিয়ারের এক ভাগ প্রধান স্কেলের 0.95 ভাগের (0.95 mm) সমান।",
+    "formula_ids": [
+      "PHY_CH01_F001"
+    ],
+    "book_page": 31,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V008",
+    "refers_to": "PHY_CH01_Q017",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 11.21,
+    "expected_unit": "%",
+    "answer_value_si": 11.21,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "11.2%",
+      "11.21 %",
+      "১১.২১%",
+      "≈11%"
+    ],
+    "tolerance": 0.05,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "L": 20,
+        "W": 15,
+        "H": 10,
+        "d": 0.5
+      },
+      "expr": "((L+d)*(W+d)*(H+d) - L*W*H)/(L*W*H)*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "প্রতিটি মাপে ত্রুটি ±0.5 cm",
+      "মাপা আয়তন = 20 × 15 × 10 = 3000 cm³",
+      "সর্বোচ্চ = 20.5 × 15.5 × 10.5 = 3336.375 cm³; সর্বনিম্ন = 19.5 × 14.5 × 9.5 = 2686.125 cm³",
+      "পার্থক্য: 336.375 cm³ ও 313.875 cm³; বড়টি চূড়ান্ত ত্রুটি = 336.375 cm³",
+      "আপেক্ষিক ত্রুটি = 336.375/3000 × 100% = 11.21%"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সর্বনিম্ন দিকের পার্থক্য (313.875 cm³ → 10.46%) নিলে আংশিক নম্বর; বই বড় পার্থক্যটি নিতে বলে।",
+    "common_wrong": [
+      {
+        "value": "10.46",
+        "why_bn": "ছোট পার্থক্যটি (313.875 cm³) নেওয়া হয়েছে; বইয়ের নিয়মে বড়টি নিতে হয়।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "1.67",
+        "why_bn": "শুধু একটি মাপের ত্রুটি (0.5/30) বা ত্রুটিগুলো যোগ করে আয়তন দিয়ে ভাগ করা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "0.1121",
+        "why_bn": "100 দিয়ে গুণ করা হয়নি।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! আয়তনে আপেক্ষিক ত্রুটি প্রায় 11.21%।",
+    "formula_ids": [
+      "PHY_CH01_F006",
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "book_page": 31,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V009",
+    "refers_to": "PHY_CH01_Q019",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 7.14,
+    "expected_unit": "%",
+    "answer_value_si": 7.14,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "7.1%",
+      "7.14 %",
+      "৭.১%"
+    ],
+    "tolerance": 0.02,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "dx": 0.5,
+        "x": 7
+      },
+      "expr": "dx/x*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/পরিমাপ করা মান",
+      "= 0.5 mm/7 mm = 0.0714",
+      "শতকরা = 0.0714 × 100% = 7.14%"
+    ],
+    "stepwise_marks": [
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.071",
+        "why_bn": "100 দিয়ে গুণ করা হয়নি—এটি দশমিকে আপেক্ষিক ত্রুটি।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "1400",
+        "why_bn": "উল্টো ভাগ করা হয়েছে (7/0.5 × 100)।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! আপেক্ষিক ত্রুটি প্রায় 7.1%।",
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "book_page": 27,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V010",
+    "refers_to": "PHY_CH01_Q020",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 21,
+    "expected_unit": "%",
+    "answer_value_si": 21,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "21 %",
+      "২১%"
+    ],
+    "tolerance": 0.5,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "L": 10,
+        "e": 0.1
+      },
+      "expr": "((L*(1+e))**2 - L**2)/L**2*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "মাপা ক্ষেত্রফল = 10 × 10 = 100 cm²",
+      "সবচেয়ে কম 9 × 9 = 81 cm², সবচেয়ে বেশি 11 × 11 = 121 cm²",
+      "|100 − 81| = 19 cm², |121 − 100| = 21 cm²; বড়টি 21 cm²",
+      "আপেক্ষিক ত্রুটি = 21/100 = 0.21 = 21%"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "19% লিখলে (ছোট পার্থক্য) আংশিক নম্বর।",
+    "common_wrong": [
+      {
+        "value": "10",
+        "why_bn": "দৈর্ঘ্যের ত্রুটিই ক্ষেত্রফলের ত্রুটি ধরা হয়েছে; ক্ষেত্রফলে তা প্রায় দ্বিগুণ হয়।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "19",
+        "why_bn": "ছোট পার্থক্যটি নেওয়া হয়েছে; বড় পার্থক্য নিতে হবে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "20",
+        "why_bn": "আসন্ন নিয়ম (দ্বিগুণ) সরাসরি ব্যবহার; সঠিক হিসাবে 21%।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ক্ষেত্রফলে আপেক্ষিক ত্রুটি 21%।",
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "book_page": 27,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V011",
+    "refers_to": "PHY_CH01_Q021",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 29.94,
+    "expected_unit": "%",
+    "answer_value_si": 29.94,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "30%",
+      "29.9%",
+      "≈30%",
+      "৩০%"
+    ],
+    "tolerance": 0.02,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "L": 10,
+        "W": 5,
+        "H": 4,
+        "d": 0.5
+      },
+      "expr": "((L+d)*(W+d)*(H+d) - L*W*H)/(L*W*H)*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "মাপা আয়তন = 10 × 5 × 4 = 200 cm³",
+      "সর্বনিম্ন = 9.5 × 4.5 × 3.5 = 149.625 cm³",
+      "সর্বোচ্চ = 10.5 × 5.5 × 4.5 = 259.875 cm³",
+      "চূড়ান্ত ত্রুটি = 259.875 − 200 = 59.875 cm³ (বড় পার্থক্য)",
+      "আপেক্ষিক ত্রুটি = 59.875/200 × 100% = 29.94% ≈ 30%"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "25.19",
+        "why_bn": "ছোট পার্থক্য (50.375 cm³) নেওয়া হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "5",
+        "why_bn": "শুধু দৈর্ঘ্যের আপেক্ষিক ত্রুটি (0.5/10) বলা হয়েছে; আয়তনে ত্রুটি অনেক বেশি।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! আয়তনে প্রায় 30% ত্রুটি।",
+    "formula_ids": [
+      "PHY_CH01_F006",
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "book_page": 28,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V012",
+    "refers_to": "PHY_CH01_Q022",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 8.65,
+    "expected_unit": "mm",
+    "answer_value_si": 0.00865,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "8.65 mm",
+      "0.865 cm",
+      "0.00865 m",
+      "৮.৬৫"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "M": 8,
+        "V": 13,
+        "VC": 0.05
+      },
+      "expr": "M + V*VC",
+      "unit": "mm"
+    },
+    "solution_steps": [
+      "পাঠ = M + (V × VC)",
+      "= 8 mm + 13 × 0.05 mm",
+      "= 8 + 0.65 = 8.65 mm"
+    ],
+    "stepwise_marks": [
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "21",
+        "why_bn": "সমপাতন 13-কে সরাসরি মিলিমিটার ধরে যোগ করা হয়েছে (8 + 13)।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "8.05",
+        "why_bn": "সমপাতন বাদ দিয়ে শুধু VC যোগ করা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "0.65",
+        "why_bn": "প্রধান স্কেল পাঠ যোগ করা হয়নি।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ব্যাস 8.65 mm।",
+    "formula_ids": [
+      "PHY_CH01_F002"
+    ],
+    "book_page": 25,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V013",
+    "refers_to": "PHY_CH01_Q025",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.01,
+    "expected_unit": "mm",
+    "answer_value_si": 1e-05,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.01 mm",
+      "0.001 cm",
+      "10⁻⁵ m",
+      "০.০১"
+    ],
+    "tolerance": 0.0001,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "P": 1,
+        "N": 100
+      },
+      "expr": "P/N",
+      "unit": "mm"
+    },
+    "solution_steps": [
+      "ন্যূনাঙ্ক = পিচ/ভাগসংখ্যা",
+      "= 1 mm/100 = 0.01 mm"
+    ],
+    "stepwise_marks": [
+      1
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "100",
+        "why_bn": "পিচকে ভাগসংখ্যা দিয়ে গুণ করা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "0.1",
+        "why_bn": "দশমিকের স্থান ভুল (1/10 ধরা হয়েছে)।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ন্যূনাঙ্ক 0.01 mm।",
+    "formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "book_page": 22,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V014",
+    "refers_to": "PHY_CH01_Q026",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.00025,
+    "expected_unit": "m",
+    "answer_value_si": 0.00025,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "2.5 × 10⁻⁴ m",
+      "0.00025 m",
+      "2.5e-4"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "x_mm": 0.25
+      },
+      "expr": "x_mm*10**-3",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "মিলি (m) = 10⁻³",
+      "0.25 mm = 0.25 × 10⁻³ m",
+      "= 2.5 × 10⁻⁴ m"
+    ],
+    "stepwise_marks": [
+      1
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "250",
+        "why_bn": "1000 দিয়ে ভাগের বদলে গুণ করা হয়েছে।",
+        "misconception_id": "PHY_CH01_M010",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "0.0025",
+        "why_bn": "মিলি = 10⁻² ধরা হয়েছে (সেন্টির মান)।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 0.25 mm = 2.5 × 10⁻⁴ m।",
+    "formula_ids": [],
+    "book_page": 18,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V501",
+    "refers_to": "PHY_CH01_CH001",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 6150,
+    "expected_unit": "m",
+    "answer_value_si": 6150,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "6150 m",
+      "৬১৫০ m",
+      "6.15 km"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "n": 41,
+        "L": 150
+      },
+      "expr": "n*L",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "মোট দৈর্ঘ্য = স্প্যানের সংখ্যা × স্প্যানের দৈর্ঘ্য",
+      "= 41 × 150 m",
+      "= 6150 m"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "191",
+        "why_bn": "সংখ্যা দুটো গুণ না করে যোগ করা হয়েছে (41 + 150)।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "6000",
+        "why_bn": "স্প্যান 40টি ধরা হয়েছে (খুঁটি 42টি, স্প্যান 41টি)।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 41 × 150 m = 6150 m — এটাই পদ্মা সেতুর মূল অংশের দৈর্ঘ্য।",
+    "formula_ids": [],
+    "book_page": 14,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V502",
+    "refers_to": "PHY_CH01_CH002",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 6.15,
+    "expected_unit": "km",
+    "answer_value_si": 6150.0,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "6.15 km",
+      "৬.১৫ km",
+      "6150 m"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "L_m": 6150
+      },
+      "expr": "L_m/1000",
+      "unit": "km"
+    },
+    "solution_steps": [
+      "1 km = 1000 m",
+      "6150 m = 6150/1000 km",
+      "= 6.15 km"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "6150000",
+        "why_bn": "ভাগের বদলে 1000 দিয়ে গুণ করা হয়েছে।",
+        "misconception_id": "PHY_CH01_M010",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "61.5",
+        "why_bn": "100 দিয়ে ভাগ করা হয়েছে; কিলো মানে 10³, 10² নয়।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "চমৎকার! 6150 m = 6.15 km। বড় দূরত্ব কিলোমিটারে লিখলে পড়তে সহজ হয়।",
+    "formula_ids": [],
+    "book_page": 18,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V503",
+    "refers_to": "PHY_CH01_CH003",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "km ও minute প্রচলিত একক, SI মৌলিক একক নয়।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "গ",
+        "why_bn": "ভরের SI একক kg, g নয়; সময়ের SI একক s।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! দৈর্ঘ্য m, ভর kg, সময় s — তিনটিই SI মৌলিক একক।",
+    "formula_ids": [],
+    "book_page": 14,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V504",
+    "refers_to": "PHY_CH01_CH004",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.1,
+    "expected_unit": "mm",
+    "answer_value_si": 0.0001,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.1 mm",
+      "০.১ mm",
+      "0.0001 m",
+      "0.01 cm"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "S": 1,
+        "n": 10
+      },
+      "expr": "S/n",
+      "unit": "mm"
+    },
+    "solution_steps": [
+      "VC = S/n",
+      "= 1 mm/10",
+      "= 0.1 mm"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "10",
+        "why_bn": "S ও n গুণ করা হয়েছে; VC = S/n।",
+        "misconception_id": "PHY_CH01_M004",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "1",
+        "why_bn": "প্রধান স্কেলের এক ঘরকেই ভার্নিয়ার ধ্রুবক ধরা হয়েছে।",
+        "misconception_id": "PHY_CH01_M004",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! VC = 0.1 mm — এই ক্যালিপার্স দিয়ে 0.1 mm পর্যন্ত মাপা যায়।",
+    "formula_ids": [
+      "PHY_CH01_F001"
+    ],
+    "book_page": 21,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V505",
+    "refers_to": "PHY_CH01_CH005",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 24.7,
+    "expected_unit": "mm",
+    "answer_value_si": 0.0247,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "24.7 mm",
+      "২৪.৭ mm",
+      "2.47 cm",
+      "0.0247 m"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "M": 24,
+        "V": 7,
+        "VC": 0.1
+      },
+      "expr": "M + V*VC",
+      "unit": "mm"
+    },
+    "solution_steps": [
+      "পাঠ = M + (V × VC)",
+      "= 24 mm + (7 × 0.1 mm)",
+      "= 24 mm + 0.7 mm",
+      "= 24.7 mm"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সূত্র ঠিক লিখলে ১, V × VC ঠিক হলে ১, যোগফল ও একক ঠিক হলে ১।",
+    "common_wrong": [
+      {
+        "value": "31",
+        "why_bn": "সমপাতন সংখ্যা 7-কে সরাসরি mm ধরে যোগ করা হয়েছে।",
+        "misconception_id": "PHY_CH01_M003",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "24.07",
+        "why_bn": "V × VC = 0.07 ধরা হয়েছে; 7 × 0.1 = 0.7।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "দারুণ! তক্তার পুরুত্ব 24.7 mm। রহিম মিস্ত্রি নিশ্চিন্ত — তক্তা যথেষ্ট পুরু।",
+    "formula_ids": [
+      "PHY_CH01_F002"
+    ],
+    "book_page": 21,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V506",
+    "refers_to": "PHY_CH01_CH006",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "যেকোনো যন্ত্রের মাপেই কিছু অনিশ্চয়তা থাকে; একবার মাপলে তা বোঝা যায় না।",
+        "misconception_id": "PHY_CH01_M007",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! কয়েক জায়গায় কয়েকবার মেপে গড় নিলে ফলাফল বেশি নির্ভরযোগ্য হয়।",
+    "formula_ids": [],
+    "book_page": 25,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V507",
+    "refers_to": "PHY_CH01_CH007",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.01,
+    "expected_unit": "mm",
+    "answer_value_si": 1e-05,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.01 mm",
+      "০.০১ mm",
+      "0.00001 m",
+      "1 × 10⁻⁵ m"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "P": 1,
+        "N": 100
+      },
+      "expr": "P/N",
+      "unit": "mm"
+    },
+    "solution_steps": [
+      "LC = P/N",
+      "= 1 mm/100",
+      "= 0.01 mm"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1",
+        "why_bn": "পিচকেই ন্যূনাঙ্ক ধরা হয়েছে।",
+        "misconception_id": "PHY_CH01_M005",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "100",
+        "why_bn": "পিচ ও ভাগসংখ্যা গুণ করা হয়েছে।",
+        "misconception_id": "PHY_CH01_M005",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ন্যূনাঙ্ক 0.01 mm — স্লাইড ক্যালিপার্সের চেয়ে দশ গুণ সূক্ষ্ম।",
+    "formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "book_page": 22,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V508",
+    "refers_to": "PHY_CH01_CH008",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 3.42,
+    "expected_unit": "mm",
+    "answer_value_si": 0.00342,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "3.42 mm",
+      "৩.৪২ mm",
+      "0.00342 m"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "L": 3,
+        "C": 42,
+        "LC": 0.01
+      },
+      "expr": "L + C*LC",
+      "unit": "mm"
+    },
+    "solution_steps": [
+      "পাঠ = রৈখিক স্কেল পাঠ + (বৃত্তাকার স্কেল পাঠ × ন্যূনাঙ্ক)",
+      "= 3 mm + (42 × 0.01 mm)",
+      "= 3 mm + 0.42 mm",
+      "= 3.42 mm"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "45",
+        "why_bn": "বৃত্তাকার স্কেলের দাগ সংখ্যা 42-কে সরাসরি mm ধরে যোগ করা হয়েছে।",
+        "misconception_id": "PHY_CH01_M009",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "3.042",
+        "why_bn": "42 × 0.01 = 0.042 ধরা হয়েছে; আসলে 0.42।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "চমৎকার! পাতটি 3.42 mm পুরু। প্রকৌশলী আপা মাপ মিলিয়ে দেখলেন — ঠিক আছে।",
+    "formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "book_page": 22,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V509",
+    "refers_to": "PHY_CH01_CH009",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.00342,
+    "expected_unit": "m",
+    "answer_value_si": 0.00342,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.00342 m",
+      "3.42 × 10⁻³ m",
+      "৩.৪২ × ১০⁻³ m"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "x_mm": 3.42
+      },
+      "expr": "x_mm/1000",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "1 mm = 10⁻³ m",
+      "3.42 mm = 3.42 × 10⁻³ m",
+      "= 0.00342 m"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.0342",
+        "why_bn": "100 দিয়ে ভাগ করা হয়েছে; মিলি মানে 10⁻³।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "3420",
+        "why_bn": "ভাগের বদলে 1000 দিয়ে গুণ করা হয়েছে।",
+        "misconception_id": "PHY_CH01_M010",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 3.42 mm = 3.42 × 10⁻³ m = 0.00342 m।",
+    "formula_ids": [],
+    "book_page": 18,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V510",
+    "refers_to": "PHY_CH01_CH010",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 2.5,
+    "expected_unit": "%",
+    "answer_value_si": 2.5,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "2.5%",
+      "২.৫%"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "err": 0.5,
+        "x": 20
+      },
+      "expr": "err/x*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "আপেক্ষিক ত্রুটি = 0.5 m/20 m = 0.025",
+      "শতকরা ত্রুটি = 0.025 × 100% = 2.5%"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.025",
+        "why_bn": "আপেক্ষিক ত্রুটি ঠিক, কিন্তু শতকরায় রূপান্তর করা হয়নি।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "40",
+        "why_bn": "মাপা মানকে ত্রুটি দিয়ে ভাগ করা হয়েছে (20/0.5)।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বাহুর মাপে ত্রুটি মাত্র 2.5%।",
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "book_page": 27,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V511",
+    "refers_to": "PHY_CH01_CH011",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 5.06,
+    "expected_unit": "%",
+    "answer_value_si": 5.06,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "5.06%",
+      "5.1%",
+      "৫.০৬%"
+    ],
+    "tolerance": 0.05,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "a": 20,
+        "e": 0.5
+      },
+      "expr": "((a+e)**2 - a**2)/a**2*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "সর্বোচ্চ ক্ষেত্রফল = 20.5 m × 20.5 m = 420.25 m²",
+      "সর্বনিম্ন ক্ষেত্রফল = 19.5 m × 19.5 m = 380.25 m²",
+      "চূড়ান্ত ত্রুটি = |420.25 − 400| = 20.25 m² (বড়টি; অন্যটি 19.75 m²)",
+      "আপেক্ষিক ত্রুটি = 20.25/400 × 100% ≈ 5.06%"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "সর্বোচ্চ/সর্বনিম্ন ক্ষেত্রফল ঠিক হলে ১, চূড়ান্ত ত্রুটি ঠিক হলে ১, শতকরা মান ঠিক হলে ১।",
+    "common_wrong": [
+      {
+        "value": "2.5",
+        "why_bn": "বাহুর ত্রুটিকেই ক্ষেত্রফলের ত্রুটি ধরা হয়েছে।",
+        "misconception_id": "PHY_CH01_M008",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "4.94",
+        "why_bn": "ছোট বিচ্যুতি (19.75 m²) নেওয়া হয়েছে; বইয়ের নিয়মে বড়টি নিতে হয়।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "দারুণ! বাহুতে 2.5% ত্রুটি হলেও ক্ষেত্রফলে প্রায় 5% — প্রায় দ্বিগুণ।",
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "book_page": 27,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH01_V512",
+    "refers_to": "PHY_CH01_CH012",
+    "chapter_id": "PHY_CH01",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "স্ক্রু-গেইজ শুধু খুব ছোট পুরুত্ব বা ব্যাস মাপে।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "ঘ",
+        "why_bn": "থামা ঘড়ি সময় মাপে, দৈর্ঘ্য নয়।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বড় দূরত্বের জন্য লম্বা দাগ কাটা ফিতা — আর বড় দূরত্বে আপেক্ষিক ত্রুটিও কম হয়।",
+    "formula_ids": [],
+    "book_page": 20,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V001",
+    "refers_to": "PHY_CH02_Q001",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "ত্বরণ = (v − u)/t",
+      "একক = (m/s) ÷ s = m/s² = ms⁻²"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "ms⁻¹ বেগের একক; সময় দিয়ে আরেকবার ভাগ করা হয়নি।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ত্বরণের একক ms⁻²।",
+    "formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "book_page": 59,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V002",
+    "refers_to": "PHY_CH02_Q002",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "ঘড়ির কাঁটা নির্দিষ্ট সময় (যেমন মিনিটের কাঁটা 1 ঘণ্টা) পরপর একই অবস্থানে ফিরে আসে → পর্যায়বৃত্ত গতি"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "স্পন্দন গতিতে বস্তু সাম্যবিন্দুর দুই পাশে আসা-যাওয়া করে; ঘড়ির কাঁটা একদিকে ঘোরে।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "খ",
+        "why_bn": "কাঁটার প্রান্তের পথ বৃত্তাকার, উপবৃত্তাকার নয়।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! এটি পর্যায়বৃত্ত গতি (এবং ঘূর্ণন গতিও)।",
+    "formula_ids": [],
+    "book_page": 59,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V003",
+    "refers_to": "PHY_CH02_Q003",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "u = 0 হলে h = ½gt²",
+      "তাই h ∝ t²"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "v ∝ t (দ্বিতীয় সূত্র) এর সাথে দূরত্বের সূত্র গুলিয়ে ফেলা।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! দূরত্ব সময়ের বর্গের সমানুপাতিক।",
+    "formula_ids": [
+      "PHY_CH02_F012"
+    ],
+    "book_page": 59,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V004",
+    "refers_to": "PHY_CH02_Q004",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "ঘ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "s = Vt, V = (u + v)/2 → (i) সঠিক",
+      "s = ut + ½at² → (ii) সঠিক",
+      "(iii) এ 2at² ভুল"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "খ",
+        "why_bn": "(i) ও যে গড় বেগ × সময় হিসেবে সঠিক, তা লক্ষ্য না করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "গ",
+        "why_bn": "(iii) এর 2at² কে ঠিক ভাবা।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! (i) ও (ii) দুটোই সঠিক।",
+    "formula_ids": [
+      "PHY_CH02_F008",
+      "PHY_CH02_F009"
+    ],
+    "book_page": 60,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V005",
+    "refers_to": "PHY_CH02_Q005",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "v = gt, g ধ্রুব → মূলবিন্দুগামী সরলরেখা, ঢাল = g"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "বাতাসের বাধাসহ বাস্তব পতন ভাবা; প্রশ্নে বাধাহীন মুক্ত পতন।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "খ",
+        "why_bn": "মুক্তভাবে পড়লে বেগ স্থির থাকে ভাবা।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! v = gt একটি মূলবিন্দুগামী সরলরেখা।",
+    "formula_ids": [
+      "PHY_CH02_F011"
+    ],
+    "book_page": 60,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V006",
+    "refers_to": "PHY_CH02_Q012",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.75,
+    "expected_unit": "km",
+    "answer_value_si": 750.0,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.75 km",
+      "750 m",
+      "০.৭৫ km",
+      "৭৫০ m"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "u_kmh": 0,
+        "v_kmh": 18,
+        "t_min": 5
+      },
+      "expr": "(u_kmh + v_kmh)/2 * t_min/60",
+      "unit": "km"
+    },
+    "solution_steps": [
+      "u = 0, v = 18 km/h",
+      "গড় বেগ V = (0 + 18)/2 = 9 km/h",
+      "t = 5 min = 5/60 h",
+      "s = V × t = 9 × 5/60 = 0.75 km = 750 m"
+    ],
+    "stepwise_marks": [
+      "গড় বেগ: 1",
+      "সময় রূপান্তর: 1",
+      "উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "পুরো 5 মিনিট 18 km/h ধরে 1.5 km পেলে, ধারণাগত ভুল — সর্বোচ্চ 1 নম্বর।",
+    "common_wrong": [
+      {
+        "value": "1.5 km",
+        "why_bn": "পুরো 5 মিনিট 18 km/h বেগে চলেছে ধরে নেওয়া — গড় বেগ নেওয়া হয়নি।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "90",
+        "why_bn": "মিনিটকে ঘণ্টায় না বদলে সরাসরি 18 × 5 গুণ করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "45",
+        "why_bn": "গড় বেগ 9 এর সাথে 5 মিনিট সরাসরি গুণ করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রথম 5 মিনিটে গাড়িটি 0.75 km (750 m) গেছে।",
+    "formula_ids": [
+      "PHY_CH02_F003",
+      "PHY_CH02_F008"
+    ],
+    "book_page": 61,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V007",
+    "refers_to": "PHY_CH02_Q016",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 400,
+    "expected_unit": "s",
+    "answer_value_si": 400,
+    "si_unit": "s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "400 s",
+      "৪০০ s",
+      "400 সেকেন্ড"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "s": 4000,
+        "a": 0.05
+      },
+      "expr": "sqrt(2*s/a)",
+      "unit": "s"
+    },
+    "solution_steps": [
+      "s = 4.3 km − 300 m = 4300 m − 300 m = 4000 m",
+      "u = 0 → s = ½at²",
+      "t = √(2s/a) = √(2 × 4000/0.05)",
+      "t = √160000 = 400 s"
+    ],
+    "stepwise_marks": [
+      "দূরত্ব: 1",
+      "সূত্র ও প্রতিস্থাপন: 1",
+      "উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "4.3 km পুরোটা নিলে (≈415 s) সূত্র ঠিক থাকলে 2 নম্বর।",
+    "common_wrong": [
+      {
+        "value": "414.7 s",
+        "why_bn": "পুরো 4300 m কে ব্রেকের আগের দূরত্ব ধরা; 300 m বাদ দেওয়া হয়নি।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "160000",
+        "why_bn": "বর্গমূল নিতে ভুলে যাওয়া।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "80000 s",
+        "why_bn": "t = s/a লেখা — সূত্রের ½ ও বর্গমূল দুটোই বাদ পড়েছে (t² = 2s/a হওয়ার কথা)।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! যাত্রা শুরুর 400 s পরে ব্রেক কষা হয়েছিল।",
+    "formula_ids": [
+      "PHY_CH02_F009"
+    ],
+    "book_page": 61,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V008",
+    "refers_to": "PHY_CH02_Q018",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.278,
+    "expected_unit": "m/s²",
+    "answer_value_si": 0.278,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.278 m/s²",
+      "0.28 m/s²",
+      "০.২৭৮ m/s²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "v_kmh": 60,
+        "t": 60
+      },
+      "expr": "v_kmh*1000/3600/t",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "v = 60 km/h = 60 × 1000 m/(60 × 60 s) = 16.67 m/s",
+      "t = 1 min = 60 s, u = 0",
+      "a = (v − u)/t = 16.67/60",
+      "a = 0.278 m/s²"
+    ],
+    "stepwise_marks": [
+      "রূপান্তর: 1",
+      "সূত্র: 1",
+      "উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "রূপান্তর ছাড়া 1 (km/h)/min পেলে সূত্রের জন্য 1 নম্বর।",
+    "common_wrong": [
+      {
+        "value": "1",
+        "why_bn": "km/h ও মিনিট রূপান্তর না করে 60/60 করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "16.67",
+        "why_bn": "বেগকেই ত্বরণ ধরা; সময় দিয়ে ভাগ করা হয়নি।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "0.0167",
+        "why_bn": "km/h থেকে m/s এ 1000 দিয়ে গুণ না করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ত্বরণ 0.278 m/s²।",
+    "formula_ids": [
+      "PHY_CH02_F005",
+      "PHY_CH02_F006"
+    ],
+    "book_page": 47,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V009",
+    "refers_to": "PHY_CH02_Q019",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": -0.0894,
+    "expected_unit": "m/s²",
+    "answer_value_si": -0.0894,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "-0.0894 m/s²",
+      "-0.0889 m/s²",
+      "-0.089 m/s²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [
+      "মন্দন 0.0894 m/s²",
+      "−0.089 m/s²",
+      "মন্দন 0.089 m/s²"
+    ],
+    "calc": {
+      "given": {
+        "v_mph": 60,
+        "km_per_mile": 1.609,
+        "t": 300
+      },
+      "expr": "(0 - v_mph*km_per_mile*1000/3600)/t",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "u = 60 miles/h = 60 × 1.609 × 1000 m/(3600 s) = 26.82 m/s",
+      "v = 0, t = 5 min = 300 s",
+      "a = (v − u)/t = (0 − 26.82)/300",
+      "a = −0.0894 m/s² (মন্দন 0.0894 m/s²)"
+    ],
+    "stepwise_marks": [
+      "রূপান্তর: 1",
+      "সূত্র: 1",
+      "উত্তর ও চিহ্ন: 1"
+    ],
+    "partial_credit_rules_bn": "বইয়ের মতো 1.6 km ধরে −0.0889 m/s² পেলেও পূর্ণ নম্বর (বইয়ের রূপান্তর)।",
+    "common_wrong": [
+      {
+        "value": "-0.2",
+        "why_bn": "মাইল/ঘণ্টা ও মিনিট রূপান্তর না করে 60/300 করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "-5.36",
+        "why_bn": "মিনিটকে সেকেন্ডে না বদলে 26.82/5 করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "0.0894",
+        "why_bn": "চিহ্ন বাদ দিয়ে 'ত্বরণ 0.0894' বলা — বলতে হবে 'মন্দন 0.0894 m/s²' বা 'ত্বরণ −0.0894 m/s²'।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! গাড়িটির মন্দন প্রায় 0.0894 m/s²।",
+    "formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "book_page": 48,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V010",
+    "refers_to": "PHY_CH02_Q020",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 11250000,
+    "expected_unit": "m/s²",
+    "answer_value_si": 11250000,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "11250000 m/s²",
+      "1.125 × 10⁷ m/s²",
+      "-11250000 m/s²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [
+      "a = −11,250,000 m/s²",
+      "মন্দন 11,250,000 m/s²"
+    ],
+    "calc": {
+      "given": {
+        "u": 1500,
+        "s": 0.1
+      },
+      "expr": "u**2/(2*s)",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "u = 1.5 km/s = 1500 m/s, v = 0, s = 10 cm = 0.1 m",
+      "v² = u² + 2as → 0 = 1500² + 2a × 0.1",
+      "a = −1500²/(2 × 0.1) = −11,250,000 m/s²",
+      "মন্দন = 11,250,000 m/s² = 1.125 × 10⁷ m/s²"
+    ],
+    "stepwise_marks": [
+      "রূপান্তর: 1",
+      "সূত্র: 1",
+      "উত্তর: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "112500",
+        "why_bn": "cm কে m এ না বদলে s = 10 বসানো।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "11.25",
+        "why_bn": "km/s কে m/s এ না বদলে u = 1.5 বসানো।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "22500000",
+        "why_bn": "2 দিয়ে ভাগ করতে ভুলে যাওয়া।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বুলেটের মন্দন 11,250,000 m/s² (প্রায় 1.1 × 10⁷ m/s²)।",
+    "formula_ids": [
+      "PHY_CH02_F010"
+    ],
+    "book_page": 48,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V011",
+    "refers_to": "PHY_CH02_Q021",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 88.58,
+    "expected_unit": "m",
+    "answer_value_si": 88.58,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "88.59 m",
+      "88.6 m",
+      "৮৮.৫৯ m"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "u_kmh": 150,
+        "g": 9.8
+      },
+      "expr": "(u_kmh*1000/3600)**2/(2*g)",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "u = 150 km/h = 150 × 1000/3600 = 41.67 m/s",
+      "সর্বোচ্চ উচ্চতায় v = 0",
+      "h = u²/(2g) = 41.67²/(2 × 9.8)",
+      "h ≈ 88.58 m"
+    ],
+    "stepwise_marks": [
+      "রূপান্তর: 1",
+      "সূত্র: 1",
+      "উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1147.96",
+        "why_bn": "km/h কে m/s এ না বদলে 150²/19.6 করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "177.15",
+        "why_bn": "2 দিয়ে ভাগ না করে u²/g ব্যবহার করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "4.25",
+        "why_bn": "h = u/g এর মতো ভুল সূত্র ব্যবহার করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বলটি প্রায় 88.6 m উপরে উঠবে।",
+    "formula_ids": [
+      "PHY_CH02_F014",
+      "PHY_CH02_F013"
+    ],
+    "book_page": 50,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V012",
+    "refers_to": "PHY_CH02_Q023",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 3,
+    "expected_unit": "m/s²",
+    "answer_value_si": 3,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "3 m/s²",
+      "৩ m/s²"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "s": 150,
+        "t": 10
+      },
+      "expr": "2*s/t**2",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "u = 0, তাই s = ½at²",
+      "t = 10 s, s = 150 m নিলে",
+      "a = 2s/t² = 2 × 150/10²",
+      "a = 3 m/s²"
+    ],
+    "stepwise_marks": [
+      "সম্পর্ক: 1",
+      "সূত্র: 1",
+      "উত্তর: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1.5",
+        "why_bn": "s = 1.5t² এর সহগকেই ত্বরণ ধরা; ½ এর কথা ভুলে যাওয়া।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "15",
+        "why_bn": "150/10 করে গড় বেগকে ত্বরণ ধরা।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ত্বরণ 3 m/s²।",
+    "formula_ids": [
+      "PHY_CH02_F009"
+    ],
+    "book_page": 51,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V013",
+    "refers_to": "PHY_CH02_Q027",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 3.33,
+    "expected_unit": "m/s",
+    "answer_value_si": 3.33,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "3.33 m/s",
+      "3.3 m/s",
+      "৩.৩৩ m/s",
+      "12 km/h"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "d": 4000,
+        "t": 1200
+      },
+      "expr": "d/t",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "গড় দ্রুতি = মোট দূরত্ব/মোট সময়",
+      "= (4 × 1000 m)/(20 × 60 s)",
+      "= 3.33 m/s"
+    ],
+    "stepwise_marks": [
+      "সূত্র ও রূপান্তর: 1",
+      "উত্তর: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "2.5",
+        "why_bn": "দূরত্বের বদলে সরণ (3 km) ব্যবহার করা।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "0.2",
+        "why_bn": "km/min এ রেখে দেওয়া, m/s এ রূপান্তর না করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! গড় দ্রুতি 3.33 m/s।",
+    "formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "book_page": 41,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V014",
+    "refers_to": "PHY_CH02_Q028",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 2.5,
+    "expected_unit": "m/s",
+    "answer_value_si": 2.5,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "2.5 m/s",
+      "২.৫ m/s",
+      "9 km/h"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "s": 3000,
+        "t": 1200
+      },
+      "expr": "s/t",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "গড় বেগ = সরণ/সময়",
+      "= (3 × 1000 m)/(20 × 60 s)",
+      "= 2.5 m/s (A থেকে B এর দিকে)"
+    ],
+    "stepwise_marks": [
+      "সূত্র ও রূপান্তর: 1",
+      "উত্তর: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "3.33",
+        "why_bn": "সরণের বদলে মোট দূরত্ব (4 km) ব্যবহার করা।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "0.15",
+        "why_bn": "km/min এ রেখে দেওয়া।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! গড় বেগের মান 2.5 m/s।",
+    "formula_ids": [
+      "PHY_CH02_F004"
+    ],
+    "book_page": 41,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V501",
+    "refers_to": "PHY_CH02_CH001",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 20100,
+    "expected_unit": "m",
+    "answer_value_si": 20100,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "20100 m",
+      "২০১০০ m",
+      "2.01 × 10⁴ m"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "d_km": 20.1
+      },
+      "expr": "d_km*1000",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "1 km = 1000 m",
+      "20.1 km = 20.1 × 1000 m",
+      "= 20100 m"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "2010",
+        "why_bn": "100 দিয়ে গুণ করা হয়েছে; কিলো মানে 1000।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "0.0201",
+        "why_bn": "গুণ না করে 1000 দিয়ে ভাগ করা হয়েছে।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 20.1 km = 20100 m।",
+    "formula_ids": [],
+    "book_page": 18,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V502",
+    "refers_to": "PHY_CH02_CH002",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "কিলো (k) = 10³ = 1000"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "গ",
+        "why_bn": "10⁶ হলো মেগা (M)।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "ঘ",
+        "why_bn": "10⁻³ হলো মিলি (m)।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! কিলো মানে 10³।",
+    "formula_ids": [],
+    "book_page": 18,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V503",
+    "refers_to": "PHY_CH02_CH003",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 8.38,
+    "expected_unit": "m/s",
+    "answer_value_si": 8.38,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "8.38 m/s",
+      "8.4 m/s",
+      "30.15 km/h",
+      "৮.৩৮ m/s"
+    ],
+    "tolerance": 0.02,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "d": 20100,
+        "t": 2400
+      },
+      "expr": "d/t",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "গড় দ্রুতি = মোট দূরত্ব / মোট সময়",
+      "দূরত্ব = 20.1 × 1000 = 20100 m; সময় = 40 × 60 = 2400 s",
+      "গড় দ্রুতি = 20100 / 2400 = 8.38 m/s (প্রায়)"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.5025",
+        "why_bn": "km আর min সরাসরি ভাগ করা হয়েছে (20.1/40), একক বদলানো হয়নি।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "502.5",
+        "why_bn": "দূরত্ব m এ বদলানো হয়েছে কিন্তু সময় মিনিটেই রাখা হয়েছে।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "27.78",
+        "why_bn": "সর্বোচ্চ বেগ 100 km/h কে গড় দ্রুতি ধরা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "চমৎকার! গড় দ্রুতি প্রায় 8.38 m/s, অর্থাৎ প্রায় 30 km/h।",
+    "formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "book_page": 41,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V504",
+    "refers_to": "PHY_CH02_CH004",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "গড় দ্রুতি = মোট দূরত্ব / মোট সময়",
+      "থামার সময় মোট সময় বাড়ে কিন্তু দূরত্ব বাড়ে না, তাই গড় দ্রুতি সর্বোচ্চ বেগের চেয়ে কম"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "গ",
+        "why_bn": "গড় দ্রুতি কখনো সর্বোচ্চ দ্রুতির চেয়ে বেশি হতে পারে না।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! থামা আর গতি বাড়ানো-কমানোর সময়ই গড় দ্রুতি কমিয়ে দেয়।",
+    "formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "book_page": 41,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V505",
+    "refers_to": "PHY_CH02_CH005",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.972,
+    "expected_unit": "m/s²",
+    "answer_value_si": 0.972,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.97 m/s²",
+      "0.972 ms⁻²",
+      "০.৯৭ m/s²"
+    ],
+    "tolerance": 0.02,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "dv_kmh": 3.5,
+        "t": 1
+      },
+      "expr": "dv_kmh*1000/3600/t",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "a = (v − u)/t",
+      "1 s এ বেগের পরিবর্তন = 3.5 km/h = 3.5 × 1000/3600 m/s = 0.972 m/s",
+      "a = 0.972 / 1 = 0.972 m/s² (প্রায় 0.97 m/s²)"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "3.5",
+        "why_bn": "km/h কে m/s এ বদলানো হয়নি।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "12.6",
+        "why_bn": "3.6 দিয়ে ভাগ না করে গুণ করা হয়েছে।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ত্বরণ প্রায় 0.97 m/s²।",
+    "formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "book_page": 44,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V506",
+    "refers_to": "PHY_CH02_CH006",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 1,
+    "expected_unit": "m/s",
+    "answer_value_si": 1,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "1 m/s",
+      "১ m/s",
+      "3.6 km/h"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "d": 1200,
+        "t": 1200
+      },
+      "expr": "d/t",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "গড় দ্রুতি = মোট দূরত্ব / মোট সময়",
+      "= 1200 m / 1200 s",
+      "= 1 m/s"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.06",
+        "why_bn": "km/min সরাসরি ভাগ (1.2/20) করা হয়েছে, একক বদলানো হয়নি।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "0.5",
+        "why_bn": "পথের দৈর্ঘ্যের বদলে সরণ 0.6 km ব্যবহার করা হয়েছে।",
+        "misconception_id": "PHY_CH02_M001",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! শাপলার গড় দ্রুতি 1 m/s।",
+    "formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "book_page": 41,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V507",
+    "refers_to": "PHY_CH02_CH007",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.5,
+    "expected_unit": "m/s",
+    "answer_value_si": 0.5,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.5 m/s",
+      "০.৫ m/s",
+      "0.5 m/s পূর্ব দিকে",
+      "1.8 km/h"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "s": 600,
+        "t": 1200
+      },
+      "expr": "s/t",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "গড় বেগ = সরণ / সময়",
+      "= 600 m / 1200 s",
+      "= 0.5 m/s, পূর্ব দিকে"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1",
+        "why_bn": "সরণের বদলে পুরো পথের দৈর্ঘ্য (দূরত্ব) ব্যবহার করা হয়েছে।",
+        "misconception_id": "PHY_CH02_M001",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "0.03",
+        "why_bn": "km/min সরাসরি ভাগ করা হয়েছে।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! গড় বেগ 0.5 m/s পূর্ব দিকে — গড় দ্রুতির অর্ধেক, কারণ পথ বাঁকা।",
+    "formula_ids": [
+      "PHY_CH02_F004"
+    ],
+    "book_page": 41,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V508",
+    "refers_to": "PHY_CH02_CH008",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "শুরু = বাড়ি, শেষ = বাড়ি",
+      "সরণ = 0 km (যদিও দূরত্ব 2.4 km)"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "গ",
+        "why_bn": "2.4 km হলো মোট দূরত্ব, সরণ নয়।",
+        "misconception_id": "PHY_CH02_M001",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "খ",
+        "why_bn": "একদিকের পথের দৈর্ঘ্য বলা হয়েছে।",
+        "misconception_id": "PHY_CH02_M001",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ফিরে এলে সরণ শূন্য, যদিও দূরত্ব 2.4 km।",
+    "formula_ids": [
+      "PHY_CH02_F004"
+    ],
+    "book_page": 39,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V509",
+    "refers_to": "PHY_CH02_CH009",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 2.88,
+    "expected_unit": "min",
+    "answer_value_si": 172.8,
+    "si_unit": "s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "2.88 min",
+      "172.8 s",
+      "২.৮৮ মিনিট"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "s": 4.8,
+        "v": 100
+      },
+      "expr": "s/v*60",
+      "unit": "min"
+    },
+    "solution_steps": [
+      "t = s/v",
+      "= 4.8 km / 100 km/h = 0.048 h",
+      "= 0.048 × 60 min = 2.88 min (3 মিনিটের কম — বাস্তব খবরের সাথে মেলে)"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.048",
+        "why_bn": "ঘণ্টাকে মিনিটে বদলানো হয়নি।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "480",
+        "why_bn": "t = s/v এর বদলে s × v করা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রায় 2.88 মিনিট।",
+    "formula_ids": [
+      "PHY_CH02_F007"
+    ],
+    "book_page": 45,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V510",
+    "refers_to": "PHY_CH02_CH010",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 11.52,
+    "expected_unit": "min",
+    "answer_value_si": 691.2,
+    "si_unit": "s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "11.52 min",
+      "11.5 min",
+      "691.2 s"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "s": 4.8,
+        "v1": 20,
+        "v2": 100
+      },
+      "expr": "(s/v1 - s/v2)*60",
+      "unit": "min"
+    },
+    "solution_steps": [
+      "পুরোনো সময় = 4.8/20 h = 0.24 h = 14.4 min",
+      "নতুন সময় = 4.8/100 h = 2.88 min",
+      "বাঁচে = 14.4 − 2.88 = 11.52 min"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "80",
+        "why_bn": "সময়ের বদলে বেগের পার্থক্য (100 − 20) লেখা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "27.12",
+        "why_bn": "বাস্তবের 30 মিনিট থেকে 2.88 বিয়োগ করা হয়েছে; প্রশ্নে শুধু সেতুর ওপর চলার হিসাব চাওয়া হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! শুধু সেতুর ওপরেই প্রায় 11.52 মিনিট বাঁচে।",
+    "formula_ids": [
+      "PHY_CH02_F007"
+    ],
+    "book_page": 45,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V511",
+    "refers_to": "PHY_CH02_CH011",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.4,
+    "expected_unit": "m/s²",
+    "answer_value_si": 0.4,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.4 m/s²",
+      "0.4 ms⁻²",
+      "০.৪ m/s²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "v_kmh": 72,
+        "u": 0,
+        "t": 50
+      },
+      "expr": "(v_kmh*1000/3600 - u)/t",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "u = 0, v = 72 km/h = 72 × 1000/3600 = 20 m/s",
+      "a = (v − u)/t = (20 − 0)/50",
+      "= 0.4 m/s²"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1.44",
+        "why_bn": "km/h কে m/s এ বদলানো হয়নি (72/50)।",
+        "misconception_id": "PHY_CH02_M007",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "2.5",
+        "why_bn": "v/t এর বদলে t/v ভাগ করা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ত্বরণ 0.4 m/s²।",
+    "formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "book_page": 44,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V512",
+    "refers_to": "PHY_CH02_CH012",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 500,
+    "expected_unit": "m",
+    "answer_value_si": 500,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "500 m",
+      "0.5 km",
+      "৫০০ m"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "u": 0,
+        "a": 0.4,
+        "t": 50
+      },
+      "expr": "u*t + 0.5*a*t**2",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "s = ut + ½at²",
+      "= 0 × 50 + ½ × 0.4 × 50²",
+      "= 0.2 × 2500 = 500 m"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "10",
+        "why_bn": "t² এর বদলে t ব্যবহার করা হয়েছে (½ × 0.4 × 50)।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "1000",
+        "why_bn": "½ গুণ করা বাদ পড়েছে।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ট্রেন 500 m গেছে।",
+    "formula_ids": [
+      "PHY_CH02_F009"
+    ],
+    "book_page": 46,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V513",
+    "refers_to": "PHY_CH02_CH013",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 9.9,
+    "expected_unit": "m/s",
+    "answer_value_si": 9.9,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "9.9 m/s",
+      "9.90 m/s",
+      "৯.৯ m/s"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "u": 0,
+        "g": 9.8,
+        "h": 5
+      },
+      "expr": "sqrt(u**2 + 2*g*h)",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "v² = u² + 2gh",
+      "= 0 + 2 × 9.8 × 5 = 98",
+      "v = √98 = 9.90 m/s (প্রায়)"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "98",
+        "why_bn": "বর্গমূল নেওয়া হয়নি।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "49",
+        "why_bn": "2 দিয়ে গুণ বাদ পড়েছে বা v = gh লেখা হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রায় 9.90 m/s।",
+    "formula_ids": [
+      "PHY_CH02_F013"
+    ],
+    "book_page": 49,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V514",
+    "refers_to": "PHY_CH02_CH014",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 10,
+    "expected_unit": "m",
+    "answer_value_si": 10,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "10 m",
+      "১০ m"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "u": 14,
+        "g": 9.8
+      },
+      "expr": "u**2/(2*g)",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "সর্বোচ্চ বিন্দুতে v = 0",
+      "h = u²/2g = 14²/(2 × 9.8)",
+      "= 196/19.6 = 10 m"
+    ],
+    "stepwise_marks": [
+      "সূত্র: 1",
+      "মান বসানো ও একক রূপান্তর: 1",
+      "সঠিক উত্তর ও একক: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "20",
+        "why_bn": "2 দিয়ে ভাগ করা বাদ পড়েছে (u²/g)।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "0.71",
+        "why_bn": "u² না নিয়ে u/2g নেওয়া হয়েছে।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বলটি 10 m উঠবে।",
+    "formula_ids": [
+      "PHY_CH02_F014"
+    ],
+    "book_page": 50,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH02_V515",
+    "refers_to": "PHY_CH02_CH015",
+    "chapter_id": "PHY_CH02",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": null,
+    "tolerance_type": "",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "সর্বোচ্চ বিন্দুতে v = 0 (এক মুহূর্তের জন্য)",
+      "তবুও g = 9.8 m/s² নিচের দিকে কাজ করে, তাই বল আবার নামে"
+    ],
+    "stepwise_marks": [
+      "সঠিক বিকল্প: 1"
+    ],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "বেগ শূন্য বলে ত্বরণও শূন্য ধরা হয়েছে।",
+        "misconception_id": "PHY_CH02_M003",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "ঘ",
+        "why_bn": "অভিকর্ষজ ত্বরণ সবসময় নিচের দিকে।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বেগ শূন্য, কিন্তু ত্বরণ g নিচের দিকে।",
+    "formula_ids": [
+      "PHY_CH02_F011"
+    ],
+    "book_page": 45,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V001",
+    "refers_to": "PHY_CH03_Q001",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "বল জড়তা ভাঙায়, এটি ধর্ম নয়",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! এই ধর্মটির নাম জড়তা।",
+    "formula_ids": [],
+    "book_page": 94,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V002",
+    "refers_to": "PHY_CH03_Q002",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "খ",
+        "why_bn": "MLT⁻¹ হলো ভরবেগের মাত্রা",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! [F] = [m][a] = MLT⁻²।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 95,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V003",
+    "refers_to": "PHY_CH03_Q003",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "kg m s⁻² হলো বলের একক (N)",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ভরবেগের একক kg m s⁻¹।",
+    "formula_ids": [
+      "PHY_CH03_F001"
+    ],
+    "book_page": 95,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V004",
+    "refers_to": "PHY_CH03_Q004",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "ঘ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [],
+    "feedback_correct_bn": "ঠিক! a = 50 N / 5 kg = 10 ms⁻²।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 95,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V005",
+    "refers_to": "PHY_CH03_Q005",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "গুণের জায়গায় ভাগ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! p = 10 × 10 = 100 kg ms⁻¹।",
+    "formula_ids": [
+      "PHY_CH03_F001"
+    ],
+    "book_page": 95,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V006",
+    "refers_to": "PHY_CH03_Q006",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "গ",
+        "why_bn": "বিপরীত দিকের বল যোগ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "খ",
+        "why_bn": "পেছনের বলকে বাদ দেওয়া হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! লব্ধি = 800 − 50 = 750 N সামনের দিকে।",
+    "formula_ids": [],
+    "book_page": 96,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V007",
+    "refers_to": "PHY_CH03_Q007",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "খ",
+        "why_bn": "750/200 = 3.75, 2.25 নয় — হিসাব যাচাই করা হয়নি",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! শুধু (i) সঠিক; ত্বরণ আসলে 3.75 ms⁻²।",
+    "formula_ids": [
+      "PHY_CH03_F006",
+      "PHY_CH03_F010"
+    ],
+    "book_page": 96,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V008",
+    "refers_to": "PHY_CH03_Q014",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 9.5,
+    "expected_unit": "N",
+    "answer_value_si": 9.5,
+    "si_unit": "N",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "9.5 N"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 10,
+        "a": 0.8,
+        "f": 1.5
+      },
+      "expr": "m*a + f",
+      "unit": "N"
+    },
+    "solution_steps": [
+      "লব্ধি বল = F − f = ma",
+      "F = ma + f",
+      "= 10 × 0.8 + 1.5",
+      "= 8 + 1.5 = 9.5 N"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "8",
+        "why_bn": "ঘর্ষণ বল যোগ করা হয়নি, প্রযুক্ত বলকেই লব্ধি বল ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "6.5",
+        "why_bn": "ঘর্ষণ বল যোগের বদলে বিয়োগ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রযুক্ত বল 9.5 N, যার 1.5 N ঘর্ষণ কাটাতে খরচ হয়।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 97,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V009",
+    "refers_to": "PHY_CH03_Q018",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.8,
+    "expected_unit": "m/s²",
+    "answer_value_si": 0.8,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.8 ms⁻²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 1000,
+        "f": 200,
+        "m": 1000
+      },
+      "expr": "(F - f)/m",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "লব্ধি বল = F − f = 1000 − 200 = 800 N",
+      "a = লব্ধি বল/m = 800/1000",
+      "= 0.8 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "1",
+        "why_bn": "ঘর্ষণ বল বিয়োগ করা হয়নি",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "1.2",
+        "why_bn": "ঘর্ষণ বিয়োগের বদলে যোগ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! লব্ধি বল 800 N, তাই ত্বরণ 0.8 m/s²।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 97,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V010",
+    "refers_to": "PHY_CH03_Q020",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 2.0,
+    "expected_unit": "m/s",
+    "answer_value_si": 2.0,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "2 m/s"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 1000,
+        "f": 200,
+        "m": 1000,
+        "t1": 3,
+        "t2": 5
+      },
+      "expr": "(F - f)/m*t1 - f/m*(t2 - t1)",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "প্রথম 3 s: a = (1000 − 200)/1000 = 0.8 m/s²",
+      "v₁ = 0.8 × 3 = 2.4 m/s",
+      "পরের 2 s: মন্দন = 200/1000 = 0.2 m/s²",
+      "v = 2.4 − 0.2 × 2 = 2.0 m/s"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "2.4",
+        "why_bn": "বল থামার পর ঘর্ষণের মন্দন হিসাব করা হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "1.4",
+        "why_bn": "5 s পুরো সময় ধরে মন্দন ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "4",
+        "why_bn": "5 s পুরো সময় 0.8 m/s² ত্বরণ ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! সংঘর্ষের মুহূর্তে কারের বেগ 2.0 m/s।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 97,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V011",
+    "refers_to": "PHY_CH03_Q021",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 2,
+    "expected_unit": "kg m/s",
+    "answer_value_si": 2,
+    "si_unit": "kg m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "2 kg m/s",
+      "2 kgm/s",
+      "2 kg m s⁻¹",
+      "−2 kg m/s",
+      "-2 kg m/s"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [
+      "−2 kg m/s (Δp = m(v − u), ফেরার দিক ঋণাত্মক ধরলে)",
+      "2 kg m/s (মান)"
+    ],
+    "calc": {
+      "given": {
+        "m": 0.1,
+        "v": 10
+      },
+      "expr": "2*m*v",
+      "unit": "kg m/s"
+    },
+    "solution_steps": [
+      "m = 100 g = 0.1 kg",
+      "u = +10 m/s, v = −10 m/s (ফেরার দিক ঋণাত্মক)",
+      "Δp = m(v − u) = 0.1 × (−10 − 10) = −2 kg m/s",
+      "মান |Δp| = 2 kg m/s"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "0",
+        "why_bn": "দিক বিবেচনা না করে mv − mv লেখা হয়েছে",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "2000",
+        "why_bn": "ভর g থেকে kg এ রূপান্তর করা হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "1",
+        "why_bn": "শুধু একটি ভরবেগ mv হিসাব করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ভরবেগের পরিবর্তন 2 kg m/s।",
+    "formula_ids": [
+      "PHY_CH03_F002"
+    ],
+    "book_page": 72,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V012",
+    "refers_to": "PHY_CH03_Q022",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 20,
+    "expected_unit": "m/s²",
+    "answer_value_si": 20,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "20 ms⁻²"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 100,
+        "m": 5
+      },
+      "expr": "F/m",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "a = F/m",
+      "= 100 N / 5 kg",
+      "= 20 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "500",
+        "why_bn": "ভাগের বদলে গুণ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ত্বরণ 20 m/s²।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 77,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V013",
+    "refers_to": "PHY_CH03_Q023",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 3000,
+    "expected_unit": "m",
+    "answer_value_si": 3000,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "3 km",
+      "3000 m"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "a": 20,
+        "t1": 10,
+        "t2": 10
+      },
+      "expr": "0.5*a*t1**2 + a*t1*t2",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "প্রথম 10 s: s₁ = ½ × 20 × 10² = 1000 m",
+      "10 s পরে বেগ v = 20 × 10 = 200 m/s",
+      "পরের 10 s: s₂ = 200 × 10 = 2000 m",
+      "মোট s = 1000 + 2000 = 3000 m = 3 km"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "4000",
+        "why_bn": "পুরো 20 s ধরেই ত্বরণ আছে ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "1000",
+        "why_bn": "শুধু প্রথম 10 s এর দূরত্ব নেওয়া হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! মোট দূরত্ব 3000 m বা 3 km।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 77,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V014",
+    "refers_to": "PHY_CH03_Q024",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 10,
+    "expected_unit": "kg",
+    "answer_value_si": 10,
+    "si_unit": "kg",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 20,
+        "s": 100,
+        "t": 10
+      },
+      "expr": "F/(2*s/t**2)",
+      "unit": "kg"
+    },
+    "solution_steps": [
+      "s = ut + ½at², u = 0",
+      "a = 2s/t² = 2 × 100/10² = 2 m/s²",
+      "m = F/a = 20/2 = 10 kg"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "2",
+        "why_bn": "a = s/t (গড় বেগ) কে ত্বরণ ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "20",
+        "why_bn": "s = at² (½ বাদ) ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বস্তুটির ভর 10 kg।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 78,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V015",
+    "refers_to": "PHY_CH03_Q025",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 9.8,
+    "expected_unit": "m/s²",
+    "answer_value_si": 9.8,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.02,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "G": 6.67e-11,
+        "M": 5.98e+24,
+        "R": 6370000.0
+      },
+      "expr": "G*M/R**2",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "g = GM/R²",
+      "= (6.67 × 10⁻¹¹ × 5.98 × 10²⁴)/(6.37 × 10⁶)²",
+      "≈ 9.8 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "6.3e7",
+        "why_bn": "R এর বর্গ না করে শুধু R দিয়ে ভাগ",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! g ≈ 9.8 m/s² — এজন্যই পড়ন্ত বস্তুর সমীকরণে এই মান ব্যবহার করা হয়।",
+    "formula_ids": [
+      "PHY_CH03_F008"
+    ],
+    "book_page": 80,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V016",
+    "refers_to": "PHY_CH03_Q026",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 8.68,
+    "expected_unit": "m/s²",
+    "answer_value_si": 8.68,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "g": 9.8,
+        "h": 400,
+        "R": 6370
+      },
+      "expr": "g/(1 + h/R)**2",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "g′ = g/(1 + h/R)²",
+      "h/R = 400/6370 = 0.0628",
+      "g′ = 9.8/(1.0628)² = 9.8/1.1295",
+      "≈ 8.68 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "9.49",
+        "why_bn": "বইয়ের 100 km উচ্চতা ব্যবহার করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "9.2",
+        "why_bn": "বর্গ না করে 9.8/(1 + h/R) নেওয়া হয়েছে",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "0",
+        "why_bn": "স্পেস স্টেশনে মাধ্যাকর্ষণ নেই ধরে নেওয়া",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রায় 8.68 m/s² — পৃথিবীপৃষ্ঠের প্রায় 89%। মাধ্যাকর্ষণ সেখানে আছে!",
+    "formula_ids": [
+      "PHY_CH03_F009"
+    ],
+    "book_page": 80,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V017",
+    "refers_to": "PHY_CH03_Q027",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.5,
+    "expected_unit": "m/s²",
+    "answer_value_si": 0.5,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 50,
+        "m": 100
+      },
+      "expr": "F/m",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "a = F/m",
+      "= 50/100",
+      "= 0.5 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "1",
+        "why_bn": "পাথরের বদলে নিজের ভর (50 kg) দিয়ে ভাগ",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! পাথরের ত্বরণ 0.5 m/s², আর তোমার ত্বরণ 1 m/s² বিপরীত দিকে।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 87,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V018",
+    "refers_to": "PHY_CH03_Q028",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 39.2,
+    "expected_unit": "N",
+    "answer_value_si": 39.2,
+    "si_unit": "N",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "mu": 0.4,
+        "m": 10,
+        "g": 9.8
+      },
+      "expr": "mu*m*g",
+      "unit": "N"
+    },
+    "solution_steps": [
+      "N = mg = 10 × 9.8 = 98 N",
+      "fs = μsN = 0.4 × 98",
+      "= 39.2 N"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্রে আংশিক নম্বর; মান ঠিক কিন্তু একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "4",
+        "why_bn": "N এর জায়গায় ভর 10 kg বসানো হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "0.98",
+        "why_bn": "বইয়ের μs = 0.01 ব্যবহার করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! অন্তত 39.2 N এর বেশি বল লাগবে।",
+    "formula_ids": [
+      "PHY_CH03_F012"
+    ],
+    "book_page": 90,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V501",
+    "refers_to": "PHY_CH03_CH001",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 15,
+    "expected_unit": "m/s",
+    "answer_value_si": 15,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "15 m/s",
+      "15 ms⁻¹"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "v_kmh": 54
+      },
+      "expr": "v_kmh*1000/3600",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "v = 54 km/h = 54 × 1000 m / 3600 s",
+      "= 54000/3600",
+      "= 15 m/s"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "54",
+        "why_bn": "একক রূপান্তর করা হয়নি, km/h মানটাই লেখা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "194.4",
+        "why_bn": "3600 দিয়ে ভাগের বদলে গুণ ও 1000 দিয়ে ভাগ করা হয়েছে (×3.6)",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 54 km/h = 15 m/s। হিসাবের আগে সবসময় SI এককে বদলে নাও।",
+    "formula_ids": [],
+    "book_page": 47,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V502",
+    "refers_to": "PHY_CH03_CH002",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 1.5,
+    "expected_unit": "m/s²",
+    "answer_value_si": 1.5,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "1.5 m/s²",
+      "1.5 ms⁻²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "u": 0,
+        "v": 15,
+        "t": 10
+      },
+      "expr": "(v-u)/t",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "a = (v − u)/t",
+      "= (15 − 0)/10",
+      "= 1.5 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "150",
+        "why_bn": "ভাগের বদলে গুণ করা হয়েছে (v × t)",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "1.5 m/s",
+        "why_bn": "মান ঠিক, কিন্তু ত্বরণের একক m/s² না লিখে বেগের একক লেখা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "দারুণ! বাসের বেগ প্রতি সেকেন্ডে 1.5 m/s করে বেড়েছে।",
+    "formula_ids": [],
+    "book_page": 44,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V503",
+    "refers_to": "PHY_CH03_CH003",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "বড় ভর মানে বড় বল — এই ভুল ধারণা থেকে",
+        "misconception_id": "PHY_CH03_M003",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "ঘ",
+        "why_bn": "ধরে নেওয়া হয়েছে ভারী বস্তুর ওপর ছোট বস্তু বল দিতে পারে না",
+        "misconception_id": "PHY_CH03_M003",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "একদম ঠিক! বল সমান, কিন্তু সিএনজির ভর কম বলে তার ত্বরণ ও ক্ষতি অনেক বেশি।",
+    "formula_ids": [],
+    "book_page": 84,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V504",
+    "refers_to": "PHY_CH03_CH004",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 80000,
+    "expected_unit": "kg m/s",
+    "answer_value_si": 80000,
+    "si_unit": "kg m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "80000 kg m/s",
+      "8 × 10⁴ kg m/s"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 8000,
+        "v_kmh": 36
+      },
+      "expr": "m*v_kmh*1000/3600",
+      "unit": "kg m/s"
+    },
+    "solution_steps": [
+      "v = 36 km/h = 36 × 1000/3600 = 10 m/s",
+      "p = mv",
+      "= 8000 × 10",
+      "= 80000 kg m/s"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "288000",
+        "why_bn": "বেগ m/s এ রূপান্তর না করে 36 দিয়ে গুণ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "400000",
+        "why_bn": "ভরবেগের বদলে ½mv² এর মতো কিছু হিসাব করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ট্রাকের ভরবেগ 80000 kg m/s — একই বেগের সিএনজির (600 kg) চেয়ে 13 গুণের বেশি।",
+    "formula_ids": [
+      "PHY_CH03_F001"
+    ],
+    "book_page": 71,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V505",
+    "refers_to": "PHY_CH03_CH005",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 4,
+    "expected_unit": "গুণ",
+    "answer_value_si": 4,
+    "si_unit": "গুণ",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "4",
+      "৪",
+      "4 গুণ"
+    ],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "v1": 40,
+        "v2": 80
+      },
+      "expr": "(v2/v1)**2",
+      "unit": "times"
+    },
+    "solution_steps": [
+      "গতিশক্তি = ½mv², ভর একই",
+      "অনুপাত = (v₂/v₁)²",
+      "= (80/40)² = 2²",
+      "= 4 গুণ"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "2",
+        "why_bn": "গতিশক্তিকে বেগের সমানুপাতিক ধরা হয়েছে, বর্গ নেওয়া হয়নি",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বেগ দ্বিগুণ মানে গতিশক্তি চার গুণ — দুর্ঘটনায় ক্ষতিও অনেক বেশি। তাই গতিসীমা মানা জরুরি।",
+    "formula_ids": [],
+    "book_page": 74,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V506",
+    "refers_to": "PHY_CH03_CH006",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.2,
+    "expected_unit": "m/s²",
+    "answer_value_si": 0.2,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.2 m/s²",
+      "0.2 ms⁻²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 100000,
+        "m": 500000
+      },
+      "expr": "F/m",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "a = F/m",
+      "= 100000/500000",
+      "= 0.2 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "5",
+        "why_bn": "F/m এর বদলে m/F করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "0.2 m/s",
+        "why_bn": "বল দিলে বেগ নয়, ত্বরণ পাওয়া যায় — একক m/s² হবে",
+        "misconception_id": "PHY_CH03_M002",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বিশাল ভর বলে ত্বরণ ছোট, কিন্তু টানা চললে বার্জ ঠিকই বেগ পায়।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 77,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V507",
+    "refers_to": "PHY_CH03_CH007",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "ক্রিয়া-প্রতিক্রিয়া একই বস্তুর ওপর ধরে কাটাকাটি করা হয়েছে",
+        "misconception_id": "PHY_CH03_M004",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "গ",
+        "why_bn": "সক্রিয় বস্তু বেশি বল দেয় — এই ভুল ধারণা",
+        "misconception_id": "PHY_CH03_M003",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "ঘ",
+        "why_bn": "ভারী বস্তু বেশি বল দেয় — এই ভুল ধারণা",
+        "misconception_id": "PHY_CH03_M003",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "চমৎকার! জোড়া বল দুটি ভিন্ন বস্তুর ওপর; প্রতিটি বস্তুর গতি তার নিজের ওপরের লব্ধি বলে ঠিক হয়।",
+    "formula_ids": [],
+    "book_page": 85,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V508",
+    "refers_to": "PHY_CH03_CH008",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.304,
+    "expected_unit": "m/s²",
+    "answer_value_si": 0.304,
+    "si_unit": "m/s²",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "0.304 m/s²",
+      "0.30 m/s²"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 500,
+        "mu_r": 0.02,
+        "m": 1000,
+        "g": 9.8
+      },
+      "expr": "(F - mu_r*m*g)/m",
+      "unit": "m/s^2"
+    },
+    "solution_steps": [
+      "ওজন = mg = 1000 × 9.8 = 9800 N",
+      "আবর্ত ঘর্ষণ = 0.02 × 9800 = 196 N",
+      "লব্ধি বল = 500 − 196 = 304 N",
+      "a = 304/1000 = 0.304 m/s²"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "0.5",
+        "why_bn": "আবর্ত ঘর্ষণ বিয়োগ না করে পুরো 500 N কে লব্ধি বল ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "0.696",
+        "why_bn": "ঘর্ষণ বিয়োগের বদলে যোগ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 196 N যায় চাকা গড়ানোর বাধা (আবর্ত ঘর্ষণ) কাটাতে, বাকি 304 N ট্রলিকে ত্বরিত করে।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 90,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V509",
+    "refers_to": "PHY_CH03_CH009",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 4.8,
+    "expected_unit": "kg m/s",
+    "answer_value_si": 4.8,
+    "si_unit": "kg m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "4.8 kg m/s",
+      "-4.8 kg m/s"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [
+      "Δp = −4.8 kg m/s"
+    ],
+    "calc": {
+      "given": {
+        "m": 0.16,
+        "u": 30,
+        "v": 0
+      },
+      "expr": "m*(u - v)",
+      "unit": "kg m/s"
+    },
+    "solution_steps": [
+      "Δp = m(v − u)",
+      "= 0.16 × (0 − 30)",
+      "= −4.8 kg m/s",
+      "মান = 4.8 kg m/s"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "9.6",
+        "why_bn": "বলটি থেমে গেছে, ফিরে আসেনি — 2mv সূত্র এখানে খাটে না",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "0",
+        "why_bn": "শেষ বেগ শূন্য হলেও আদি ভরবেগ ছিল — পরিবর্তন শূন্য নয়",
+        "misconception_id": "PHY_CH03_M008",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 4.8 kg m/s ভরবেগ হাতের বল দিয়ে সরিয়ে নিতে হয়েছে।",
+    "formula_ids": [
+      "PHY_CH03_F001"
+    ],
+    "book_page": 71,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V510",
+    "refers_to": "PHY_CH03_CH010",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 240,
+    "expected_unit": "N",
+    "answer_value_si": 240,
+    "si_unit": "N",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "240 N"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "dp": 4.8,
+        "t": 0.02
+      },
+      "expr": "dp/t",
+      "unit": "N"
+    },
+    "solution_steps": [
+      "F = Δp/t",
+      "= 4.8/0.02",
+      "= 240 N"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "0.096",
+        "why_bn": "ভাগের বদলে গুণ করা হয়েছে (Δp × t)",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "24",
+        "why_bn": "দশমিকের ঘর ভুল — 0.02 কে 0.2 ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রায় 240 N — মোটামুটি 24 kg এর একটা বস্তার ওজনের সমান বল তালুতে।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 76,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V511",
+    "refers_to": "PHY_CH03_CH011",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "বল ভরবেগের পরিবর্তনের হারের ওপর নির্ভর করে, শুধু পরিবর্তনের ওপর নয়",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "গ",
+        "why_bn": "সময় বাড়লে বল বাড়ে — সম্পর্ক উল্টো ধরা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! থামার সময় বাড়ালে বল কমে — তাই ফিল্ডার হাত টানেন, আর গাড়িতে এয়ারব্যাগ থাকে।",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 76,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V512",
+    "refers_to": "PHY_CH03_CH012",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 196,
+    "expected_unit": "N",
+    "answer_value_si": 196,
+    "si_unit": "N",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "196 N"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "mu_s": 0.4,
+        "m": 50,
+        "g": 9.8
+      },
+      "expr": "mu_s*m*g",
+      "unit": "N"
+    },
+    "solution_steps": [
+      "N = mg = 50 × 9.8 = 490 N",
+      "fs = μs N",
+      "= 0.4 × 490",
+      "= 196 N"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "20",
+        "why_bn": "g দিয়ে গুণ না করে ভরকেই অভিলম্ব বল ধরা হয়েছে (0.4 × 50)",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "19.6",
+        "why_bn": "গুণে দশমিকের ভুল",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 196 N এর কম বলে বস্তা নড়বে না; বেশি হলে পিছলাবে।",
+    "formula_ids": [
+      "PHY_CH03_F012",
+      "PHY_CH03_F010"
+    ],
+    "book_page": 89,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V513",
+    "refers_to": "PHY_CH03_CH013",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "পিচ্ছিল কাদায় ঘর্ষণ কমে, বাড়ে না",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "ঘ",
+        "why_bn": "মাধ্যাকর্ষণ জায়গাভেদে এভাবে বদলায় না",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ঘর্ষণই চাকাকে সামনে ঠেলে। তাই কাদায় চাকার নিচে খড় বা ইট দিলে ঘর্ষণ বাড়ে, ভ্যান এগোয়।",
+    "formula_ids": [],
+    "book_page": 92,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V514",
+    "refers_to": "PHY_CH03_CH014",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "ঘ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "তেল লুব্রিকেন্ট — ঘর্ষণ কমায়, পিছলানো বাড়ায়",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "গ",
+        "why_bn": "খাঁজ ঘর্ষণ বাড়ায়; সমান করলে ঘর্ষণ কমে",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! খসখসে তল ঘর্ষণ বাড়ায়, আর কম বেগে গাড়ি নিয়ন্ত্রণে থাকে।",
+    "formula_ids": [],
+    "book_page": 93,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V515",
+    "refers_to": "PHY_CH03_CH015",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 5,
+    "expected_unit": "m/s",
+    "answer_value_si": 5,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "5 m/s",
+      "5.0 m/s",
+      "5.0"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m1": 120,
+        "m2": 2,
+        "v2": 300
+      },
+      "expr": "m2*v2/m1",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "আদি মোট ভরবেগ = 0 (উভয়ই স্থির)",
+      "ভরবেগের সংরক্ষণ সূত্র: m₁v₁ + m₂v₂ = 0",
+      "120 × v₁ + 2 × (−300) = 0",
+      "v₁ = 600 / 120 = 5 m/s (ওপরের দিকে)"
+    ],
+    "stepwise_marks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "partial_credit_rules_bn": "সঠিক সূত্র ও মান বসানোয় আংশিক নম্বর; একক ভুল হলে শেষ ধাপের নম্বর কাটা।",
+    "common_wrong": [
+      {
+        "value": "-5",
+        "why_bn": "গ্যাস নিচে (−) গেলে বিপরীত দিকে রকেট ওপরের দিকে (+) ধাক্কা পাবে",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "600",
+        "why_bn": "এটি শুধু গ্যাসের ভরবেগের মান (kg m/s); রকেটের ভর 120 kg দিয়ে ভাগ করতে হবে",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! v₁ = 5 m/s। নিচের দিকে গ্যাসের ভরবেগের সমান ও বিপরীত ভরবেগ রকেটকে ওপরে তোলে।",
+    "formula_ids": [
+      "PHY_CH03_F003"
+    ],
+    "book_page": 75,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH03_V516",
+    "refers_to": "PHY_CH03_CH016",
+    "chapter_id": "PHY_CH03",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "রকেট বাতাসকে নয়, নিজের নির্গত গ্যাসকেই ধাক্কা দেয়; তাই শূন্যস্থানেও চলে",
+        "misconception_id": "PHY_CH03_M004",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "গ",
+        "why_bn": "মহাকাশে মহাকর্ষ শূন্য নয়; রকেট চলার মূল কারণ নিউটনের তৃতীয় সূত্র ও ভরবেগের সংরক্ষণ",
+        "misconception_id": "PHY_CH03_M006",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "অসাধারণ! ক্রিয়া-প্রতিক্রিয়া ও ভরবেগের সংরক্ষণ থেকেই মহাকাশে রকেট চলে। অভিযান সম্পূর্ণ!",
+    "formula_ids": [],
+    "book_page": 67,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V001",
+    "refers_to": "PHY_CH04_Q001",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "ওয়াট ক্ষমতার (কাজের হারের) একক, কাজের নয়।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "খ",
+        "why_bn": "নিউটন বলের একক।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 1 J = 1 N × 1 m।",
+    "formula_ids": [
+      "PHY_CH04_F001"
+    ],
+    "book_page": 123,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V002",
+    "refers_to": "PHY_CH04_Q002",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "ঘ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [],
+    "feedback_correct_bn": "ঠিক! উচ্চতা যত বেশি, বিভব শক্তি তত বেশি।",
+    "formula_ids": [
+      "PHY_CH04_F006"
+    ],
+    "book_page": 123,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V003",
+    "refers_to": "PHY_CH04_Q003",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "স্প্রিং স্থির আছে, গতি নেই — তাই গতিশক্তি নয়।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! টানা বা চাপা স্প্রিংয়ে বিভব শক্তি জমা থাকে।",
+    "formula_ids": [
+      "PHY_CH04_F004"
+    ],
+    "book_page": 123,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V004",
+    "refers_to": "PHY_CH04_Q004",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "ক",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "খ",
+        "why_bn": "AB অংশে বেগ স্থির, তাই গতিশক্তিও স্থির।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! v ∝ t হলে গতিশক্তি ∝ t²।",
+    "formula_ids": [
+      "PHY_CH04_F002"
+    ],
+    "book_page": 124,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V005",
+    "refers_to": "PHY_CH04_Q005",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "সর্বোচ্চ বেগ v = 10 m/s",
+      "Eₖ = ½mv² = ½ × 1000 × 10²",
+      "= 50,000 J = 5.0 × 10⁴ J"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "½mv² এর বদলে প্রায় ½mv ব্যবহার বা ভুল বেগ পড়া।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 5.0 × 10⁴ J।",
+    "formula_ids": [
+      "PHY_CH04_F002"
+    ],
+    "book_page": 124,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V013",
+    "refers_to": "PHY_CH04_Q013",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 7.5,
+    "expected_unit": "J",
+    "answer_value_si": 7.5,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 60,
+        "d_per_min": 30
+      },
+      "expr": "0.5*m*(d_per_min/60)**2",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "v = 30 m/min = 30/60 m/s = 0.5 m/s",
+      "Eₖ = ½mv² = ½ × 60 × (0.5)²",
+      "= 7.5 J"
+    ],
+    "stepwise_marks": [
+      "বেগ রূপান্তর 1",
+      "সূত্র 1",
+      "উত্তর ও একক 1"
+    ],
+    "partial_credit_rules_bn": "বেগ রূপান্তর ঠিক কিন্তু হিসাব ভুল হলে ২ এর মধ্যে ১।",
+    "common_wrong": [
+      {
+        "value": "27000",
+        "why_bn": "বেগ m/s এ না বদলে 30 ধরে হিসাব করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "15",
+        "why_bn": "½ বাদ দেওয়া (60 × 0.25) অথবা v² এর বদলে v ব্যবহার (½ × 60 × 0.5) — দুটোতেই 15 আসে।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "5",
+        "why_bn": "বালকের ভর 40 kg ব্যবহার করা।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! যুবকের গতিশক্তি 7.5 J।",
+    "formula_ids": [
+      "PHY_CH04_F002"
+    ],
+    "book_page": 125,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V017",
+    "refers_to": "PHY_CH04_Q017",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 392000,
+    "expected_unit": "J",
+    "answer_value_si": 392000,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "392 kJ",
+      "3.92 × 10⁵ J"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 2000,
+        "g": 9.8,
+        "h": 20
+      },
+      "expr": "m*g*h",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "m = 2000 L × 1 kg/L = 2000 kg",
+      "h = 2 × 10 m = 20 m",
+      "Eₚ = mgh = 2000 × 9.8 × 20",
+      "= 392,000 J = 392 kJ"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "196000",
+        "why_bn": "দ্বিতীয় তলার ছাদকে 10 m উঁচু ধরা।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "40000",
+        "why_bn": "g বাদ দেওয়া।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! উত্তোলিত পানির বিভব শক্তি 392,000 J।",
+    "formula_ids": [
+      "PHY_CH04_F006"
+    ],
+    "book_page": 126,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V019",
+    "refers_to": "PHY_CH04_Q019",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 14700,
+    "expected_unit": "J",
+    "answer_value_si": 14700,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "14.7 kJ"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 50,
+        "g": 9.8,
+        "n": 10,
+        "h_floor": 3
+      },
+      "expr": "m*g*n*h_floor",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "ওজন = mg = 50 × 9.8 = 490 N",
+      "উচ্চতা = 10 × 3 m = 30 m",
+      "W = Fs = 490 N × 30 m = 14,700 J = 14.7 kJ"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1500",
+        "why_bn": "ভর 50 কে সরাসরি বল ধরা (g বাদ)।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "1470",
+        "why_bn": "শুধু 3 m (এক তলা) ধরা।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 14,700 J কাজ হয়েছে।",
+    "formula_ids": [
+      "PHY_CH04_F001",
+      "PHY_CH04_F006"
+    ],
+    "book_page": 101,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V020",
+    "refers_to": "PHY_CH04_Q020",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 1000,
+    "expected_unit": "J",
+    "answer_value_si": 1000,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "1 kJ"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 100,
+        "s": 10
+      },
+      "expr": "F*s",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "W = F × s = 100 N × 10 m",
+      "= 1000 J = 1 kJ"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "900",
+        "why_bn": "ঘর্ষণ বল বাদ দিয়ে লব্ধি বলের কাজ বের করা — প্রশ্নটি তোমার বলের কাজ জানতে চায়।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! তুমি 1 kJ কাজ করেছ।",
+    "formula_ids": [
+      "PHY_CH04_F001"
+    ],
+    "book_page": 102,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V021",
+    "refers_to": "PHY_CH04_Q021",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": -100,
+    "expected_unit": "J",
+    "answer_value_si": -100,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "f": 10,
+        "s": 10
+      },
+      "expr": "-f*s",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "ঘর্ষণ বল সরণের বিপরীতে",
+      "W = −f × s = −10 N × 10 m",
+      "= −100 J (এই শক্তি তাপ হিসেবে ক্ষয় হয়)"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "100",
+        "why_bn": "চিহ্ন বাদ দেওয়া — ঘর্ষণের কাজ ঋণাত্মক।",
+        "misconception_id": "PHY_CH04_M009",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! ঘর্ষণ বল −100 J কাজ করেছে।",
+    "formula_ids": [
+      "PHY_CH04_F001"
+    ],
+    "book_page": 103,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V022",
+    "refers_to": "PHY_CH04_Q022",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 500,
+    "expected_unit": "J",
+    "answer_value_si": 500,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 10,
+        "m": 10,
+        "t": 10
+      },
+      "expr": "0.5*m*(F/m*t)**2",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "a = F/m = 10/10 = 1 m/s²",
+      "v = at = 1 × 10 = 10 m/s",
+      "Eₖ = ½mv² = ½ × 10 × 10² = 500 J"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "50",
+        "why_bn": "v² এর বদলে v ব্যবহার।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "1000",
+        "why_bn": "½ বাদ দেওয়া।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 500 J।",
+    "formula_ids": [
+      "PHY_CH04_F002"
+    ],
+    "book_page": 105,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V023",
+    "refers_to": "PHY_CH04_Q023",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 2000,
+    "expected_unit": "J",
+    "answer_value_si": 2000,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "F": 10,
+        "m": 10,
+        "t": 20
+      },
+      "expr": "0.5*m*(F/m*t)**2",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "a = 1 m/s²",
+      "v = at = 1 × 20 = 20 m/s",
+      "Eₖ = ½ × 10 × 20² = 2000 J"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1000",
+        "why_bn": "সময় দ্বিগুণ হলে গতিশক্তিও দ্বিগুণ ভাবা — আসলে বেগ দ্বিগুণ হলে গতিশক্তি চার গুণ।",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 2000 J — 500 J এর চার গুণ।",
+    "formula_ids": [
+      "PHY_CH04_F002"
+    ],
+    "book_page": 105,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V024",
+    "refers_to": "PHY_CH04_Q024",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 4,
+    "expected_unit": "m/s",
+    "answer_value_si": 4,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "KE": 80,
+        "m": 10
+      },
+      "expr": "sqrt(2*KE/m)",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "½mv² = 80 J",
+      "v² = 2 × 80/10 = 16 m²/s²",
+      "v = 4 m/s"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "16",
+        "why_bn": "বর্গমূল নিতে ভুলে যাওয়া।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "8",
+        "why_bn": "½ কে ভুলভাবে ব্যবহার (v = 80/10)।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! বেগ 4 m/s।",
+    "formula_ids": [
+      "PHY_CH04_F002"
+    ],
+    "book_page": 106,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V025",
+    "refers_to": "PHY_CH04_Q025",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 0.1,
+    "expected_unit": "m",
+    "answer_value_si": 0.1,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "10 cm"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 10,
+        "v": 10,
+        "k": 100000
+      },
+      "expr": "sqrt(m*v**2/k)",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "Eₖ = ½mv² = ½ × 10 × 10² = 500 J",
+      "½kx² = 500 J",
+      "x² = 2 × 500/100,000 = 1/100 m²",
+      "x = 0.1 m"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.01",
+        "why_bn": "বর্গমূল না নেওয়া (x² কে x ধরা)।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! স্প্রিং 0.1 m = 10 cm সংকুচিত হবে।",
+    "formula_ids": [
+      "PHY_CH04_F002",
+      "PHY_CH04_F004"
+    ],
+    "book_page": 107,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V026",
+    "refers_to": "PHY_CH04_Q026",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 510,
+    "expected_unit": "m",
+    "answer_value_si": 510,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.005,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "v": 100,
+        "g": 9.8
+      },
+      "expr": "v**2/(2*g)",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "Eₖ = ½ × 10 × 100² = 50,000 J",
+      "mgh = 50,000 J",
+      "h = 50,000/(10 × 9.8) ≈ 510 m",
+      "উচ্চতা ভরের উপর নির্ভর করে না (h = v²/2g)"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1020",
+        "why_bn": "2 দিয়ে ভাগ করতে ভুলে যাওয়া (h = v²/g)।",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "5.1",
+        "why_bn": "v² এর বদলে v ব্যবহার।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রায় 510 m — যেকোনো ভরের জন্যই একই।",
+    "formula_ids": [
+      "PHY_CH04_F006",
+      "PHY_CH04_F007"
+    ],
+    "book_page": 109,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V027",
+    "refers_to": "PHY_CH04_Q027",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 63.78,
+    "expected_unit": "m",
+    "answer_value_si": 63.78,
+    "si_unit": "m",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 5,
+        "v": 50,
+        "g": 9.8
+      },
+      "expr": "(0.5*m*v**2/2)/(m*g)",
+      "unit": "m"
+    },
+    "solution_steps": [
+      "প্রাথমিক গতিশক্তি T₀ = ½ × 5 × 50² = 6,250 J",
+      "বিভব শক্তি = গতিশক্তি = T₀/2 = 3,125 J",
+      "mgh = 3,125 J",
+      "h = 3,125/(5 × 9.8) = 63.78 m"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "127.55",
+        "why_bn": "সর্বোচ্চ উচ্চতা বের করা (পুরো শক্তি mgh ধরা)।",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! 63.78 m উচ্চতায় দুটি সমান।",
+    "formula_ids": [
+      "PHY_CH04_F002",
+      "PHY_CH04_F006"
+    ],
+    "book_page": 109,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V028",
+    "refers_to": "PHY_CH04_Q028",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 65.3,
+    "expected_unit": "%",
+    "answer_value_si": 65.3,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 100,
+        "g": 9.8,
+        "h": 10,
+        "P": 1000,
+        "t": 15
+      },
+      "expr": "m*g*h/(P*t)*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "কাজের পরিমাণ = 100 × 9.8 × 10 = 9,800 J",
+      "প্রদত্ত শক্তি = 1000 × 15 = 15,000 J",
+      "অপচয় = 15,000 − 9,800 = 5,200 J",
+      "কর্মদক্ষতা = 9,800/15,000 × 100% = 65.3%"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "153",
+        "why_bn": "ভাগ উল্টো করা (15,000/9,800)।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "6.5",
+        "why_bn": "প্রদত্ত শক্তি হিসেবে শুধু ক্ষমতা 1000 নিয়ে ভাগ, তারপর ভুল গুণ।",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! কর্মদক্ষতা 65.3%, অপচয় 5,200 J।",
+    "formula_ids": [
+      "PHY_CH04_F010",
+      "PHY_CH04_F009",
+      "PHY_CH04_F006"
+    ],
+    "book_page": 121,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V029",
+    "refers_to": "PHY_CH04_Q029",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 65.61,
+    "expected_unit": "%",
+    "answer_value_si": 65.61,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "65.6%"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "e": 0.9
+      },
+      "expr": "e**4*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "প্রতি ধাপের কর্মদক্ষতা = 1 − 0.1 = 0.9",
+      "মোট = 0.9 × 0.9 × 0.9 × 0.9 = 0.6561",
+      "= 65.61% ≈ 65.6%"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "60",
+        "why_bn": "অপচয়গুলো যোগ করে 100% − 40% লেখা।",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক! প্রায় 65.6%।",
+    "formula_ids": [
+      "PHY_CH04_F011"
+    ],
+    "book_page": 121,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V501",
+    "refers_to": "PHY_CH04_CH001",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 100,
+    "expected_unit": "N",
+    "answer_value_si": 100,
+    "si_unit": "N",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "100 N",
+      "১০০ N",
+      "100 নিউটন"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 50,
+        "a": 2
+      },
+      "expr": "m*a",
+      "unit": "N"
+    },
+    "solution_steps": [
+      "F = ma",
+      "= 50 × 2",
+      "= 100 N"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "25",
+        "why_bn": "ভরকে ত্বরণ দিয়ে ভাগ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "490",
+        "why_bn": "ওজন mg হিসাব করা হয়েছে, লব্ধি বল নয়",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 100 N",
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "book_page": 76,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V502",
+    "refers_to": "PHY_CH04_CH002",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 5,
+    "expected_unit": "m/s",
+    "answer_value_si": 5,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "5 m/s",
+      "৫ m/s"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "v_kmh": 18
+      },
+      "expr": "v_kmh*1000/3600",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "v = 18 km/h",
+      "= (18 × 1000 m)/(3600 s)",
+      "= 5 m/s"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "64800",
+        "why_bn": "3600 দিয়ে ভাগ না করে গুণ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "18000",
+        "why_bn": "শুধু km কে m এ বদলানো হয়েছে, ঘণ্টা বদলানো হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 5 m/s",
+    "formula_ids": [],
+    "book_page": 47,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V503",
+    "refers_to": "PHY_CH04_CH003",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 180000,
+    "expected_unit": "J",
+    "answer_value_si": 180000,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "180000 J",
+      "1.8 × 10⁵ J",
+      "180 kJ",
+      "0.05 kWh"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "P": 10,
+        "t": 18000
+      },
+      "expr": "P*t",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "W = P × t",
+      "t = 5 h = 5 × 3600 s = 18000 s",
+      "W = 10 × 18000 = 180000 J (= 0.05 kWh)"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "50",
+        "why_bn": "সময় সেকেন্ডে না বদলিয়ে 10 × 5 করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      },
+      {
+        "value": "2",
+        "why_bn": "ক্ষমতাকে সময় দিয়ে ভাগ করা হয়েছে",
+        "misconception_id": "PHY_CH04_M004",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! W = 10 × 18000 = 180000 J (= 0.05 kWh)",
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "book_page": 120,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V504",
+    "refers_to": "PHY_CH04_CH004",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 15,
+    "expected_unit": "%",
+    "answer_value_si": 15,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "15%",
+      "১৫%"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "out": 75,
+        "inp": 500
+      },
+      "expr": "out/inp*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "কর্মদক্ষতা = (প্রাপ্ত শক্তি / প্রদত্ত শক্তি) × 100%",
+      "= (75/500) × 100%",
+      "= 15%"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "666.67",
+        "why_bn": "ভাগ উল্টো করা হয়েছে (প্রদত্ত/প্রাপ্ত); কর্মদক্ষতা 100% এর বেশি হতে পারে না",
+        "misconception_id": "PHY_CH04_M007",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "85",
+        "why_bn": "অপচয়ের শতাংশ বের করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 15%",
+    "formula_ids": [
+      "PHY_CH04_F010"
+    ],
+    "book_page": 121,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V505",
+    "refers_to": "PHY_CH04_CH005",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 7.89,
+    "expected_unit": "টাকা",
+    "answer_value_si": 7.89,
+    "si_unit": "টাকা",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "7.89 টাকা",
+      "৭.৮৯ টাকা",
+      "৳7.89"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "e": 0.05,
+        "d": 30,
+        "rate": 5.26
+      },
+      "expr": "e*d*rate",
+      "unit": "taka"
+    },
+    "solution_steps": [
+      "মোট শক্তি = 0.05 × 30 = 1.5 kWh",
+      "খরচ = 1.5 × 5.26",
+      "= 7.89 টাকা"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "0.26",
+        "why_bn": "30 দিন দিয়ে গুণ করা হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      },
+      {
+        "value": "1.5",
+        "why_bn": "শুধু শক্তি বের করা হয়েছে, দাম দিয়ে গুণ করা হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 7.89 টাকা",
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "book_page": 120,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V506",
+    "refers_to": "PHY_CH04_CH006",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 294,
+    "expected_unit": "J",
+    "answer_value_si": 294,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "294 J",
+      "২৯৪ J"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 1,
+        "g": 9.8,
+        "h": 30
+      },
+      "expr": "m*g*h",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "বিভব শক্তি = mgh",
+      "= 1 × 9.8 × 30",
+      "= 294 J"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "30",
+        "why_bn": "g দিয়ে গুণ করা হয়নি (ভরকেই ওজন ধরা হয়েছে)",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "3.06",
+        "why_bn": "9.8 দিয়ে গুণ না করে 30 কে 9.8 দিয়ে ভাগ করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 294 J",
+    "formula_ids": [
+      "PHY_CH04_F006"
+    ],
+    "book_page": 108,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V507",
+    "refers_to": "PHY_CH04_CH007",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 24.25,
+    "expected_unit": "m/s",
+    "answer_value_si": 24.25,
+    "si_unit": "m/s",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "24.25 m/s",
+      "24.2 m/s",
+      "২৪.২৫ m/s"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "g": 9.8,
+        "h": 30
+      },
+      "expr": "sqrt(2*g*h)",
+      "unit": "m/s"
+    },
+    "solution_steps": [
+      "½mv² = mgh ⇒ v² = 2gh",
+      "v² = 2 × 9.8 × 30 = 588",
+      "v = √588 ≈ 24.25 m/s"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "588",
+        "why_bn": "বর্গমূল নেওয়া হয়নি",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "17.15",
+        "why_bn": "2 দিয়ে গুণ করা হয়নি (v² = gh ধরা হয়েছে)",
+        "misconception_id": "",
+        "error_category": "incorrect_formula_selection"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! v = √588 ≈ 24.25 m/s",
+    "formula_ids": [
+      "PHY_CH04_F007"
+    ],
+    "book_page": 108,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V508",
+    "refers_to": "PHY_CH04_CH008",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "গ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "উঁচুতে পানির বিভব শক্তি",
+      "নামার সময় গতিশক্তি",
+      "টারবাইন ঘোরে: যান্ত্রিক শক্তি",
+      "জেনারেটরে বিদ্যুৎশক্তি; প্রতিটি ধাপে কিছু তাপ অপচয়"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ঘ",
+        "why_bn": "রূপান্তরে কোনো অপচয় হয় না — এটি ভুল; প্রতিটি ধাপে কিছু শক্তি তাপে যায়",
+        "misconception_id": "PHY_CH04_M007",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "খ",
+        "why_bn": "জলবিদ্যুতে জ্বালানি পোড়ানো হয় না",
+        "misconception_id": "",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! পানির বিভব শক্তি → পানির গতিশক্তি → টারবাইনের যান্ত্রিক শক্তি → বিদ্যুৎশক্তি।",
+    "formula_ids": [],
+    "book_page": 115,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V509",
+    "refers_to": "PHY_CH04_CH009",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 1260000000000.0,
+    "expected_unit": "J",
+    "answer_value_si": 1260000000000.0,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "1.26 × 10¹² J",
+      "1260000000000 J",
+      "350 MWh"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "P": 350000000.0,
+        "t": 3600
+      },
+      "expr": "P*t",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "P = 350 MW = 3.5 × 10⁸ W",
+      "t = 1 h = 3600 s",
+      "W = P × t = 3.5 × 10⁸ × 3600 = 1.26 × 10¹² J (= 350 MWh)"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "350",
+        "why_bn": "সময় দিয়ে গুণ করা হয়নি — ক্ষমতা আর শক্তি এক করা হয়েছে",
+        "misconception_id": "PHY_CH04_M004",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "1.26e6",
+        "why_bn": "MW কে W এ বদলানো হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! W = P × t = 3.5 × 10⁸ × 3600 = 1.26 × 10¹² J (= 350 MWh)",
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "book_page": 120,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V510",
+    "refers_to": "PHY_CH04_CH010",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 90000000000000.0,
+    "expected_unit": "J",
+    "answer_value_si": 90000000000000.0,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "9 × 10¹³ J",
+      "90000000000000 J"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 0.001,
+        "c": 300000000.0
+      },
+      "expr": "m*c**2",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "m = 1 g = 0.001 kg",
+      "E = mc² = 0.001 × (3 × 10⁸)²",
+      "= 0.001 × 9 × 10¹⁶ = 9 × 10¹³ J"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "3e5",
+        "why_bn": "c এর বর্গ নেওয়া হয়নি",
+        "misconception_id": "",
+        "error_category": "calculation_error"
+      },
+      {
+        "value": "9e16",
+        "why_bn": "ভর g থেকে kg এ বদলানো হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 0.001 × 9 × 10¹⁶ = 9 × 10¹³ J",
+    "formula_ids": [
+      "PHY_CH04_F008"
+    ],
+    "book_page": 118,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V511",
+    "refers_to": "PHY_CH04_CH011",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "খ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "ক্ষমতা = কাজ/সময় = শক্তি রূপান্তরের হার",
+      "1 MW = 10⁶ J/s",
+      "1,200 MW = প্রতি সেকেন্ডে 1.2 × 10⁹ J (পূর্ণ ক্ষমতায়)"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "ক",
+        "why_bn": "ক্ষমতাকে মোট শক্তি ভাবা হয়েছে",
+        "misconception_id": "PHY_CH04_M004",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "গ",
+        "why_bn": "'MW কাজ' বলা ভুল; ওয়াট কাজের একক নয়, আর কেন্দ্রটি এখনো পূর্ণ ক্ষমতায় চলছে না",
+        "misconception_id": "PHY_CH04_M004",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! পূর্ণ ক্ষমতায় চললে ইউনিটটি প্রতি সেকেন্ডে 1,200 × 10⁶ J বিদ্যুৎশক্তি সরবরাহ করতে পারে।",
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V512",
+    "refers_to": "PHY_CH04_CH012",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 98000,
+    "expected_unit": "J",
+    "answer_value_si": 98000,
+    "si_unit": "J",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "98000 J",
+      "98 kJ",
+      "9.8 × 10⁴ J"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 500,
+        "g": 9.8,
+        "h": 20
+      },
+      "expr": "m*g*h",
+      "unit": "J"
+    },
+    "solution_steps": [
+      "W = mgh",
+      "= 500 × 9.8 × 20",
+      "= 98000 J"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "10000",
+        "why_bn": "g দিয়ে গুণ করা হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      },
+      {
+        "value": "4900",
+        "why_bn": "উচ্চতা দিয়ে গুণ করা হয়নি — শুধু ওজন বের হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 98000 J",
+    "formula_ids": [
+      "PHY_CH04_F006"
+    ],
+    "book_page": 108,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V513",
+    "refers_to": "PHY_CH04_CH013",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 700,
+    "expected_unit": "W",
+    "answer_value_si": 700,
+    "si_unit": "W",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "700 W",
+      "0.7 kW",
+      "৭০০ W"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "W": 98000,
+        "t": 140
+      },
+      "expr": "W/t",
+      "unit": "W"
+    },
+    "solution_steps": [
+      "P = W/t",
+      "= 98000/140",
+      "= 700 W"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "13720000",
+        "why_bn": "ভাগ না করে গুণ করা হয়েছে",
+        "misconception_id": "PHY_CH04_M004",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "11.67",
+        "why_bn": "সময়কে মিনিট ধরে 140 s কে 8400 s বানানো হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_unit_conversion"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 700 W",
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "book_page": 120,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V514",
+    "refers_to": "PHY_CH04_CH014",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 70,
+    "expected_unit": "%",
+    "answer_value_si": 70,
+    "si_unit": "%",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "70%",
+      "৭০%"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "out": 700,
+        "inp": 1000
+      },
+      "expr": "out/inp*100",
+      "unit": "%"
+    },
+    "solution_steps": [
+      "কর্মদক্ষতা = (প্রাপ্ত / প্রদত্ত) × 100%",
+      "= (700/1000) × 100%",
+      "= 70%; বাকি 300 W তাপ ও শব্দে অপচয়"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "142.86",
+        "why_bn": "ভাগ উল্টো হয়েছে; কর্মদক্ষতা 100% এর বেশি হতে পারে না",
+        "misconception_id": "PHY_CH04_M007",
+        "error_category": "incorrect_formula_selection"
+      },
+      {
+        "value": "30",
+        "why_bn": "অপচয়ের শতাংশ বের করা হয়েছে",
+        "misconception_id": "",
+        "error_category": "incorrect_question_interpretation"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 70%; বাকি 300 W তাপ ও শব্দে অপচয়",
+    "formula_ids": [
+      "PHY_CH04_F010"
+    ],
+    "book_page": 121,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V515",
+    "refers_to": "PHY_CH04_CH015",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "numerical",
+    "correct_option": "",
+    "expected_value": 196,
+    "expected_unit": "W",
+    "answer_value_si": 196,
+    "si_unit": "W",
+    "expected_text_bn": "",
+    "accepted_alternatives": [
+      "196 W",
+      "১৯৬ W"
+    ],
+    "tolerance": 0.01,
+    "tolerance_type": "relative",
+    "accepted_sign_conventions": [],
+    "calc": {
+      "given": {
+        "m": 40,
+        "g": 9.8,
+        "h": 3,
+        "t": 6
+      },
+      "expr": "m*g*h/t",
+      "unit": "W"
+    },
+    "solution_steps": [
+      "কাজ = mgh = 40 × 9.8 × 3 = 1176 J",
+      "P = কাজ/সময় = 1176/6",
+      "= 196 W"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "1176",
+        "why_bn": "সময় দিয়ে ভাগ করা হয়নি — কাজকে ক্ষমতা ধরা হয়েছে",
+        "misconception_id": "PHY_CH04_M004",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "20",
+        "why_bn": "g দিয়ে গুণ করা হয়নি",
+        "misconception_id": "",
+        "error_category": "incorrect_substitution"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! উত্তর 196 W",
+    "formula_ids": [
+      "PHY_CH04_F012"
+    ],
+    "book_page": 122,
+    "source_type": "computed",
+    "review_status": "ai_drafted"
+  },
+  {
+    "verification_id": "PHY_CH04_V516",
+    "refers_to": "PHY_CH04_CH016",
+    "chapter_id": "PHY_CH04",
+    "answer_type": "mcq",
+    "correct_option": "ঘ",
+    "expected_value": null,
+    "expected_unit": "",
+    "answer_value_si": null,
+    "si_unit": "",
+    "expected_text_bn": "",
+    "accepted_alternatives": [],
+    "tolerance": 0,
+    "tolerance_type": "absolute",
+    "accepted_sign_conventions": [],
+    "calc": null,
+    "solution_steps": [
+      "কাজ = mgh; m ও h সমান ⇒ কাজ সমান",
+      "P = W/t; মিতুর t = 4 s, রনির t = 8 s",
+      "মিতুর ক্ষমতা = 2 × রনির ক্ষমতা"
+    ],
+    "stepwise_marks": [],
+    "partial_credit_rules_bn": "",
+    "common_wrong": [
+      {
+        "value": "গ",
+        "why_bn": "বেশি সময় লাগলে কাজ বেশি — এটি ভুল; কাজ সময়ের উপর নির্ভর করে না",
+        "misconception_id": "PHY_CH04_M004",
+        "error_category": "conceptual_misunderstanding"
+      },
+      {
+        "value": "ক",
+        "why_bn": "কাজ আর ক্ষমতা গুলিয়ে ফেলা হয়েছে",
+        "misconception_id": "PHY_CH04_M003",
+        "error_category": "conceptual_misunderstanding"
+      }
+    ],
+    "feedback_correct_bn": "ঠিক হয়েছে! দুজনের কাজ সমান, কিন্তু মিতুর ক্ষমতা রনির দ্বিগুণ।",
+    "formula_ids": [
+      "PHY_CH04_F012"
+    ],
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  }
+]

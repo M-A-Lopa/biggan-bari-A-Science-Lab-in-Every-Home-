@@ -1,0 +1,56 @@
+{
+ "keyword (current bot)": {
+  "flawed": 52,
+  "sound": 62,
+  "topic": 0.8076923076923077,
+  "caught": 0.5192307692307693,
+  "wrong_name": 1,
+  "false_flags": 7,
+  "precision": 0.7714285714285715
+ },
+ "character TF-IDF": {
+  "flawed": 52,
+  "sound": 62,
+  "topic": 0.7884615384615384,
+  "caught": 0.46153846153846156,
+  "wrong_name": 1,
+  "false_flags": 5,
+  "precision": 0.8
+ },
+ "LaBSE": {
+  "flawed": 52,
+  "sound": 62,
+  "topic": 0.7692307692307693,
+  "caught": 0.4807692307692308,
+  "wrong_name": 0,
+  "false_flags": 3,
+  "precision": 0.8928571428571429
+ },
+ "e5-small": {
+  "flawed": 52,
+  "sound": 62,
+  "topic": 0.7692307692307693,
+  "caught": 0.6153846153846154,
+  "wrong_name": 1,
+  "false_flags": 5,
+  "precision": 0.8421052631578947
+ },
+ "e5-small fine-tuned": {
+  "flawed": 52,
+  "sound": 62,
+  "topic": 0.8653846153846154,
+  "caught": 0.6538461538461539,
+  "wrong_name": 0,
+  "false_flags": 6,
+  "precision": 0.85
+ },
+ "fine-tuned + TF-IDF": {
+  "flawed": 52,
+  "sound": 62,
+  "topic": 0.8269230769230769,
+  "caught": 0.4807692307692308,
+  "wrong_name": 1,
+  "false_flags": 5,
+  "precision": 0.8064516129032258
+ }
+}

@@ -1,0 +1,135 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/bondhu_bot/bondhu_chat.gd" id="1_chat"]
+[ext_resource type="FontFile" path="res://assets/fonts/HindSiliguri-Bold.ttf" id="2_bold"]
+
+[node name="BondhuChat" type="Control"]
+z_index = 10
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_chat")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.972549, 0.921569, 1)
+
+[node name="Root" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Header" type="PanelContainer" parent="Root"]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Root/Header"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BackBtn" type="Button" parent="Root/Header/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_bold")
+theme_override_font_sizes/font_size = 20
+accessibility_name = "ফিরে যাও"
+text = "←"
+
+[node name="AvatarSlot" type="CenterContainer" parent="Root/Header/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Titles" type="VBoxContainer" parent="Root/Header/Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = -4
+
+[node name="BotName" type="Label" parent="Root/Header/Row/Titles"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_bold")
+theme_override_font_sizes/font_size = 19
+text = "বন্ধু বট"
+
+[node name="BotNote" type="Label" parent="Root/Header/Row/Titles"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "একসাথে শিখি, একসাথে এগিয়ে যাই"
+
+[node name="Scroller" type="ScrollContainer" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="Margin" type="MarginContainer" parent="Root/Scroller"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 14
+
+[node name="Messages" type="VBoxContainer" parent="Root/Scroller/Margin"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Composer" type="PanelContainer" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Col" type="VBoxContainer" parent="Root/Composer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ChipScroller" type="ScrollContainer" parent="Root/Composer/Col"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 0
+
+[node name="Chips" type="HBoxContainer" parent="Root/Composer/Col/ChipScroller"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="InputRow" type="HBoxContainer" parent="Root/Composer/Col"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Input" type="LineEdit" parent="Root/Composer/Col/InputRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+placeholder_text = "তোমার প্রশ্ন এখানে লেখো..."
+max_length = 300
+keep_editing_on_text_submit = true
+
+[node name="SendBtn" type="Button" parent="Root/Composer/Col/InputRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+size_flags_vertical = 4
+accessibility_name = "প্রশ্ন পাঠাও"

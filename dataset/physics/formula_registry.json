@@ -1,0 +1,2640 @@
+[
+  {
+    "formula_id": "PHY_CH01_F001",
+    "chapter_id": "PHY_CH01",
+    "section_id": "PHY_CH01_S19",
+    "concept_ids": [
+      "PHY_CH01_C009"
+    ],
+    "formula_name_bn": "ভার্নিয়ার ধ্রুবক",
+    "formula_name_en": "Vernier constant",
+    "expression": "VC = S/n",
+    "latex": "VC = \\frac{S}{n}",
+    "machine_expression": "VC - S/n",
+    "test_values": {
+      "VC": 0.1,
+      "S": 1,
+      "n": 10
+    },
+    "symbols": [
+      {
+        "symbol": "VC",
+        "meaning_bn": "ভার্নিয়ার ধ্রুবক",
+        "unit": "mm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "S",
+        "meaning_bn": "প্রধান স্কেলের ক্ষুদ্রতম এক ঘরের মান",
+        "unit": "mm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "n",
+        "meaning_bn": "ভার্নিয়ার স্কেলের মোট ভাগসংখ্যা",
+        "unit": "",
+        "dimension": "dimensionless"
+      }
+    ],
+    "result_unit": "mm",
+    "dimension": "L",
+    "usage_condition_bn": "ভার্নিয়ার স্কেলের n ভাগ মূল স্কেলের (n − 1) ভাগের সমান হলে প্রযোজ্য।",
+    "sign_convention_bn": "",
+    "common_error_bn": "মূল স্কেলের ভাগ (1 mm) না নিয়ে 1 cm বসানো; অথবা n-এর বদলে n − 1 দিয়ে ভাগ করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH01_Q013"
+    ],
+    "book_page": 25,
+    "pdf_page": 25,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH01_F002",
+    "chapter_id": "PHY_CH01",
+    "section_id": "PHY_CH01_S19",
+    "concept_ids": [
+      "PHY_CH01_C010",
+      "PHY_CH01_C009"
+    ],
+    "formula_name_bn": "স্লাইড ক্যালিপার্সের পাঠ",
+    "formula_name_en": "Slide calipers reading",
+    "expression": "পাঠ L = M + (V × VC)",
+    "latex": "L = M + V \\times VC",
+    "machine_expression": "L - (M + V*VC)",
+    "test_values": {
+      "L": 10.3,
+      "M": 10,
+      "V": 3,
+      "VC": 0.1
+    },
+    "symbols": [
+      {
+        "symbol": "L",
+        "meaning_bn": "বস্তুর প্রকৃত দৈর্ঘ্য (পাঠ)",
+        "unit": "mm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "M",
+        "meaning_bn": "প্রধান স্কেল পাঠ",
+        "unit": "mm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "V",
+        "meaning_bn": "ভার্নিয়ার সমপাতন (দাগ সংখ্যা)",
+        "unit": "",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "VC",
+        "meaning_bn": "ভার্নিয়ার ধ্রুবক",
+        "unit": "mm",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "mm",
+    "dimension": "L",
+    "usage_condition_bn": "M ও VC একই এককে লিখতে হবে; শূন্য ত্রুটি না থাকলে প্রযোজ্য।",
+    "sign_convention_bn": "",
+    "common_error_bn": "সমপাতন V-কে সরাসরি মিলিমিটার ধরে যোগ করা (M + V); অথবা M cm-এ এবং VC mm-এ রেখে যোগ করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH01_Q022"
+    ],
+    "book_page": 25,
+    "pdf_page": 25,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH01_F003",
+    "chapter_id": "PHY_CH01",
+    "section_id": "PHY_CH01_S19",
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "formula_name_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক",
+    "formula_name_en": "Least count of screw gauge",
+    "expression": "ন্যূনাঙ্ক LC = P/N",
+    "latex": "LC = \\frac{P}{N}",
+    "machine_expression": "LC - P/N",
+    "test_values": {
+      "LC": 0.01,
+      "P": 1,
+      "N": 100
+    },
+    "symbols": [
+      {
+        "symbol": "LC",
+        "meaning_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক",
+        "unit": "mm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "P",
+        "meaning_bn": "স্ক্রুর পিচ (এক পূর্ণ ঘূর্ণনে সরণ)",
+        "unit": "mm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "N",
+        "meaning_bn": "বৃত্তাকার স্কেলের মোট ভাগসংখ্যা",
+        "unit": "",
+        "dimension": "dimensionless"
+      }
+    ],
+    "result_unit": "mm",
+    "dimension": "L",
+    "usage_condition_bn": "বৃত্তাকার স্কেল সমান ভাগে ভাগ করা থাকলে প্রযোজ্য।",
+    "sign_convention_bn": "",
+    "common_error_bn": "পিচকে ভাগসংখ্যা দিয়ে গুণ করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH01_Q025"
+    ],
+    "book_page": 22,
+    "pdf_page": 22,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH01_F004",
+    "chapter_id": "PHY_CH01",
+    "section_id": "PHY_CH01_S22",
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "formula_name_bn": "আপেক্ষিক ত্রুটি",
+    "formula_name_en": "Relative error",
+    "expression": "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/পরিমাপ করা মান",
+    "latex": "\\varepsilon_r = \\frac{\\Delta x}{x}",
+    "machine_expression": "er - dx/x",
+    "test_values": {
+      "er": 0.1,
+      "dx": 1,
+      "x": 10
+    },
+    "symbols": [
+      {
+        "symbol": "er",
+        "meaning_bn": "আপেক্ষিক ত্রুটি",
+        "unit": "",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "dx",
+        "meaning_bn": "চূড়ান্ত ত্রুটি (Δx)",
+        "unit": "পরিমাপের একক",
+        "dimension": "পরিমাপের মাত্রা"
+      },
+      {
+        "symbol": "x",
+        "meaning_bn": "পরিমাপ করা মান",
+        "unit": "পরিমাপের একক",
+        "dimension": "পরিমাপের মাত্রা"
+      }
+    ],
+    "result_unit": "",
+    "dimension": "dimensionless",
+    "usage_condition_bn": "চূড়ান্ত ত্রুটি ও পরিমাপ করা মান একই এককে থাকতে হবে।",
+    "sign_convention_bn": "",
+    "common_error_bn": "উল্টো ভাগ করা (পরিমাপ/ত্রুটি); অথবা শতকরায় নিতে 100 দিয়ে গুণ করতে ভুলে যাওয়া।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH01_Q019"
+    ],
+    "book_page": 27,
+    "pdf_page": 27,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH01_F005",
+    "chapter_id": "PHY_CH01",
+    "section_id": "PHY_CH01_S22",
+    "concept_ids": [
+      "PHY_CH01_C014"
+    ],
+    "formula_name_bn": "শতকরা আপেক্ষিক ত্রুটি",
+    "formula_name_en": "Percentage relative error",
+    "expression": "শতকরা ত্রুটি = আপেক্ষিক ত্রুটি × 100%",
+    "latex": "\\% = \\varepsilon_r \\times 100\\%",
+    "machine_expression": "pct - er*100",
+    "test_values": {
+      "pct": 7.1,
+      "er": 0.071
+    },
+    "symbols": [
+      {
+        "symbol": "pct",
+        "meaning_bn": "শতকরা আপেক্ষিক ত্রুটি",
+        "unit": "%",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "er",
+        "meaning_bn": "আপেক্ষিক ত্রুটি",
+        "unit": "",
+        "dimension": "dimensionless"
+      }
+    ],
+    "result_unit": "%",
+    "dimension": "dimensionless",
+    "usage_condition_bn": "আপেক্ষিক ত্রুটি দশমিকে জানা থাকলে।",
+    "sign_convention_bn": "",
+    "common_error_bn": "100 দিয়ে গুণ না করে দশমিক মানকেই শতাংশ লেখা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH01_Q019",
+      "PHY_CH01_Q021"
+    ],
+    "book_page": 27,
+    "pdf_page": 27,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH01_F006",
+    "chapter_id": "PHY_CH01",
+    "section_id": "PHY_CH01_S22",
+    "concept_ids": [
+      "PHY_CH01_C014"
+    ],
+    "formula_name_bn": "আয়তাকার বস্তুর আয়তন",
+    "formula_name_en": "Volume of a rectangular block",
+    "expression": "V = L × W × H",
+    "latex": "V = L \\times W \\times H",
+    "machine_expression": "Vol - L*W*H",
+    "test_values": {
+      "Vol": 200,
+      "L": 10,
+      "W": 5,
+      "H": 4
+    },
+    "symbols": [
+      {
+        "symbol": "V",
+        "symbol_var": "Vol",
+        "meaning_bn": "আয়তন",
+        "unit": "cm³",
+        "dimension": "L³"
+      },
+      {
+        "symbol": "L",
+        "meaning_bn": "দৈর্ঘ্য",
+        "unit": "cm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "W",
+        "meaning_bn": "প্রস্থ",
+        "unit": "cm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "H",
+        "meaning_bn": "উচ্চতা",
+        "unit": "cm",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "cm³",
+    "dimension": "L³",
+    "usage_condition_bn": "সুষম আয়তাকার (ঘনবস্তু) বস্তুর জন্য; তিনটি মাপ একই এককে।",
+    "sign_convention_bn": "",
+    "common_error_bn": "তিনটি মাপ ভিন্ন এককে রেখে গুণ করা; আয়তনের এককে ³ না লেখা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH01_Q021",
+      "PHY_CH01_Q017"
+    ],
+    "book_page": 28,
+    "pdf_page": 28,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH01_F007",
+    "chapter_id": "PHY_CH01",
+    "section_id": "PHY_CH01_S19",
+    "concept_ids": [
+      "PHY_CH01_C008",
+      "PHY_CH01_C006"
+    ],
+    "formula_name_bn": "ইঞ্চি থেকে সেন্টিমিটার",
+    "formula_name_en": "Inch to centimetre",
+    "expression": "দৈর্ঘ্য (cm) = দৈর্ঘ্য (inch) × 2.54",
+    "latex": "x_{cm} = 2.54\\, x_{inch}",
+    "machine_expression": "x_cm - 2.54*x_inch",
+    "test_values": {
+      "x_cm": 25.4,
+      "x_inch": 10
+    },
+    "symbols": [
+      {
+        "symbol": "x_cm",
+        "meaning_bn": "সেন্টিমিটারে দৈর্ঘ্য",
+        "unit": "cm",
+        "dimension": "L"
+      },
+      {
+        "symbol": "x_inch",
+        "meaning_bn": "ইঞ্চিতে দৈর্ঘ্য",
+        "unit": "inch",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "cm",
+    "dimension": "L",
+    "usage_condition_bn": "কাগজের স্লাইড ক্যালিপার্স (চিত্র ১.১১) ইঞ্চিতে দাগ কাটা, তাই সেন্টিমিটারে নিতে।",
+    "sign_convention_bn": "",
+    "common_error_bn": "2.54 দিয়ে গুণের বদলে ভাগ করা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 20,
+    "pdf_page": 20,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F001",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S05",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "formula_name_bn": "দ্রুতি",
+    "formula_name_en": "Speed",
+    "expression": "v = d/t",
+    "latex": "v = \\frac{d}{t}",
+    "machine_expression": "v - d/t",
+    "test_values": {
+      "v": 5,
+      "d": 100,
+      "t": 20
+    },
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_bn": "দ্রুতি",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "d",
+        "meaning_bn": "অতিক্রান্ত দূরত্ব",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "দূরত্ব ও সময় জানা থাকলে দ্রুতির মান বের করতে। দিক লাগে না।",
+    "sign_convention_bn": "",
+    "common_error_bn": "দূরত্বের জায়গায় সরণ বসানো; km/h কে m/s এ না বদলে অন্য রাশির সাথে মেশানো।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 40,
+    "pdf_page": 9,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F002",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S05",
+    "concept_ids": [
+      "PHY_CH02_C014"
+    ],
+    "formula_name_bn": "বেগ",
+    "formula_name_en": "Velocity",
+    "expression": "v = s/t",
+    "latex": "v = \\frac{s}{t}",
+    "machine_expression": "v - s/t",
+    "test_values": {
+      "v": 2.5,
+      "s": 50,
+      "t": 20
+    },
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_bn": "বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "s",
+        "meaning_bn": "সরণ",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "নির্দিষ্ট দিকে সরণ জানা থাকলে বেগ বের করতে; উত্তরের সাথে দিকও বলতে হবে।",
+    "sign_convention_bn": "সরণের দিকই বেগের দিক।",
+    "common_error_bn": "সরণের দিক উল্লেখ না করা; সরণের জায়গায় দূরত্ব বসানো।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 40,
+    "pdf_page": 9,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F003",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S05",
+    "concept_ids": [
+      "PHY_CH02_C015"
+    ],
+    "formula_name_bn": "গড় দ্রুতি",
+    "formula_name_en": "Average speed",
+    "expression": "গড় দ্রুতি = মোট অতিক্রান্ত দূরত্ব / মোট সময়",
+    "latex": "\\bar{v} = \\frac{d_{total}}{t_{total}}",
+    "machine_expression": "v_avg - d_total/t_total",
+    "test_values": {
+      "v_avg": 4,
+      "d_total": 4000,
+      "t_total": 1000
+    },
+    "symbols": [
+      {
+        "symbol": "v_avg",
+        "meaning_bn": "গড় দ্রুতি",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "d_total",
+        "meaning_bn": "মোট অতিক্রান্ত দূরত্ব",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "t_total",
+        "meaning_bn": "মোট সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "যাত্রার মাঝে দ্রুতি বাড়া-কমা করলে পুরো যাত্রার জন্য।",
+    "sign_convention_bn": "",
+    "common_error_bn": "মোট দূরত্বের বদলে শুধু শুরু-শেষের সরলরেখার দূরত্ব নেওয়া; দুই অংশের দ্রুতির সাধারণ গড় নেওয়া।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH02_Q027"
+    ],
+    "book_page": 41,
+    "pdf_page": 10,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F004",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S05",
+    "concept_ids": [
+      "PHY_CH02_C015"
+    ],
+    "formula_name_bn": "গড় বেগ",
+    "formula_name_en": "Average velocity",
+    "expression": "গড় বেগ = সরণ / সময়",
+    "latex": "\\bar{v} = \\frac{s}{t}",
+    "machine_expression": "V_avg - s/t",
+    "test_values": {
+      "V_avg": 2.5,
+      "s": 3000,
+      "t": 1200
+    },
+    "symbols": [
+      {
+        "symbol": "V_avg",
+        "meaning_bn": "গড় বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "s",
+        "meaning_bn": "মোট সরণ (শুরু থেকে শেষ অবস্থান)",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "পুরো যাত্রার শুরু ও শেষ অবস্থান জানা থাকলে।",
+    "sign_convention_bn": "সরণের দিকই গড় বেগের দিক।",
+    "common_error_bn": "মোট সরণের বদলে মোট দূরত্ব ব্যবহার করা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH02_Q028"
+    ],
+    "book_page": 41,
+    "pdf_page": 10,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F005",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S06",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C018"
+    ],
+    "formula_name_bn": "ত্বরণ",
+    "formula_name_en": "Acceleration",
+    "expression": "a = (v − u)/t",
+    "latex": "a = \\frac{v - u}{t}",
+    "machine_expression": "a - (v - u)/t",
+    "test_values": {
+      "a": 2,
+      "v": 10,
+      "u": 4,
+      "t": 3
+    },
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_bn": "ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "v",
+        "meaning_bn": "শেষবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m/s²",
+    "dimension": "LT⁻²",
+    "usage_condition_bn": "সমত্বরণ বা কোনো সময়কালের গড় ত্বরণ বের করতে, সরলরৈখিক গতিতে।",
+    "sign_convention_bn": "আদি গতির দিককে ধনাত্মক ধরো। বেগ কমলে (মন্দন) হিসাবে a ঋণাত্মক আসবে; মন্দনের মান বলতে চিহ্ন ছাড়া মানটি বোঝায়।",
+    "common_error_bn": "শেষবেগ ও আদিবেগ উল্টো বসানো (u − v); বেগের পরিবর্তনকে সময় দিয়ে ভাগ না করা; km/h ও মিনিট রূপান্তর না করা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH02_Q018",
+      "PHY_CH02_Q019"
+    ],
+    "book_page": 44,
+    "pdf_page": 13,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F006",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S06",
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "formula_name_bn": "বেগ-সময় সম্পর্ক",
+    "formula_name_en": "First equation of motion",
+    "expression": "v = u + at",
+    "latex": "v = u + at",
+    "machine_expression": "v - (u + a*t)",
+    "test_values": {
+      "v": 10,
+      "u": 4,
+      "a": 2,
+      "t": 3
+    },
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_bn": "শেষবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "a",
+        "meaning_bn": "ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "শুধু সমত্বরণে, সরলরৈখিক গতিতে। স্থির অবস্থা থেকে শুরু হলে u = 0, তখন v = at।",
+    "sign_convention_bn": "আদি গতির দিককে ধনাত্মক ধরো। মন্দন হলে a-এর জায়গায় ঋণাত্মক মান বসাও (যেমন মন্দন 2 m/s² হলে a = −2 m/s²)। উপরে ছোড়া বস্তুর জন্য g = −9.8 m/s² বসাও, অথবা v = u − gt লেখো।",
+    "common_error_bn": "u = 0 না হলেও v = at ব্যবহার করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH02_Q018"
+    ],
+    "book_page": 44,
+    "pdf_page": 13,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F007",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S07",
+    "concept_ids": [
+      "PHY_CH02_C013",
+      "PHY_CH02_C016"
+    ],
+    "formula_name_bn": "সমবেগে অতিক্রান্ত দূরত্ব",
+    "formula_name_en": "Distance at constant velocity",
+    "expression": "s = vt",
+    "latex": "s = vt",
+    "machine_expression": "s - v*t",
+    "test_values": {
+      "s": 100,
+      "v": 5,
+      "t": 20
+    },
+    "symbols": [
+      {
+        "symbol": "s",
+        "meaning_bn": "অতিক্রান্ত দূরত্ব/সরণ",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "v",
+        "meaning_bn": "সমবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m",
+    "dimension": "L",
+    "usage_condition_bn": "ত্বরণ শূন্য হলে (v = u)। ত্বরণ থাকলে চলবে না।",
+    "sign_convention_bn": "",
+    "common_error_bn": "ত্বরণশীল বস্তুর জন্য s = vt তে শেষবেগ বসিয়ে দেওয়া।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 45,
+    "pdf_page": 14,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F008",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S07",
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C017"
+    ],
+    "formula_name_bn": "সমত্বরণে গড় বেগ",
+    "formula_name_en": "Average velocity under uniform acceleration",
+    "expression": "V = (u + v)/2",
+    "latex": "V = \\frac{u + v}{2}",
+    "machine_expression": "V - (u + v)/2",
+    "test_values": {
+      "V": 6,
+      "u": 2,
+      "v": 10
+    },
+    "symbols": [
+      {
+        "symbol": "V",
+        "meaning_bn": "গড় বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "v",
+        "meaning_bn": "শেষবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "শুধু সুষম ত্বরণে; তখন গড় বেগ মাঝামাঝি সময়ের বেগের সমান (চিত্র 2.08)।",
+    "sign_convention_bn": "",
+    "common_error_bn": "ত্বরণ সুষম না হলেও (u + v)/2 কে গড় বেগ ধরা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 46,
+    "pdf_page": 15,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F009",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S07",
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "formula_name_bn": "সময়-দূরত্ব সম্পর্ক",
+    "formula_name_en": "Second equation of motion",
+    "expression": "s = ut + ½at²",
+    "latex": "s = ut + \\frac{1}{2}at^2",
+    "machine_expression": "s - (u*t + 0.5*a*t**2)",
+    "test_values": {
+      "s": 28,
+      "u": 2,
+      "t": 4,
+      "a": 2.5
+    },
+    "symbols": [
+      {
+        "symbol": "s",
+        "meaning_bn": "অতিক্রান্ত দূরত্ব/সরণ",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      },
+      {
+        "symbol": "a",
+        "meaning_bn": "ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      }
+    ],
+    "result_unit": "m",
+    "dimension": "L",
+    "usage_condition_bn": "শুধু সমত্বরণে, সরলরৈখিক গতিতে।",
+    "sign_convention_bn": "আদি গতির দিককে ধনাত্মক ধরো। মন্দনে a ঋণাত্মক বসাও; s হলো সরণ, তাই বস্তু উল্টো দিকে ফিরলে s-এর চিহ্নও বদলাতে পারে।",
+    "common_error_bn": "½at² এর বর্গ বাদ দেওয়া (½at লেখা); ½ ভুলে যাওয়া।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH02_Q023"
+    ],
+    "book_page": 46,
+    "pdf_page": 15,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F010",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S07",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C018"
+    ],
+    "formula_name_bn": "বেগ-দূরত্ব সম্পর্ক",
+    "formula_name_en": "Third equation of motion",
+    "expression": "v² = u² + 2as",
+    "latex": "v^2 = u^2 + 2as",
+    "machine_expression": "v**2 - (u**2 + 2*a*s)",
+    "test_values": {
+      "v": 12,
+      "u": 2,
+      "a": 2.5,
+      "s": 28
+    },
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_bn": "শেষবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "a",
+        "meaning_bn": "ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "s",
+        "meaning_bn": "অতিক্রান্ত দূরত্ব/সরণ",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "m²/s²",
+    "dimension": "L²T⁻²",
+    "usage_condition_bn": "শুধু সমত্বরণে; সময় অজানা থাকলে এটি সুবিধাজনক।",
+    "sign_convention_bn": "আদি গতির দিককে ধনাত্মক ধরো; মন্দনে a ঋণাত্মক বসাও। বই কখনো v² = u² − 2as লেখে, যেখানে a শুধু মন্দনের মান — দুটো লেখাই গ্রহণযোগ্য, ফলাফল একই।",
+    "common_error_bn": "মন্দনের সময় a এর চিহ্ন ভুল বসিয়ে v² ঋণাত্মক পাওয়া; বর্গমূল নিতে ভুলে যাওয়া।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH02_Q020"
+    ],
+    "book_page": 46,
+    "pdf_page": 15,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F011",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S08",
+    "concept_ids": [
+      "PHY_CH02_C019",
+      "PHY_CH02_C020"
+    ],
+    "formula_name_bn": "পড়ন্ত বস্তুর বেগ",
+    "formula_name_en": "Velocity of a falling body",
+    "expression": "v = u + gt",
+    "latex": "v = u + gt",
+    "machine_expression": "v - (u + g*t)",
+    "test_values": {
+      "v": 19.6,
+      "u": 0,
+      "g": 9.8,
+      "t": 2
+    },
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_bn": "শেষবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "বাতাসের বাধা উপেক্ষা করে, পৃথিবীপৃষ্ঠের কাছে (g ধ্রুব)।",
+    "sign_convention_bn": "নিচের দিক ধনাত্মক ধরলে পড়ন্ত বস্তুর জন্য g = +9.8 m/s²। উপরে ছোড়া বস্তুর ক্ষেত্রে উপরের দিক ধনাত্মক ধরলে g এর জায়গায় −9.8 m/s² বসাও; বই তখন v² = u² − 2gh লেখে যেখানে g শুধু মান — দুটো লেখাই গ্রহণযোগ্য।",
+    "common_error_bn": "উপরে ছোড়া বস্তুর ক্ষেত্রে g এর চিহ্ন না বদলানো।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 49,
+    "pdf_page": 18,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F012",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S08",
+    "concept_ids": [
+      "PHY_CH02_C019",
+      "PHY_CH02_C020"
+    ],
+    "formula_name_bn": "পড়ন্ত বস্তুর উচ্চতা",
+    "formula_name_en": "Height fallen in time t",
+    "expression": "h = ut + ½gt²",
+    "latex": "h = ut + \\frac{1}{2}gt^2",
+    "machine_expression": "h - (u*t + 0.5*g*t**2)",
+    "test_values": {
+      "h": 19.6,
+      "u": 0,
+      "g": 9.8,
+      "t": 2
+    },
+    "symbols": [
+      {
+        "symbol": "h",
+        "meaning_bn": "উচ্চতা (উল্লম্ব দূরত্ব)",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      }
+    ],
+    "result_unit": "m",
+    "dimension": "L",
+    "usage_condition_bn": "বাতাসের বাধা উপেক্ষা করে, পৃথিবীপৃষ্ঠের কাছে। u = 0 হলে h ∝ t² (গ্যালিলিওর তৃতীয় সূত্র)।",
+    "sign_convention_bn": "নিচের দিক ধনাত্মক ধরলে পড়ন্ত বস্তুর জন্য g = +9.8 m/s²। উপরে ছোড়া বস্তুর ক্ষেত্রে উপরের দিক ধনাত্মক ধরলে g এর জায়গায় −9.8 m/s² বসাও; বই তখন v² = u² − 2gh লেখে যেখানে g শুধু মান — দুটো লেখাই গ্রহণযোগ্য।",
+    "common_error_bn": "t² এর বদলে t বসানো।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 49,
+    "pdf_page": 18,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F013",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S08",
+    "concept_ids": [
+      "PHY_CH02_C019",
+      "PHY_CH02_C020"
+    ],
+    "formula_name_bn": "পড়ন্ত বস্তুর বেগ-উচ্চতা সম্পর্ক",
+    "formula_name_en": "Velocity–height relation for falling bodies",
+    "expression": "v² = u² + 2gh",
+    "latex": "v^2 = u^2 + 2gh",
+    "machine_expression": "v**2 - (u**2 + 2*g*h)",
+    "test_values": {
+      "v": 19.6,
+      "u": 0,
+      "g": 9.8,
+      "h": 19.6
+    },
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_bn": "শেষবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "h",
+        "meaning_bn": "উচ্চতা (উল্লম্ব দূরত্ব)",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "m²/s²",
+    "dimension": "L²T⁻²",
+    "usage_condition_bn": "বাতাসের বাধা উপেক্ষা করে, পৃথিবীপৃষ্ঠের কাছে।",
+    "sign_convention_bn": "নিচের দিক ধনাত্মক ধরলে পড়ন্ত বস্তুর জন্য g = +9.8 m/s²। উপরে ছোড়া বস্তুর ক্ষেত্রে উপরের দিক ধনাত্মক ধরলে g এর জায়গায় −9.8 m/s² বসাও; বই তখন v² = u² − 2gh লেখে যেখানে g শুধু মান — দুটো লেখাই গ্রহণযোগ্য।",
+    "common_error_bn": "উপরে ছোড়ার সময় g এর চিহ্ন ভুল বসানো।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 49,
+    "pdf_page": 18,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH02_F014",
+    "chapter_id": "PHY_CH02",
+    "section_id": "PHY_CH02_S08",
+    "concept_ids": [
+      "PHY_CH02_C019"
+    ],
+    "formula_name_bn": "খাড়া উপরে ছোড়া বস্তুর সর্বোচ্চ উচ্চতা",
+    "formula_name_en": "Maximum height of a body thrown vertically up",
+    "expression": "h = u²/2g",
+    "latex": "h_{max} = \\frac{u^2}{2g}",
+    "machine_expression": "h - u**2/(2*g)",
+    "test_values": {
+      "h": 10,
+      "u": 14,
+      "g": 9.8
+    },
+    "symbols": [
+      {
+        "symbol": "h",
+        "meaning_bn": "সর্বোচ্চ উচ্চতা",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "উপরের দিকে আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      }
+    ],
+    "result_unit": "m",
+    "dimension": "L",
+    "usage_condition_bn": "v² = u² − 2gh এ সর্বোচ্চ বিন্দুতে v = 0 বসিয়ে পাওয়া। g ধ্রুব থাকে এমন কম উচ্চতার জন্য; অনেক উঁচুতে (যেমন 10 km/s বেগে) প্রযোজ্য নয়।",
+    "sign_convention_bn": "g এখানে শুধু মান (ধনাত্মক)।",
+    "common_error_bn": "2 দিয়ে ভাগ না করা (u²/g); km/h কে m/s এ না বদলানো।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH02_Q021"
+    ],
+    "book_page": 50,
+    "pdf_page": 19,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F001",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S10",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "formula_name_bn": "ভরবেগ",
+    "formula_name_en": "Momentum",
+    "expression": "p = mv",
+    "latex": "\\vec{p} = m\\vec{v}",
+    "machine_expression": "p - m*v",
+    "test_values": {
+      "p": 6,
+      "m": 2,
+      "v": 3
+    },
+    "symbols": [
+      {
+        "symbol": "p",
+        "meaning_bn": "ভরবেগ",
+        "unit": "kg m/s",
+        "dimension": "MLT⁻¹"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "v",
+        "meaning_bn": "বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      }
+    ],
+    "result_unit": "kg m/s",
+    "dimension": "MLT⁻¹",
+    "usage_condition_bn": "সব গতিশীল বস্তুর ক্ষেত্রে; দিক বেগের দিকে।",
+    "sign_convention_bn": "বেগের দিককে ধনাত্মক ধরলে বিপরীত দিকের ভরবেগ ঋণাত্মক।",
+    "common_error_bn": "ভর g এ রেখেই গুণ করা (kg তে রূপান্তর না করা)।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 71,
+    "pdf_page": 10,
+    "source_type": "textbook_verbatim",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F002",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S10",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "formula_name_bn": "দেয়ালে লেগে ফিরে আসা বস্তুর ভরবেগের পরিবর্তন",
+    "formula_name_en": "Change of momentum on rebound",
+    "expression": "Δp = p′ − p = (−mv) − mv = −2mv;  মান |Δp| = 2mv",
+    "latex": "\\Delta p = p' - p = (-mv) - mv = -2mv,\\ |\\Delta p| = 2mv",
+    "machine_expression": "dp + 2*m*v",
+    "test_values": {
+      "dp": -2,
+      "m": 0.1,
+      "v": 10
+    },
+    "symbols": [
+      {
+        "symbol": "Δp",
+        "meaning_bn": "ভরবেগের পরিবর্তন (পরের ভরবেগ − আগের ভরবেগ)",
+        "unit": "kg m/s",
+        "dimension": "MLT⁻¹",
+        "symbol_var": "dp"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "v",
+        "meaning_bn": "আঘাতের আগে ও পরে দ্রুতি (সমান)",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      }
+    ],
+    "result_unit": "kg m/s",
+    "dimension": "MLT⁻¹",
+    "usage_condition_bn": "বস্তু একই দ্রুতিতে ঠিক উল্টো দিকে ফিরে এলে।",
+    "sign_convention_bn": "যাওয়ার দিক ধনাত্মক ধরলে ফেরার বেগ −v, তাই Δp = m(v − u) = −2mv; মান 2mv। বইয়ে p − p′ লিখে মান 2mv দেখানো হয়েছে — দুটোই গ্রহণযোগ্য।",
+    "common_error_bn": "দিক বদল ভুলে গিয়ে mv − mv = 0 লেখা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH03_Q021"
+    ],
+    "book_page": 72,
+    "pdf_page": 11,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F003",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S12",
+    "concept_ids": [
+      "PHY_CH03_C007"
+    ],
+    "formula_name_bn": "ভরবেগের সংরক্ষণ সূত্র",
+    "formula_name_en": "Conservation of momentum",
+    "expression": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
+    "latex": "m_1u_1+m_2u_2=m_1v_1+m_2v_2",
+    "machine_expression": "(m1*u1 + m2*u2) - (m1*v1 + m2*v2)",
+    "test_values": {
+      "m1": 2,
+      "u1": 3,
+      "m2": 1,
+      "u2": 0,
+      "v1": 1,
+      "v2": 4
+    },
+    "symbols": [
+      {
+        "symbol": "m₁",
+        "meaning_bn": "প্রথম বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m1"
+      },
+      {
+        "symbol": "m₂",
+        "meaning_bn": "দ্বিতীয় বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m2"
+      },
+      {
+        "symbol": "u₁",
+        "meaning_bn": "সংঘর্ষের আগে প্রথম বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "u1"
+      },
+      {
+        "symbol": "u₂",
+        "meaning_bn": "সংঘর্ষের আগে দ্বিতীয় বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "u2"
+      },
+      {
+        "symbol": "v₁",
+        "meaning_bn": "সংঘর্ষের পরে প্রথম বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "v1"
+      },
+      {
+        "symbol": "v₂",
+        "meaning_bn": "সংঘর্ষের পরে দ্বিতীয় বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "v2"
+      }
+    ],
+    "result_unit": "kg m/s",
+    "dimension": "MLT⁻¹",
+    "usage_condition_bn": "বাইরে থেকে কোনো বল প্রয়োগ না হলে।",
+    "sign_convention_bn": "একদিকের বেগ ধনাত্মক হলে বিপরীত দিকের বেগ ঋণাত্মক।",
+    "common_error_bn": "বিপরীত দিকের বেগের ঋণাত্মক চিহ্ন বাদ দেওয়া।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 73,
+    "pdf_page": 12,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F004",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S12",
+    "concept_ids": [
+      "PHY_CH03_C008"
+    ],
+    "formula_name_bn": "স্থিতিস্থাপক সংঘর্ষের পর প্রথম বস্তুর বেগ",
+    "formula_name_en": "Velocity of first body after elastic collision",
+    "expression": "v₁ = [(m₁ − m₂)u₁ + 2m₂u₂] / (m₁ + m₂)",
+    "latex": "v_1=\\frac{(m_1-m_2)u_1+2m_2u_2}{m_1+m_2}",
+    "machine_expression": "v1 - ((m1 - m2)*u1 + 2*m2*u2)/(m1 + m2)",
+    "test_values": {
+      "v1": 1,
+      "m1": 2,
+      "m2": 1,
+      "u1": 3,
+      "u2": 0
+    },
+    "symbols": [
+      {
+        "symbol": "v₁",
+        "meaning_bn": "সংঘর্ষের পরে প্রথম বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "v1"
+      },
+      {
+        "symbol": "m₁",
+        "meaning_bn": "প্রথম বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m1"
+      },
+      {
+        "symbol": "m₂",
+        "meaning_bn": "দ্বিতীয় বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m2"
+      },
+      {
+        "symbol": "u₁",
+        "meaning_bn": "সংঘর্ষের আগে প্রথম বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "u1"
+      },
+      {
+        "symbol": "u₂",
+        "meaning_bn": "সংঘর্ষের আগে দ্বিতীয় বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "u2"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "শুধু গতিশক্তির আদান-প্রদান হলে (স্থিতিস্থাপক সংঘর্ষ), সরলরেখায়।",
+    "sign_convention_bn": "একদিক ধনাত্মক।",
+    "common_error_bn": "m₁ − m₂ এর জায়গায় m₂ − m₁ লেখা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 73,
+    "pdf_page": 12,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F005",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S12",
+    "concept_ids": [
+      "PHY_CH03_C008",
+      "PHY_CH03_C009"
+    ],
+    "formula_name_bn": "স্থিতিস্থাপক সংঘর্ষের পর দ্বিতীয় বস্তুর বেগ",
+    "formula_name_en": "Velocity of second body after elastic collision",
+    "expression": "v₂ = [(m₂ − m₁)u₂ + 2m₁u₁] / (m₁ + m₂)",
+    "latex": "v_2=\\frac{(m_2-m_1)u_2+2m_1u_1}{m_1+m_2}",
+    "machine_expression": "v2 - ((m2 - m1)*u2 + 2*m1*u1)/(m1 + m2)",
+    "test_values": {
+      "v2": 4,
+      "m1": 2,
+      "m2": 1,
+      "u1": 3,
+      "u2": 0
+    },
+    "symbols": [
+      {
+        "symbol": "v₂",
+        "meaning_bn": "সংঘর্ষের পরে দ্বিতীয় বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "v2"
+      },
+      {
+        "symbol": "m₁",
+        "meaning_bn": "প্রথম বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m1"
+      },
+      {
+        "symbol": "m₂",
+        "meaning_bn": "দ্বিতীয় বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m2"
+      },
+      {
+        "symbol": "u₁",
+        "meaning_bn": "সংঘর্ষের আগে প্রথম বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "u1"
+      },
+      {
+        "symbol": "u₂",
+        "meaning_bn": "সংঘর্ষের আগে দ্বিতীয় বস্তুর বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹",
+        "symbol_var": "u2"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "শুধু গতিশক্তির আদান-প্রদান হলে (স্থিতিস্থাপক সংঘর্ষ), সরলরেখায়।",
+    "sign_convention_bn": "মুখোমুখি সংঘর্ষে একটির বেগ ঋণাত্মক।",
+    "common_error_bn": "মুখোমুখি সংঘর্ষে u₂ কে ধনাত্মক ধরে নেওয়া।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 73,
+    "pdf_page": 12,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F006",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S14",
+    "concept_ids": [
+      "PHY_CH03_C010",
+      "PHY_CH03_C005"
+    ],
+    "formula_name_bn": "নিউটনের দ্বিতীয় সূত্র",
+    "formula_name_en": "Newton's second law",
+    "expression": "F = ma",
+    "latex": "F = ma",
+    "machine_expression": "F - m*a",
+    "test_values": {
+      "F": 100,
+      "m": 5,
+      "a": 20
+    },
+    "symbols": [
+      {
+        "symbol": "F",
+        "meaning_bn": "বস্তুর উপর লব্ধি বল",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "a",
+        "meaning_bn": "ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      }
+    ],
+    "result_unit": "N",
+    "dimension": "MLT⁻²",
+    "usage_condition_bn": "ভর অপরিবর্তিত থাকলে; F হলো সব বলের লব্ধি।",
+    "sign_convention_bn": "বলের দিকেই ত্বরণ।",
+    "common_error_bn": "ঘর্ষণ থাকলে প্রযুক্ত বলকেই F ধরে নেওয়া (লব্ধি বের না করা)।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH03_Q022",
+      "PHY_CH03_Q024"
+    ],
+    "book_page": 76,
+    "pdf_page": 15,
+    "source_type": "textbook_verbatim",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F007",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S15",
+    "concept_ids": [
+      "PHY_CH03_C011"
+    ],
+    "formula_name_bn": "নিউটনের মহাকর্ষ সূত্র",
+    "formula_name_en": "Newton's law of gravitation",
+    "expression": "F = G m₁m₂ / r²",
+    "latex": "F = G\\frac{m_1m_2}{r^2}",
+    "machine_expression": "F - G*m1*m2/r**2",
+    "test_values": {
+      "F": 1.3339999999999998e-06,
+      "G": 6.67e-11,
+      "m1": 1000,
+      "m2": 2000,
+      "r": 10
+    },
+    "symbols": [
+      {
+        "symbol": "F",
+        "meaning_bn": "মহাকর্ষ বল",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      },
+      {
+        "symbol": "G",
+        "meaning_bn": "মহাকর্ষীয় ধ্রুবক = 6.67 × 10⁻¹¹",
+        "unit": "N m² kg⁻²",
+        "dimension": "M⁻¹L³T⁻²"
+      },
+      {
+        "symbol": "m₁",
+        "meaning_bn": "প্রথম বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m1"
+      },
+      {
+        "symbol": "m₂",
+        "meaning_bn": "দ্বিতীয় বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M",
+        "symbol_var": "m2"
+      },
+      {
+        "symbol": "r",
+        "meaning_bn": "দুই ভরের (কেন্দ্রের) মধ্যকার দূরত্ব",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "N",
+    "dimension": "MLT⁻²",
+    "usage_condition_bn": "যেকোনো দুটি ভরের মধ্যে; গোলকের ক্ষেত্রে কেন্দ্র থেকে দূরত্ব।",
+    "sign_convention_bn": "বল সবসময় আকর্ষণ।",
+    "common_error_bn": "r এর বর্গ না করা; দূরত্ব km এ রেখে দেওয়া।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 79,
+    "pdf_page": 18,
+    "source_type": "textbook_verbatim",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F008",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S15",
+    "concept_ids": [
+      "PHY_CH03_C012"
+    ],
+    "formula_name_bn": "অভিকর্ষজ ত্বরণ",
+    "formula_name_en": "Acceleration due to gravity",
+    "expression": "g = GM / R²",
+    "latex": "g = \\frac{GM}{R^2}",
+    "machine_expression": "g - G*M/R**2",
+    "test_values": {
+      "g": 9.829878576234263,
+      "G": 6.67e-11,
+      "M": 5.98e+24,
+      "R": 6370000.0
+    },
+    "symbols": [
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "G",
+        "meaning_bn": "মহাকর্ষীয় ধ্রুবক",
+        "unit": "N m² kg⁻²",
+        "dimension": "M⁻¹L³T⁻²"
+      },
+      {
+        "symbol": "M",
+        "meaning_bn": "পৃথিবীর ভর = 5.98 × 10²⁴",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "R",
+        "meaning_bn": "পৃথিবীর ব্যাসার্ধ = 6.37 × 10⁶",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "m/s²",
+    "dimension": "LT⁻²",
+    "usage_condition_bn": "পৃথিবীপৃষ্ঠে বা কাছাকাছি উচ্চতায়।",
+    "sign_convention_bn": "g সবসময় পৃথিবীর কেন্দ্রের দিকে।",
+    "common_error_bn": "R কে km এ রেখে হিসাব করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH03_Q025"
+    ],
+    "book_page": 79,
+    "pdf_page": 18,
+    "source_type": "textbook_verbatim",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F009",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S15",
+    "concept_ids": [
+      "PHY_CH03_C012"
+    ],
+    "formula_name_bn": "উচ্চতায় অভিকর্ষজ ত্বরণ",
+    "formula_name_en": "Acceleration due to gravity at height h",
+    "expression": "g′ = GM / (R + h)² = g / (1 + h/R)²",
+    "latex": "g' = \\frac{GM}{(R+h)^2} = \\frac{g}{(1+h/R)^2}",
+    "machine_expression": "gp - G*M/(R + h)**2",
+    "test_values": {
+      "gp": 8.702613188342873,
+      "G": 6.67e-11,
+      "M": 5.98e+24,
+      "R": 6370000.0,
+      "h": 400000.0
+    },
+    "symbols": [
+      {
+        "symbol": "g′",
+        "meaning_bn": "h উচ্চতায় অভিকর্ষজ ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²",
+        "symbol_var": "gp"
+      },
+      {
+        "symbol": "R",
+        "meaning_bn": "পৃথিবীর ব্যাসার্ধ",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "h",
+        "meaning_bn": "পৃথিবীপৃষ্ঠ থেকে উচ্চতা",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "G",
+        "meaning_bn": "মহাকর্ষীয় ধ্রুবক = 6.67 × 10⁻¹¹",
+        "unit": "N m² kg⁻²",
+        "dimension": "M⁻¹L³T⁻²"
+      },
+      {
+        "symbol": "M",
+        "meaning_bn": "পৃথিবীর ভর = 5.98 × 10²⁴",
+        "unit": "kg",
+        "dimension": "M"
+      }
+    ],
+    "result_unit": "m/s²",
+    "dimension": "LT⁻²",
+    "usage_condition_bn": "পৃথিবীপৃষ্ঠ থেকে h উচ্চতায় (বইয়ে উচ্চতাকে r লেখা হয়েছে)।",
+    "sign_convention_bn": "—",
+    "common_error_bn": "h কে সরাসরি R এর জায়গায় বসানো; পৃথিবীপৃষ্ঠ থেকে দূরত্বকে কেন্দ্র থেকে দূরত্ব মনে করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH03_Q026"
+    ],
+    "book_page": 80,
+    "pdf_page": 19,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F010",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S15",
+    "concept_ids": [
+      "PHY_CH03_C012"
+    ],
+    "formula_name_bn": "ওজন",
+    "formula_name_en": "Weight",
+    "expression": "W = mg",
+    "latex": "W = mg",
+    "machine_expression": "W - m*g",
+    "test_values": {
+      "W": 490,
+      "m": 50,
+      "g": 9.8
+    },
+    "symbols": [
+      {
+        "symbol": "W",
+        "meaning_bn": "ওজন",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      }
+    ],
+    "result_unit": "N",
+    "dimension": "MLT⁻²",
+    "usage_condition_bn": "পৃথিবীপৃষ্ঠের কাছে।",
+    "sign_convention_bn": "ওজন নিচের দিকে।",
+    "common_error_bn": "ওজনকে kg এককে লেখা (ভর ও ওজন গুলিয়ে ফেলা)।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 80,
+    "pdf_page": 19,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F011",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S15",
+    "concept_ids": [
+      "PHY_CH03_C010",
+      "PHY_CH03_C012"
+    ],
+    "formula_name_bn": "কপিকল দিয়ে টেবিলের উপরের বস্তুকে টানা হলে ত্বরণ",
+    "formula_name_en": "Acceleration of table-pulley system",
+    "expression": "a = Mg / (M + m)",
+    "latex": "a = \\frac{Mg}{M+m}",
+    "machine_expression": "a - M*g/(M + m)",
+    "test_values": {
+      "a": 1.9600000000000002,
+      "M": 2,
+      "g": 9.8,
+      "m": 8
+    },
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_bn": "দুই বস্তুর ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "M",
+        "meaning_bn": "ঝোলানো বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "টেবিলের উপরের বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      }
+    ],
+    "result_unit": "m/s²",
+    "dimension": "LT⁻²",
+    "usage_condition_bn": "টেবিল ঘর্ষণহীন, সুতা ও কপিকল হালকা ধরে।",
+    "sign_convention_bn": "ডান ও উপরের দিক ধনাত্মক।",
+    "common_error_bn": "হরে M + m না নিয়ে শুধু m নেওয়া।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 81,
+    "pdf_page": 20,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F012",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S18",
+    "concept_ids": [
+      "PHY_CH03_C015",
+      "PHY_CH03_C014"
+    ],
+    "formula_name_bn": "সর্বোচ্চ স্থিতি ঘর্ষণ",
+    "formula_name_en": "Maximum static friction",
+    "expression": "fs = μs N",
+    "latex": "f_s = \\mu_s N",
+    "machine_expression": "fs - mu_s*N",
+    "test_values": {
+      "fs": 39.2,
+      "mu_s": 0.4,
+      "N": 98
+    },
+    "symbols": [
+      {
+        "symbol": "fs",
+        "meaning_bn": "সর্বোচ্চ স্থিতি ঘর্ষণ বল",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      },
+      {
+        "symbol": "μs",
+        "meaning_bn": "স্থিতি ঘর্ষণ সহগ (একক নেই)",
+        "unit": "—",
+        "dimension": "dimensionless",
+        "symbol_var": "mu_s"
+      },
+      {
+        "symbol": "N",
+        "meaning_bn": "তলের লম্ব প্রতিক্রিয়া বল (অনুভূমিক তলে = mg)",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      }
+    ],
+    "result_unit": "N",
+    "dimension": "MLT⁻²",
+    "usage_condition_bn": "স্থির বস্তু নড়ানোর ঠিক আগমুহূর্তে সর্বোচ্চ মান; এর কম বল দিলে ঘর্ষণও সমান কম।",
+    "sign_convention_bn": "ঘর্ষণ বল পিছলানো বা পিছলানোর প্রবণতার বিপরীতে কাজ করে।",
+    "common_error_bn": "N এর জায়গায় ভর (kg) বসানো, g দিয়ে গুণ না করা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH03_Q028"
+    ],
+    "book_page": 89,
+    "pdf_page": 28,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F013",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S18",
+    "concept_ids": [
+      "PHY_CH03_C015",
+      "PHY_CH03_C014"
+    ],
+    "formula_name_bn": "গতি ঘর্ষণ",
+    "formula_name_en": "Kinetic friction",
+    "expression": "fk = μk N",
+    "latex": "f_k = \\mu_k N",
+    "machine_expression": "fk - mu_k*N",
+    "test_values": {
+      "fk": 29.4,
+      "mu_k": 0.3,
+      "N": 98
+    },
+    "symbols": [
+      {
+        "symbol": "fk",
+        "meaning_bn": "গতি ঘর্ষণ বল",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      },
+      {
+        "symbol": "μk",
+        "meaning_bn": "গতি ঘর্ষণ সহগ (একক নেই)",
+        "unit": "—",
+        "dimension": "dimensionless",
+        "symbol_var": "mu_k"
+      },
+      {
+        "symbol": "N",
+        "meaning_bn": "তলের লম্ব প্রতিক্রিয়া বল",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      }
+    ],
+    "result_unit": "N",
+    "dimension": "MLT⁻²",
+    "usage_condition_bn": "একটি তল অন্যটির উপর দিয়ে চলমান হলে।",
+    "sign_convention_bn": "গতির বিপরীতে।",
+    "common_error_bn": "N এর জায়গায় ভর বসানো।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 90,
+    "pdf_page": 29,
+    "source_type": "textbook_verbatim",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F014",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S18",
+    "concept_ids": [
+      "PHY_CH03_C015"
+    ],
+    "formula_name_bn": "ঢালু তল থেকে স্থিতি ঘর্ষণ সহগ",
+    "formula_name_en": "Static friction coefficient from angle of sliding",
+    "expression": "μs = tanθ",
+    "latex": "\\mu_s = \\tan\\theta",
+    "machine_expression": "mu_s - tan(theta)",
+    "test_values": {
+      "mu_s": 0.5463024898437905,
+      "theta": 0.5
+    },
+    "symbols": [
+      {
+        "symbol": "μs",
+        "meaning_bn": "স্থিতি ঘর্ষণ সহগ",
+        "unit": "—",
+        "dimension": "dimensionless",
+        "symbol_var": "mu_s"
+      },
+      {
+        "symbol": "θ",
+        "meaning_bn": "যে কোণে বস্তু পিছলে নামতে শুরু করে (machine_expression এ রেডিয়ানে)",
+        "unit": "rad বা °",
+        "dimension": "dimensionless",
+        "symbol_var": "theta"
+      }
+    ],
+    "result_unit": "—",
+    "dimension": "dimensionless",
+    "usage_condition_bn": "ঢালু তলে বস্তু ঠিক পিছলে নামতে শুরু করার মুহূর্তে।",
+    "sign_convention_bn": "—",
+    "common_error_bn": "sinθ বা cosθ ব্যবহার করা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 91,
+    "pdf_page": 30,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH03_F015",
+    "chapter_id": "PHY_CH03",
+    "section_id": "PHY_CH03_S16",
+    "concept_ids": [
+      "PHY_CH03_C013"
+    ],
+    "formula_name_bn": "পড়ন্ত বস্তুর টানে পৃথিবীর ত্বরণ",
+    "formula_name_en": "Acceleration of Earth due to a falling body",
+    "expression": "a = F/M = mg/M = (m/M) g",
+    "latex": "a = \\frac{F}{M} = \\frac{m}{M}g",
+    "machine_expression": "a - m*g/M",
+    "test_values": {
+      "a": 1.6387959866220736e-24,
+      "m": 1,
+      "g": 9.8,
+      "M": 5.98e+24
+    },
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_bn": "পৃথিবীর ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "পড়ন্ত বস্তুর ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "M",
+        "meaning_bn": "পৃথিবীর ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      }
+    ],
+    "result_unit": "m/s²",
+    "dimension": "LT⁻²",
+    "usage_condition_bn": "তৃতীয় সূত্র অনুযায়ী বস্তু পৃথিবীকে সমান বলে টানে।",
+    "sign_convention_bn": "—",
+    "common_error_bn": "পৃথিবী বস্তুকে বেশি বলে টানে মনে করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 85,
+    "pdf_page": 24,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F001",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S03",
+    "concept_ids": [
+      "PHY_CH04_C001",
+      "PHY_CH04_C002"
+    ],
+    "formula_name_bn": "কাজ",
+    "formula_name_en": "Work",
+    "expression": "W = Fs",
+    "latex": "W = Fs",
+    "machine_expression": "W - F*s",
+    "test_values": {
+      "W": 1000,
+      "F": 100,
+      "s": 10
+    },
+    "symbols": [
+      {
+        "symbol": "W",
+        "meaning_bn": "কাজ",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      },
+      {
+        "symbol": "F",
+        "meaning_bn": "প্রযুক্ত বল",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      },
+      {
+        "symbol": "s",
+        "meaning_bn": "বলের দিকে সরণ",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "J",
+    "dimension": "ML²T⁻²",
+    "usage_condition_bn": "বল ও সরণ একই সরলরেখায় থাকলে (এই বইয়ে শুধু একই দিকের বল ও সরণ)। বল প্রয়োগ থেমে গেলে এরপরের সরণ ধরা যাবে না।",
+    "sign_convention_bn": "সরণ বলের দিকে হলে W ধনাত্মক; বিপরীত দিকে হলে W = −Fs (ঋণাত্মক)।",
+    "common_error_bn": "ভর (kg) কে সরাসরি বল ধরে নেওয়া — ওজন বের করতে mg করতে হবে; বল থেমে যাওয়ার পরের দূরত্বও যোগ করা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH04_Q019",
+      "PHY_CH04_Q020",
+      "PHY_CH04_Q021"
+    ],
+    "book_page": 100,
+    "pdf_page": 3,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F002",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S06",
+    "concept_ids": [
+      "PHY_CH04_C005"
+    ],
+    "formula_name_bn": "গতিশক্তি",
+    "formula_name_en": "Kinetic energy",
+    "expression": "Eₖ = ½mv²",
+    "latex": "E_k = \\tfrac{1}{2}mv^2",
+    "machine_expression": "KE - 0.5*m*v**2",
+    "test_values": {
+      "KE": 500,
+      "m": 10,
+      "v": 10
+    },
+    "symbols": [
+      {
+        "symbol": "KE",
+        "meaning_bn": "গতিশক্তি (বইয়ে T)",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "v",
+        "meaning_bn": "বেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      }
+    ],
+    "result_unit": "J",
+    "dimension": "ML²T⁻²",
+    "usage_condition_bn": "যেকোনো গতিশীল বস্তুর জন্য (সাধারণ বেগে)।",
+    "sign_convention_bn": "গতিশক্তি সবসময় ধনাত্মক বা শূন্য; বেগের দিকে নির্ভর করে না।",
+    "common_error_bn": "v² এর বদলে v ব্যবহার করা; ½ বাদ দেওয়া; km/h কে m/s এ না বদলানো।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH04_Q022",
+      "PHY_CH04_Q023",
+      "PHY_CH04_Q024"
+    ],
+    "book_page": 104,
+    "pdf_page": 7,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F003",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S06",
+    "concept_ids": [
+      "PHY_CH04_C007"
+    ],
+    "formula_name_bn": "কাজ-শক্তি সম্পর্ক",
+    "formula_name_en": "Work–energy relation",
+    "expression": "½mv² = ½mu² + W",
+    "latex": "\\tfrac{1}{2}mv^2 = \\tfrac{1}{2}mu^2 + W",
+    "machine_expression": "0.5*m*v**2 - (0.5*m*u**2 + W)",
+    "test_values": {
+      "m": 2,
+      "u": 3,
+      "v": 5,
+      "W": 16
+    },
+    "symbols": [
+      {
+        "symbol": "m",
+        "meaning_bn": "ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "u",
+        "meaning_bn": "আদিবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "v",
+        "meaning_bn": "শেষবেগ",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "W",
+        "meaning_bn": "বস্তুর উপর কৃত কাজ",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      }
+    ],
+    "result_unit": "J",
+    "dimension": "ML²T⁻²",
+    "usage_condition_bn": "বস্তুর উপর মোট (লব্ধি) বলের কাজ W ধরলে।",
+    "sign_convention_bn": "বাধাদানকারী বলের কাজ (যেমন ঘর্ষণ) ঋণাত্মক, তখন গতিশক্তি কমে।",
+    "common_error_bn": "শুধু প্রযুক্ত বলের কাজ ধরা, ঘর্ষণের ঋণাত্মক কাজ বাদ দেওয়া।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [],
+    "book_page": 104,
+    "pdf_page": 7,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F004",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S07",
+    "concept_ids": [
+      "PHY_CH04_C006"
+    ],
+    "formula_name_bn": "স্প্রিংয়ের বিভব শক্তি",
+    "formula_name_en": "Elastic potential energy of a spring",
+    "expression": "V = ½kx²",
+    "latex": "V = \\tfrac{1}{2}kx^2",
+    "machine_expression": "PE - 0.5*k*x**2",
+    "test_values": {
+      "PE": 500,
+      "k": 100000,
+      "x": 0.1
+    },
+    "symbols": [
+      {
+        "symbol": "PE",
+        "meaning_bn": "স্প্রিংয়ে সঞ্চিত বিভব শক্তি (বইয়ে V)",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      },
+      {
+        "symbol": "k",
+        "meaning_bn": "স্প্রিং ধ্রুবক",
+        "unit": "N/m",
+        "dimension": "MT⁻²"
+      },
+      {
+        "symbol": "x",
+        "meaning_bn": "স্থির অবস্থা থেকে সংকোচন বা প্রসারণ",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "J",
+    "dimension": "ML²T⁻²",
+    "usage_condition_bn": "স্প্রিং যতক্ষণ স্থিতিস্থাপক সীমার মধ্যে থাকে।",
+    "sign_convention_bn": "x সংকোচন বা প্রসারণ যাই হোক, শক্তি ধনাত্মক।",
+    "common_error_bn": "x কে cm এ রেখে হিসাব করা; x² না নিয়ে x নেওয়া। (বইয়ে k এর একক J/m² লেখা — এটি N/m এর সমান।)",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH04_Q025"
+    ],
+    "book_page": 107,
+    "pdf_page": 10,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F005",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S07",
+    "concept_ids": [
+      "PHY_CH04_C006"
+    ],
+    "formula_name_bn": "স্প্রিংয়ের বল (হুকের সূত্র)",
+    "formula_name_en": "Spring force",
+    "expression": "F = −kx",
+    "latex": "F = -kx",
+    "machine_expression": "F + k*x",
+    "test_values": {
+      "F": -10,
+      "k": 200,
+      "x": 0.05
+    },
+    "symbols": [
+      {
+        "symbol": "F",
+        "meaning_bn": "স্প্রিংয়ের প্রয়োগ করা বল",
+        "unit": "N",
+        "dimension": "MLT⁻²"
+      },
+      {
+        "symbol": "k",
+        "meaning_bn": "স্প্রিং ধ্রুবক",
+        "unit": "N/m",
+        "dimension": "MT⁻²"
+      },
+      {
+        "symbol": "x",
+        "meaning_bn": "সংকোচন বা প্রসারণ",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "N",
+    "dimension": "MLT⁻²",
+    "usage_condition_bn": "স্থিতিস্থাপক সীমার মধ্যে।",
+    "sign_convention_bn": "ঋণাত্মক চিহ্ন বোঝায় বলটি সরণের বিপরীতে, স্থির অবস্থার দিকে কাজ করে।",
+    "common_error_bn": "বলটি দৈর্ঘ্যের উপর নির্ভর করে বলে W = kx·x ধরা (গড় বল kx/2 নিতে হয়)।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 107,
+    "pdf_page": 10,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F006",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S07",
+    "concept_ids": [
+      "PHY_CH04_C006"
+    ],
+    "formula_name_bn": "অভিকর্ষজ বিভব শক্তি",
+    "formula_name_en": "Gravitational potential energy",
+    "expression": "W = mgh",
+    "latex": "E_p = mgh",
+    "machine_expression": "PE - m*g*h",
+    "test_values": {
+      "PE": 980,
+      "m": 10,
+      "g": 9.8,
+      "h": 10
+    },
+    "symbols": [
+      {
+        "symbol": "PE",
+        "meaning_bn": "বিভব শক্তি / তুলতে কৃত কাজ",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "h",
+        "meaning_bn": "উচ্চতা",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "J",
+    "dimension": "ML²T⁻²",
+    "usage_condition_bn": "ভূপৃষ্ঠের কাছাকাছি, যেখানে g প্রায় ধ্রুব।",
+    "sign_convention_bn": "উচ্চতা যে তল থেকে মাপা হয় সেটিকে শূন্য ধরা হয়।",
+    "common_error_bn": "g বাদ দিয়ে mh লেখা; তলার সংখ্যা দিয়ে উচ্চতা না গুণ করা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH04_Q019",
+      "PHY_CH04_Q026",
+      "PHY_CH04_Q027",
+      "PHY_CH04_Q017"
+    ],
+    "book_page": 108,
+    "pdf_page": 11,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F007",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S07",
+    "concept_ids": [
+      "PHY_CH04_C010",
+      "PHY_CH04_C006",
+      "PHY_CH04_C005"
+    ],
+    "formula_name_bn": "পড়ন্ত বস্তুর বেগ (শক্তির নিত্যতা থেকে)",
+    "formula_name_en": "Speed from energy conservation",
+    "expression": "v² = 2gh",
+    "latex": "v^2 = 2gh",
+    "machine_expression": "v**2 - 2*g*h",
+    "test_values": {
+      "v": 9.899494936611665,
+      "g": 9.8,
+      "h": 5
+    },
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_bn": "h দূরত্ব নামার পর বেগ (বা উপরে ছোড়ার আদিবেগ)",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "h",
+        "meaning_bn": "উচ্চতা",
+        "unit": "m",
+        "dimension": "L"
+      }
+    ],
+    "result_unit": "m/s",
+    "dimension": "LT⁻¹",
+    "usage_condition_bn": "বাতাসের বাধা না থাকলে; স্থির অবস্থা থেকে পড়লে বা সর্বোচ্চ উচ্চতায় বেগ শূন্য হলে। ½mv² = mgh থেকে আসে, তাই ভরের উপর নির্ভর করে না।",
+    "sign_convention_bn": "",
+    "common_error_bn": "উচ্চতা বের করতে h = v²/2g না করে v/2g লেখা।",
+    "derivation_in_book": "yes",
+    "worked_example_ids": [
+      "PHY_CH04_Q026"
+    ],
+    "book_page": 108,
+    "pdf_page": 11,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F008",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S14",
+    "concept_ids": [
+      "PHY_CH04_C014"
+    ],
+    "formula_name_bn": "ভর-শক্তি সম্পর্ক",
+    "formula_name_en": "Mass–energy relation",
+    "expression": "E = mc²",
+    "latex": "E = mc^2",
+    "machine_expression": "E - m*c**2",
+    "test_values": {
+      "E": 90000000000000.0,
+      "m": 0.001,
+      "c": 300000000.0
+    },
+    "symbols": [
+      {
+        "symbol": "E",
+        "meaning_bn": "শক্তি",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "রূপান্তরিত ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "c",
+        "meaning_bn": "আলোর বেগ (3 × 10⁸ m/s)",
+        "unit": "m/s",
+        "dimension": "LT⁻¹"
+      }
+    ],
+    "result_unit": "J",
+    "dimension": "ML²T⁻²",
+    "usage_condition_bn": "নিউক্লীয় বিক্রিয়ায় ভর-ঘাটতির শক্তি হিসাবে।",
+    "sign_convention_bn": "",
+    "common_error_bn": "c এর বর্গ না নেওয়া; ভর g এ রাখা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 118,
+    "pdf_page": 21,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F009",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S15",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "formula_name_bn": "ক্ষমতা",
+    "formula_name_en": "Power",
+    "expression": "P = W/t",
+    "latex": "P = \\frac{W}{t}",
+    "machine_expression": "P - W/t",
+    "test_values": {
+      "P": 100,
+      "W": 100,
+      "t": 1
+    },
+    "symbols": [
+      {
+        "symbol": "P",
+        "meaning_bn": "ক্ষমতা",
+        "unit": "W",
+        "dimension": "ML²T⁻³"
+      },
+      {
+        "symbol": "W",
+        "meaning_bn": "কাজ বা রূপান্তরিত শক্তি",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "W",
+    "dimension": "ML²T⁻³",
+    "usage_condition_bn": "নির্দিষ্ট সময়ে মোট কাজ জানা থাকলে (গড় ক্ষমতা)।",
+    "sign_convention_bn": "",
+    "common_error_bn": "মিনিটকে সেকেন্ডে না বদলানো; ওয়াটকে কাজের একক ভাবা (1 W = প্রতি সেকেন্ডে 1 J)।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 120,
+    "pdf_page": 23,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F010",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S16",
+    "concept_ids": [
+      "PHY_CH04_C016"
+    ],
+    "formula_name_bn": "কর্মদক্ষতা",
+    "formula_name_en": "Efficiency",
+    "expression": "η = (কাজের পরিমাণ / প্রদত্ত শক্তি) × 100%",
+    "latex": "\\eta = \\frac{W_{out}}{E_{in}} \\times 100\\%",
+    "machine_expression": "eta - W_out/E_in*100",
+    "test_values": {
+      "eta": 65.33333333333333,
+      "W_out": 9800,
+      "E_in": 15000
+    },
+    "symbols": [
+      {
+        "symbol": "eta",
+        "meaning_bn": "কর্মদক্ষতা (η)",
+        "unit": "%",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "W_out",
+        "meaning_bn": "কাজের পরিমাণ (কার্যকর শক্তি)",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      },
+      {
+        "symbol": "E_in",
+        "meaning_bn": "প্রদত্ত শক্তি",
+        "unit": "J",
+        "dimension": "ML²T⁻²"
+      }
+    ],
+    "result_unit": "%",
+    "dimension": "dimensionless",
+    "usage_condition_bn": "যেকোনো যন্ত্র বা ইঞ্জিনের জন্য; প্রদত্ত শক্তি = ক্ষমতা × সময়। বিকল্প রূপ: (প্রদত্ত শক্তি − অপচয়)/প্রদত্ত শক্তি × 100%।",
+    "sign_convention_bn": "কর্মদক্ষতা সবসময় 100% এর কম।",
+    "common_error_bn": "ভাগ উল্টো করা (প্রদত্ত শক্তি/কাজ) ফলে 100% এর বেশি মান আসা; প্রদত্ত শক্তি হিসাবে শুধু ক্ষমতা নেওয়া, সময় দিয়ে গুণ না করা।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH04_Q028"
+    ],
+    "book_page": 121,
+    "pdf_page": 24,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F011",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S16",
+    "concept_ids": [
+      "PHY_CH04_C016"
+    ],
+    "formula_name_bn": "ধাপে ধাপে মোট কর্মদক্ষতা",
+    "formula_name_en": "Overall efficiency of stages",
+    "expression": "η = η₁ × η₂ × η₃ × η₄",
+    "latex": "\\eta = \\eta_1 \\eta_2 \\eta_3 \\eta_4",
+    "machine_expression": "eta - e1*e2*e3*e4",
+    "test_values": {
+      "eta": 0.6561,
+      "e1": 0.9,
+      "e2": 0.9,
+      "e3": 0.9,
+      "e4": 0.9
+    },
+    "symbols": [
+      {
+        "symbol": "eta",
+        "meaning_bn": "মোট কর্মদক্ষতা (ভগ্নাংশে)",
+        "unit": "",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "e1",
+        "meaning_bn": "১ম ধাপের কর্মদক্ষতা",
+        "unit": "",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "e2",
+        "meaning_bn": "২য় ধাপের কর্মদক্ষতা",
+        "unit": "",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "e3",
+        "meaning_bn": "৩য় ধাপের কর্মদক্ষতা",
+        "unit": "",
+        "dimension": "dimensionless"
+      },
+      {
+        "symbol": "e4",
+        "meaning_bn": "৪র্থ ধাপের কর্মদক্ষতা",
+        "unit": "",
+        "dimension": "dimensionless"
+      }
+    ],
+    "result_unit": "",
+    "dimension": "dimensionless",
+    "usage_condition_bn": "ধাপগুলো পরপর থাকলে, প্রতিটির কর্মদক্ষতা ভগ্নাংশে লিখে।",
+    "sign_convention_bn": "",
+    "common_error_bn": "অপচয়গুলো যোগ করে 100% − 40% = 60% লেখা (গুণ করতে হয়)।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [
+      "PHY_CH04_Q029"
+    ],
+    "book_page": 121,
+    "pdf_page": 24,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "formula_id": "PHY_CH04_F012",
+    "chapter_id": "PHY_CH04",
+    "section_id": "PHY_CH04_S17",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "formula_name_bn": "শারীরিক ক্ষমতা",
+    "formula_name_en": "Power when climbing stairs",
+    "expression": "P = mgh/t",
+    "latex": "P = \\frac{mgh}{t}",
+    "machine_expression": "P - m*g*h/t",
+    "test_values": {
+      "P": 294,
+      "m": 50,
+      "g": 9.8,
+      "h": 6,
+      "t": 10
+    },
+    "symbols": [
+      {
+        "symbol": "P",
+        "meaning_bn": "ক্ষমতা",
+        "unit": "W",
+        "dimension": "ML²T⁻³"
+      },
+      {
+        "symbol": "m",
+        "meaning_bn": "শিক্ষার্থীর ভর",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      {
+        "symbol": "g",
+        "meaning_bn": "অভিকর্ষজ ত্বরণ",
+        "unit": "m/s²",
+        "dimension": "LT⁻²"
+      },
+      {
+        "symbol": "h",
+        "meaning_bn": "ছাদের উচ্চতা (সিঁড়ির সংখ্যা × একটি সিঁড়ির উচ্চতা)",
+        "unit": "m",
+        "dimension": "L"
+      },
+      {
+        "symbol": "t",
+        "meaning_bn": "উঠতে লাগা সময়",
+        "unit": "s",
+        "dimension": "T"
+      }
+    ],
+    "result_unit": "W",
+    "dimension": "ML²T⁻³",
+    "usage_condition_bn": "নিজের ওজনকে উল্লম্বভাবে h উঁচুতে তোলার গড় ক্ষমতা; অনুভূমিক দূরত্ব ধরা হয় না।",
+    "sign_convention_bn": "",
+    "common_error_bn": "সিঁড়ির মোট দৈর্ঘ্য (ঢাল বরাবর) কে উচ্চতা ধরা; g বাদ দেওয়া।",
+    "derivation_in_book": "no",
+    "worked_example_ids": [],
+    "book_page": 122,
+    "pdf_page": 25,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  }
+]

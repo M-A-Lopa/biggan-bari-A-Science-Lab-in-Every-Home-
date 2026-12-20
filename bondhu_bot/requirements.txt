@@ -1,0 +1,8 @@
+# PyTorch must come from the CUDA 12.8 index (RTX 50-series needs it):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch
+sentence-transformers
+fastapi
+uvicorn
+numpy
+scikit-learn

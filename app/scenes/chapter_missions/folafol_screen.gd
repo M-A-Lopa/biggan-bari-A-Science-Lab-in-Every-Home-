@@ -72,7 +72,7 @@ func _ready() -> void:
 func load_assessment(ch_id: String) -> void:
 	chapter_id = ch_id
 	chapter_meta = ContentLoader.get_chapter_meta(chapter_id)
-	var cache_key := "last_folafol_qids_" + chapter_id
+	var cache_key: String = LocalDB.personal_key("last_folafol_qids_" + chapter_id)
 	var cached_prev: Variant = LocalDB.get_cache_json(cache_key, [])
 	var avoid_ids: Array = cached_prev if cached_prev is Array else []
 
@@ -358,7 +358,7 @@ func submit_assessment() -> Dictionary:
 	var qids_used: Array = []
 	for q in questions:
 		qids_used.append(str(q.get("question_id", "")))
-	LocalDB.set_cache_json("last_folafol_qids_" + chapter_id, qids_used)
+	LocalDB.set_cache_json(LocalDB.personal_key("last_folafol_qids_" + chapter_id), qids_used)
 
 	for item in report.get("correct_items", []):
 		var q: Dictionary = item["question"]

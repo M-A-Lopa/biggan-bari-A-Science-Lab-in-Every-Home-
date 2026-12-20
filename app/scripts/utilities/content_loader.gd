@@ -11,6 +11,12 @@ const COMING_LATER := ["PHY_CH03", "PHY_CH04"]
 ## Virtual Lab experiments shown as "শীঘ্রই আসছে". Their old form pages stay in lab_screen.gd
 ## but cannot be opened; take an id out of this list when its experiment is ready.
 const LABS_COMING_LATER := ["PHY_CH02_L01", "PHY_CH02_L02", "PHY_CH02_L03", "PHY_CH04_L01"]
+## The textbook measures a matchbox here, but the lab screen uses a metal cylinder.
+## Teachers assign the lab with this text; the dataset keeps the textbook's own words.
+const LAB_ASSIGN_TEXT := {"PHY_CH01_L01": {
+	"experiment_title_bn": "স্লাইড ক্যালিপার্স দিয়ে সিলিন্ডারের দৈর্ঘ্য ও ব্যাস মেপে আয়তন নির্ণয়",
+	"objective_bn": "স্লাইড ক্যালিপার্স দিয়ে একটি ধাতব সিলিন্ডারের দৈর্ঘ্য ও ব্যাস মেপে তার আয়তন বের করা।",
+}}
 
 var is_loaded: bool = false
 var manifest: Dictionary = {}
@@ -27,6 +33,7 @@ var labs: Array = []
 var lab_parameters: Array = []
 var bot_examples: Array = []
 var why_reasons: Array = []
+var hint_ladders: Array = []
 var reference_tables: Array = []
 var textbook_errata: Array = []
 var textbook_inventory: Array = []
@@ -42,6 +49,7 @@ var formulas_by_id: Dictionary = {}
 var concepts_by_id: Dictionary = {}
 var misconceptions_by_id: Dictionary = {}
 var labs_by_id: Dictionary = {}
+var ladders_by_id: Dictionary = {}
 
 # Grouped indexes
 var scenes_by_chapter: Dictionary = {}
@@ -84,6 +92,7 @@ func load_all() -> Dictionary:
 	lab_parameters = _read_json_array(base + "virtual_lab_parameters.json")
 	bot_examples = _read_json_array(base + "bondhu_bot.json")
 	why_reasons = _read_json_array(base + "why_reasoning.json")
+	hint_ladders = _read_json_array(base + "hint_ladders.json")
 	reference_tables = _read_json_array(base + "reference_tables.json")
 	textbook_errata = _read_json_array(base + "textbook_errata.json")
 	textbook_inventory = _read_json_array(base + "textbook_inventory.json")
@@ -201,6 +210,10 @@ func _rebuild_indexes() -> void:
 			misconceptions_by_chapter[ch_id] = []
 		misconceptions_by_chapter[ch_id].append(m)
 
+	ladders_by_id.clear()
+	for l in hint_ladders:
+		ladders_by_id[l["ladder_id"]] = l
+
 	for lab in labs:
 		labs_by_id[lab["experiment_id"]] = lab
 
@@ -252,6 +265,16 @@ func get_scenes_for_chapter(chapter_id: String) -> Array:
 
 func get_challenges_for_scene(scene_id: String) -> Array:
 	return challenges_by_scene.get(scene_id, [])
+
+
+## The labs a teacher can assign: only those a student can open.
+func get_assignable_labs() -> Array:
+	var out: Array = []
+	for lab: Dictionary in labs:
+		var id := str(lab.get("experiment_id", ""))
+		if not id in LABS_COMING_LATER:
+			out.append(lab.merged(LAB_ASSIGN_TEXT.get(id, {}), true))
+	return out
 
 
 func get_verification_for(target_id: String) -> Dictionary:

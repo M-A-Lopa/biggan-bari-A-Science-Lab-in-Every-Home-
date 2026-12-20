@@ -227,6 +227,7 @@ static func _check_mcq(
 		"accepted_answer": accepted_display,
 		"error_category": err_cat,
 		"misconception_id": mis_id,
+		"common_wrong": str(cw_match.get("value", "")),
 		"feedback_bn": why_bn,
 	}
 
@@ -387,6 +388,7 @@ static func _check_numerical(
 		"accepted_answer": accepted_display,
 		"error_category": err_cat,
 		"misconception_id": mis_id,
+		"common_wrong": str(cw_match.get("value", "")),
 		"feedback_bn": why_bn,
 	}
 

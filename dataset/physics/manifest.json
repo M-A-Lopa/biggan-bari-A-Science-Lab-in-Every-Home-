@@ -1,0 +1,27 @@
+{
+  "version": "0.1.1-stage0",
+  "files": {
+    "answer_verification.json": 123,
+    "bondhu_bot.json": 343,
+    "concept_registry.json": 68,
+    "folafol_jachai.json": 119,
+    "formula_registry.json": 48,
+    "hint_ladders.json": 156,
+    "misconception_registry.json": 39,
+    "mission_challenges.json": 59,
+    "mission_scenes.json": 21,
+    "reference_tables.json": 3,
+    "textbook_errata.json": 43,
+    "textbook_inventory.json": 131,
+    "virtual_lab_experiments.json": 5,
+    "virtual_lab_parameters.json": 35,
+    "why_reasoning.json": 447
+  },
+  "chapters": [
+    "PHY_CH01",
+    "PHY_CH02",
+    "PHY_CH03",
+    "PHY_CH04"
+  ],
+  "content_hash": "788f5ff392f9ad782e23ec15ea8c1e8a9d1e10adf457beeb8a72dbd251a114bb"
+}

@@ -1,0 +1,4328 @@
+{
+  "inventory": [
+    {
+      "content_id": "PHY_CH04_I001",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S01",
+      "section_number_bn": "",
+      "section_title_bn": "অধ্যায় পরিচিতি",
+      "section_title_en": "Chapter introduction",
+      "content_type": "chapter_intro",
+      "content_title_bn": "চতুর্থ অধ্যায়: কাজ, ক্ষমতা ও শক্তি",
+      "summary_bn": "বল কীভাবে কাজ করে, কাজ থেকে গতিশক্তি ও বিভব শক্তির জন্ম, শক্তির রূপান্তর এবং প্রকৃতি থেকে শক্তি আহরণ — এই অধ্যায়ের বিষয়। প্রারম্ভিক ছবি: প্রস্তাবিত রূপপুর নিউক্লিয়ার শক্তি কেন্দ্র।",
+      "learning_objective_bn": "",
+      "terminology_bn": "কাজ, শক্তি, ক্ষমতা",
+      "terminology_en": "work, energy, power",
+      "book_page": 98,
+      "pdf_page": 1,
+      "related_ids": [],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I002",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S02",
+      "section_number_bn": "",
+      "section_title_bn": "এ অধ্যায় শেষে আমরা",
+      "section_title_en": "Learning outcomes",
+      "content_type": "learning_outcomes",
+      "content_title_bn": "শিখন ফল (১১টি)",
+      "summary_bn": "কাজ ও শক্তির সম্পর্ক; কাজ, বল ও সরণের সম্পর্ক; গতিশক্তি ও বিভব শক্তি; শক্তির উৎস ও রূপান্তর; শক্তির নিত্যতা; পরিবেশের ভারসাম্য; ভর-শক্তি সম্পর্ক; ক্ষমতা; কর্মদক্ষতা।",
+      "learning_objective_bn": "অধ্যায় শেষে শিক্ষার্থী কাজ, শক্তি, ক্ষমতা ও কর্মদক্ষতা ব্যাখ্যা ও পরিমাপ করতে পারবে।",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 99,
+      "pdf_page": 2,
+      "related_ids": [],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I003",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S03",
+      "section_number_bn": "৪.১",
+      "section_title_bn": "কাজ",
+      "section_title_en": "Work",
+      "content_type": "theory",
+      "content_title_bn": "কাজের সংজ্ঞা, একক ও মাত্রা",
+      "summary_bn": "বল প্রয়োগে বস্তু বলের দিকে সরলে কাজ হয়: W = Fs; একক জুল (J), মাত্রা ML²T⁻²; কাজ স্কেলার; বল সরে গেলে আর কাজ হয় না; সরণ বলের বিপরীতে হলে কাজ ঋণাত্মক।",
+      "learning_objective_bn": "কাজ, বল ও সরণের সম্পর্ক স্থাপন করতে পারবে।",
+      "terminology_bn": "কাজ, জুল, ধনাত্মক কাজ, ঋণাত্মক কাজ",
+      "terminology_en": "work, joule, positive work, negative work",
+      "book_page": 100,
+      "pdf_page": 3,
+      "related_ids": [
+        "PHY_CH04_C001",
+        "PHY_CH04_C002",
+        "PHY_CH04_F001"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I004",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S03",
+      "section_number_bn": "৪.১",
+      "section_title_bn": "কাজ",
+      "section_title_en": "Work",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: 10 তলা দালানে ওঠা",
+      "summary_bn": "50 kg ভরের শিক্ষার্থী প্রতি তলা 3 m উঁচু 10 তলায় উঠলে কাজ = 490 N × 30 m = 14,700 J।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 101,
+      "pdf_page": 4,
+      "related_ids": [
+        "PHY_CH04_Q019",
+        "PHY_CH04_F001"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I005",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S04",
+      "section_number_bn": "৪.২",
+      "section_title_bn": "শক্তি",
+      "section_title_en": "Energy",
+      "content_type": "theory",
+      "content_title_bn": "শক্তির সংজ্ঞা",
+      "summary_bn": "শক্তি হচ্ছে কাজ করার সামর্থ্য; ধনাত্মক কাজ বস্তুকে শক্তি দেয়, ঋণাত্মক কাজ বস্তু থেকে শক্তি সরিয়ে নেয়; একক জুল, মাত্রা ML²T⁻²।",
+      "learning_objective_bn": "কাজ ও শক্তির সম্পর্ক ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "শক্তি",
+      "terminology_en": "energy",
+      "book_page": 101,
+      "pdf_page": 4,
+      "related_ids": [
+        "PHY_CH04_C003",
+        "PHY_CH04_C002"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I006",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S04",
+      "section_number_bn": "৪.২",
+      "section_title_bn": "শক্তি",
+      "section_title_en": "Energy",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: 100 N বল ও 10 N ঘর্ষণ",
+      "summary_bn": "100 N বলে 10 m সরালে তোমার কাজ 1 kJ; ঘর্ষণ বলের কাজ −100 J (চিত্র 4.01)।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 102,
+      "pdf_page": 5,
+      "related_ids": [
+        "PHY_CH04_Q020",
+        "PHY_CH04_Q021"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I007",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S05",
+      "section_number_bn": "৪.৩",
+      "section_title_bn": "শক্তির বিভিন্ন রূপ",
+      "section_title_en": "Different Forms of Energy",
+      "content_type": "theory",
+      "content_title_bn": "শক্তির রূপ ও যান্ত্রিক শক্তি",
+      "summary_bn": "যান্ত্রিক, তাপ, শব্দ, আলোক, চৌম্বক, বিদ্যুৎ, রাসায়নিক, নিউক্লীয় ও সৌরশক্তি; যান্ত্রিক শক্তির দুটি রূপ — গতিশক্তি ও বিভব শক্তি।",
+      "learning_objective_bn": "শক্তির বিভিন্ন রূপ চিনতে পারবে।",
+      "terminology_bn": "যান্ত্রিক শক্তি",
+      "terminology_en": "mechanical energy",
+      "book_page": 103,
+      "pdf_page": 6,
+      "related_ids": [
+        "PHY_CH04_C004",
+        "PHY_CH04_C008"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I008",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S06",
+      "section_number_bn": "৪.৩.১",
+      "section_title_bn": "গতিশক্তি",
+      "section_title_en": "Kinetic Energy",
+      "content_type": "theory",
+      "content_title_bn": "গতিশক্তি ও কাজ-শক্তি সম্পর্ক",
+      "summary_bn": "W = Fs থেকে গতিশক্তি ½mv² প্রতিপাদন; ½mv² = ½mu² + W।",
+      "learning_objective_bn": "গতিশক্তি ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "গতিশক্তি",
+      "terminology_en": "kinetic energy",
+      "book_page": 103,
+      "pdf_page": 6,
+      "related_ids": [
+        "PHY_CH04_C005",
+        "PHY_CH04_C007",
+        "PHY_CH04_F002",
+        "PHY_CH04_F003"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I009",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S06",
+      "section_number_bn": "৪.৩.১",
+      "section_title_bn": "গতিশক্তি",
+      "section_title_en": "Kinetic Energy",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: 10 kg বস্তুতে 10 N বল",
+      "summary_bn": "10 s বল প্রয়োগে গতিশক্তি 500 J; 20 s পরেও 500 J; পুরো 20 s বল দিলে 2000 J।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 105,
+      "pdf_page": 8,
+      "related_ids": [
+        "PHY_CH04_Q022",
+        "PHY_CH04_Q023"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I010",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S06",
+      "section_number_bn": "৪.৩.১",
+      "section_title_bn": "গতিশক্তি",
+      "section_title_en": "Kinetic Energy",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: গতিশক্তি 80 J থেকে বেগ",
+      "summary_bn": "10 kg ভরের বস্তুর গতিশক্তি 80 J হলে বেগ 4 m/s।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 105,
+      "pdf_page": 8,
+      "related_ids": [
+        "PHY_CH04_Q024"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I011",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S07",
+      "section_number_bn": "৪.৩.২",
+      "section_title_bn": "বিভব শক্তি",
+      "section_title_en": "Potential Energy",
+      "content_type": "theory",
+      "content_title_bn": "স্প্রিং ও অভিকর্ষজ বিভব শক্তি",
+      "summary_bn": "সংকুচিত স্প্রিংয়ে সঞ্চিত শক্তি ½kx²; উপরে তুললে সঞ্চিত শক্তি mgh; ½mv² = mgh থেকে v² = 2gh।",
+      "learning_objective_bn": "বিভব শক্তি ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "বিভব শক্তি, স্প্রিং ধ্রুবক",
+      "terminology_en": "potential energy, spring constant",
+      "book_page": 106,
+      "pdf_page": 9,
+      "related_ids": [
+        "PHY_CH04_C006",
+        "PHY_CH04_F004",
+        "PHY_CH04_F005",
+        "PHY_CH04_F006",
+        "PHY_CH04_F007"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I012",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S07",
+      "section_number_bn": "৪.৩.২",
+      "section_title_bn": "বিভব শক্তি",
+      "section_title_en": "Potential Energy",
+      "content_type": "activity",
+      "content_title_bn": "নিজে করো: F = −kx থেকে ½kx² বের করা",
+      "summary_bn": "গড় বল (kx/2) × মোট দূরত্ব x = ½kx²।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 107,
+      "pdf_page": 10,
+      "related_ids": [
+        "PHY_CH04_F004",
+        "PHY_CH04_F005"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I013",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S07",
+      "section_number_bn": "৪.৩.২",
+      "section_title_bn": "বিভব শক্তি",
+      "section_title_en": "Potential Energy",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: স্প্রিংয়ের সংকোচন",
+      "summary_bn": "10 kg বস্তু 10 m/s বেগে স্প্রিংয়ে পড়লে, k = 100,000 N/m হলে সংকোচন 0.1 m।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 107,
+      "pdf_page": 10,
+      "related_ids": [
+        "PHY_CH04_Q025"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I014",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S07",
+      "section_number_bn": "৪.৩.২",
+      "section_title_bn": "বিভব শক্তি",
+      "section_title_en": "Potential Energy",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: 100 m/s বেগে উপরে ছোড়া",
+      "summary_bn": "উচ্চতা 510 m, ভরের উপর নির্ভর করে না।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 108,
+      "pdf_page": 11,
+      "related_ids": [
+        "PHY_CH04_Q026"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I015",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S07",
+      "section_number_bn": "৪.৩.২",
+      "section_title_bn": "বিভব শক্তি",
+      "section_title_en": "Potential Energy",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: গতিশক্তি = বিভব শক্তি কোন উচ্চতায়",
+      "summary_bn": "5 kg বস্তু 50 m/s বেগে ছুড়লে 63.78 m উচ্চতায় দুটি শক্তি সমান।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 109,
+      "pdf_page": 12,
+      "related_ids": [
+        "PHY_CH04_Q027"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I016",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S08",
+      "section_number_bn": "৪.৪",
+      "section_title_bn": "শক্তির বিভিন্ন উৎস",
+      "section_title_en": "Sources of Energy",
+      "content_type": "theory",
+      "content_title_bn": "শক্তির উৎস (চিত্র ৪.০৩)",
+      "summary_bn": "উৎস দুই ভাগ: অনবায়নযোগ্য (তেল, গ্যাস, কয়লা, নিউক্লিয়ার) ও নবায়নযোগ্য (জলবিদ্যুৎ, বায়োমাস, সৌরশক্তি, বায়ুশক্তি, জিওথার্মাল)।",
+      "learning_objective_bn": "শক্তির প্রধান উৎসগুলোর অবদান বিশ্লেষণ করতে পারবে।",
+      "terminology_bn": "শক্তির উৎস",
+      "terminology_en": "sources of energy",
+      "book_page": 110,
+      "pdf_page": 13,
+      "related_ids": [
+        "PHY_CH04_C011",
+        "PHY_CH04_C012"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I017",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S09",
+      "section_number_bn": "৪.৪.১",
+      "section_title_bn": "অনবায়নযোগ্য শক্তি",
+      "section_title_en": "Non-Renewable Energy",
+      "content_type": "theory",
+      "content_title_bn": "জ্বালানি ও নিউক্লিয়ার শক্তি",
+      "summary_bn": "তেল, গ্যাস ও কয়লা ফসিল জ্বালানি; প্রাকৃতিক গ্যাস মূলত মিথেন CH₄; নিউক্লিয়ার জ্বালানি ইউরেনিয়াম; ব্যবহারে শেষ হয়ে যায়।",
+      "learning_objective_bn": "",
+      "terminology_bn": "অনবায়নযোগ্য শক্তি, ফসিল জ্বালানি",
+      "terminology_en": "non-renewable energy, fossil fuel",
+      "book_page": 110,
+      "pdf_page": 13,
+      "related_ids": [
+        "PHY_CH04_C011"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I018",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S10",
+      "section_number_bn": "৪.৪.২",
+      "section_title_bn": "নবায়নযোগ্য শক্তি",
+      "section_title_en": "Renewable Energy",
+      "content_type": "theory",
+      "content_title_bn": "জলবিদ্যুৎ, বায়োমাস, সৌর, বায়ু, বায়োফুয়েল, ভূতাপীয়",
+      "summary_bn": "যে শক্তি নবায়ন করা যায় ও ফুরিয়ে যাওয়ার আশঙ্কা নেই; সোলার প্যানেল দিয়ে সরাসরি বিদ্যুৎ।",
+      "learning_objective_bn": "",
+      "terminology_bn": "নবায়নযোগ্য শক্তি",
+      "terminology_en": "renewable energy",
+      "book_page": 111,
+      "pdf_page": 14,
+      "related_ids": [
+        "PHY_CH04_C012"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I019",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S10",
+      "section_number_bn": "৪.৪.১–৪.৪.২",
+      "section_title_bn": "শক্তির উৎস",
+      "section_title_en": "Sources of Energy",
+      "content_type": "theory",
+      "content_title_bn": "সময়নির্ভর পরিসংখ্যান",
+      "summary_bn": "বইয়ের সংখ্যা: বিশ্বের শক্তির ৫ ভাগের ১ ভাগ নবায়নযোগ্য; জ্বালানি আনুমানিক ২০০ বছর চলবে; বায়ুশক্তির ব্যবহার বছরে প্রায় ৩০% হারে বাড়ছে।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 111,
+      "pdf_page": 14,
+      "related_ids": [
+        "PHY_CH04_E05"
+      ],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "সময়ের সাথে বদলায় এমন পরিসংখ্যান; প্রশ্ন বা ব্যাখ্যায় বর্তমান তথ্য হিসেবে ব্যবহার করা হয়নি।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I020",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S11",
+      "section_number_bn": "৪.৪.৩",
+      "section_title_bn": "শক্তির রূপান্তর এবং পরিবেশের উপর প্রভাব",
+      "section_title_en": "Transformation of energy and its effect on the environment",
+      "content_type": "theory",
+      "content_title_bn": "পরিবেশগত প্রভাব",
+      "summary_bn": "ফসিল জ্বালানি পোড়ালে CO₂ (গ্রিনহাউস গ্যাস) → বৈশ্বিক উষ্ণতা, সমুদ্রপৃষ্ঠ বৃদ্ধি, বাংলাদেশের নিম্নাঞ্চল ঝুঁকিতে; নিউক্লিয়ার বর্জ্য তেজস্ক্রিয় (চেরনোবিল, ফুকুশিমা); বাঁধে প্লাবন ও খরা।",
+      "learning_objective_bn": "শক্তির রূপান্তর কীভাবে পরিবেশের ভারসাম্য ব্যাহত করে ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "গ্রিনহাউস গ্যাস, বৈশ্বিক উষ্ণতা",
+      "terminology_en": "greenhouse gas, global warming",
+      "book_page": 113,
+      "pdf_page": 16,
+      "related_ids": [
+        "PHY_CH04_C013"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I021",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S12",
+      "section_number_bn": "৪.৫.১",
+      "section_title_bn": "শক্তির নিত্যতা",
+      "section_title_en": "Conservation of Energy",
+      "content_type": "theory",
+      "content_title_bn": "শক্তির নিত্যতার সূত্র ও দোলক (চিত্র ৪.০৪)",
+      "summary_bn": "শক্তি সৃষ্টি বা ধ্বংস হয় না, শুধু রূপ বদলায়; দোলকে গতিশক্তি ও বিভব শক্তির রূপান্তর; থেমে যাওয়া পাথরের শক্তি শব্দ ও তাপে যায়।",
+      "learning_objective_bn": "শক্তির রূপান্তর ও নিত্যতার সম্পর্ক ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "শক্তির নিত্যতা",
+      "terminology_en": "conservation of energy",
+      "book_page": 114,
+      "pdf_page": 17,
+      "related_ids": [
+        "PHY_CH04_C010"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I022",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S13",
+      "section_number_bn": "৪.৫.২",
+      "section_title_bn": "শক্তির রূপান্তর",
+      "section_title_en": "Conversion of Energy",
+      "content_type": "theory",
+      "content_title_bn": "বিদ্যুৎ, রাসায়নিক, তাপ, যান্ত্রিক, আলোক শক্তি ও ভর",
+      "summary_bn": "পাখা, ইস্ত্রি, বাল্ব, স্পিকার, ব্যাটারি, মোমবাতি, ইঞ্জিন, জেনারেটর, সোলার সেল ইত্যাদির উদাহরণ; নিউক্লিয়ার শক্তি কেন্দ্রের গঠন (চিত্র ৪.০৫); প্রতিটি রূপান্তরে কিছু শক্তি তাপ হিসেবে অপচয় হয়; চিরস্থায়ী গতিযন্ত্র অসম্ভব।",
+      "learning_objective_bn": "",
+      "terminology_bn": "শক্তির রূপান্তর",
+      "terminology_en": "energy conversion",
+      "book_page": 115,
+      "pdf_page": 18,
+      "related_ids": [
+        "PHY_CH04_C009"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I023",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S14",
+      "section_number_bn": "৪.৬",
+      "section_title_bn": "ভর ও শক্তির সম্পর্ক",
+      "section_title_en": "Relation between mass and energy",
+      "content_type": "theory",
+      "content_title_bn": "E = mc², ফিশন ও চেইন বিক্রিয়া (চিত্র ৪.০৬)",
+      "summary_bn": "U-235 নিউক্লিয়াস ধীর নিউট্রন শোষণ করে Kr-92 ও Ba-141 এ ভাঙে, 3টি নিউট্রন বের হয়; ভর-ঘাটতি শক্তি হিসেবে মুক্ত হয়; চেইন বিক্রিয়া; কন্ট্রোল রড।",
+      "learning_objective_bn": "ভর-শক্তির সম্পর্ক ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "ভর-শক্তি সম্পর্ক, নিউক্লীয় ফিশন, চেইন বিক্রিয়া",
+      "terminology_en": "mass-energy relation, nuclear fission, chain reaction",
+      "book_page": 118,
+      "pdf_page": 21,
+      "related_ids": [
+        "PHY_CH04_C014",
+        "PHY_CH04_F008",
+        "PHY_CH04_E04"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I024",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S15",
+      "section_number_bn": "৪.৭",
+      "section_title_bn": "ক্ষমতা",
+      "section_title_en": "Power",
+      "content_type": "theory",
+      "content_title_bn": "ক্ষমতার সংজ্ঞা, একক ও মাত্রা",
+      "summary_bn": "ক্ষমতা কাজ করার হার: P = W/t; একক ওয়াট (W), মাত্রা ML²T⁻³; 100 W বাতি প্রতি সেকেন্ডে 100 J শক্তি ব্যয় করে।",
+      "learning_objective_bn": "ক্ষমতা ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "ক্ষমতা, ওয়াট",
+      "terminology_en": "power, watt",
+      "book_page": 120,
+      "pdf_page": 23,
+      "related_ids": [
+        "PHY_CH04_C015",
+        "PHY_CH04_F009",
+        "PHY_CH04_E02"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I025",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S16",
+      "section_number_bn": "৪.৮",
+      "section_title_bn": "কর্মদক্ষতা",
+      "section_title_en": "Efficiency",
+      "content_type": "theory",
+      "content_title_bn": "কর্মদক্ষতার সংজ্ঞা ও সূত্র",
+      "summary_bn": "কর্মদক্ষতা = কাজের পরিমাণ/প্রদত্ত শক্তি × 100%; বিদ্যুৎকেন্দ্রের কর্মদক্ষতা প্রায় 30% এ নামতে পারে।",
+      "learning_objective_bn": "কর্মদক্ষতা পরিমাপ করতে পারবে।",
+      "terminology_bn": "কর্মদক্ষতা",
+      "terminology_en": "efficiency",
+      "book_page": 120,
+      "pdf_page": 23,
+      "related_ids": [
+        "PHY_CH04_C016",
+        "PHY_CH04_F010",
+        "PHY_CH04_F011"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I026",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S16",
+      "section_number_bn": "৪.৮",
+      "section_title_bn": "কর্মদক্ষতা",
+      "section_title_en": "Efficiency",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: 1000 W মোটর ও প্রতি ধাপে 10% অপচয়",
+      "summary_bn": "15 s এ 100 kg বস্তু 10 m তুললে অপচয় 5,200 J, কর্মদক্ষতা 65.3%; চার ধাপে 10% করে অপচয়ে কর্মদক্ষতা 65.6%।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 121,
+      "pdf_page": 24,
+      "related_ids": [
+        "PHY_CH04_Q028",
+        "PHY_CH04_Q029"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I027",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S17",
+      "section_number_bn": "অনুসন্ধান ৪.০১",
+      "section_title_bn": "শারীরিক ক্ষমতা",
+      "section_title_en": "Physical power",
+      "content_type": "investigation",
+      "content_title_bn": "অনুসন্ধান ৪.০১: শারীরিক ক্ষমতা",
+      "summary_bn": "সিঁড়ি দিয়ে দ্রুত উঠে ভর, উচ্চতা ও সময় মেপে P = mgh/t দিয়ে নিজের ও বন্ধুদের ক্ষমতা নির্ণয়।",
+      "learning_objective_bn": "নিজের শারীরিক ক্ষমতা পরিমাপ করতে পারবে।",
+      "terminology_bn": "শারীরিক ক্ষমতা",
+      "terminology_en": "physical power",
+      "book_page": 122,
+      "pdf_page": 25,
+      "related_ids": [
+        "PHY_CH04_L01",
+        "PHY_CH04_F012"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH04_I028",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH04",
+      "chapter_number": 4,
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "chapter_title_en": "Work, Power and Energy",
+      "section_id": "PHY_CH04_S18",
+      "section_number_bn": "",
+      "section_title_bn": "নমুনা প্রশ্ন",
+      "section_title_en": "Sample questions",
+      "content_type": "exercise_set",
+      "content_title_bn": "বহুনির্বাচনি (৬), সৃজনশীল (২), সংক্ষিপ্ত উত্তর (৪)",
+      "summary_bn": "বইয়ে উত্তরমালা নেই; সব উত্তর আমরা হিসাব করে যাচাই সারণিতে রেখেছি।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 123,
+      "pdf_page": 26,
+      "related_ids": [
+        "PHY_CH04_Q001",
+        "PHY_CH04_Q002",
+        "PHY_CH04_Q003",
+        "PHY_CH04_Q004",
+        "PHY_CH04_Q005",
+        "PHY_CH04_Q006",
+        "PHY_CH04_Q007",
+        "PHY_CH04_Q008",
+        "PHY_CH04_Q009",
+        "PHY_CH04_Q010",
+        "PHY_CH04_Q011",
+        "PHY_CH04_Q012",
+        "PHY_CH04_Q013",
+        "PHY_CH04_Q014",
+        "PHY_CH04_Q015",
+        "PHY_CH04_Q016",
+        "PHY_CH04_Q017",
+        "PHY_CH04_Q018"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "concepts": [
+    {
+      "concept_id": "PHY_CH04_C001",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S03",
+      "concept_name_bn": "কাজ",
+      "concept_name_en": "Work",
+      "definition_bn": "কোনো বস্তুর উপর যদি F বল প্রয়োগ করা হয় এবং বল প্রয়োগ করার সময়টুকুতে যদি বস্তুটি বলের দিকে s দূরত্ব অতিক্রম করে (অর্থাৎ সরণ হয়), তাহলে ঐ বল দিয়ে করা কাজের পরিমাণ W = Fs।",
+      "definition_source": "verbatim",
+      "explanation_bn": "পদার্থবিজ্ঞানে কাজ হতে হলে বল ও বলের দিকে সরণ — দুটোই লাগে। কাজ স্কেলার রাশি; একক জুল (J), মাত্রা [W] = ML²T⁻²। বল সবসময় কাজ করে, মানুষ বা যন্ত্র বলটি প্রয়োগ করে মাত্র। বল প্রয়োগ থেমে গেলে এরপর বস্তু যতই সরুক, ঐ বল আর কাজ করে না।",
+      "example_bn": "একজন দারোয়ান সারা দিন টুলে বসে পাহারা দিলেও পদার্থবিজ্ঞানের ভাষায় কোনো কাজ করেননি, কারণ বলের দিকে কোনো সরণ হয়নি। কিন্তু রিকশাওয়ালা প্যাডেলে বল দিয়ে রিকশা সামনে নিলে কাজ হয়।",
+      "importance_bn": "শক্তি, ক্ষমতা ও কর্মদক্ষতা — সবই কাজের ধারণার উপর দাঁড়িয়ে আছে।",
+      "prerequisite_concept_ids": [],
+      "related_concept_ids": [
+        "PHY_CH04_C002",
+        "PHY_CH04_C003"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "misconception_ids": [
+        "PHY_CH04_M001",
+        "PHY_CH04_M003"
+      ],
+      "difficulty_level": "basic",
+      "book_page": 100,
+      "pdf_page": 3,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C002",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S03",
+      "concept_name_bn": "ধনাত্মক ও ঋণাত্মক কাজ",
+      "concept_name_en": "Positive and negative work",
+      "definition_bn": "অতিক্রান্ত দূরত্ব বলের দিকে হলে কাজ ধনাত্মক; বলের বিপরীত দিকে হলে কাজ ঋণাত্মক, W = F(−s) = −Fs।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "ধনাত্মক কাজ বস্তুকে শক্তি দেয়, ঋণাত্মক কাজ বস্তু থেকে শক্তি সরিয়ে নেয়। ঘর্ষণ বল চলার বিপরীতে কাজ করে বলে ঘর্ষণের কাজ ঋণাত্মক — সেই শক্তি সাধারণত তাপে পরিণত হয়।",
+      "example_bn": "চলন্ত একটি ভ্যানগাড়িকে থামাতে তুমি সামনে থেকে ঠেলছ, তবু ভ্যানটি তোমাকে কিছুটা পেছনে ঠেলে নিয়ে গেল — তোমার বলের কাজ ঋণাত্মক।",
+      "importance_bn": "কাজের চিহ্ন দেখে বোঝা যায় বস্তু শক্তি পেল, না হারাল।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C001"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C003"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "misconception_ids": [
+        "PHY_CH04_M009"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 101,
+      "pdf_page": 4,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C003",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S04",
+      "concept_name_bn": "শক্তি",
+      "concept_name_en": "Energy",
+      "definition_bn": "শক্তি হচ্ছে কাজ করার সামর্থ্য।",
+      "definition_source": "verbatim",
+      "explanation_bn": "কোনো বল বস্তুর উপর যতটুকু ধনাত্মক কাজ করে, বস্তুর মধ্যে ততটুকু শক্তি সৃষ্টি হয় এবং যে বল প্রয়োগ করছে তাকে ঠিক সেই পরিমাণ শক্তি দিতে হয়। শক্তির কোনো দিক নেই — এটি স্কেলার। কাজ ও শক্তির একক একই (জুল), মাত্রাও একই ML²T⁻²।",
+      "example_bn": "খাবার খেয়ে আমরা শক্তি পাই, সেই শক্তি দিয়ে ব্যাগ কাঁধে স্কুলের সিঁড়ি বেয়ে উঠি — অর্থাৎ শক্তি খরচ করে কাজ করি।",
+      "importance_bn": "পুরো অধ্যায়ের কেন্দ্রীয় ধারণা; বল (৩য় অধ্যায়) আর শক্তি এক জিনিস নয়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C001"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C002",
+        "PHY_CH04_C004",
+        "PHY_CH04_C010"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [
+        "PHY_CH04_M003"
+      ],
+      "difficulty_level": "basic",
+      "book_page": 102,
+      "pdf_page": 5,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C004",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S05",
+      "concept_name_bn": "যান্ত্রিক শক্তি",
+      "concept_name_en": "Mechanical energy",
+      "definition_bn": "বস্তুর অবস্থান, আকার এবং গতির কারণে যে শক্তি পাওয়া যায়, তাকেই যান্ত্রিক শক্তি বলে।",
+      "definition_source": "verbatim",
+      "explanation_bn": "যান্ত্রিক শক্তির দুটি রূপ — গতিশক্তি ও বিভব (স্থিতি) শক্তি। মোট যান্ত্রিক শক্তি = গতিশক্তি + বিভব শক্তি।",
+      "example_bn": "ছাদ থেকে পড়ন্ত একটি নারকেলের বিভব শক্তি কমে আর গতিশক্তি বাড়ে।",
+      "importance_bn": "গতিশক্তি ও বিভব শক্তির রূপান্তর বোঝার ভিত্তি।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C005",
+        "PHY_CH04_C006"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 103,
+      "pdf_page": 6,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C005",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_name_bn": "গতিশক্তি",
+      "concept_name_en": "Kinetic energy",
+      "definition_bn": "গতির জন্য বস্তুর যে শক্তি হয়, তাকে বলা হয় গতিশক্তি।",
+      "definition_source": "verbatim",
+      "explanation_bn": "স্থির m ভরের বস্তুতে F বল s দূরত্ব জুড়ে প্রয়োগ করলে কাজ W = Fs = mas = ½mv², তাই গতিশক্তি = ½mv²। গতিশক্তিতে বেগ বর্গ হিসেবে আছে, তাই বেগ দ্বিগুণ করলে গতিশক্তি চার গুণ হয় (গতিশক্তি দ্বিগুণ করতে শুধু দ্বিগুণ শক্তি লাগে)।",
+      "example_bn": "একই বেগে চলা একটি বাস একটি সাইকেলের চেয়ে অনেক বেশি গতিশক্তি বহন করে, কারণ বাসের ভর অনেক বেশি — তাই দুর্ঘটনায় বাসের ধাক্কা ভয়ংকর।",
+      "importance_bn": "দুর্ঘটনার ক্ষয়ক্ষতি, গাড়ির গতিসীমা ও নিরাপদ ভ্রমণ বোঝার জন্য জরুরি।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C004",
+        "PHY_CH04_C007"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F002",
+        "PHY_CH04_F003"
+      ],
+      "misconception_ids": [
+        "PHY_CH04_M005"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 104,
+      "pdf_page": 7,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C006",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_name_bn": "বিভব শক্তি",
+      "concept_name_en": "Potential energy",
+      "definition_bn": "এই ধরনের সঞ্চিত শক্তিকে বলে বিভব শক্তি (Potential Energy)। এই শক্তিটি কোনো বস্তুর অবস্থা বা অবস্থানের জন্য তৈরি হয়।",
+      "definition_source": "verbatim",
+      "explanation_bn": "সংকুচিত বা প্রসারিত স্প্রিংয়ে শক্তি সঞ্চিত থাকে: ½kx² (k = স্প্রিং ধ্রুবক)। কোনো বস্তুকে h উচ্চতায় তুলতে ওজনের সমান বল mg উপরের দিকে প্রয়োগ করতে হয়, তাই সঞ্চিত বিভব শক্তি = mgh। একে স্থিতিশক্তিও বলা হয়।",
+      "example_bn": "পানির ট্যাংক ছাদে থাকলে পানির বিভব শক্তি থাকে, সেজন্য কল খুললে পানি জোরে নামে।",
+      "importance_bn": "শক্তির রূপান্তর, পানি তোলার পাম্প ও জলবিদ্যুৎ বোঝার জন্য।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003",
+        "PHY_CH04_C004"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C005",
+        "PHY_CH04_C010"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F004",
+        "PHY_CH04_F005",
+        "PHY_CH04_F006"
+      ],
+      "misconception_ids": [
+        "PHY_CH04_M006",
+        "PHY_CH04_M008"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 106,
+      "pdf_page": 9,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C007",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_name_bn": "কাজ-শক্তি সম্পর্ক",
+      "concept_name_en": "Work–energy relation",
+      "definition_bn": "u বেগের বস্তুর উপর W কাজ করা হলে তার গতিশক্তি ½mu² থেকে বেড়ে ½mv² হয়: ½mv² = ½mu² + W।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "v² = u² + 2as সমীকরণের দুই পাশে ½m দিয়ে গুণ করে এবং ma = F, Fs = W বসিয়ে সম্পর্কটি পাওয়া যায়। ঋণাত্মক কাজ হলে গতিশক্তি কমে।",
+      "example_bn": "ব্রেক কষলে ঘর্ষণ বল ঋণাত্মক কাজ করে, তাই বাসের গতিশক্তি কমে বাস থেমে যায়।",
+      "importance_bn": "গতির সমীকরণ (২য় অধ্যায়) ও শক্তির ধারণাকে একসূত্রে বাঁধে।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C001",
+        "PHY_CH04_C005"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C002"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F003"
+      ],
+      "misconception_ids": [],
+      "difficulty_level": "advanced",
+      "book_page": 104,
+      "pdf_page": 7,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C008",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S05",
+      "concept_name_bn": "শক্তির বিভিন্ন রূপ",
+      "concept_name_en": "Forms of energy",
+      "definition_bn": "শক্তির বিভিন্ন রূপ: যান্ত্রিক শক্তি, তাপশক্তি, শব্দশক্তি, আলোক শক্তি, চৌম্বক শক্তি, বিদ্যুৎশক্তি, রাসায়নিক শক্তি, নিউক্লিয়ার শক্তি এবং সৌরশক্তি।",
+      "definition_source": "verbatim",
+      "explanation_bn": "আসলে শক্তি একটাই; আমরা শুধু এক রূপকে অন্য রূপে রূপান্তর করি।",
+      "example_bn": "রান্নার গ্যাসে রাসায়নিক শক্তি, বাল্বে আলোক শক্তি, স্পিকারে শব্দশক্তি।",
+      "importance_bn": "শক্তির রূপান্তর চিহ্নিত করার জন্য রূপগুলো চেনা দরকার।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C009"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 103,
+      "pdf_page": 6,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C009",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S13",
+      "concept_name_bn": "শক্তির রূপান্তর",
+      "concept_name_en": "Conversion of energy",
+      "definition_bn": "শক্তি এক রূপ থেকে অন্য রূপে পরিবর্তিত হতে পারে; প্রতিটি রূপান্তরে কিছু শক্তি (মূলত তাপ হিসেবে) অপচয় হয়, যা আর কাজে লাগানো যায় না।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "বৈদ্যুতিক পাখায় বিদ্যুৎ → যান্ত্রিক, ইস্ত্রিতে বিদ্যুৎ → তাপ, ব্যাটারিতে রাসায়নিক → বিদ্যুৎ, জেনারেটরে যান্ত্রিক → বিদ্যুৎ, সোলার সেলে আলো → বিদ্যুৎ, নিউক্লিয়ার কেন্দ্রে ভর → তাপ → বাষ্প → টারবাইন → বিদ্যুৎ। অপচয় পদার্থবিজ্ঞানের বেঁধে দেওয়া নিয়ম, তাই মোটর-জেনারেটর জুড়ে অনন্তকাল চলার (চিরস্থায়ী গতি) যন্ত্র কখনো কাজ করবে না।",
+      "example_bn": "মোবাইল চার্জ দিলে বিদ্যুৎশক্তি ব্যাটারিতে রাসায়নিক শক্তি হিসেবে জমা হয়; কথা বলার সময় তা আবার বিদ্যুৎ ও শব্দশক্তিতে পরিণত হয়।",
+      "importance_bn": "শক্তির কার্যকর ও নিরাপদ ব্যবহার এবং যন্ত্রের অপচয় বোঝার জন্য।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C008"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C010",
+        "PHY_CH04_C016"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [
+        "PHY_CH04_M002"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 115,
+      "pdf_page": 18,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C010",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S12",
+      "concept_name_bn": "শক্তির নিত্যতা",
+      "concept_name_en": "Conservation of energy",
+      "definition_bn": "আমরা আমাদের দৈনন্দিন জীবনে চারপাশে যে শক্তি দেখি সেটি সৃষ্টিও হয় না ধ্বংসও হয় না, শুধু তার রূপ পরিবর্তন করে। এটাই হচ্ছে শক্তির নিত্যতার সূত্র।",
+      "definition_source": "verbatim",
+      "explanation_bn": "দোলকের পাথর সর্বোচ্চ উঁচুতে স্থির (শুধু বিভব শক্তি), নিচে সবচেয়ে বেশি বেগ (শুধু গতিশক্তি), মাঝে দুটোই — মোট শক্তি একই থাকে। মাটিতে আছড়ে পড়া পাথরের শক্তি হারায় না, শব্দ ও তাপে রূপান্তরিত হয়।",
+      "example_bn": "দোলনায় দোলা শিশু উপরে উঠলে থেমে যায়, নিচে নামলে সবচেয়ে জোরে চলে।",
+      "importance_bn": "শক্তি সংক্রান্ত সব হিসাবের মূল নীতি।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003",
+        "PHY_CH04_C004"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C009",
+        "PHY_CH04_C006",
+        "PHY_CH04_C005"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F007"
+      ],
+      "misconception_ids": [
+        "PHY_CH04_M002",
+        "PHY_CH04_M007"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 115,
+      "pdf_page": 18,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C011",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S09",
+      "concept_name_bn": "অনবায়নযোগ্য শক্তি",
+      "concept_name_en": "Non-renewable energy",
+      "definition_bn": "যে শক্তির উৎস (তেল, গ্যাস, কয়লা, ইউরেনিয়াম) একবার ব্যবহার করলে শেষ হয়ে যায় এবং সহজে আবার তৈরি হয় না, তাকে অনবায়নযোগ্য শক্তি বলে।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "তেল, গ্যাস ও কয়লা ফসিল জ্বালানি — লক্ষ-কোটি বছর আগে মাটির নিচে চাপা পড়া গাছপালা তাপ ও চাপে এই রূপ নিয়েছে। প্রাকৃতিক গ্যাস মূলত মিথেন (CH₄)। নিউক্লিয়ার কেন্দ্রের জ্বালানি ইউরেনিয়াম।",
+      "example_bn": "বাংলাদেশের প্রাকৃতিক গ্যাস দিয়ে রান্না ও বিদ্যুৎ উৎপাদন হয়; রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের জ্বালানি ইউরেনিয়ামও অনবায়নযোগ্য।",
+      "importance_bn": "শক্তির উৎস বেছে নেওয়ার অর্থনৈতিক ও পরিবেশগত দিক বোঝার জন্য।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C012",
+        "PHY_CH04_C013"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 110,
+      "pdf_page": 13,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C012",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S10",
+      "concept_name_bn": "নবায়নযোগ্য শক্তি",
+      "concept_name_en": "Renewable energy",
+      "definition_bn": "যে শক্তিকে নবায়ন করা যায়, যে কারণে এটার ফুরিয়ে যাওয়ার কোনো আশঙ্কা নেই, তাকে নবায়নযোগ্য (Renewable Energy) শক্তি বলে।",
+      "definition_source": "verbatim",
+      "explanation_bn": "উৎস: সূর্যের আলো (সৌরশক্তি), নদীর পানি (জলবিদ্যুৎ), বাতাস (বায়ুশক্তি), কাঠ-খড়কুটো (বায়োমাস), জৈব জ্বালানি (বায়োফুয়েল), ভূগর্ভের তাপ (জিওথার্মাল)। এদের পরিবেশগত ক্ষতি তুলনামূলক কম, তবে নদীতে বাঁধ দিলে প্লাবন ও খরার মতো ক্ষতি হয়।",
+      "example_bn": "গ্রামের অনেক বাড়ির ছাদে সোলার প্যানেল বসিয়ে নিজেদের বিদ্যুৎ তৈরি করা হয়।",
+      "importance_bn": "টেকসই শক্তি ব্যবহার ও জলবায়ু পরিবর্তন মোকাবিলা বোঝার জন্য।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C011",
+        "PHY_CH04_C013"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [
+        "PHY_CH04_M010"
+      ],
+      "difficulty_level": "basic",
+      "book_page": 111,
+      "pdf_page": 14,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C013",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S11",
+      "concept_name_bn": "শক্তি রূপান্তরের পরিবেশগত প্রভাব",
+      "concept_name_en": "Environmental effect of energy conversion",
+      "definition_bn": "শক্তি তৈরি ও ব্যবহারের সময় পরিবেশের ক্ষতি — যেমন ফসিল জ্বালানি পোড়ালে কার্বন ডাই-অক্সাইড তৈরি হয়ে বৈশ্বিক উষ্ণতা বাড়ায়।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "CO₂ গ্রিনহাউস গ্যাস, পৃথিবীতে তাপ ধরে রাখে; মেরুর বরফ গলে সমুদ্রপৃষ্ঠ বাড়ে, বাংলাদেশের মতো নিম্নাঞ্চল প্লাবিত ও কৃষিজমি লবণাক্ত হতে পারে। নিউক্লিয়ার কেন্দ্রে CO₂ হয় না, কিন্তু বর্জ্য বহু বছর তেজস্ক্রিয় থাকে এবং দুর্ঘটনার ঝুঁকি আছে (চেরনোবিল, ফুকুশিমা)।",
+      "example_bn": "উপকূলীয় জেলায় লবণাক্ততা বেড়ে ধানের জমি নষ্ট হওয়া।",
+      "importance_bn": "বাংলাদেশের জন্য বিশেষভাবে গুরুত্বপূর্ণ; শক্তির কার্যকর ও নিরাপদ ব্যবহারে সচেতনতা।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C011",
+        "PHY_CH04_C012"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C009"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [
+        "PHY_CH04_M010"
+      ],
+      "difficulty_level": "basic",
+      "book_page": 113,
+      "pdf_page": 16,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C014",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S14",
+      "concept_name_bn": "ভর-শক্তি সম্পর্ক ও নিউক্লীয় ফিশন",
+      "concept_name_en": "Mass–energy relation and nuclear fission",
+      "definition_bn": "আইনস্টাইনের আপেক্ষিক তত্ত্ব অনুযায়ী ভর m কে শক্তিতে রূপান্তর করা হলে শক্তি E = mc², যেখানে c আলোর বেগ।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "c = 3 × 10⁸ m/s খুব বড়, তাই সামান্য ভর থেকে বিপুল শক্তি পাওয়া যায়। U-235 নিউক্লিয়াস একটি ধীর নিউট্রন শোষণ করে ⁹²Kr ও ¹⁴¹Ba তে ভেঙে যায় এবং 3টি নিউট্রন বের হয় (¹n + ²³⁵U → ⁹²Kr + ¹⁴¹Ba + 3¹n)। ডান পাশের মোট ভর কম — এই ভর-ঘাটতিই শক্তি হিসেবে বের হয়। নতুন নিউট্রনগুলো ধীর করা গেলে আরও নিউক্লিয়াস ভাঙে — একে চেইন বিক্রিয়া বলে; কন্ট্রোল রড অতিরিক্ত নিউট্রন শোষণ করে বিক্রিয়া নিয়ন্ত্রণ করে। প্রাকৃতিক ইউরেনিয়ামের মাত্র প্রায় 0.7% হলো U-235, যার অর্ধায়ু প্রায় 704 মিলিয়ন বছর।",
+      "example_bn": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ফিশনের তাপে পানি বাষ্প করে টারবাইন ঘুরিয়ে বিদ্যুৎ তৈরি করা হয়; প্রথম ইউনিট এখন পরীক্ষামূলক পর্যায়ে আছে।",
+      "importance_bn": "নিউক্লিয়ার বিদ্যুৎ ও এর ঝুঁকি বোঝার জন্য।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C003",
+        "PHY_CH04_C009"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C013"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F008"
+      ],
+      "misconception_ids": [],
+      "difficulty_level": "advanced",
+      "book_page": 118,
+      "pdf_page": 21,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C015",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S15",
+      "concept_name_bn": "ক্ষমতা",
+      "concept_name_en": "Power",
+      "definition_bn": "ক্ষমতা হচ্ছে কাজ করার হার।",
+      "definition_source": "verbatim",
+      "explanation_bn": "t সময়ে W কাজ হলে ক্ষমতা P = W/t। কাজ মানেই শক্তির রূপান্তর, তাই ক্ষমতা হলো শক্তি রূপান্তরের হার। ক্ষমতা স্কেলার; একক ওয়াট (W), মাত্রা [P] = ML²T⁻³। প্রতি সেকেন্ডে 1 J কাজ হলে ক্ষমতা 1 W — ওয়াট কাজের পরিমাণ নয়, কাজের হার।",
+      "example_bn": "100 W এর বাতি প্রতি সেকেন্ডে 100 J বিদ্যুৎশক্তি ব্যয় করে; একই কাজ যে মোটর কম সময়ে করে, তার ক্ষমতা বেশি।",
+      "importance_bn": "বিদ্যুৎ বিল, মোটর বা পাম্প বাছাই ও নিজের শারীরিক ক্ষমতা মাপার জন্য।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C001",
+        "PHY_CH04_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F009",
+        "PHY_CH04_F012"
+      ],
+      "misconception_ids": [
+        "PHY_CH04_M004"
+      ],
+      "difficulty_level": "basic",
+      "book_page": 120,
+      "pdf_page": 23,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH04_C016",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S16",
+      "concept_name_bn": "কর্মদক্ষতা",
+      "concept_name_en": "Efficiency",
+      "definition_bn": "কোনো যন্ত্র বা ইঞ্জিন কতটুকু দক্ষতার সাথে শক্তি ব্যবহার করছে তার পরিমাপকে কর্মদক্ষতা বলে: কর্মদক্ষতা = (কাজের পরিমাণ / প্রদত্ত শক্তি) × 100%।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "শক্তির রূপান্তরে সবসময় কিছু অপচয় হয়, তাই কর্মদক্ষতা সবসময় 100% এর কম। কর্মদক্ষতা = (প্রদত্ত শক্তি − শক্তির অপচয়)/প্রদত্ত শক্তি × 100%। কয়েকটি ধাপ পরপর থাকলে মোট কর্মদক্ষতা প্রতিটি ধাপের কর্মদক্ষতার গুণফল।",
+      "example_bn": "পানির পাম্প 15,000 J বিদ্যুৎশক্তি নিয়ে 9,800 J কাজ করলে কর্মদক্ষতা 65.3%; বাকি শক্তি মূলত তাপ হয়ে অপচয় হয়।",
+      "importance_bn": "শক্তির অপচয় কমানো ও সাশ্রয়ী যন্ত্র বাছাইয়ের জন্য।",
+      "prerequisite_concept_ids": [
+        "PHY_CH04_C001",
+        "PHY_CH04_C009"
+      ],
+      "related_concept_ids": [
+        "PHY_CH04_C015"
+      ],
+      "related_formula_ids": [
+        "PHY_CH04_F010",
+        "PHY_CH04_F011"
+      ],
+      "misconception_ids": [
+        "PHY_CH04_M007"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 120,
+      "pdf_page": 23,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "formulas": [
+    {
+      "formula_id": "PHY_CH04_F001",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S03",
+      "concept_ids": [
+        "PHY_CH04_C001",
+        "PHY_CH04_C002"
+      ],
+      "formula_name_bn": "কাজ",
+      "formula_name_en": "Work",
+      "expression": "W = Fs",
+      "latex": "W = Fs",
+      "machine_expression": "W - F*s",
+      "test_values": {
+        "W": 1000,
+        "F": 100,
+        "s": 10
+      },
+      "symbols": [
+        {
+          "symbol": "W",
+          "meaning_bn": "কাজ",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        },
+        {
+          "symbol": "F",
+          "meaning_bn": "প্রযুক্ত বল",
+          "unit": "N",
+          "dimension": "MLT⁻²"
+        },
+        {
+          "symbol": "s",
+          "meaning_bn": "বলের দিকে সরণ",
+          "unit": "m",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "J",
+      "dimension": "ML²T⁻²",
+      "usage_condition_bn": "বল ও সরণ একই সরলরেখায় থাকলে (এই বইয়ে শুধু একই দিকের বল ও সরণ)। বল প্রয়োগ থেমে গেলে এরপরের সরণ ধরা যাবে না।",
+      "sign_convention_bn": "সরণ বলের দিকে হলে W ধনাত্মক; বিপরীত দিকে হলে W = −Fs (ঋণাত্মক)।",
+      "common_error_bn": "ভর (kg) কে সরাসরি বল ধরে নেওয়া — ওজন বের করতে mg করতে হবে; বল থেমে যাওয়ার পরের দূরত্বও যোগ করা।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [
+        "PHY_CH04_Q019",
+        "PHY_CH04_Q020",
+        "PHY_CH04_Q021"
+      ],
+      "book_page": 100,
+      "pdf_page": 3,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F002",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_name_bn": "গতিশক্তি",
+      "formula_name_en": "Kinetic energy",
+      "expression": "Eₖ = ½mv²",
+      "latex": "E_k = \\tfrac{1}{2}mv^2",
+      "machine_expression": "KE - 0.5*m*v**2",
+      "test_values": {
+        "KE": 500,
+        "m": 10,
+        "v": 10
+      },
+      "symbols": [
+        {
+          "symbol": "KE",
+          "meaning_bn": "গতিশক্তি (বইয়ে T)",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        },
+        {
+          "symbol": "m",
+          "meaning_bn": "ভর",
+          "unit": "kg",
+          "dimension": "M"
+        },
+        {
+          "symbol": "v",
+          "meaning_bn": "বেগ",
+          "unit": "m/s",
+          "dimension": "LT⁻¹"
+        }
+      ],
+      "result_unit": "J",
+      "dimension": "ML²T⁻²",
+      "usage_condition_bn": "যেকোনো গতিশীল বস্তুর জন্য (সাধারণ বেগে)।",
+      "sign_convention_bn": "গতিশক্তি সবসময় ধনাত্মক বা শূন্য; বেগের দিকে নির্ভর করে না।",
+      "common_error_bn": "v² এর বদলে v ব্যবহার করা; ½ বাদ দেওয়া; km/h কে m/s এ না বদলানো।",
+      "derivation_in_book": "yes",
+      "worked_example_ids": [
+        "PHY_CH04_Q022",
+        "PHY_CH04_Q023",
+        "PHY_CH04_Q024"
+      ],
+      "book_page": 104,
+      "pdf_page": 7,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F003",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_ids": [
+        "PHY_CH04_C007"
+      ],
+      "formula_name_bn": "কাজ-শক্তি সম্পর্ক",
+      "formula_name_en": "Work–energy relation",
+      "expression": "½mv² = ½mu² + W",
+      "latex": "\\tfrac{1}{2}mv^2 = \\tfrac{1}{2}mu^2 + W",
+      "machine_expression": "0.5*m*v**2 - (0.5*m*u**2 + W)",
+      "test_values": {
+        "m": 2,
+        "u": 3,
+        "v": 5,
+        "W": 16
+      },
+      "symbols": [
+        {
+          "symbol": "m",
+          "meaning_bn": "ভর",
+          "unit": "kg",
+          "dimension": "M"
+        },
+        {
+          "symbol": "u",
+          "meaning_bn": "আদিবেগ",
+          "unit": "m/s",
+          "dimension": "LT⁻¹"
+        },
+        {
+          "symbol": "v",
+          "meaning_bn": "শেষবেগ",
+          "unit": "m/s",
+          "dimension": "LT⁻¹"
+        },
+        {
+          "symbol": "W",
+          "meaning_bn": "বস্তুর উপর কৃত কাজ",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        }
+      ],
+      "result_unit": "J",
+      "dimension": "ML²T⁻²",
+      "usage_condition_bn": "বস্তুর উপর মোট (লব্ধি) বলের কাজ W ধরলে।",
+      "sign_convention_bn": "বাধাদানকারী বলের কাজ (যেমন ঘর্ষণ) ঋণাত্মক, তখন গতিশক্তি কমে।",
+      "common_error_bn": "শুধু প্রযুক্ত বলের কাজ ধরা, ঘর্ষণের ঋণাত্মক কাজ বাদ দেওয়া।",
+      "derivation_in_book": "yes",
+      "worked_example_ids": [],
+      "book_page": 104,
+      "pdf_page": 7,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F004",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_ids": [
+        "PHY_CH04_C006"
+      ],
+      "formula_name_bn": "স্প্রিংয়ের বিভব শক্তি",
+      "formula_name_en": "Elastic potential energy of a spring",
+      "expression": "V = ½kx²",
+      "latex": "V = \\tfrac{1}{2}kx^2",
+      "machine_expression": "PE - 0.5*k*x**2",
+      "test_values": {
+        "PE": 500,
+        "k": 100000,
+        "x": 0.1
+      },
+      "symbols": [
+        {
+          "symbol": "PE",
+          "meaning_bn": "স্প্রিংয়ে সঞ্চিত বিভব শক্তি (বইয়ে V)",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        },
+        {
+          "symbol": "k",
+          "meaning_bn": "স্প্রিং ধ্রুবক",
+          "unit": "N/m",
+          "dimension": "MT⁻²"
+        },
+        {
+          "symbol": "x",
+          "meaning_bn": "স্থির অবস্থা থেকে সংকোচন বা প্রসারণ",
+          "unit": "m",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "J",
+      "dimension": "ML²T⁻²",
+      "usage_condition_bn": "স্প্রিং যতক্ষণ স্থিতিস্থাপক সীমার মধ্যে থাকে।",
+      "sign_convention_bn": "x সংকোচন বা প্রসারণ যাই হোক, শক্তি ধনাত্মক।",
+      "common_error_bn": "x কে cm এ রেখে হিসাব করা; x² না নিয়ে x নেওয়া। (বইয়ে k এর একক J/m² লেখা — এটি N/m এর সমান।)",
+      "derivation_in_book": "no",
+      "worked_example_ids": [
+        "PHY_CH04_Q025"
+      ],
+      "book_page": 107,
+      "pdf_page": 10,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F005",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_ids": [
+        "PHY_CH04_C006"
+      ],
+      "formula_name_bn": "স্প্রিংয়ের বল (হুকের সূত্র)",
+      "formula_name_en": "Spring force",
+      "expression": "F = −kx",
+      "latex": "F = -kx",
+      "machine_expression": "F + k*x",
+      "test_values": {
+        "F": -10,
+        "k": 200,
+        "x": 0.05
+      },
+      "symbols": [
+        {
+          "symbol": "F",
+          "meaning_bn": "স্প্রিংয়ের প্রয়োগ করা বল",
+          "unit": "N",
+          "dimension": "MLT⁻²"
+        },
+        {
+          "symbol": "k",
+          "meaning_bn": "স্প্রিং ধ্রুবক",
+          "unit": "N/m",
+          "dimension": "MT⁻²"
+        },
+        {
+          "symbol": "x",
+          "meaning_bn": "সংকোচন বা প্রসারণ",
+          "unit": "m",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "N",
+      "dimension": "MLT⁻²",
+      "usage_condition_bn": "স্থিতিস্থাপক সীমার মধ্যে।",
+      "sign_convention_bn": "ঋণাত্মক চিহ্ন বোঝায় বলটি সরণের বিপরীতে, স্থির অবস্থার দিকে কাজ করে।",
+      "common_error_bn": "বলটি দৈর্ঘ্যের উপর নির্ভর করে বলে W = kx·x ধরা (গড় বল kx/2 নিতে হয়)।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [],
+      "book_page": 107,
+      "pdf_page": 10,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F006",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_ids": [
+        "PHY_CH04_C006"
+      ],
+      "formula_name_bn": "অভিকর্ষজ বিভব শক্তি",
+      "formula_name_en": "Gravitational potential energy",
+      "expression": "W = mgh",
+      "latex": "E_p = mgh",
+      "machine_expression": "PE - m*g*h",
+      "test_values": {
+        "PE": 980,
+        "m": 10,
+        "g": 9.8,
+        "h": 10
+      },
+      "symbols": [
+        {
+          "symbol": "PE",
+          "meaning_bn": "বিভব শক্তি / তুলতে কৃত কাজ",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        },
+        {
+          "symbol": "m",
+          "meaning_bn": "ভর",
+          "unit": "kg",
+          "dimension": "M"
+        },
+        {
+          "symbol": "g",
+          "meaning_bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+          "unit": "m/s²",
+          "dimension": "LT⁻²"
+        },
+        {
+          "symbol": "h",
+          "meaning_bn": "উচ্চতা",
+          "unit": "m",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "J",
+      "dimension": "ML²T⁻²",
+      "usage_condition_bn": "ভূপৃষ্ঠের কাছাকাছি, যেখানে g প্রায় ধ্রুব।",
+      "sign_convention_bn": "উচ্চতা যে তল থেকে মাপা হয় সেটিকে শূন্য ধরা হয়।",
+      "common_error_bn": "g বাদ দিয়ে mh লেখা; তলার সংখ্যা দিয়ে উচ্চতা না গুণ করা।",
+      "derivation_in_book": "yes",
+      "worked_example_ids": [
+        "PHY_CH04_Q019",
+        "PHY_CH04_Q026",
+        "PHY_CH04_Q027",
+        "PHY_CH04_Q017"
+      ],
+      "book_page": 108,
+      "pdf_page": 11,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F007",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_ids": [
+        "PHY_CH04_C010",
+        "PHY_CH04_C006",
+        "PHY_CH04_C005"
+      ],
+      "formula_name_bn": "পড়ন্ত বস্তুর বেগ (শক্তির নিত্যতা থেকে)",
+      "formula_name_en": "Speed from energy conservation",
+      "expression": "v² = 2gh",
+      "latex": "v^2 = 2gh",
+      "machine_expression": "v**2 - 2*g*h",
+      "test_values": {
+        "v": 9.899494936611665,
+        "g": 9.8,
+        "h": 5
+      },
+      "symbols": [
+        {
+          "symbol": "v",
+          "meaning_bn": "h দূরত্ব নামার পর বেগ (বা উপরে ছোড়ার আদিবেগ)",
+          "unit": "m/s",
+          "dimension": "LT⁻¹"
+        },
+        {
+          "symbol": "g",
+          "meaning_bn": "অভিকর্ষজ ত্বরণ",
+          "unit": "m/s²",
+          "dimension": "LT⁻²"
+        },
+        {
+          "symbol": "h",
+          "meaning_bn": "উচ্চতা",
+          "unit": "m",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "m/s",
+      "dimension": "LT⁻¹",
+      "usage_condition_bn": "বাতাসের বাধা না থাকলে; স্থির অবস্থা থেকে পড়লে বা সর্বোচ্চ উচ্চতায় বেগ শূন্য হলে। ½mv² = mgh থেকে আসে, তাই ভরের উপর নির্ভর করে না।",
+      "sign_convention_bn": "",
+      "common_error_bn": "উচ্চতা বের করতে h = v²/2g না করে v/2g লেখা।",
+      "derivation_in_book": "yes",
+      "worked_example_ids": [
+        "PHY_CH04_Q026"
+      ],
+      "book_page": 108,
+      "pdf_page": 11,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F008",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S14",
+      "concept_ids": [
+        "PHY_CH04_C014"
+      ],
+      "formula_name_bn": "ভর-শক্তি সম্পর্ক",
+      "formula_name_en": "Mass–energy relation",
+      "expression": "E = mc²",
+      "latex": "E = mc^2",
+      "machine_expression": "E - m*c**2",
+      "test_values": {
+        "E": 90000000000000.0,
+        "m": 0.001,
+        "c": 300000000.0
+      },
+      "symbols": [
+        {
+          "symbol": "E",
+          "meaning_bn": "শক্তি",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        },
+        {
+          "symbol": "m",
+          "meaning_bn": "রূপান্তরিত ভর",
+          "unit": "kg",
+          "dimension": "M"
+        },
+        {
+          "symbol": "c",
+          "meaning_bn": "আলোর বেগ (3 × 10⁸ m/s)",
+          "unit": "m/s",
+          "dimension": "LT⁻¹"
+        }
+      ],
+      "result_unit": "J",
+      "dimension": "ML²T⁻²",
+      "usage_condition_bn": "নিউক্লীয় বিক্রিয়ায় ভর-ঘাটতির শক্তি হিসাবে।",
+      "sign_convention_bn": "",
+      "common_error_bn": "c এর বর্গ না নেওয়া; ভর g এ রাখা।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [],
+      "book_page": 118,
+      "pdf_page": 21,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F009",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S15",
+      "concept_ids": [
+        "PHY_CH04_C015"
+      ],
+      "formula_name_bn": "ক্ষমতা",
+      "formula_name_en": "Power",
+      "expression": "P = W/t",
+      "latex": "P = \\frac{W}{t}",
+      "machine_expression": "P - W/t",
+      "test_values": {
+        "P": 100,
+        "W": 100,
+        "t": 1
+      },
+      "symbols": [
+        {
+          "symbol": "P",
+          "meaning_bn": "ক্ষমতা",
+          "unit": "W",
+          "dimension": "ML²T⁻³"
+        },
+        {
+          "symbol": "W",
+          "meaning_bn": "কাজ বা রূপান্তরিত শক্তি",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        },
+        {
+          "symbol": "t",
+          "meaning_bn": "সময়",
+          "unit": "s",
+          "dimension": "T"
+        }
+      ],
+      "result_unit": "W",
+      "dimension": "ML²T⁻³",
+      "usage_condition_bn": "নির্দিষ্ট সময়ে মোট কাজ জানা থাকলে (গড় ক্ষমতা)।",
+      "sign_convention_bn": "",
+      "common_error_bn": "মিনিটকে সেকেন্ডে না বদলানো; ওয়াটকে কাজের একক ভাবা (1 W = প্রতি সেকেন্ডে 1 J)।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [],
+      "book_page": 120,
+      "pdf_page": 23,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F010",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S16",
+      "concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "formula_name_bn": "কর্মদক্ষতা",
+      "formula_name_en": "Efficiency",
+      "expression": "η = (কাজের পরিমাণ / প্রদত্ত শক্তি) × 100%",
+      "latex": "\\eta = \\frac{W_{out}}{E_{in}} \\times 100\\%",
+      "machine_expression": "eta - W_out/E_in*100",
+      "test_values": {
+        "eta": 65.33333333333333,
+        "W_out": 9800,
+        "E_in": 15000
+      },
+      "symbols": [
+        {
+          "symbol": "eta",
+          "meaning_bn": "কর্মদক্ষতা (η)",
+          "unit": "%",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "W_out",
+          "meaning_bn": "কাজের পরিমাণ (কার্যকর শক্তি)",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        },
+        {
+          "symbol": "E_in",
+          "meaning_bn": "প্রদত্ত শক্তি",
+          "unit": "J",
+          "dimension": "ML²T⁻²"
+        }
+      ],
+      "result_unit": "%",
+      "dimension": "dimensionless",
+      "usage_condition_bn": "যেকোনো যন্ত্র বা ইঞ্জিনের জন্য; প্রদত্ত শক্তি = ক্ষমতা × সময়। বিকল্প রূপ: (প্রদত্ত শক্তি − অপচয়)/প্রদত্ত শক্তি × 100%।",
+      "sign_convention_bn": "কর্মদক্ষতা সবসময় 100% এর কম।",
+      "common_error_bn": "ভাগ উল্টো করা (প্রদত্ত শক্তি/কাজ) ফলে 100% এর বেশি মান আসা; প্রদত্ত শক্তি হিসাবে শুধু ক্ষমতা নেওয়া, সময় দিয়ে গুণ না করা।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [
+        "PHY_CH04_Q028"
+      ],
+      "book_page": 121,
+      "pdf_page": 24,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F011",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S16",
+      "concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "formula_name_bn": "ধাপে ধাপে মোট কর্মদক্ষতা",
+      "formula_name_en": "Overall efficiency of stages",
+      "expression": "η = η₁ × η₂ × η₃ × η₄",
+      "latex": "\\eta = \\eta_1 \\eta_2 \\eta_3 \\eta_4",
+      "machine_expression": "eta - e1*e2*e3*e4",
+      "test_values": {
+        "eta": 0.6561,
+        "e1": 0.9,
+        "e2": 0.9,
+        "e3": 0.9,
+        "e4": 0.9
+      },
+      "symbols": [
+        {
+          "symbol": "eta",
+          "meaning_bn": "মোট কর্মদক্ষতা (ভগ্নাংশে)",
+          "unit": "",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "e1",
+          "meaning_bn": "১ম ধাপের কর্মদক্ষতা",
+          "unit": "",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "e2",
+          "meaning_bn": "২য় ধাপের কর্মদক্ষতা",
+          "unit": "",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "e3",
+          "meaning_bn": "৩য় ধাপের কর্মদক্ষতা",
+          "unit": "",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "e4",
+          "meaning_bn": "৪র্থ ধাপের কর্মদক্ষতা",
+          "unit": "",
+          "dimension": "dimensionless"
+        }
+      ],
+      "result_unit": "",
+      "dimension": "dimensionless",
+      "usage_condition_bn": "ধাপগুলো পরপর থাকলে, প্রতিটির কর্মদক্ষতা ভগ্নাংশে লিখে।",
+      "sign_convention_bn": "",
+      "common_error_bn": "অপচয়গুলো যোগ করে 100% − 40% = 60% লেখা (গুণ করতে হয়)।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [
+        "PHY_CH04_Q029"
+      ],
+      "book_page": 121,
+      "pdf_page": 24,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH04_F012",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S17",
+      "concept_ids": [
+        "PHY_CH04_C015"
+      ],
+      "formula_name_bn": "শারীরিক ক্ষমতা",
+      "formula_name_en": "Power when climbing stairs",
+      "expression": "P = mgh/t",
+      "latex": "P = \\frac{mgh}{t}",
+      "machine_expression": "P - m*g*h/t",
+      "test_values": {
+        "P": 294,
+        "m": 50,
+        "g": 9.8,
+        "h": 6,
+        "t": 10
+      },
+      "symbols": [
+        {
+          "symbol": "P",
+          "meaning_bn": "ক্ষমতা",
+          "unit": "W",
+          "dimension": "ML²T⁻³"
+        },
+        {
+          "symbol": "m",
+          "meaning_bn": "শিক্ষার্থীর ভর",
+          "unit": "kg",
+          "dimension": "M"
+        },
+        {
+          "symbol": "g",
+          "meaning_bn": "অভিকর্ষজ ত্বরণ",
+          "unit": "m/s²",
+          "dimension": "LT⁻²"
+        },
+        {
+          "symbol": "h",
+          "meaning_bn": "ছাদের উচ্চতা (সিঁড়ির সংখ্যা × একটি সিঁড়ির উচ্চতা)",
+          "unit": "m",
+          "dimension": "L"
+        },
+        {
+          "symbol": "t",
+          "meaning_bn": "উঠতে লাগা সময়",
+          "unit": "s",
+          "dimension": "T"
+        }
+      ],
+      "result_unit": "W",
+      "dimension": "ML²T⁻³",
+      "usage_condition_bn": "নিজের ওজনকে উল্লম্বভাবে h উঁচুতে তোলার গড় ক্ষমতা; অনুভূমিক দূরত্ব ধরা হয় না।",
+      "sign_convention_bn": "",
+      "common_error_bn": "সিঁড়ির মোট দৈর্ঘ্য (ঢাল বরাবর) কে উচ্চতা ধরা; g বাদ দেওয়া।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [],
+      "book_page": 122,
+      "pdf_page": 25,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "folafol": [
+    {
+      "question_id": "PHY_CH04_Q001",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C001"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "question_type": "mcq",
+      "question_bn": "কাজের একক কোনটি?",
+      "scenario_bn": "",
+      "options_bn": [
+        "জুল",
+        "নিউটন",
+        "কেলভিন",
+        "ওয়াট"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "কাজ = বল × সরণ, তাই একক N × m = জুল (J)। নিউটন বলের একক, ওয়াট ক্ষমতার একক।",
+      "misconception_ids": [
+        "PHY_CH04_M003",
+        "PHY_CH04_M004"
+      ],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "কাজের সূত্র W = Fs মনে করো।",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V001",
+      "book_page": 123,
+      "pdf_page": 26,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q002",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C006"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F006"
+      ],
+      "question_type": "mcq",
+      "question_bn": "5 kg ভরের একটি বস্তুকে 20 cm, 30 cm, 40 cm ও 50 cm উপরে রাখা হলো। কোন অবস্থানে তার বিভব শক্তি সবচেয়ে বেশি?",
+      "scenario_bn": "",
+      "options_bn": [
+        "20 cm",
+        "30 cm",
+        "40 cm",
+        "50 cm"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "বিভব শক্তি = mgh; m ও g একই, তাই যেখানে h সবচেয়ে বেশি সেখানে বিভব শক্তি সবচেয়ে বেশি — 50 cm।",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "mgh সূত্রে কোনটি বদলাচ্ছে?",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V002",
+      "book_page": 123,
+      "pdf_page": 26,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q003",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C006"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F004"
+      ],
+      "question_type": "mcq",
+      "question_bn": "একটি স্প্রিংকে টান টান করলে এর মধ্যে কোন শক্তি জমা থাকে?",
+      "scenario_bn": "",
+      "options_bn": [
+        "গতিশক্তি",
+        "বিভব শক্তি",
+        "তাপশক্তি",
+        "রাসায়নিক শক্তি"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "প্রসারিত স্প্রিং অবস্থার কারণে শক্তি সঞ্চয় করে — এটি বিভব শক্তি, ½kx²।",
+      "misconception_ids": [
+        "PHY_CH04_M006"
+      ],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "স্প্রিং কি চলছে, নাকি শুধু টানা অবস্থায় আছে?",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V003",
+      "book_page": 123,
+      "pdf_page": 26,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q004",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "mcq",
+      "question_bn": "চিত্র ৪.০৭ লেখচিত্রের কোন অংশে গতিশক্তি সময়ের বর্গের সমানুপাতে বৃদ্ধি পায়?",
+      "scenario_bn": "চিত্র ৪.০৭: 1000 kg ভরের একটি গাড়ির বেগ-সময় লেখচিত্র। O থেকে A পর্যন্ত বেগ 0 থেকে সুষমভাবে বেড়ে 10 m/s হয়; A থেকে B পর্যন্ত 10 m/s এ স্থির থাকে; B থেকে C পর্যন্ত কমে প্রায় 7 m/s হয়; C থেকে D পর্যন্ত স্থির থাকে; D থেকে E পর্যন্ত আবার কমে।",
+      "options_bn": [
+        "OA অংশে",
+        "AB অংশে",
+        "CD অংশে",
+        "DE অংশে"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "OA অংশে স্থির অবস্থা থেকে সুষম ত্বরণ, তাই v = at; গতিশক্তি ½mv² = ½ma²t² অর্থাৎ t² এর সমানুপাতিক। AB ও CD তে বেগ স্থির, DE তে বেগ কমছে।",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "কোন অংশে বেগ শূন্য থেকে সময়ের সাথে সমানভাবে বাড়ছে?",
+      "hint_2_bn": "v = at হলে ½mv² কে t দিয়ে লেখো।",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V004",
+      "book_page": 124,
+      "pdf_page": 27,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q005",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "mcq",
+      "question_bn": "চিত্র ৪.০৭ অনুযায়ী গাড়িটির সর্বোচ্চ গতিশক্তি কত?",
+      "scenario_bn": "চিত্র ৪.০৭: 1000 kg ভরের একটি গাড়ির বেগ-সময় লেখচিত্র। O থেকে A পর্যন্ত বেগ 0 থেকে সুষমভাবে বেড়ে 10 m/s হয়; A থেকে B পর্যন্ত 10 m/s এ স্থির থাকে; B থেকে C পর্যন্ত কমে প্রায় 7 m/s হয়; C থেকে D পর্যন্ত স্থির থাকে; D থেকে E পর্যন্ত আবার কমে।",
+      "options_bn": [
+        "1.25 × 10⁵ J",
+        "5.0 × 10⁴ J",
+        "1.25 × 10⁴ J",
+        "6.2 × 10³ J"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "সর্বোচ্চ বেগ 10 m/s (AB অংশ)। গতিশক্তি = ½ × 1000 × 10² = 50,000 J = 5.0 × 10⁴ J।",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "লেখচিত্র থেকে সর্বোচ্চ বেগ পড়ো।",
+      "hint_2_bn": "½mv² এ m = 1000 kg বসাও।",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V005",
+      "book_page": 124,
+      "pdf_page": 27,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q006",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C010"
+      ],
+      "formula_ids": [],
+      "question_type": "justification",
+      "question_bn": "ওপরের তিনটি বক্তব্যের মধ্যে কোনটি সরাসরি শক্তির নিত্যতা (সংরক্ষণশীলতা) নীতি থেকে আসে, আর কোনগুলো এর ব্যবহারিক ফল? যুক্তি দিয়ে লেখো।",
+      "scenario_bn": "শক্তির সংরক্ষণশীলতা নীতি থেকে পাওয়া যায় —\n(i) শক্তির সৃষ্টি ও বিনাশ নেই, মহাবিশ্বের মোট শক্তি নির্দিষ্ট ও অপরিবর্তনীয়।\n(ii) অনবায়নযোগ্য শক্তি দ্রুত নিঃশেষ হয়ে যাবে, তাই নবায়নযোগ্য শক্তি ব্যবহার করতে হবে।\n(iii) শক্তিকে রক্ষা করতে এর কার্যকর ব্যবহার এবং সিস্টেম লস কমানো জরুরি।\nনিচের কোনটি সঠিক?\nবইয়ের বিকল্প: (ক) i  (খ) ii  (গ) ii ও iii  (ঘ) i, ii ও iii",
+      "options_bn": [],
+      "model_answer_bn": "শক্তির নিত্যতা নীতি বলে: শক্তির সৃষ্টি বা বিনাশ নেই, শুধু এক রূপ থেকে অন্য রূপে বদলায়; তাই মহাবিশ্বের মোট শক্তি নির্দিষ্ট — এটি সরাসরি বক্তব্য (i)। (ii) ও (iii) নীতিটির সরাসরি বক্তব্য নয়, বরং ব্যবহারিক ফল: প্রতিটি রূপান্তরে কিছু শক্তি তাপ হিসেবে এমন রূপে চলে যায় যা আর কাজে লাগানো যায় না, আর জ্বালানির মজুত সীমিত — তাই নবায়নযোগ্য শক্তি ব্যবহার (ii) এবং কার্যকর ব্যবহার ও সিস্টেম লস কমানো (iii) জরুরি। বইয়ের উত্তর হিসেবে কেউ (ঘ) ধরলে তা এই ব্যবহারিক যুক্তি থেকে; কঠোরভাবে নীতি থেকে সরাসরি আসে শুধু (i)।",
+      "explanation_bn": "শক্তির নিত্যতা নীতি শুধু বলে শক্তি সৃষ্টি বা ধ্বংস হয় না — বক্তব্য (i)। (ii) ও (iii) শক্তির উৎস ফুরিয়ে যাওয়া ও অপচয় কমানোর কথা, এগুলো নিত্যতা নীতি থেকে আসে না; এগুলো সম্পদ ও কর্মদক্ষতার বিষয়।",
+      "misconception_ids": [
+        "PHY_CH04_M002"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 2,
+      "marking_rubric_bn": "(i) কে সরাসরি নীতি হিসেবে চেনা ১; (ii)/(iii) কেন ব্যবহারিক ফল তা যুক্তিসহ বলা ১।",
+      "hint_1_bn": "নীতিটি ঠিক কী বলে, আর কোনগুলো শুধু ভালো পরামর্শ — আলাদা করো।",
+      "hint_2_bn": "প্রতিটি রূপান্তরে কিছু শক্তি তাপে যায় — এটা (iii) এর সাথে কীভাবে যুক্ত?",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise_corrected",
+      "errata_id": "PHY_CH04_E06",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 125,
+      "pdf_page": 28,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q007",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C001",
+        "PHY_CH04_C002",
+        "PHY_CH04_C006"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F006"
+      ],
+      "question_type": "short_answer",
+      "question_bn": "মাটি থেকে কোনো বস্তু তুলতে কোন ধরনের কাজ হবে? ব্যাখ্যা করো।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "বস্তুটি তুলতে আমাদের ওজনের (mg) সমান বল উপরের দিকে প্রয়োগ করতে হয় এবং সরণও উপরের দিকে হয়, তাই আমাদের প্রযুক্ত বলের কাজ ধনাত্মক (W = mgh)। এই কাজ বস্তুতে বিভব শক্তি হিসেবে জমা হয়। (একই সময়ে অভিকর্ষ বল নিচের দিকে, সরণ উপরে — তাই অভিকর্ষ বলের কাজ ঋণাত্মক।)",
+      "explanation_bn": "কাজের চিহ্ন বল ও সরণের দিকের উপর নির্ভর করে।",
+      "misconception_ids": [
+        "PHY_CH04_M001"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "ধনাত্মক কাজ বলা ১; বল ও সরণ একই দিকে — যুক্তি ১",
+      "hint_1_bn": "প্রযুক্ত বল কোন দিকে, সরণ কোন দিকে?",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q008",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F010"
+      ],
+      "question_type": "short_answer",
+      "question_bn": "একটি বৈদ্যুতিক বাতির কর্মদক্ষতা 70% বলতে কী বোঝায়?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "বাতিটিকে যে বিদ্যুৎশক্তি দেওয়া হয় তার 70% কার্যকর শক্তিতে (আলোতে) রূপান্তরিত হয়, বাকি 30% মূলত তাপ হিসেবে অপচয় হয়। যেমন 100 J বিদ্যুৎশক্তি দিলে 70 J আলো পাওয়া যায়।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M007"
+      ],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "প্রদত্ত শক্তির 70% কার্যকর — ১; বাকি 30% অপচয় — ১",
+      "hint_1_bn": "কর্মদক্ষতা = কার্যকর শক্তি / প্রদত্ত শক্তি × 100%।",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q009",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "short_answer",
+      "question_bn": "বেগের পরিবর্তনের সাথে গতিশক্তির পরিবর্তন ব্যাখ্যা করো।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "গতিশক্তি = ½mv², অর্থাৎ ভর স্থির থাকলে গতিশক্তি বেগের বর্গের সমানুপাতিক। বেগ দ্বিগুণ হলে গতিশক্তি চার গুণ, বেগ তিন গুণ হলে নয় গুণ হয়। বেগ অর্ধেক হলে গতিশক্তি এক-চতুর্থাংশ হয়।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M005"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "Eₖ ∝ v² — ১; উদাহরণ (দ্বিগুণ → চার গুণ) — ১",
+      "hint_1_bn": "½mv² সূত্রে v কীভাবে আছে?",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q010",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C014"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F008"
+      ],
+      "question_type": "short_answer",
+      "question_bn": "নিউক্লীয় চেইন বিক্রিয়া উদাহরণসহ ব্যাখ্যা করো।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "একটি ধীর নিউট্রন U-235 নিউক্লিয়াসে শোষিত হলে নিউক্লিয়াসটি ⁹²Kr ও ¹⁴¹Ba তে ভেঙে যায়, শক্তি বের হয় এবং 3টি নতুন নিউট্রন বের হয় (¹n + ²³⁵U → ⁹²Kr + ¹⁴¹Ba + 3¹n)। এই নিউট্রনগুলো ধীর করা হলে আরও U-235 নিউক্লিয়াস ভাঙে, তারা আবার নতুন নিউট্রন দেয় — এভাবে বিক্রিয়া নিজে নিজে চলতে থাকে। একে চেইন বিক্রিয়া বলে; নিউক্লিয়ার বিদ্যুৎকেন্দ্রে কন্ট্রোল রড দিয়ে অতিরিক্ত নিউট্রন শোষণ করে এটি নিয়ন্ত্রণ করা হয়।",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "advanced",
+      "marks": 2,
+      "marking_rubric_bn": "ফিশন ও নতুন নিউট্রন — ১; নিউট্রন থেকে পরবর্তী ফিশন (শৃঙ্খল) ও উদাহরণ — ১",
+      "hint_1_bn": "একটি ফিশন থেকে কয়টি নিউট্রন বের হয়, তারা কী করে?",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q011",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F010"
+      ],
+      "question_type": "short_answer",
+      "question_bn": "(ক) কর্মদক্ষতা কী?",
+      "scenario_bn": "40 kg ভরের একটি বালক এবং 60 kg ভরের একজন যুবক একটি ভবনের নিচতলা থেকে এক সাথে দৌড় শুরু করে দৌড়ে একই সময়ে ছাদের একই জায়গায় পৌঁছাল। দৌড়ের সময় উভয়ের বেগ ছিল 30 m/min।",
+      "options_bn": [],
+      "model_answer_bn": "কোনো যন্ত্র বা ইঞ্জিনকে দেওয়া শক্তির কত অংশ কার্যকর কাজে রূপান্তরিত হয় তার শতকরা পরিমাপকে কর্মদক্ষতা বলে: কর্মদক্ষতা = কাজের পরিমাণ/প্রদত্ত শক্তি × 100%।",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 125,
+      "pdf_page": 28,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q012",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C001"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "question_type": "scientific_reasoning",
+      "question_bn": "(খ) 50 J কাজ বলতে কী বোঝায়?",
+      "scenario_bn": "40 kg ভরের একটি বালক এবং 60 kg ভরের একজন যুবক একটি ভবনের নিচতলা থেকে এক সাথে দৌড় শুরু করে দৌড়ে একই সময়ে ছাদের একই জায়গায় পৌঁছাল। দৌড়ের সময় উভয়ের বেগ ছিল 30 m/min।",
+      "options_bn": [],
+      "model_answer_bn": "কোনো বল প্রয়োগে বস্তুর বলের দিকে সরণ হলে বল × সরণ = 50 J; যেমন 1 N বল প্রয়োগে বলের দিকে 50 m সরণ, অথবা 10 N বলে 5 m সরণ হলে 50 J কাজ হয়। অর্থাৎ বস্তুতে 50 J শক্তি স্থানান্তরিত হয়েছে।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M003"
+      ],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "W = Fs ব্যবহার — ১; উদাহরণ/শক্তি স্থানান্তর — ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 125,
+      "pdf_page": 28,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q013",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "numerical",
+      "question_bn": "(গ) যুবকটির গতিশক্তি নির্ণয় করো।",
+      "scenario_bn": "40 kg ভরের একটি বালক এবং 60 kg ভরের একজন যুবক একটি ভবনের নিচতলা থেকে এক সাথে দৌড় শুরু করে দৌড়ে একই সময়ে ছাদের একই জায়গায় পৌঁছাল। দৌড়ের সময় উভয়ের বেগ ছিল 30 m/min।",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 3,
+      "marking_rubric_bn": "বেগ m/s এ রূপান্তর ১; সূত্র ১; সঠিক মান ও একক ১",
+      "hint_1_bn": "30 m/min কে m/s এ নাও (1 min = 60 s)।",
+      "hint_2_bn": "Eₖ = ½mv² এ m = 60 kg বসাও।",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V013",
+      "book_page": 125,
+      "pdf_page": 28,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q014",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C015"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F012"
+      ],
+      "question_type": "justification",
+      "question_bn": "(ঘ) ছাদে উঠার ক্ষেত্রে দুজনের ক্ষমতা সমান ছিল কিনা গাণিতিক যুক্তিসহ যাচাই করো।",
+      "scenario_bn": "40 kg ভরের একটি বালক এবং 60 kg ভরের একজন যুবক একটি ভবনের নিচতলা থেকে এক সাথে দৌড় শুরু করে দৌড়ে একই সময়ে ছাদের একই জায়গায় পৌঁছাল। দৌড়ের সময় উভয়ের বেগ ছিল 30 m/min।",
+      "options_bn": [],
+      "model_answer_bn": "ক্ষমতা P = mgh/t। দুজন একই উচ্চতা h একই সময় t তে উঠেছে, তাই P ভরের সমানুপাতিক। P(যুবক)/P(বালক) = 60/40 = 1.5। অর্থাৎ যুবকের ক্ষমতা বালকের 1.5 গুণ — দুজনের ক্ষমতা সমান নয়। (ভবনের উচ্চতা দেওয়া নেই, তাই মান নয়, অনুপাত দিয়ে তুলনা করা হলো।)",
+      "explanation_bn": "উদ্দীপকে উচ্চতা নেই, তাই অনুপাতই সম্পূর্ণ গাণিতিক যুক্তি।",
+      "misconception_ids": [
+        "PHY_CH04_M004"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 4,
+      "marking_rubric_bn": "P = mgh/t ১; h ও t সমান উল্লেখ ১; অনুপাত 1.5 ১; সিদ্ধান্ত ১",
+      "hint_1_bn": "P = mgh/t সূত্রে কোন রাশিগুলো দুজনের জন্য সমান?",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "PHY_CH04_E07",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 125,
+      "pdf_page": 28,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q015",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C012"
+      ],
+      "formula_ids": [],
+      "question_type": "short_answer",
+      "question_bn": "(ক) নবায়নযোগ্য শক্তি কাকে বলে?",
+      "scenario_bn": "1 kW ক্ষমতার একটি মোটর 10 মিনিটে 2000 লিটার পানি দ্বিতীয় তলার ছাদের ট্যাংকে তুলতে পারে। অপরদিকে 2 kW ক্ষমতার একটি মোটর 15 মিনিটে 3000 লিটার পানি চতুর্থ তলার ছাদের ট্যাংকে তুলতে পারে। প্রতি তলার উচ্চতা 10 m। (ধরো দ্বিতীয় তলার ছাদের উচ্চতা 2 × 10 m = 20 m, চতুর্থ তলার ছাদ 40 m; 1 লিটার পানির ভর 1 kg।)",
+      "options_bn": [],
+      "model_answer_bn": "যে শক্তিকে নবায়ন করা যায় এবং যার ফুরিয়ে যাওয়ার আশঙ্কা নেই — যেমন সৌরশক্তি, বায়ুশক্তি, জলবিদ্যুৎ — তাকে নবায়নযোগ্য শক্তি বলে।",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise_corrected",
+      "errata_id": "PHY_CH04_E08",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q016",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C009"
+      ],
+      "formula_ids": [],
+      "question_type": "scientific_reasoning",
+      "question_bn": "(খ) তুমি যখন দৌড় দাও তখন শক্তির কোন ধরনের রূপান্তর ঘটে? ব্যাখ্যা করো।",
+      "scenario_bn": "1 kW ক্ষমতার একটি মোটর 10 মিনিটে 2000 লিটার পানি দ্বিতীয় তলার ছাদের ট্যাংকে তুলতে পারে। অপরদিকে 2 kW ক্ষমতার একটি মোটর 15 মিনিটে 3000 লিটার পানি চতুর্থ তলার ছাদের ট্যাংকে তুলতে পারে। প্রতি তলার উচ্চতা 10 m। (ধরো দ্বিতীয় তলার ছাদের উচ্চতা 2 × 10 m = 20 m, চতুর্থ তলার ছাদ 40 m; 1 লিটার পানির ভর 1 kg।)",
+      "options_bn": [],
+      "model_answer_bn": "খাবার থেকে পাওয়া রাসায়নিক শক্তি শরীরে পেশির যান্ত্রিক শক্তিতে (গতিশক্তি) রূপান্তরিত হয়; সাথে কিছু শক্তি তাপে (শরীর গরম হয়, ঘাম হয়) ও শব্দে রূপান্তরিত হয়।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M002"
+      ],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "রাসায়নিক → গতিশক্তি ১; তাপ হিসেবে অপচয় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise_corrected",
+      "errata_id": "PHY_CH04_E08",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q017",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C006"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F006"
+      ],
+      "question_type": "numerical",
+      "question_bn": "(গ) 10 মিনিটে দ্বিতীয় তলার ছাদের ট্যাংকে উত্তোলিত পানির বিভব শক্তি নির্ণয় করো।",
+      "scenario_bn": "1 kW ক্ষমতার একটি মোটর 10 মিনিটে 2000 লিটার পানি দ্বিতীয় তলার ছাদের ট্যাংকে তুলতে পারে। অপরদিকে 2 kW ক্ষমতার একটি মোটর 15 মিনিটে 3000 লিটার পানি চতুর্থ তলার ছাদের ট্যাংকে তুলতে পারে। প্রতি তলার উচ্চতা 10 m। (ধরো দ্বিতীয় তলার ছাদের উচ্চতা 2 × 10 m = 20 m, চতুর্থ তলার ছাদ 40 m; 1 লিটার পানির ভর 1 kg।)",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 3,
+      "marking_rubric_bn": "ভর ১; উচ্চতা 20 m ১; mgh ও একক ১",
+      "hint_1_bn": "2000 লিটার পানির ভর কত kg?",
+      "hint_2_bn": "দ্বিতীয় তলার ছাদ মাটি থেকে কত উঁচু?",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise_corrected",
+      "errata_id": "PHY_CH04_E08",
+      "appeared_in_mission": "yes",
+      "verification_id": "PHY_CH04_V017",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q018",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S18",
+      "concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F010",
+        "PHY_CH04_F006"
+      ],
+      "question_type": "justification",
+      "question_bn": "(ঘ) ব্যবহারের দিক দিয়ে কোন মোটরটি অধিক সাশ্রয়ী? গাণিতিক যুক্তিসহ মতামত দাও।",
+      "scenario_bn": "1 kW ক্ষমতার একটি মোটর 10 মিনিটে 2000 লিটার পানি দ্বিতীয় তলার ছাদের ট্যাংকে তুলতে পারে। অপরদিকে 2 kW ক্ষমতার একটি মোটর 15 মিনিটে 3000 লিটার পানি চতুর্থ তলার ছাদের ট্যাংকে তুলতে পারে। প্রতি তলার উচ্চতা 10 m। (ধরো দ্বিতীয় তলার ছাদের উচ্চতা 2 × 10 m = 20 m, চতুর্থ তলার ছাদ 40 m; 1 লিটার পানির ভর 1 kg।)",
+      "options_bn": [],
+      "model_answer_bn": "মোটর ১: প্রদত্ত শক্তি = 1000 W × 600 s = 600,000 J; কাজ = 2000 × 9.8 × 20 = 392,000 J; কর্মদক্ষতা = 392,000/600,000 × 100% = 65.3%। মোটর ২: প্রদত্ত শক্তি = 2000 W × 900 s = 1,800,000 J; কাজ = 3000 × 9.8 × 40 = 1,176,000 J; কর্মদক্ষতা = 1,176,000/1,800,000 × 100% = 65.3%। দুটি মোটরের কর্মদক্ষতা সমান, তাই শক্তি ব্যবহারের দিক থেকে দুটোই সমান সাশ্রয়ী; তবে ২য় মোটরটি বেশি পানি বেশি উঁচুতে তুলতে পারে।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M007"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 4,
+      "marking_rubric_bn": "দুটি প্রদত্ত শক্তি ১; দুটি কাজ ১; দুটি কর্মদক্ষতা ১; সিদ্ধান্ত ১",
+      "hint_1_bn": "প্রদত্ত শক্তি = ক্ষমতা × সময় (সেকেন্ডে)।",
+      "hint_2_bn": "কর্মদক্ষতা = কাজ/প্রদত্ত শক্তি × 100%।",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise_corrected",
+      "errata_id": "PHY_CH04_E08",
+      "appeared_in_mission": "yes",
+      "verification_id": "",
+      "book_page": 126,
+      "pdf_page": 29,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q019",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S03",
+      "concept_ids": [
+        "PHY_CH04_C001"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F001",
+        "PHY_CH04_F006"
+      ],
+      "question_type": "numerical",
+      "question_bn": "তোমার ভর 50 kg। তুমি 10 তলা বিল্ডিংয়ের উপরে উঠেছ, প্রতি তলার উচ্চতা 3 m। তুমি কত কাজ করেছ?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "নিজেকে তুলতে তোমার ওজনের সমান বল উপরে দিতে হয় — ওজন = mg।",
+      "hint_2_bn": "মোট উচ্চতা = তলার সংখ্যা × প্রতি তলার উচ্চতা।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "yes",
+      "verification_id": "PHY_CH04_V019",
+      "book_page": 101,
+      "pdf_page": 4,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q020",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S04",
+      "concept_ids": [
+        "PHY_CH04_C001",
+        "PHY_CH04_C003"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "question_type": "numerical",
+      "question_bn": "একটা বস্তুর উপর 100 N বল প্রয়োগ করে 10 m নিয়ে গেলে। তুমি কতটুকু কাজ করলে?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "W = F × s।",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V020",
+      "book_page": 102,
+      "pdf_page": 5,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q021",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S04",
+      "concept_ids": [
+        "PHY_CH04_C002"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "question_type": "numerical",
+      "question_bn": "একটা বস্তুর উপর 100 N বল প্রয়োগ করে 10 m নিয়ে গেলে, আর বিপরীত দিকে ঘর্ষণ বল 10 N। ঘর্ষণ বল কতটুকু কাজ করেছে?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M009"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "ঘর্ষণ বল কোন দিকে, সরণ কোন দিকে?",
+      "hint_2_bn": "বলের বিপরীতে সরণ হলে W = −Fs।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V021",
+      "book_page": 102,
+      "pdf_page": 5,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q022",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "numerical",
+      "question_bn": "10 kg ভরের একটা স্থির বস্তুর উপর 10 s ব্যাপী 10 N বল প্রয়োগ করা হয়েছে। বস্তুটির গতিশক্তি কত?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 3,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "প্রথমে a = F/m বের করো।",
+      "hint_2_bn": "v = at, তারপর ½mv²।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V022",
+      "book_page": 105,
+      "pdf_page": 8,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q023",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "numerical",
+      "question_bn": "10 kg ভরের একটা স্থির বস্তুর উপর পুরো 20 s ধরে 10 N বল প্রয়োগ করা হলে গতিশক্তি কত? (তুলনা করো: 10 s বল দিয়ে থামালে 20 s পরে গতিশক্তি 500 J-ই থাকে, কারণ বল না থাকলে বেগ বদলায় না।)",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 3,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "পুরো 20 s ত্বরণ চলবে।",
+      "hint_2_bn": "v = at = 1 × 20।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V023",
+      "book_page": 105,
+      "pdf_page": 8,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q024",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "numerical",
+      "question_bn": "10 kg ভরের একটি বস্তুর উপর বল প্রয়োগ করে গতিশীল করায় তার গতিশক্তি হয়েছে 80 J। বস্তুটির বেগ কত?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "½mv² = 80 J লিখে v² বের করো।",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V024",
+      "book_page": 105,
+      "pdf_page": 8,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q025",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_ids": [
+        "PHY_CH04_C006",
+        "PHY_CH04_C010"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002",
+        "PHY_CH04_F004"
+      ],
+      "question_type": "numerical",
+      "question_bn": "10 kg ভরের একটা বস্তু 10 m/s বেগে একটা স্প্রিংয়ের ওপর পড়ে স্থির হয়ে যায়। স্প্রিং ধ্রুবক k = 100,000 N/m হলে স্প্রিংটি কতটুকু সংকুচিত হবে?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "advanced",
+      "marks": 3,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "বস্তুর পুরো গতিশক্তি স্প্রিংয়ে বিভব শক্তি হয়ে জমা হয়।",
+      "hint_2_bn": "½mv² = ½kx²।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "PHY_CH04_E03",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V025",
+      "book_page": 107,
+      "pdf_page": 10,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q026",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_ids": [
+        "PHY_CH04_C010",
+        "PHY_CH04_C006"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F006",
+        "PHY_CH04_F007"
+      ],
+      "question_type": "numerical",
+      "question_bn": "10 kg ভরের একটা বস্তুকে 100 m/s বেগে উপরের দিকে ছুড়ে দিলে এটা কত উপরে উঠবে? (বাতাসের বাধা নেই)",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M008"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 3,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "সর্বোচ্চ উচ্চতায় পুরো গতিশক্তি বিভব শক্তি হয়।",
+      "hint_2_bn": "½mv² = mgh, তাই h = v²/2g।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V026",
+      "book_page": 108,
+      "pdf_page": 11,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q027",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S07",
+      "concept_ids": [
+        "PHY_CH04_C010"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002",
+        "PHY_CH04_F006"
+      ],
+      "question_type": "numerical",
+      "question_bn": "5 kg ভরের একটা বস্তুকে 50 m/s বেগে উপরের দিকে ছুড়ে দিলে কোন উচ্চতায় এর বিভব শক্তি এবং গতিশক্তি সমান হবে?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M008"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 3,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "মোট শক্তি সবসময় প্রাথমিক গতিশক্তির সমান।",
+      "hint_2_bn": "দুটি সমান হলে প্রত্যেকটি মোট শক্তির অর্ধেক।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V027",
+      "book_page": 109,
+      "pdf_page": 12,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q028",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S16",
+      "concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F010",
+        "PHY_CH04_F009",
+        "PHY_CH04_F006"
+      ],
+      "question_type": "numerical",
+      "question_bn": "1000 W এর একটি মোটর ব্যবহার করে 15 s এ একটি 100 kg ভরের বস্তুকে 10 m উপরে তোলা হলো। মোটরটির কর্মদক্ষতা কত শতাংশ? (শক্তির অপচয়ও বের করো।)",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M007"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 3,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "কাজের পরিমাণ = mgh।",
+      "hint_2_bn": "প্রদত্ত শক্তি = ক্ষমতা × সময়।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "yes",
+      "verification_id": "PHY_CH04_V028",
+      "book_page": 121,
+      "pdf_page": 24,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q029",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S16",
+      "concept_ids": [
+        "PHY_CH04_C016"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F011"
+      ],
+      "question_type": "numerical",
+      "question_bn": "একটি বিদ্যুৎ উৎপাদন ব্যবস্থার প্রত্যেকটি ধাপে 10% অপচয় হলে চার ধাপে মোট কর্মদক্ষতা কত শতাংশ?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M007"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "প্রতিটি ধাপের কর্মদক্ষতা 90% = 0.9।",
+      "hint_2_bn": "চার ধাপের কর্মদক্ষতা গুণ করো।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH04_V029",
+      "book_page": 121,
+      "pdf_page": 24,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q030",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S06",
+      "concept_ids": [
+        "PHY_CH04_C005"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "question_type": "what_if",
+      "question_bn": "একটি অটোরিকশার বেগ দ্বিগুণ করা হলে তার গতিশক্তি কত গুণ হবে? আর গতিশক্তি দ্বিগুণ করতে হলে কত গুণ শক্তি দিতে হবে?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "গতিশক্তি = ½mv², তাই বেগ দ্বিগুণ হলে গতিশক্তি 2² = 4 গুণ হয়। কিন্তু গতিশক্তি দ্বিগুণ করতে শুধু দ্বিগুণ শক্তি (কাজ) দিতে হয়, কারণ যতটুকু কাজ করা হয় গতিশক্তি ঠিক ততটুকুই বাড়ে। (তখন বেগ √2 গুণ বা প্রায় 1.41 গুণ হয়।)",
+      "explanation_bn": "বইয়ের ১০৪ পৃষ্ঠায় 'গতিশক্তিকে দ্বিগুণ বাড়াতে চার গুণ শক্তি' লেখা আছে — এটি ভুল; বেগ দ্বিগুণ করতে চার গুণ শক্তি লাগে।",
+      "misconception_ids": [
+        "PHY_CH04_M005"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 2,
+      "marking_rubric_bn": "বেগ দ্বিগুণ → ৪ গুণ ১; গতিশক্তি দ্বিগুণ → ২ গুণ শক্তি ১",
+      "hint_1_bn": "½mv² সূত্রে v এর ঘাত কত?",
+      "hint_2_bn": "কাজ-শক্তি সম্পর্ক: কাজ = গতিশক্তির বৃদ্ধি।",
+      "grading_mode": "self_assessed",
+      "origin": "new",
+      "errata_id": "PHY_CH04_E01",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 104,
+      "pdf_page": 7,
+      "source_type": "pedagogical_inference",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q031",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S03",
+      "concept_ids": [
+        "PHY_CH04_C001"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "question_type": "scientific_reasoning",
+      "question_bn": "একজন দারোয়ান সারা দিন গেটের সামনে টুলে বসে পাহারা দিয়ে ক্লান্ত হয়ে পড়লেন। পদার্থবিজ্ঞানের ভাষায় তিনি কি কাজ করেছেন? কারণ দেখাও।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "না। পদার্থবিজ্ঞানে কাজ হতে হলে বল প্রয়োগ এবং বলের দিকে সরণ দুটোই লাগে (W = Fs)। দারোয়ান বসে থাকায় বলের দিকে কোনো সরণ হয়নি, তাই s = 0 এবং কাজ W = 0। ক্লান্তি শরীরের ভেতরের প্রক্রিয়ার কারণে, কিন্তু সেটি এখানে বস্তুর উপর করা কাজ নয়।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M001"
+      ],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "না বলা ১; সরণ শূন্য, W = Fs = 0 যুক্তি ১",
+      "hint_1_bn": "কাজের জন্য কোন দুটি জিনিস লাগে?",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 100,
+      "pdf_page": 3,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q032",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S12",
+      "concept_ids": [
+        "PHY_CH04_C010",
+        "PHY_CH04_C009"
+      ],
+      "formula_ids": [],
+      "question_type": "prediction",
+      "question_bn": "ছাদ থেকে একটি পাথর ছেড়ে দেওয়া হলো। মাটিতে পড়ে থেমে যাওয়ার পর পাথরের গতিশক্তিও নেই, বিভব শক্তিও নেই। তাহলে শক্তিটা কোথায় গেল? অনুমান করো ও ব্যাখ্যা দাও।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "শক্তি ধ্বংস হয়নি। পড়ার সময় বিভব শক্তি গতিশক্তিতে রূপান্তরিত হয়েছিল; মাটিতে আঘাতের মুহূর্তে সেই গতিশক্তি শব্দশক্তি এবং তাপশক্তিতে (মাটি ও পাথর সামান্য গরম হয়) রূপান্তরিত হয়েছে — এটাই শক্তির নিত্যতা।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M002"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "শক্তি ধ্বংস হয়নি ১; শব্দ ও তাপে রূপান্তর ১",
+      "hint_1_bn": "আঘাতের সময় কী শোনা যায়? কিছু কি গরম হয়?",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 114,
+      "pdf_page": 17,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH04_Q033",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S13",
+      "concept_ids": [
+        "PHY_CH04_C009",
+        "PHY_CH04_C010",
+        "PHY_CH04_C016"
+      ],
+      "formula_ids": [],
+      "question_type": "justification",
+      "question_bn": "রহিম একটি মোটর দিয়ে জেনারেটর ঘোরাচ্ছে, আর সেই জেনারেটরের বিদ্যুৎ দিয়েই মোটরটি চালাচ্ছে। সে দাবি করছে যন্ত্রটি বাইরে থেকে শক্তি না নিয়ে অনন্তকাল চলবে। তার দাবি কি ঠিক? যুক্তি দাও।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "না। প্রতিটি শক্তি রূপান্তরে কিছু শক্তি তাপ (ঘর্ষণ, তারের রোধ) হিসেবে অপচয় হয়, তাই কর্মদক্ষতা সবসময় 100% এর কম। জেনারেটর মোটরের কাছ থেকে যত শক্তি পায় তার চেয়ে কম বিদ্যুৎ ফেরত দেয়, ফলে প্রতি চক্রে মোট শক্তি কমতে থাকে এবং যন্ত্রটি একসময় থেমে যায়। এটি প্রযুক্তির সীমাবদ্ধতা নয়, পদার্থবিজ্ঞানের বেঁধে দেওয়া নিয়ম।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH04_M007"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 3,
+      "marking_rubric_bn": "না ১; প্রতি রূপান্তরে অপচয় ১; কর্মদক্ষতা < 100% → থেমে যাবে ১",
+      "hint_1_bn": "প্রতিটি রূপান্তরে কী ঘটে বইয়ের ৪.৫.২ অংশে দেখো।",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 118,
+      "pdf_page": 21,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "verification": [
+    {
+      "verification_id": "PHY_CH04_V001",
+      "refers_to": "PHY_CH04_Q001",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "mcq",
+      "correct_option": "ক",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "ঘ",
+          "why_bn": "ওয়াট ক্ষমতার (কাজের হারের) একক, কাজের নয়।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        },
+        {
+          "value": "খ",
+          "why_bn": "নিউটন বলের একক।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 1 J = 1 N × 1 m।",
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "book_page": 123,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V002",
+      "refers_to": "PHY_CH04_Q002",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "mcq",
+      "correct_option": "ঘ",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [],
+      "feedback_correct_bn": "ঠিক! উচ্চতা যত বেশি, বিভব শক্তি তত বেশি।",
+      "formula_ids": [
+        "PHY_CH04_F006"
+      ],
+      "book_page": 123,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V003",
+      "refers_to": "PHY_CH04_Q003",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "mcq",
+      "correct_option": "খ",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "ক",
+          "why_bn": "স্প্রিং স্থির আছে, গতি নেই — তাই গতিশক্তি নয়।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! টানা বা চাপা স্প্রিংয়ে বিভব শক্তি জমা থাকে।",
+      "formula_ids": [
+        "PHY_CH04_F004"
+      ],
+      "book_page": 123,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V004",
+      "refers_to": "PHY_CH04_Q004",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "mcq",
+      "correct_option": "ক",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "খ",
+          "why_bn": "AB অংশে বেগ স্থির, তাই গতিশক্তিও স্থির।",
+          "misconception_id": "",
+          "error_category": "incorrect_question_interpretation"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! v ∝ t হলে গতিশক্তি ∝ t²।",
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "book_page": 124,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V005",
+      "refers_to": "PHY_CH04_Q005",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "mcq",
+      "correct_option": "খ",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [
+        "সর্বোচ্চ বেগ v = 10 m/s",
+        "Eₖ = ½mv² = ½ × 1000 × 10²",
+        "= 50,000 J = 5.0 × 10⁴ J"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "ঘ",
+          "why_bn": "½mv² এর বদলে প্রায় ½mv ব্যবহার বা ভুল বেগ পড়া।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 5.0 × 10⁴ J।",
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "book_page": 124,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V013",
+      "refers_to": "PHY_CH04_Q013",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 7.5,
+      "expected_unit": "J",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "m": 60,
+          "d_per_min": 30
+        },
+        "expr": "0.5*m*(d_per_min/60)**2",
+        "unit": "J"
+      },
+      "solution_steps": [
+        "v = 30 m/min = 30/60 m/s = 0.5 m/s",
+        "Eₖ = ½mv² = ½ × 60 × (0.5)²",
+        "= 7.5 J"
+      ],
+      "stepwise_marks": [
+        "বেগ রূপান্তর 1",
+        "সূত্র 1",
+        "উত্তর ও একক 1"
+      ],
+      "partial_credit_rules_bn": "বেগ রূপান্তর ঠিক কিন্তু হিসাব ভুল হলে ২ এর মধ্যে ১।",
+      "common_wrong": [
+        {
+          "value": "27000",
+          "why_bn": "বেগ m/s এ না বদলে 30 ধরে হিসাব করা।",
+          "misconception_id": "",
+          "error_category": "incorrect_unit_conversion"
+        },
+        {
+          "value": "15",
+          "why_bn": "½ বাদ দেওয়া (60 × 0.25) অথবা v² এর বদলে v ব্যবহার (½ × 60 × 0.5) — দুটোতেই 15 আসে।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "5",
+          "why_bn": "বালকের ভর 40 kg ব্যবহার করা।",
+          "misconception_id": "",
+          "error_category": "incorrect_question_interpretation"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! যুবকের গতিশক্তি 7.5 J।",
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "book_page": 125,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V017",
+      "refers_to": "PHY_CH04_Q017",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 392000,
+      "expected_unit": "J",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "392 kJ",
+        "3.92 × 10⁵ J"
+      ],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "m": 2000,
+          "g": 9.8,
+          "h": 20
+        },
+        "expr": "m*g*h",
+        "unit": "J"
+      },
+      "solution_steps": [
+        "m = 2000 L × 1 kg/L = 2000 kg",
+        "h = 2 × 10 m = 20 m",
+        "Eₚ = mgh = 2000 × 9.8 × 20",
+        "= 392,000 J = 392 kJ"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "196000",
+          "why_bn": "দ্বিতীয় তলার ছাদকে 10 m উঁচু ধরা।",
+          "misconception_id": "",
+          "error_category": "incorrect_question_interpretation"
+        },
+        {
+          "value": "40000",
+          "why_bn": "g বাদ দেওয়া।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! উত্তোলিত পানির বিভব শক্তি 392,000 J।",
+      "formula_ids": [
+        "PHY_CH04_F006"
+      ],
+      "book_page": 126,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V019",
+      "refers_to": "PHY_CH04_Q019",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 14700,
+      "expected_unit": "J",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "14.7 kJ"
+      ],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "m": 50,
+          "g": 9.8,
+          "n": 10,
+          "h_floor": 3
+        },
+        "expr": "m*g*n*h_floor",
+        "unit": "J"
+      },
+      "solution_steps": [
+        "ওজন = mg = 50 × 9.8 = 490 N",
+        "উচ্চতা = 10 × 3 m = 30 m",
+        "W = Fs = 490 N × 30 m = 14,700 J = 14.7 kJ"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "1500",
+          "why_bn": "ভর 50 কে সরাসরি বল ধরা (g বাদ)।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "1470",
+          "why_bn": "শুধু 3 m (এক তলা) ধরা।",
+          "misconception_id": "",
+          "error_category": "incorrect_question_interpretation"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 14,700 J কাজ হয়েছে।",
+      "formula_ids": [
+        "PHY_CH04_F001",
+        "PHY_CH04_F006"
+      ],
+      "book_page": 101,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V020",
+      "refers_to": "PHY_CH04_Q020",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 1000,
+      "expected_unit": "J",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "1 kJ"
+      ],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "F": 100,
+          "s": 10
+        },
+        "expr": "F*s",
+        "unit": "J"
+      },
+      "solution_steps": [
+        "W = F × s = 100 N × 10 m",
+        "= 1000 J = 1 kJ"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "900",
+          "why_bn": "ঘর্ষণ বল বাদ দিয়ে লব্ধি বলের কাজ বের করা — প্রশ্নটি তোমার বলের কাজ জানতে চায়।",
+          "misconception_id": "",
+          "error_category": "incorrect_question_interpretation"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! তুমি 1 kJ কাজ করেছ।",
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "book_page": 102,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V021",
+      "refers_to": "PHY_CH04_Q021",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": -100,
+      "expected_unit": "J",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "f": 10,
+          "s": 10
+        },
+        "expr": "-f*s",
+        "unit": "J"
+      },
+      "solution_steps": [
+        "ঘর্ষণ বল সরণের বিপরীতে",
+        "W = −f × s = −10 N × 10 m",
+        "= −100 J (এই শক্তি তাপ হিসেবে ক্ষয় হয়)"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "100",
+          "why_bn": "চিহ্ন বাদ দেওয়া — ঘর্ষণের কাজ ঋণাত্মক।",
+          "misconception_id": "PHY_CH04_M009",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! ঘর্ষণ বল −100 J কাজ করেছে।",
+      "formula_ids": [
+        "PHY_CH04_F001"
+      ],
+      "book_page": 103,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V022",
+      "refers_to": "PHY_CH04_Q022",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 500,
+      "expected_unit": "J",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "F": 10,
+          "m": 10,
+          "t": 10
+        },
+        "expr": "0.5*m*(F/m*t)**2",
+        "unit": "J"
+      },
+      "solution_steps": [
+        "a = F/m = 10/10 = 1 m/s²",
+        "v = at = 1 × 10 = 10 m/s",
+        "Eₖ = ½mv² = ½ × 10 × 10² = 500 J"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "50",
+          "why_bn": "v² এর বদলে v ব্যবহার।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "1000",
+          "why_bn": "½ বাদ দেওয়া।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 500 J।",
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "book_page": 105,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V023",
+      "refers_to": "PHY_CH04_Q023",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 2000,
+      "expected_unit": "J",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "F": 10,
+          "m": 10,
+          "t": 20
+        },
+        "expr": "0.5*m*(F/m*t)**2",
+        "unit": "J"
+      },
+      "solution_steps": [
+        "a = 1 m/s²",
+        "v = at = 1 × 20 = 20 m/s",
+        "Eₖ = ½ × 10 × 20² = 2000 J"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "1000",
+          "why_bn": "সময় দ্বিগুণ হলে গতিশক্তিও দ্বিগুণ ভাবা — আসলে বেগ দ্বিগুণ হলে গতিশক্তি চার গুণ।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 2000 J — 500 J এর চার গুণ।",
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "book_page": 105,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V024",
+      "refers_to": "PHY_CH04_Q024",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 4,
+      "expected_unit": "m/s",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "KE": 80,
+          "m": 10
+        },
+        "expr": "sqrt(2*KE/m)",
+        "unit": "m/s"
+      },
+      "solution_steps": [
+        "½mv² = 80 J",
+        "v² = 2 × 80/10 = 16 m²/s²",
+        "v = 4 m/s"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "16",
+          "why_bn": "বর্গমূল নিতে ভুলে যাওয়া।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        },
+        {
+          "value": "8",
+          "why_bn": "½ কে ভুলভাবে ব্যবহার (v = 80/10)।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! বেগ 4 m/s।",
+      "formula_ids": [
+        "PHY_CH04_F002"
+      ],
+      "book_page": 106,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V025",
+      "refers_to": "PHY_CH04_Q025",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 0.1,
+      "expected_unit": "m",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "10 cm"
+      ],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "m": 10,
+          "v": 10,
+          "k": 100000
+        },
+        "expr": "sqrt(m*v**2/k)",
+        "unit": "m"
+      },
+      "solution_steps": [
+        "Eₖ = ½mv² = ½ × 10 × 10² = 500 J",
+        "½kx² = 500 J",
+        "x² = 2 × 500/100,000 = 1/100 m²",
+        "x = 0.1 m"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "0.01",
+          "why_bn": "বর্গমূল না নেওয়া (x² কে x ধরা)।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! স্প্রিং 0.1 m = 10 cm সংকুচিত হবে।",
+      "formula_ids": [
+        "PHY_CH04_F002",
+        "PHY_CH04_F004"
+      ],
+      "book_page": 107,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V026",
+      "refers_to": "PHY_CH04_Q026",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 510,
+      "expected_unit": "m",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.005,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "v": 100,
+          "g": 9.8
+        },
+        "expr": "v**2/(2*g)",
+        "unit": "m"
+      },
+      "solution_steps": [
+        "Eₖ = ½ × 10 × 100² = 50,000 J",
+        "mgh = 50,000 J",
+        "h = 50,000/(10 × 9.8) ≈ 510 m",
+        "উচ্চতা ভরের উপর নির্ভর করে না (h = v²/2g)"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "1020",
+          "why_bn": "2 দিয়ে ভাগ করতে ভুলে যাওয়া (h = v²/g)।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        },
+        {
+          "value": "5.1",
+          "why_bn": "v² এর বদলে v ব্যবহার।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! প্রায় 510 m — যেকোনো ভরের জন্যই একই।",
+      "formula_ids": [
+        "PHY_CH04_F006",
+        "PHY_CH04_F007"
+      ],
+      "book_page": 109,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V027",
+      "refers_to": "PHY_CH04_Q027",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 63.78,
+      "expected_unit": "m",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "m": 5,
+          "v": 50,
+          "g": 9.8
+        },
+        "expr": "(0.5*m*v**2/2)/(m*g)",
+        "unit": "m"
+      },
+      "solution_steps": [
+        "প্রাথমিক গতিশক্তি T₀ = ½ × 5 × 50² = 6,250 J",
+        "বিভব শক্তি = গতিশক্তি = T₀/2 = 3,125 J",
+        "mgh = 3,125 J",
+        "h = 3,125/(5 × 9.8) = 63.78 m"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "127.55",
+          "why_bn": "সর্বোচ্চ উচ্চতা বের করা (পুরো শক্তি mgh ধরা)।",
+          "misconception_id": "",
+          "error_category": "incorrect_question_interpretation"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 63.78 m উচ্চতায় দুটি সমান।",
+      "formula_ids": [
+        "PHY_CH04_F002",
+        "PHY_CH04_F006"
+      ],
+      "book_page": 109,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V028",
+      "refers_to": "PHY_CH04_Q028",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 65.3,
+      "expected_unit": "%",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "m": 100,
+          "g": 9.8,
+          "h": 10,
+          "P": 1000,
+          "t": 15
+        },
+        "expr": "m*g*h/(P*t)*100",
+        "unit": "%"
+      },
+      "solution_steps": [
+        "কাজের পরিমাণ = 100 × 9.8 × 10 = 9,800 J",
+        "প্রদত্ত শক্তি = 1000 × 15 = 15,000 J",
+        "অপচয় = 15,000 − 9,800 = 5,200 J",
+        "কর্মদক্ষতা = 9,800/15,000 × 100% = 65.3%"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "153",
+          "why_bn": "ভাগ উল্টো করা (15,000/9,800)।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "6.5",
+          "why_bn": "প্রদত্ত শক্তি হিসেবে শুধু ক্ষমতা 1000 নিয়ে ভাগ, তারপর ভুল গুণ।",
+          "misconception_id": "",
+          "error_category": "incorrect_substitution"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! কর্মদক্ষতা 65.3%, অপচয় 5,200 J।",
+      "formula_ids": [
+        "PHY_CH04_F010",
+        "PHY_CH04_F009",
+        "PHY_CH04_F006"
+      ],
+      "book_page": 121,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH04_V029",
+      "refers_to": "PHY_CH04_Q029",
+      "chapter_id": "PHY_CH04",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 65.61,
+      "expected_unit": "%",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "65.6%"
+      ],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "e": 0.9
+        },
+        "expr": "e**4*100",
+        "unit": "%"
+      },
+      "solution_steps": [
+        "প্রতি ধাপের কর্মদক্ষতা = 1 − 0.1 = 0.9",
+        "মোট = 0.9 × 0.9 × 0.9 × 0.9 = 0.6561",
+        "= 65.61% ≈ 65.6%"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "60",
+          "why_bn": "অপচয়গুলো যোগ করে 100% − 40% লেখা।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! প্রায় 65.6%।",
+      "formula_ids": [
+        "PHY_CH04_F011"
+      ],
+      "book_page": 121,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "errata": [
+    {
+      "errata_id": "PHY_CH04_E01",
+      "chapter_id": "PHY_CH04",
+      "book_page": 104,
+      "pdf_page": 7,
+      "location_bn": "৪.৩.১ গতিশক্তি, চতুর্থ অনুচ্ছেদ",
+      "textbook_says": "গতিশক্তিতে v টি বর্গ হিসেবে আছে, কাজেই কোনো বস্তুর গতিশক্তিকে দ্বিগুণ বাড়াতে আমাদের চার গুণ বেশি শক্তি দিতে হয়।",
+      "correction": "বেগ দ্বিগুণ করলে গতিশক্তি চার গুণ হয় (চার গুণ শক্তি দিতে হয়); গতিশক্তি দ্বিগুণ করতে দ্বিগুণ শক্তি লাগে।",
+      "issue_type": "wrong_concept",
+      "severity": "major",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH04_C005",
+        "PHY_CH04_Q030",
+        "PHY_CH04_Q023"
+      ],
+      "note": "ধারণাটি উদ্ধারযোগ্য বলে বাদ দেওয়া হয়নি; একই ধারণা ৩য় অধ্যায়ের ৭৪ পৃষ্ঠায় সঠিকভাবে আছে। ভুল বাক্যটি ভুল ধারণা তৈরি করতে পারে।"
+    },
+    {
+      "errata_id": "PHY_CH04_E02",
+      "chapter_id": "PHY_CH04",
+      "book_page": 120,
+      "pdf_page": 23,
+      "location_bn": "৪.৭ ক্ষমতা",
+      "textbook_says": "যদি প্রতি সেকেন্ডে 1 জুল কাজ করা হয় তাহলে আমরা বলি 1 ওয়াট (W) কাজ করা হয়েছে",
+      "correction": "প্রতি সেকেন্ডে 1 J কাজ হলে ক্ষমতা 1 W; ওয়াট কাজের হার, কাজের পরিমাণ নয়।",
+      "issue_type": "wrong_concept",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH04_C015",
+        "PHY_CH04_F009"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH04_E03",
+      "chapter_id": "PHY_CH04",
+      "book_page": 107,
+      "pdf_page": 10,
+      "location_bn": "৪.৩.২ উদাহরণ, স্প্রিং ধ্রুবক",
+      "textbook_says": "k = 100,000 J/m²",
+      "correction": "k = 100,000 N/m (J/m² এর সমান, তবে স্প্রিং ধ্রুবকের প্রচলিত একক N/m)",
+      "issue_type": "inconsistency",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH04_F004",
+        "PHY_CH04_Q025"
+      ],
+      "note": "উত্তর যাচাইয়ে J/m² লিখলেও গ্রহণযোগ্য।"
+    },
+    {
+      "errata_id": "PHY_CH04_E04",
+      "chapter_id": "PHY_CH04",
+      "book_page": 118,
+      "pdf_page": 21,
+      "location_bn": "৪.৬ ভর ও শক্তির সম্পর্ক",
+      "textbook_says": "প্রকৃতিতে এর পরিমাণ খুব কম।প্রাকৃতিক ইউরোনিয়ামের মাত্র 0.7% এর অর্ধায়ু 703,800,000 (704 মিলিয়ন) বছর।",
+      "correction": "প্রাকৃতিক ইউরেনিয়ামের মাত্র প্রায় 0.7% হলো U-235, যার অর্ধায়ু প্রায় 704 মিলিয়ন বছর।",
+      "issue_type": "typo",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH04_C014"
+      ],
+      "note": "বাক্য জট পাকানো এবং 'ইউরোনিয়াম' বানান ভুল।"
+    },
+    {
+      "errata_id": "PHY_CH04_E05",
+      "chapter_id": "PHY_CH04",
+      "book_page": 111,
+      "pdf_page": 14,
+      "location_bn": "৪.৪.১–৪.৪.২ শক্তির উৎস",
+      "textbook_says": "শক্তির উৎস ... দুই শত বছর চলবে; পৃথিবীর শক্তির পাঁচ ভাগের এক ভাগ নবায়নযোগ্য; বায়ুশক্তির ব্যবহার প্রায় ত্রিশ শতাংশ হারে বাড়ছে",
+      "correction": "এই সংখ্যাগুলো সময়ের সাথে বদলায়; ডেটাসেটে বর্তমান তথ্য হিসেবে ব্যবহার করা হয়নি।",
+      "issue_type": "outdated_or_unrealistic",
+      "severity": "minor",
+      "action": "kept_with_note",
+      "affected_ids": [
+        "PHY_CH04_I019"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH04_E06",
+      "chapter_id": "PHY_CH04",
+      "book_page": 125,
+      "pdf_page": 28,
+      "location_bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৬",
+      "textbook_says": "শক্তির সংরক্ষণশীলতা নীতি থেকে পাওয়া যায় — (i), (ii), (iii); উত্তরমালা নেই",
+      "correction": "উত্তরমালা না থাকায় এবং (ক)/(ঘ) দুটোই যুক্তিসংগত হওয়ায় প্রশ্নটিকে স্বয়ং-মূল্যায়িত যুক্তিভিত্তিক প্রশ্নে রূপান্তর করা হয়েছে: নীতি থেকে সরাসরি (i), আর (ii)/(iii) ব্যবহারিক ফল।",
+      "issue_type": "ambiguity",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH04_Q006"
+      ],
+      "note": "স্বয়ংক্রিয় নম্বর দেওয়া হয় না; শিক্ষক চাইলে পরে একটি উত্তর নির্ধারণ করতে পারেন।"
+    },
+    {
+      "errata_id": "PHY_CH04_E07",
+      "chapter_id": "PHY_CH04",
+      "book_page": 125,
+      "pdf_page": 28,
+      "location_bn": "নমুনা প্রশ্ন, সৃজনশীল ১(ঘ)",
+      "textbook_says": "দুজনের ক্ষমতা সমান ছিল কিনা গাণিতিক যুক্তিসহ যাচাই করো — ভবনের উচ্চতা দেওয়া নেই",
+      "correction": "অনুপাত দিয়ে উত্তর: P ∝ m (h ও t সমান), যুবকের ক্ষমতা = 1.5 × বালকের।",
+      "issue_type": "ambiguity",
+      "severity": "minor",
+      "action": "kept_with_note",
+      "affected_ids": [
+        "PHY_CH04_Q014"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH04_E08",
+      "chapter_id": "PHY_CH04",
+      "book_page": 125,
+      "pdf_page": 28,
+      "location_bn": "নমুনা প্রশ্ন, সৃজনশীল ২",
+      "textbook_says": "দ্বিতীয় তলার ছাদ / চতুর্থ তলার ছাদ; প্রতি তলার উচ্চতা 10 m",
+      "correction": "উচ্চতা ধরা হলো দ্বিতীয় তলার ছাদ = 2 × 10 m = 20 m, চতুর্থ তলার ছাদ = 40 m (উদ্দীপকে স্পষ্ট লিখে দেওয়া হয়েছে); 1 লিটার পানি = 1 kg।",
+      "issue_type": "ambiguity",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH04_Q015",
+        "PHY_CH04_Q016",
+        "PHY_CH04_Q017",
+        "PHY_CH04_Q018"
+      ],
+      "note": "তলা গোনার রীতিভেদে 10 m/30 m-ও ধরা যেত (তখন কর্মদক্ষতা 32.7% ও 49%)। প্রতি তলা 10 m বাস্তবে অস্বাভাবিক (সাধারণত ~3 m), প্রশ্নের মান অপরিবর্তিত রাখা হয়েছে।"
+    },
+    {
+      "errata_id": "PHY_CH04_E09",
+      "chapter_id": "PHY_CH04",
+      "book_page": 102,
+      "pdf_page": 5,
+      "location_bn": "চিত্র ক্রমিক",
+      "textbook_says": "চিত্র 4.01 (ইংরেজি অঙ্ক) কিন্তু চিত্র ৪.০২–৪.০৭ (বাংলা অঙ্ক)",
+      "correction": "চিত্র নম্বর বাংলা অঙ্কে একরকম রাখা হলো: চিত্র ৪.০১।",
+      "issue_type": "figure_numbering",
+      "severity": "minor",
+      "action": "kept_with_note",
+      "affected_ids": [
+        "PHY_CH04_I006"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH04_E10",
+      "chapter_id": "PHY_CH04",
+      "book_page": 112,
+      "pdf_page": 15,
+      "location_bn": "৪.৪.২ সৌরশক্তি",
+      "textbook_says": "মাত্র এক বর্গকিলোমিটার এলাকায় সূর্য থেকে আলো এবং তাপ হিসেবে প্রায় হাজার মেগাওয়াট শক্তি পাওয়া যায়",
+      "correction": "মেগাওয়াট ক্ষমতার একক, শক্তির নয়; এটি দুপুরের সর্বোচ্চ সূর্যালোকের ক্ষমতা (প্রায় 1 kW/m²), সারাদিনের গড় নয়।",
+      "issue_type": "inconsistency",
+      "severity": "minor",
+      "action": "kept_with_note",
+      "affected_ids": [
+        "PHY_CH04_C012"
+      ],
+      "note": "ডেটাসেটে এই সংখ্যাটি ব্যবহার করা হয়নি।"
+    }
+  ],
+  "labs": [
+    {
+      "experiment_id": "PHY_CH04_L01",
+      "chapter_id": "PHY_CH04",
+      "section_id": "PHY_CH04_S17",
+      "textbook_activity_id": "অনুসন্ধান ৪.০১",
+      "experiment_title_bn": "শারীরিক ক্ষমতা",
+      "pilot": true,
+      "objective_bn": "শিক্ষার্থীর শারীরিক ক্ষমতা বের করা।",
+      "apparatus_bn": [
+        "একটি ঘড়ি (থামা ঘড়ি)",
+        "রুলার বা মিটার স্কেল",
+        "ওজন মাপার যন্ত্র",
+        "দোতলা বা তিনতলায় ওঠার সিঁড়িসহ একটি দালান"
+      ],
+      "procedure_bn": [
+        "একটি দালান বেছে নাও যার সিঁড়ি দিয়ে দোতলা কিংবা তিনতলায় ওঠা সম্ভব।",
+        "দালানের সিঁড়ির সংখ্যা এবং একটি সিঁড়ির উচ্চতা মেপে দুটি গুণ করে নিচ থেকে দোতলা কিংবা তিনতলার উচ্চতা h বের করো।",
+        "একটি ওজন মাপার যন্ত্রে তোমার ভর m মাপো।",
+        "তুমি যত দ্রুত সম্ভব সিঁড়ি দিয়ে উপরে ওঠো, ঘড়ি ব্যবহার করে কতটুকু সময় t লেগেছে মেপে নাও।",
+        "একইভাবে শ্রেণির অন্য শিক্ষার্থীদের ভর ও সিঁড়ি দিয়ে উপরে ওঠার সময় মেপে ছকে বসাও।",
+        "P = mgh/t সূত্র দিয়ে তোমার এবং তোমার বন্ধুদের শারীরিক ক্ষমতা বের করো; সবার গড় ক্ষমতার সাথে তুলনা করো।"
+      ],
+      "independent_variables": [
+        "student_mass",
+        "step_count",
+        "step_height"
+      ],
+      "dependent_variables": [
+        "power"
+      ],
+      "controlled_variables": [
+        "g"
+      ],
+      "observation_table_columns_bn": [
+        "শিক্ষার্থীর নাম",
+        "ভর (m) kg",
+        "ছাদে ওঠার সময় (t) s",
+        "ক্ষমতা = mgh/t W",
+        "গড় ক্ষমতা"
+      ],
+      "observation_instruction_bn": "প্রত্যেক শিক্ষার্থীর জন্য ভর ও উঠতে লাগা সময় ছকে লেখো; উচ্চতা h সবার জন্য একই। হিসাব নিজে করো — অ্যাপ ক্ষমতা নিজে থেকে বসাবে না।",
+      "expected_result_bn": "সাধারণত কয়েকশ ওয়াট মানের ক্ষমতা পাওয়া যায়; একই সময়ে উঠলে যার ভর বেশি তার ক্ষমতা বেশি, আর একই ভরের জন্য যে কম সময়ে ওঠে তার ক্ষমতা বেশি।",
+      "calculation_steps_bn": [
+        "h = সিঁড়ির সংখ্যা × একটি সিঁড়ির উচ্চতা",
+        "প্রতিজনের জন্য P = mgh/t (g = 9.8 m/s²)",
+        "গড় ক্ষমতা = সবার ক্ষমতার যোগফল / শিক্ষার্থীর সংখ্যা"
+      ],
+      "formula_ids": [
+        "PHY_CH04_F012",
+        "PHY_CH04_F006",
+        "PHY_CH04_F009"
+      ],
+      "concept_ids": [
+        "PHY_CH04_C015",
+        "PHY_CH04_C006",
+        "PHY_CH04_C001"
+      ],
+      "instrument_least_count": "থামা ঘড়ি 0.01 s; মিটার স্কেল 1 mm (0.001 m)",
+      "common_mistakes_bn": [
+        "সিঁড়ির ঢাল বরাবর মোট দৈর্ঘ্যকে উচ্চতা ধরা",
+        "g বাদ দিয়ে P = mh/t লেখা",
+        "একবার মেপেই চূড়ান্ত মান ধরে নেওয়া",
+        "সময় মিনিটে রেখে ভাগ করা"
+      ],
+      "post_lab_questions": [
+        {
+          "q_bn": "একই উচ্চতা একই সময়ে উঠলে 40 kg ও 60 kg ভরের দুজনের ক্ষমতার অনুপাত কত?",
+          "a_bn": "P ∝ m, তাই 40 : 60 = 2 : 3।"
+        },
+        {
+          "q_bn": "তুমি যদি আস্তে আস্তে উঠতে, তাহলে তোমার করা কাজ ও ক্ষমতা কী হতো?",
+          "a_bn": "কাজ (mgh) একই থাকত, কিন্তু সময় বেশি লাগায় ক্ষমতা কম হতো।"
+        },
+        {
+          "q_bn": "সিঁড়ি দিয়ে ওঠার সময় শরীরে কোন শক্তি কোন শক্তিতে রূপান্তরিত হয়?",
+          "a_bn": "খাদ্যের রাসায়নিক শক্তি বিভব শক্তি (mgh) ও কিছুটা তাপশক্তিতে রূপান্তরিত হয়।"
+        }
+      ],
+      "implementation_complexity": "low",
+      "book_page": 122,
+      "pdf_page": 25,
+      "godot_scene_id": "lab_phy_ch04_stair_power",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "lab_parameters": [
+    {
+      "parameter_id": "PHY_CH04_L01_P01",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "student_mass",
+      "display_name_bn": "শিক্ষার্থীর ভর",
+      "role": "independent",
+      "unit": "kg",
+      "default_value": 45,
+      "min_value": 25,
+      "max_value": 90,
+      "step_size": 1,
+      "editable": true,
+      "calculation_rule": "",
+      "validation_rule": "25 <= student_mass <= 90",
+      "observation_type": "ওজন মাপার যন্ত্রের পাঠ",
+      "note_bn": "শিক্ষার্থী নিজের ভর ওজন মাপার যন্ত্রে মেপে নিজেই লিখবে। বাংলাদেশি শিক্ষার্থীদের গড় ভরের কোনো যাচাইকৃত উৎস পাওয়া যায়নি, তাই 45 kg শুধু ফাঁকা ঘর এড়ানোর প্রদর্শনী মান।"
+    },
+    {
+      "parameter_id": "PHY_CH04_L01_P02",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "step_count",
+      "display_name_bn": "সিঁড়ির সংখ্যা",
+      "role": "independent",
+      "unit": "",
+      "default_value": 20,
+      "min_value": 5,
+      "max_value": 60,
+      "step_size": 1,
+      "editable": true,
+      "calculation_rule": "",
+      "validation_rule": "পূর্ণসংখ্যা",
+      "observation_type": "গুনে বের করা",
+      "note_bn": ""
+    },
+    {
+      "parameter_id": "PHY_CH04_L01_P03",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "step_height",
+      "display_name_bn": "একটি সিঁড়ির উচ্চতা",
+      "role": "measured",
+      "unit": "m",
+      "default_value": 0.15,
+      "min_value": 0.1,
+      "max_value": 0.25,
+      "step_size": 0.01,
+      "editable": true,
+      "calculation_rule": "",
+      "validation_rule": "0.10 <= step_height <= 0.25",
+      "observation_type": "মিটার স্কেলের পাঠ",
+      "note_bn": "প্রতিটি সিঁড়ির উচ্চতা রুলার দিয়ে মেপে লিখতে হবে। বাংলাদেশ জাতীয় ইমারত নির্মাণ বিধিমালা (BNBC) থেকে কোনো আদর্শ মান যাচাই করা যায়নি, তাই 0.15 m শুধু প্রদর্শনী মান।"
+    },
+    {
+      "parameter_id": "PHY_CH04_L01_P04",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "height",
+      "display_name_bn": "মোট উচ্চতা h",
+      "role": "dependent",
+      "unit": "m",
+      "default_value": 3.0,
+      "min_value": 0.5,
+      "max_value": 15,
+      "step_size": null,
+      "editable": false,
+      "calculation_rule": "step_count*step_height",
+      "validation_rule": "",
+      "observation_type": "হিসাব: সিঁড়ির সংখ্যা × উচ্চতা",
+      "note_bn": ""
+    },
+    {
+      "parameter_id": "PHY_CH04_L01_P05",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "g",
+      "display_name_bn": "অভিকর্ষজ ত্বরণ",
+      "role": "constant",
+      "unit": "m/s²",
+      "default_value": 9.8,
+      "min_value": 9.8,
+      "max_value": 9.8,
+      "step_size": null,
+      "editable": false,
+      "calculation_rule": "",
+      "validation_rule": "",
+      "observation_type": "",
+      "note_bn": ""
+    },
+    {
+      "parameter_id": "PHY_CH04_L01_P06",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "climb_time",
+      "display_name_bn": "ছাদে ওঠার সময় t",
+      "role": "measured",
+      "unit": "s",
+      "default_value": 12,
+      "min_value": 3,
+      "max_value": 60,
+      "step_size": 0.01,
+      "editable": true,
+      "calculation_rule": "",
+      "validation_rule": "climb_time > 0",
+      "observation_type": "থামা ঘড়ির পাঠ",
+      "note_bn": ""
+    },
+    {
+      "parameter_id": "PHY_CH04_L01_P07",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "power",
+      "display_name_bn": "ক্ষমতা P",
+      "role": "dependent",
+      "unit": "W",
+      "default_value": 110.25,
+      "min_value": null,
+      "max_value": null,
+      "step_size": null,
+      "editable": false,
+      "calculation_rule": "student_mass*g*height/climb_time",
+      "validation_rule": "power > 0",
+      "observation_type": "শিক্ষার্থী নিজে হিসাব করবে",
+      "note_bn": "অ্যাপ এটি শুধু শিক্ষার্থীর উত্তর যাচাইয়ে ব্যবহার করবে, নিজে দেখাবে না।"
+    },
+    {
+      "parameter_id": "PHY_CH04_L01_P08",
+      "experiment_id": "PHY_CH04_L01",
+      "parameter_name": "average_power",
+      "display_name_bn": "গড় ক্ষমতা",
+      "role": "dependent",
+      "unit": "W",
+      "default_value": null,
+      "min_value": null,
+      "max_value": null,
+      "step_size": null,
+      "editable": false,
+      "calculation_rule": "",
+      "validation_rule": "",
+      "observation_type": "সবার ক্ষমতার গড়",
+      "note_bn": "শ্রেণির সব শিক্ষার্থীর ক্ষমতার যোগফল / সংখ্যা।"
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+[
+  {
+    "misconception_id": "PHY_CH01_M001",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C007",
+    "misconception_name_bn": "একক ও মাত্রা একই জিনিস",
+    "incorrect_belief_bn": "কোনো রাশির একক আর মাত্রা একই কথা; বেগের মাত্রা m/s।",
+    "incorrect_reasoning_bn": "দুটোই রাশির 'ধরন' বোঝায় বলে শিক্ষার্থী দুটোকে গুলিয়ে ফেলে।",
+    "correct_understanding_bn": "একক হলো মাপার জন্য বেছে নেওয়া পরিমাণ (m/s, km/h)। মাত্রা বলে রাশিটি কোন মৌলিক রাশির কোন সূচকে গঠিত — বেগের মাত্রা LT⁻¹, একক যেটাই হোক।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q015"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "answer gives a unit (m/s, N) where a dimension (LT⁻¹, MLT⁻²) is asked, or vice versa",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "m/s আর km/h — দুটো কি আলাদা একক? এদের মাত্রা কি আলাদা?",
+    "remediation_bn": "বেগ m/s বা km/h যেকোনো এককে লেখা যায়, কিন্তু দুটোতেই দৈর্ঘ্যকে সময় দিয়ে ভাগ — তাই মাত্রা সবসময় [L]/[T] = LT⁻¹। মাত্রা লেখা হয় তৃতীয় বন্ধনীর ভেতর।",
+    "related_formula_ids": [],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "",
+    "difficulty_level": "intermediate",
+    "book_page": 18,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M002",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C012",
+    "misconception_name_bn": "ভর ও ওজন একই রাশি",
+    "incorrect_belief_bn": "ভর আর ওজন একই; দুটোই কেজিতে মাপা হয়।",
+    "incorrect_reasoning_bn": "বাজারে 'এক কেজি ওজন' বলা হয়, আর পাল্লায় কেজির বাটখারা দিয়ে মাপা হয় — তাই দৈনন্দিন কথায় দুটো এক হয়ে যায়।",
+    "correct_understanding_bn": "ভর হলো বস্তুতে পদার্থের পরিমাণ (একক kg), সব জায়গায় একই থাকে। ওজন হলো বস্তুর ওপর পৃথিবীর আকর্ষণ বল (একক নিউটন, N); জায়গা বদলালে বদলাতে পারে।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q016"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "weight given in kg, or mass said to change on the moon",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "চাঁদে গেলে তোমার শরীরের পদার্থ কি কমে যাবে? তাহলে কোনটা বদলায়?",
+    "remediation_bn": "পৃথিবীতে 50 kg ভরের মানুষের ওজন প্রায় 50 × 9.8 = 490 N। চাঁদে ভর 50 kg-ই থাকবে, কিন্তু আকর্ষণ কম বলে ওজন কমে যাবে। কেজি ভরের একক, নিউটন ওজনের (বলের) একক।",
+    "related_formula_ids": [],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "Partial evidence: Khandagale & Chavan (2017), Aayushi Int. Interdisciplinary Research J. 4(11), ERIC ED593127 — abstract-only (Class IX students in India thought gravity acts only on heavy objects); Hestenes, Wells & Swackhamer (1992), Force Concept Inventory, The Physics Teacher 30 — read-directly (gravity items G1–G5). Mass–weight wording from Bangla bazaar usage is our inference, not from a source.",
+    "difficulty_level": "basic",
+    "book_page": 23,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M003",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C010",
+    "misconception_name_bn": "সমপাতন সংখ্যা সরাসরি যোগ করা",
+    "incorrect_belief_bn": "স্লাইড ক্যালিপার্সের পাঠ = প্রধান স্কেল পাঠ + ভার্নিয়ার সমপাতন (যেমন 24 mm + 7 = 31 mm)।",
+    "incorrect_reasoning_bn": "ভার্নিয়ারের দাগের সংখ্যাকেই শিক্ষার্থী মিলিমিটার ধরে নেয়; V-কে VC দিয়ে গুণ করার ধাপ ভুলে যায়।",
+    "correct_understanding_bn": "সমপাতন V শুধু দাগের ক্রমিক সংখ্যা। একে ভার্নিয়ার ধ্রুবক দিয়ে গুণ করলে তবে দৈর্ঘ্য পাওয়া যায়: পাঠ = M + (V × VC)।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q004",
+      "PHY_CH01_Q022",
+      "PHY_CH01_Q023"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH005"
+    ],
+    "incorrect_answer_pattern": "reading == M + V (V not multiplied by VC)",
+    "error_category": "incorrect_substitution",
+    "hint_bn": "সমপাতন 7 মানে কি 7 mm, নাকি 7 নম্বর দাগ?",
+    "remediation_bn": "প্রতিটি ভার্নিয়ার দাগ প্রধান স্কেলের দাগ থেকে VC পরিমাণ সরে থাকে। তাই 7 নম্বর দাগ মিললে বাড়তি দৈর্ঘ্য 7 × VC = 7 × 0.1 mm = 0.7 mm, 7 mm নয়।",
+    "related_formula_ids": [
+      "PHY_CH01_F002"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "",
+    "difficulty_level": "basic",
+    "book_page": 21,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M004",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C009",
+    "misconception_name_bn": "ভার্নিয়ার ধ্রুবক গুণ করে বের করা",
+    "incorrect_belief_bn": "ভার্নিয়ার ধ্রুবক = প্রধান স্কেলের এক ঘর × ভার্নিয়ারের ভাগসংখ্যা (1 mm × 10 = 10 mm)।",
+    "incorrect_reasoning_bn": "সূত্রে S আর n দুটোই আছে মনে থাকে, কিন্তু ভাগ না গুণ — তা মনে থাকে না।",
+    "correct_understanding_bn": "ভার্নিয়ার ধ্রুবক হলো প্রধান স্কেলের এক ঘর আর ভার্নিয়ারের এক ঘরের পার্থক্য: VC = S/n। এটি সবসময় প্রধান স্কেলের এক ঘরের চেয়ে ছোট।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q010",
+      "PHY_CH01_Q011",
+      "PHY_CH01_Q013"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH004"
+    ],
+    "incorrect_answer_pattern": "VC == S*n, or VC larger than S",
+    "error_category": "incorrect_formula_selection",
+    "hint_bn": "ভার্নিয়ার স্কেল কি আমাদের প্রধান স্কেলের চেয়ে বেশি সূক্ষ্মভাবে মাপতে সাহায্য করে, নাকি কম?",
+    "remediation_bn": "ভার্নিয়ার লাগানোর উদ্দেশ্যই হলো 1 mm-এর চেয়ে ছোট অংশ মাপা। তাই VC অবশ্যই 1 mm-এর চেয়ে ছোট হবে — 1 mm/10 = 0.1 mm। যদি উত্তর 10 mm আসে, তাহলে বুঝবে গুণ করে ফেলেছ।",
+    "related_formula_ids": [
+      "PHY_CH01_F001"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "",
+    "difficulty_level": "basic",
+    "book_page": 21,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M005",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C011",
+    "misconception_name_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক আর পিচ একই",
+    "incorrect_belief_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক মানে পিচ (1 mm)।",
+    "incorrect_reasoning_bn": "পিচ আর ন্যূনাঙ্ক দুটোই 'একবার ঘোরালে কতটা সরে' — এমন মনে হয়, তাই আলাদা করে না।",
+    "correct_understanding_bn": "পিচ হলো পুরো একবার ঘোরালে স্কেল কতটা সরে। বৃত্তাকার স্কেলের এক ঘর ঘোরালে সরে পিচের 1/N অংশ — এটাই ন্যূনাঙ্ক: LC = P/N = 1 mm/100 = 0.01 mm।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q025"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH007"
+    ],
+    "incorrect_answer_pattern": "LC == pitch, or LC == pitch*N",
+    "error_category": "incorrect_formula_selection",
+    "hint_bn": "পুরো একবার না ঘুরিয়ে মাত্র এক ঘর ঘোরালে স্ক্রু কতটা এগোবে?",
+    "remediation_bn": "একবার পুরো ঘোরালে 1 mm। বৃত্তাকার স্কেলে 100 ঘর, তাই এক ঘরে 1/100 mm = 0.01 mm। এই সবচেয়ে ছোট মাপটাই ন্যূনাঙ্ক।",
+    "related_formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "",
+    "difficulty_level": "intermediate",
+    "book_page": 22,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M006",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C006",
+    "misconception_name_bn": "বর্গ ও ঘন এককে উপসর্গের ভুল রূপান্তর",
+    "incorrect_belief_bn": "1 cm = 10⁻² m, তাই 1 cm² = 10⁻² m² এবং 1 cm³ = 10⁻² m³।",
+    "incorrect_reasoning_bn": "উপসর্গের গুণিতকটি শুধু একবার বসায়; বর্গ বা ঘনের সূচক উপসর্গের ওপরও খাটে, তা ভুলে যায়।",
+    "correct_understanding_bn": "উপসর্গসহ পুরো একককে বর্গ বা ঘন করতে হয়: 1 cm² = (10⁻² m)² = 10⁻⁴ m²; 1 cm³ = (10⁻² m)³ = 10⁻⁶ m³। সাধারণ দৈর্ঘ্যে 1 mm = 10⁻³ m।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q026"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH009"
+    ],
+    "incorrect_answer_pattern": "area/volume converted with factor 10⁻² instead of 10⁻⁴ / 10⁻⁶",
+    "error_category": "incorrect_unit_conversion",
+    "hint_bn": "1 cm × 1 cm একটি ছোট বর্গ আঁকো। এর প্রতিটি বাহু কত মিটার? তাহলে ক্ষেত্রফল কত m²?",
+    "remediation_bn": "1 cm² মানে 1 cm × 1 cm = 0.01 m × 0.01 m = 0.0001 m² = 10⁻⁴ m²। দৈর্ঘ্যের রূপান্তর একবার নয়, প্রতিটি মাত্রার জন্য একবার করে খাটাতে হয়।",
+    "related_formula_ids": [],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "",
+    "difficulty_level": "intermediate",
+    "book_page": 18,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M007",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C013",
+    "misconception_name_bn": "সাবধানে একবার মাপলেই কোনো ত্রুটি থাকে না",
+    "incorrect_belief_bn": "যত্ন নিয়ে মাপলে পরিমাপ পুরোপুরি নির্ভুল হয়; একবার মাপাই যথেষ্ট, ত্রুটি মানে কারো ভুল।",
+    "incorrect_reasoning_bn": "'ত্রুটি' শব্দটি নেতিবাচক, তাই শিক্ষার্থী ভাবে ত্রুটি হয় শুধু অবহেলায়।",
+    "correct_understanding_bn": "যন্ত্র কখনো পুরোপুরি নির্ভুল নয় — প্রতিটি মাপে কিছু অনিশ্চয়তা থাকে (যেমন 4.0 ± 0.5 cm)। কয়েকবার মেপে গড় নিলে আর ফলাফলের সাথে ত্রুটি লিখলে ফলাফলের বিশ্বাসযোগ্যতা বাড়ে।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q014"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH006"
+    ],
+    "incorrect_answer_pattern": "single reading reported as exact; no ± value; different readings called 'wrong'",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "একই রুলার দিয়ে তিনজন একই পেনসিল মাপলে কি ঠিক একই সংখ্যা পাবে?",
+    "remediation_bn": "বইয়ের ১.৭ অংশ বলে: যন্ত্রের দাগ যত সূক্ষ্মই হোক, তার চেয়ে ছোট অংশে অনিশ্চয়তা থাকবেই। তাই ফলাফল লেখো 'মান ± চূড়ান্ত ত্রুটি', আর কয়েকবার মেপে গড় নাও।",
+    "related_formula_ids": [],
+    "evidence_source": "education_research",
+    "evidence_tier": "B",
+    "evidence_ref": "Volkwyn, Allie, Buffler & Lubben (2008), PRST-PER 4, 010108, doi:10.1103/PhysRevSTPER.4.010108 — abstract-only — university students treated single readings as exact ('point' reasoning); our use for Class 9–10 is an extension.",
+    "difficulty_level": "basic",
+    "book_page": 26,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M008",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C014",
+    "misconception_name_bn": "ক্ষেত্রফল বা আয়তনের আপেক্ষিক ত্রুটি দৈর্ঘ্যের সমান",
+    "incorrect_belief_bn": "দৈর্ঘ্য মাপে 10% ত্রুটি হলে ক্ষেত্রফলেও 10% ত্রুটি হবে।",
+    "incorrect_reasoning_bn": "শিক্ষার্থী ভাবে ত্রুটি যেমন আছে তেমনই উত্তরে চলে আসে; গুণ করলে ত্রুটিও যে বাড়ে, তা খেয়াল করে না।",
+    "correct_understanding_bn": "দৈর্ঘ্যগুলো গুণ করলে তাদের ত্রুটিও মিলে বড় হয়। বর্গের দৈর্ঘ্যে 10% ত্রুটি হলে ক্ষেত্রফলে প্রায় 21% (প্রায় দ্বিগুণ)। প্রতিটি বাহুর আপেক্ষিক ত্রুটি সমান হলে আয়তনে প্রায় তিন গুণ হয়; বাহুগুলোর ত্রুটি আলাদা হলে প্রতিটির আপেক্ষিক ত্রুটি যোগ করতে হয়।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q017",
+      "PHY_CH01_Q020",
+      "PHY_CH01_Q021",
+      "PHY_CH01_Q024"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH011"
+    ],
+    "incorrect_answer_pattern": "area relative error == length relative error",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "বাহু সবচেয়ে বেশি কত হতে পারে? সেই বাহু দিয়ে ক্ষেত্রফল কত হয়?",
+    "remediation_bn": "10 cm বাহু 10% ত্রুটিতে 9 থেকে 11 cm হতে পারে। ক্ষেত্রফল তখন 81 থেকে 121 cm² — 100 cm² থেকে সর্বোচ্চ 21 cm² দূরে, অর্থাৎ 21%। তাই ক্ষেত্রফলের ত্রুটি আলাদা করে হিসাব করতে হয়।",
+    "related_formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005",
+      "PHY_CH01_F006"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "Worked pattern from the textbook's own example (p. ২৭–২৮).",
+    "difficulty_level": "intermediate",
+    "book_page": 27,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M009",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C011",
+    "misconception_name_bn": "বৃত্তাকার স্কেলের দাগ সরাসরি মিলিমিটার ধরা",
+    "incorrect_belief_bn": "স্ক্রু-গেইজের পাঠ = রৈখিক স্কেল পাঠ + বৃত্তাকার স্কেলের দাগ সংখ্যা (যেমন 3 mm + 42 = 45 mm)।",
+    "incorrect_reasoning_bn": "বৃত্তাকার স্কেলের দাগের সংখ্যাটাকেই শিক্ষার্থী মিলিমিটার ধরে নেয়; ন্যূনাঙ্ক দিয়ে গুণ করার ধাপ বাদ পড়ে।",
+    "correct_understanding_bn": "বৃত্তাকার স্কেলের সংখ্যা শুধু দাগের ক্রমিক সংখ্যা। প্রতি ঘরে স্ক্রু এগোয় মাত্র ন্যূনাঙ্কের সমান (যেমন 0.01 mm), তাই পাঠ = রৈখিক স্কেল পাঠ + (বৃত্তাকার স্কেল পাঠ × ন্যূনাঙ্ক)।",
+    "trigger_question_ids": [],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH008"
+    ],
+    "incorrect_answer_pattern": "answer == linear reading + circular division count (least count not applied)",
+    "error_category": "incorrect_substitution",
+    "hint_bn": "বৃত্তাকার স্কেল এক ঘর ঘুরলে স্ক্রু কত mm এগোয়?",
+    "remediation_bn": "আগে এক ঘরের মান লেখো (ন্যূনাঙ্ক), তারপর কত ঘর ঘুরেছে তা দিয়ে গুণ করো, সবশেষে রৈখিক স্কেলের পাঠের সাথে যোগ করো।",
+    "related_formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "No research source opened; teaching-judgement item based on the book's treatment of the topic.",
+    "difficulty_level": "basic",
+    "book_page": 22,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH01_M010",
+    "chapter_id": "PHY_CH01",
+    "concept_id": "PHY_CH01_C006",
+    "misconception_name_bn": "একক বদলের সময় গুণ আর ভাগ উল্টে ফেলা",
+    "incorrect_belief_bn": "ছোট একক থেকে বড় এককে যেতে গুণ করতে হয়, কারণ একক বড় হলে সংখ্যাও বড় হবে (যেমন 6150 m = 6150000 km)।",
+    "incorrect_reasoning_bn": "'বড় একক' কথাটা শুনে শিক্ষার্থী ভাবে সংখ্যাও বড় হবে; একই দৈর্ঘ্যে বড় একক যে কমবার বসে, তা খেয়াল করে না।",
+    "correct_understanding_bn": "দৈর্ঘ্য একই থাকে, শুধু একক বদলায়। একক যত বড়, সংখ্যা তত ছোট। m থেকে km এ যেতে 1000 দিয়ে ভাগ, আর km থেকে m এ যেতে 1000 দিয়ে গুণ করতে হয়। একইভাবে mm থেকে m এ যেতে 1000 দিয়ে ভাগ।",
+    "trigger_question_ids": [
+      "PHY_CH01_Q026"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH01_CH002",
+      "PHY_CH01_CH009"
+    ],
+    "incorrect_answer_pattern": "value off by x10^6 (multiplied by 1000 instead of divided, or the reverse)",
+    "error_category": "incorrect_unit_conversion",
+    "hint_bn": "একই রাস্তা মাপতে কোনটা বেশিবার বসাতে হবে — 1 m এর কাঠি, নাকি 1 km এর ফিতা?",
+    "remediation_bn": "উত্তর লেখার আগে মিলিয়ে দেখো: বড় এককে সংখ্যা ছোট হয়েছে তো? না হলে গুণ-ভাগ উল্টে গেছে।",
+    "related_formula_ids": [
+      "PHY_CH01_F007"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "No research source opened; teaching-judgement item based on the book's treatment of the topic.",
+    "difficulty_level": "basic",
+    "book_page": 18,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M001",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C012",
+    "misconception_name_bn": "দূরত্ব ও সরণকে একই ভাবা",
+    "incorrect_belief_bn": "দূরত্ব আর সরণ একই জিনিস; সবসময় এদের মান সমান।",
+    "incorrect_reasoning_bn": "দৈনন্দিন কথায় দুটো শব্দই 'কতদূর গেলাম' বোঝায়, আর সোজা পথে দুটোর মান আসলেই সমান হয়।",
+    "correct_understanding_bn": "দূরত্ব হলো চলার পুরো পথের দৈর্ঘ্য (স্কেলার)। সরণ হলো শুরু থেকে শেষ অবস্থান পর্যন্ত সরলরেখার দৈর্ঘ্য ও দিক (ভেক্টর)। আঁকাবাঁকা পথে সরণ দূরত্বের চেয়ে কম, ফিরে এলে সরণ শূন্য।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q027",
+      "PHY_CH02_Q028"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH02_CH007",
+      "PHY_CH02_CH008"
+    ],
+    "incorrect_answer_pattern": "সরণ বা গড় বেগ চাওয়া হলে মোট অতিক্রান্ত পথ (দূরত্ব) ব্যবহার করা; ফিরে আসার পরও সরণ শূন্য না বলা",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "শুরু আর শেষ বিন্দুর মাঝে একটা সোজা তীর আঁকো — তীরটা কত লম্বা?",
+    "remediation_bn": "চিত্র ২.০৪ এর আঁকাবাঁকা রাস্তা দেখো: পথ 4 km হলেও A থেকে B এর সোজা তীর মাত্র 3 km। বাড়ি থেকে স্কুলে গিয়ে আবার বাড়ি ফিরলে পথ দ্বিগুণ হয়, কিন্তু শেষ অবস্থান শুরুর জায়গাতেই — সরণ শূন্য।",
+    "related_formula_ids": [
+      "PHY_CH02_F003",
+      "PHY_CH02_F004"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "কোনো খোলা গবেষণাপত্রে সরাসরি পাওয়া যায়নি; সম্পর্কিত: FCI K3 'nonvectorial velocity composition' — Hestenes, Wells & Swackhamer (1992) Force Concept Inventory, The Physics Teacher 30 — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly)। নিম্ন-প্রমাণ হিসেবে চিহ্নিত।",
+    "difficulty_level": "basic",
+    "book_page": 39,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M002",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C016",
+    "misconception_name_bn": "সমদ্রুতি মানেই সমবেগ ভাবা",
+    "incorrect_belief_bn": "বাঁকা পথেও দ্রুতি না বদলালে বেগও বদলায় না।",
+    "incorrect_reasoning_bn": "বেগকে শুধু 'কত জোরে' হিসেবে দেখা হয়; দিকের কথা মনে থাকে না।",
+    "correct_understanding_bn": "বেগ ভেক্টর — মান অথবা দিক যেকোনো একটি বদলালেই বেগ বদলায়। বৃত্তাকার পথে সমদ্রুতিতে ঘুরলে প্রতি মুহূর্তে দিক বদলায়, তাই বেগ বদলায় এবং ত্বরণ থাকে।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q024",
+      "PHY_CH02_Q011"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "বৃত্তাকার/বাঁকা পথে সমদ্রুতির বস্তুকে 'সমবেগ' বা 'ত্বরণ শূন্য' বলা",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "পাথরটা এক মুহূর্তে উত্তরে, পরের মুহূর্তে পূর্বে যাচ্ছে — দিক কি একই আছে?",
+    "remediation_bn": "সুতায় বাঁধা পাথর মাথার ওপর ঘোরাও (চিত্র ২.০৫)। দ্রুতি একই, কিন্তু দিক প্রতিনিয়ত বদলাচ্ছে। হঠাৎ ছেড়ে দিলে পাথর সোজা ছুটে যায় — এটাই প্রমাণ যে ঘোরার সময় তার বেগের দিক বদলাচ্ছিল।",
+    "related_formula_ids": [
+      "PHY_CH02_F002"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "FCI K3 — Hestenes, Wells & Swackhamer (1992) Force Concept Inventory, The Physics Teacher 30 — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly); 'speed and motion are same' — Khandagale & Chavan (2017) ERIC ED593127, India Class IX (abstract-only)",
+    "difficulty_level": "intermediate",
+    "book_page": 42,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M003",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C017",
+    "misconception_name_bn": "বেগ শূন্য হলে ত্বরণও শূন্য ভাবা",
+    "incorrect_belief_bn": "খাড়া উপরে ছোড়া বল সর্বোচ্চ বিন্দুতে থেমে যায়, তাই সেখানে ত্বরণও শূন্য।",
+    "incorrect_reasoning_bn": "বেগ আর ত্বরণকে আলাদা করা হয় না — 'থেমে আছে' মানেই কিছুই বদলাচ্ছে না ভাবা হয়।",
+    "correct_understanding_bn": "ত্বরণ হলো বেগের পরিবর্তনের হার, বেগের মান নয়। সর্বোচ্চ বিন্দুতে বেগ এক মুহূর্তের জন্য শূন্য, কিন্তু তখনও g = 9.8 m/s² নিচের দিকে কাজ করছে — তাই বলটি আবার নামতে শুরু করে।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q025"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH02_CH015"
+    ],
+    "incorrect_answer_pattern": "সর্বোচ্চ বিন্দুতে a = 0 বলা",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "সর্বোচ্চ বিন্দুর ঠিক এক মুহূর্ত পরে বলটির বেগ কোন দিকে থাকে?",
+    "remediation_bn": "ত্বরণ শূন্য হলে বেগ বদলাত না — বল চিরকাল সর্বোচ্চ বিন্দুতে ঝুলে থাকত। কিন্তু বল ফিরে আসে, মানে বেগ বদলাচ্ছে, মানে ত্বরণ আছে।",
+    "related_formula_ids": [
+      "PHY_CH02_F011",
+      "PHY_CH02_F014"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "FCI K2 'velocity-acceleration undiscriminated' — Hestenes, Wells & Swackhamer (1992) Force Concept Inventory, The Physics Teacher 30 — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly); Trowbridge & McDermott (1981) AJP 49(3) 242–253, DOI 10.1119/1.12525 (abstract-only)",
+    "difficulty_level": "intermediate",
+    "book_page": 45,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M004",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C017",
+    "misconception_name_bn": "দ্রুত চলা মানেই বেশি ত্বরণ ভাবা",
+    "incorrect_belief_bn": "যে গাড়ি বেশি জোরে চলছে তার ত্বরণও বেশি।",
+    "incorrect_reasoning_bn": "'দ্রুত' আর 'দ্রুত বাড়ছে' — এই দুটো ধারণা মিশে যায়।",
+    "correct_understanding_bn": "ত্বরণ নির্ভর করে বেগ কত তাড়াতাড়ি বদলাচ্ছে তার ওপর। 100 km/h সমবেগে চলা মেট্রোর ত্বরণ শূন্য; স্টেশন ছেড়ে ধীরে চলতে শুরু করা ট্রেনের ত্বরণ আছে।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q008"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH02_CH005"
+    ],
+    "incorrect_answer_pattern": "উচ্চ বেগকে উচ্চ ত্বরণ ধরা; সমবেগে চলা বস্তুর ত্বরণ শূন্য নয় বলা",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "গাড়ির স্পিডোমিটারের কাঁটা যদি না নড়ে, তাহলে বেগ কি বদলাচ্ছে?",
+    "remediation_bn": "a = (v − u)/t সূত্রে দেখো: v আর u সমান হলে, যত বড়ই হোক, a = 0।",
+    "related_formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "FCI K2 — Hestenes, Wells & Swackhamer (1992) Force Concept Inventory, The Physics Teacher 30 — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly)",
+    "difficulty_level": "basic",
+    "book_page": 43,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M005",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C020",
+    "misconception_name_bn": "ভারী বস্তু আগে মাটিতে পড়ে ভাবা",
+    "incorrect_belief_bn": "একই উচ্চতা থেকে ছাড়লে ভারী বস্তু হালকা বস্তুর আগে মাটিতে পৌঁছায়।",
+    "incorrect_reasoning_bn": "কাগজ আর পাথর একসাথে ফেললে পাথর আগে পড়তে দেখা যায়; বাতাসের বাধার কথা বিবেচনা করা হয় না।",
+    "correct_understanding_bn": "বাতাসের বাধা না থাকলে সব বস্তু একই ত্বরণ g নিয়ে পড়ে, ভর যাই হোক (গ্যালিলিওর প্রথম সূত্র)। কাগজ দেরিতে পড়ে বাতাসের বাধার জন্য; দলা পাকালে প্রায় একসাথে পড়ে।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q015",
+      "PHY_CH02_Q003"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "ভর দ্বিগুণ হলে পড়ার সময় অর্ধেক বা বেগ দ্বিগুণ ধরা",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "h = ½gt² সূত্রে কি কোথাও ভর m আছে?",
+    "remediation_bn": "একটা কাগজ সমান ভাঁজে রেখে আর একটা দলা পাকিয়ে একসাথে ছেড়ে দাও। দুটোর ভর এক, তবু সময় আলাদা — তাহলে পার্থক্যের কারণ ভর নয়, বাতাস।",
+    "related_formula_ids": [
+      "PHY_CH02_F012"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "FCI G3 'heavier objects fall faster' — Hestenes, Wells & Swackhamer (1992) Force Concept Inventory, The Physics Teacher 30 — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly)",
+    "difficulty_level": "basic",
+    "book_page": 49,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M006",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C017",
+    "misconception_name_bn": "লেখচিত্রকে ছবি ভাবা / ঢাল ও উচ্চতা গুলিয়ে ফেলা",
+    "incorrect_belief_bn": "লেখচিত্রের রেখা যত উঁচুতে, বস্তু তত দ্রুত; অথবা লেখচিত্রটা পথের ছবি।",
+    "incorrect_reasoning_bn": "লেখচিত্রের অক্ষে কী রাশি আছে না দেখে আকৃতি দেখেই সিদ্ধান্ত নেওয়া।",
+    "correct_understanding_bn": "দূরত্ব-সময় লেখচিত্রে বেগ হলো ঢাল (কত খাড়া), উচ্চতা নয়। বেগ-সময় লেখচিত্রে ঢাল হলো ত্বরণ। মূলবিন্দু দিয়ে না যাওয়া রেখার ঢাল = (v₂ − v₁)/(t₂ − t₁)।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q005",
+      "PHY_CH02_Q023",
+      "PHY_CH02_Q013"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "v–t লেখচিত্রে একটি বিন্দুর v/t কে ত্বরণ ধরা (যেমন (0,4)→(2,10) রেখায় a = 10/2 = 5 লেখা, সঠিক 3 m/s²)",
+    "error_category": "incorrect_question_interpretation",
+    "hint_bn": "আগে অক্ষ দুটোর নাম পড়ো। তারপর জিজ্ঞেস করো: আমি উচ্চতা দেখছি, নাকি খাড়াভাব?",
+    "remediation_bn": "চিত্র ২.০৯ দেখো: দূরত্ব-সময় বক্ররেখা খাড়া হচ্ছে, তাই বেগ বাড়ছে; বেগ-সময় রেখা সোজা, তাই ত্বরণ স্থির 2 m/s²।",
+    "related_formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "Beichner (1994) Testing student interpretation of kinematics graphs, AJP 62(8) 750 — http://umdberg.pbworks.com/f/Beichner+(1994).pdf (read-directly, pp.1–6) — প্রায় 1/4 শিক্ষার্থী নির্দিষ্ট প্রশ্নে ঢাল/উচ্চতা গুলিয়ে ফেলে (895 জন হাইস্কুল ও কলেজ শিক্ষার্থী)",
+    "difficulty_level": "intermediate",
+    "book_page": 52,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M007",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C013",
+    "misconception_name_bn": "km/h কে m/s এ না বদলানো",
+    "incorrect_belief_bn": "km/h এর মান সরাসরি m ও s এর সূত্রে বসানো যায়।",
+    "incorrect_reasoning_bn": "সংখ্যাটা চোখে পড়ে, এককটা নয়; একক বদলালে সংখ্যাও বদলায় সেটা মনে থাকে না।",
+    "correct_understanding_bn": "সূত্রে সব রাশি একই একক পদ্ধতিতে (SI) বসাতে হয়। km/h কে m/s করতে 1000/3600 দিয়ে গুণ করো, অর্থাৎ 3.6 দিয়ে ভাগ করো। যেমন 72 km/h = 20 m/s।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q018",
+      "PHY_CH02_Q019",
+      "PHY_CH02_Q021",
+      "PHY_CH02_Q026"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH02_CH004",
+      "PHY_CH02_CH011"
+    ],
+    "incorrect_answer_pattern": "উত্তর সঠিক মানের 3.6 গুণ বা 1/3.6 গুণ; অথবা মিনিটকে সেকেন্ডে না বদলানোয় 60 গুণ পার্থক্য",
+    "error_category": "incorrect_unit_conversion",
+    "hint_bn": "বেগের একক কী আর সময়ের একক কী — দুটো কি একই পদ্ধতিতে?",
+    "remediation_bn": "1 km = 1000 m আর 1 hour = 3600 s। তাই 1 km/h = 1000/3600 m/s ≈ 0.278 m/s। আগে একক মেলাও, তারপর সূত্রে বসাও।",
+    "related_formula_ids": [
+      "PHY_CH02_F005",
+      "PHY_CH02_F001"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "একক-রূপান্তরের ভুল নিয়ে খোলা কোনো গবেষণা পাওয়া যায়নি (গবেষণা নোটের ঘাটতি); শিক্ষকের অভিজ্ঞতাভিত্তিক।",
+    "difficulty_level": "basic",
+    "book_page": 47,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M008",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C018",
+    "misconception_name_bn": "মন্দনের চিহ্ন গুলিয়ে ফেলা",
+    "incorrect_belief_bn": "v² = u² + 2as সূত্রে থামতে থাকা গাড়ির ত্বরণও ধনাত্মক বসাতে হয়; অথবা ঋণাত্মক ত্বরণ মানেই সবসময় গতি কমা।",
+    "incorrect_reasoning_bn": "বই কোথাও v² = u² + 2as আবার কোথাও v² = u² − 2as লিখেছে (a কে মান হিসেবে ধরে) — দুটো রীতি মিশে যায়।",
+    "correct_understanding_bn": "প্রথম গতির দিককে ধনাত্মক ধরলে, গতি কমার সময় a ঋণাত্মক হয় এবং সূত্র থাকে v² = u² + 2as। কেউ যদি a কে শুধু মন্দনের মান ধরে, তখন লেখে v² = u² − 2as — দুটোর উত্তর একই, শুধু একটি রীতি ধরে শেষ পর্যন্ত চলতে হবে। আর মনে রেখো, ঋণাত্মক a মানেই সবসময় গতি কমা নয়: বস্তু যদি ঋণাত্মক দিকে চলে, তখন ঋণাত্মক a তার দ্রুতি বাড়ায়; a আর বেগের চিহ্ন বিপরীত হলেই দ্রুতি কমে।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q019",
+      "PHY_CH02_Q020",
+      "PHY_CH02_Q026"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "থামার সমস্যায় a ধনাত্মক পাওয়া বা s ঋণাত্মক পাওয়া; দুই রীতি মিশিয়ে চিহ্ন দুবার উল্টানো",
+    "error_category": "incorrect_substitution",
+    "hint_bn": "শুরুতে লিখে নাও: কোন দিক ধনাত্মক? বেগ কমছে না বাড়ছে?",
+    "remediation_bn": "গাড়ি থামছে মানে v < u, তাই a = (v − u)/t ঋণাত্মক। উত্তর লিখতে পারো 'ত্বরণ −0.0894 m/s²' অথবা 'মন্দন 0.0894 m/s²' — দুটো একই কথা।",
+    "related_formula_ids": [
+      "PHY_CH02_F010",
+      "PHY_CH02_F005"
+    ],
+    "evidence_source": "textbook_error_induced",
+    "evidence_tier": "D",
+    "evidence_ref": "PHY_CH02_E02 (বইয়ে চিহ্ন-রীতি বদল, পৃষ্ঠা ৪৬ বনাম ৪৮/৫০); সম্পর্কিত গবেষণা Goldberg & Anderson (1989) কেবল শিরোনাম দেখা (search-summary)",
+    "difficulty_level": "intermediate",
+    "book_page": 48,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M009",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C003",
+    "misconception_name_bn": "স্থিতি ও গতিকে পরম ভাবা",
+    "incorrect_belief_bn": "কোনো বস্তু হয় সত্যিই স্থির, না হয় সত্যিই গতিশীল; কে দেখছে তার ওপর এটা নির্ভর করে না।",
+    "incorrect_reasoning_bn": "আমরা মাটিকে সবসময় স্থির ধরে কথা বলি, তাই প্রসঙ্গ বিন্দুর কথা আলাদা করে মনে আসে না।",
+    "correct_understanding_bn": "স্থিতি ও গতি সবসময় কোনো প্রসঙ্গ বিন্দুর সাপেক্ষে বলতে হয়। চলন্ত ট্রেনে পাশে বসা বন্ধু তোমার সাপেক্ষে স্থির, কিন্তু স্টেশনে দাঁড়ানো মানুষের সাপেক্ষে গতিশীল — দুজনের কথাই সত্যি। সব গতিই আপেক্ষিক।",
+    "trigger_question_ids": [
+      "PHY_CH02_Q007"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "says an object is simply at rest or moving without naming a reference point",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "ট্রেনে তোমার পাশে বসা বন্ধুর অবস্থান তোমার তুলনায় বদলাচ্ছে কি? আর স্টেশনের মানুষটার তুলনায়?",
+    "remediation_bn": "প্রতিবার 'স্থির' বা 'গতিশীল' বলার পরে 'কার সাপেক্ষে' কথাটা যোগ করার অভ্যাস করো।",
+    "related_formula_ids": [],
+    "evidence_source": "textbook_stated",
+    "evidence_tier": "C",
+    "evidence_ref": "NCTB Physics 9-10, Ch 2, p. 34-35: the train example and 'সব গতিই আপেক্ষিক'.",
+    "difficulty_level": "basic",
+    "book_page": 35,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH02_M010",
+    "chapter_id": "PHY_CH02",
+    "concept_id": "PHY_CH02_C015",
+    "misconception_name_bn": "গড় দ্রুতি মানে দুই দ্রুতির গড়",
+    "incorrect_belief_bn": "গড় দ্রুতি বের করতে দ্রুতিগুলো যোগ করে 2 দিয়ে ভাগ করলেই হয়।",
+    "incorrect_reasoning_bn": "গণিতের 'গড়' শব্দটা মনে পড়ে; কোন দ্রুতিতে কত সময় চলেছে, তা হিসাবে আসে না। সমত্বরণের (u + v)/2 সূত্রটাও সব জায়গায় খাটানো হয়।",
+    "correct_understanding_bn": "গড় দ্রুতি = মোট অতিক্রান্ত দূরত্ব ÷ মোট সময়। (u + v)/2 খাটে সমত্বরণে চলার সময়, সব যাত্রায় নয়। যেমন অর্ধেক পথ 20 km/h আর বাকি অর্ধেক 30 km/h এ গেলে গড় দ্রুতি 25 নয়, 24 km/h।",
+    "trigger_question_ids": [],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "answer == arithmetic mean of the two speeds",
+    "error_category": "incorrect_formula_selection",
+    "hint_bn": "মোট কত পথ গেলে আর মোট কত সময় লাগল — এই দুটো কি বের করেছ?",
+    "remediation_bn": "যাত্রাটা ভাগে ভাগে লেখো, প্রতি ভাগের দূরত্ব আর সময় আলাদা করে বের করো, তারপর মোট দূরত্বকে মোট সময় দিয়ে ভাগ করো।",
+    "related_formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "No research source opened; teaching-judgement item based on the book's treatment of the topic. Book: p. 41 defines average speed; p. 46 gives (u+v)/2 for uniform acceleration.",
+    "difficulty_level": "intermediate",
+    "book_page": 41,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M001",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C001",
+    "misconception_name_bn": "চলতে থাকার জন্য অবিরাম বল লাগে",
+    "incorrect_belief_bn": "কোনো বস্তু চলতে থাকলে তার ওপর সবসময় সামনের দিকে বল কাজ করছে; বল ফুরিয়ে গেলে বস্তু থেমে যায়।",
+    "incorrect_reasoning_bn": "রোজকার জীবনে ধাক্কা না দিলে ভ্যান বা সাইকেল থেমে যায়, তাই মনে হয় চলার জন্য বল জমা থাকে আর খরচ হয়।",
+    "correct_understanding_bn": "নিউটনের প্রথম সূত্র অনুযায়ী লব্ধি বল শূন্য হলে চলন্ত বস্তু সমবেগে চলতেই থাকে। চলন্ত জিনিস থামে ঘর্ষণ ও বাতাসের বাধার মতো বিপরীত বলের কারণে, 'বল ফুরিয়ে যাওয়ার' কারণে নয়।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q001",
+      "PHY_CH03_Q015"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH03_CH008"
+    ],
+    "incorrect_answer_pattern": "explains stopping as 'force used up' or draws a forward force on a moving object after the push ends",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "ভাবো তো, বরফের মতো একদম পিচ্ছিল মেঝেতে ধাক্কা দিয়ে ছেড়ে দিলে বস্তুটা কখন থামবে?",
+    "remediation_bn": "ঘর্ষণহীন তলে ধাক্কা দেওয়া বস্তু থামে না — এটাই প্রথম সূত্র। পাকা রাস্তায় সাইকেল থামে কারণ ঘর্ষণ ও বাতাস উল্টো দিকে বল দেয়। বলের কাজ হলো বেগ বদলানো, বেগ ধরে রাখা নয়।",
+    "related_formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "Hestenes, Wells & Swackhamer (1992), 'Force Concept Inventory', The Physics Teacher 30, Table II — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly): impetus I1–I5; Clement (1982), AJP 50(1) 66–71, DOI 10.1119/1.12989 (abstract-only); Khandagale & Chavan (2017), ERIC ED593127, India Class IX, N=140 — https://eric.ed.gov/?id=ED593127 (abstract-only)",
+    "difficulty_level": "basic",
+    "book_page": 64,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M002",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C010",
+    "misconception_name_bn": "বল বেগের সমানুপাতিক",
+    "incorrect_belief_bn": "বেশি বল মানে বেশি বেগ; সমবেগে চলতে থাকা গাড়ির ওপর লব্ধি বল লাগে।",
+    "incorrect_reasoning_bn": "জোরে প্যাডেল মারলে সাইকেল দ্রুত চলে, তাই বল আর বেগকে এক জিনিসের মতো মনে হয়।",
+    "correct_understanding_bn": "বল ত্বরণের সমানুপাতিক (F = ma), বেগের নয়। সমবেগে চলা গাড়ির লব্ধি বল শূন্য; ইঞ্জিনের টান শুধু ঘর্ষণকে কাটাকাটি করে। একটা স্থির লব্ধি বল বেগকে ক্রমাগত বাড়ায়।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q006",
+      "PHY_CH03_Q007",
+      "PHY_CH03_Q022"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH03_CH006",
+      "PHY_CH03_CH008"
+    ],
+    "incorrect_answer_pattern": "uses F = mv or says constant velocity needs non-zero net force",
+    "error_category": "incorrect_formula_selection",
+    "hint_bn": "লব্ধি বল দিয়ে কোন রাশিটা বের হয় — বেগ, না বেগের পরিবর্তনের হার?",
+    "remediation_bn": "F = ma মনে রাখো: বল দিলে বেগ বদলায়। সমান লব্ধি বল টানা দিলে বেগ প্রতি সেকেন্ডে একই পরিমাণ বাড়ে। গাড়ি সমবেগে চললে ইঞ্জিনের বল আর ঘর্ষণ সমান, লব্ধি শূন্য।",
+    "related_formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "Hestenes, Wells & Swackhamer (1992), 'Force Concept Inventory', The Physics Teacher 30, Table II — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly): AF4 velocity proportional to applied force, AF2, AF3",
+    "difficulty_level": "intermediate",
+    "book_page": 76,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M003",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C013",
+    "misconception_name_bn": "ভারী বা দ্রুত বস্তু বেশি বল দেয়",
+    "incorrect_belief_bn": "ট্রাক আর সিএনজির ধাক্কায় ট্রাক সিএনজিকে বেশি বল দেয়, সিএনজি ট্রাককে কম।",
+    "incorrect_reasoning_bn": "সংঘর্ষে ছোট গাড়িটার ক্ষতি বেশি দেখে মনে হয় বড় গাড়ির বলও বেশি — 'যে শক্তিশালী, তারই জয়'।",
+    "correct_understanding_bn": "নিউটনের তৃতীয় সূত্র: দুটি বস্তু একে অপরকে সমান ও বিপরীত বল দেয়, ভর বা বেগ যাই হোক। ছোট গাড়ির ক্ষতি বেশি কারণ একই বলে তার ভর কম বলে ত্বরণ (a = F/m) ও বেগের পরিবর্তন অনেক বেশি।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q019",
+      "PHY_CH03_Q027"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH03_CH003",
+      "PHY_CH03_CH007"
+    ],
+    "incorrect_answer_pattern": "chooses 'truck exerts more force' / 'bigger mass gives bigger force'",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "বল সমান হলে কার ত্বরণ বেশি হবে — 8000 kg এর ট্রাকের, না 600 kg এর সিএনজির?",
+    "remediation_bn": "বল দুজনের ওপর সমান, কিন্তু প্রভাব সমান নয়। F = ma থেকে a = F/m: ভর কম মানে ত্বরণ বেশি, ঝাঁকুনি বেশি, ক্ষতি বেশি। তাই সমান বল, অসমান ক্ষতি।",
+    "related_formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "Hestenes, Wells & Swackhamer (1992), 'Force Concept Inventory', The Physics Teacher 30, Table II — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly): AR1 greater mass implies greater force, AR2 most active agent produces greatest force",
+    "difficulty_level": "intermediate",
+    "book_page": 84,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M004",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C013",
+    "misconception_name_bn": "ক্রিয়া ও প্রতিক্রিয়া কাটাকাটি করে",
+    "incorrect_belief_bn": "ক্রিয়া ও প্রতিক্রিয়া সমান ও বিপরীত, তাই লব্ধি শূন্য — কোনো কিছু নড়তেই পারে না।",
+    "incorrect_reasoning_bn": "সমান ও বিপরীত দুটি বল এক বস্তুর ওপর থাকলে কাটাকাটি হয় — এই নিয়মটা তৃতীয় সূত্রের জোড়ার ওপর ভুলভাবে খাটানো হয়।",
+    "correct_understanding_bn": "ক্রিয়া ও প্রতিক্রিয়া সবসময় দুটি ভিন্ন বস্তুর ওপর কাজ করে, তাই এরা কখনো একে অপরকে কাটাকাটি করে না। প্রতিটি বস্তুর গতি ঠিক হয় শুধু তার নিজের ওপর ক্রিয়াশীল বলগুলো দিয়ে।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q030"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH03_CH007",
+      "PHY_CH03_CH016"
+    ],
+    "incorrect_answer_pattern": "says third-law pair forces cancel / net force zero so no motion",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "টাগবোট যে বলে জাহাজকে টানছে, আর জাহাজ যে বলে টাগবোটকে টানছে — এই দুটি বল কোন কোন বস্তুর ওপর কাজ করছে?",
+    "remediation_bn": "কাটাকাটি তখনই হয় যখন দুটি বল একই বস্তুর ওপর থাকে। তৃতীয় সূত্রের জোড়ার একটি বল থাকে A এর ওপর, অন্যটি B এর ওপর। তাই প্রত্যেকে নিজের বলে নিজের মতো ত্বরিত হয়।",
+    "related_formula_ids": [],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "Hestenes, Wells & Swackhamer (1992), 'Force Concept Inventory', The Physics Teacher 30, Table II — https://gwern.net/doc/science/physics/1992-hestenes.pdf (read-directly): confusing action–reaction pairs with superposition of forces on one object",
+    "difficulty_level": "intermediate",
+    "book_page": 85,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M005",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C002",
+    "misconception_name_bn": "জড়তা এক ধরনের বল",
+    "incorrect_belief_bn": "জড়তা হলো একটা বল যা চলন্ত বস্তুকে চালিয়ে নেয় বা স্থির বস্তুকে আটকে রাখে।",
+    "incorrect_reasoning_bn": "'জড়তার কারণে সামনে হুমড়ি খেয়ে পড়লাম' — এই কথায় জড়তাকে ধাক্কা দেওয়া কিছু মনে হয়।",
+    "correct_understanding_bn": "জড়তা বল নয়, বস্তুর একটা ধর্ম: নিজের স্থিতি বা গতির অবস্থা বজায় রাখার প্রবণতা। এর কোনো একক নিউটন নেই; ভর যত বেশি, জড়তা তত বেশি।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q001",
+      "PHY_CH03_Q017"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "describes inertia as a force or gives it unit N",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "বাস হঠাৎ থামলে তোমাকে সামনের দিকে কে ধাক্কা দিল? নাকি কেউই দিল না?",
+    "remediation_bn": "বাস থামলে কেউ তোমাকে সামনে ঠেলে না; তোমার শরীরের ওপরের অংশ আগের বেগে চলতে থাকে, শুধু পায়ের নিচের বাস থেমে যায়। এই 'চলতে থাকার প্রবণতা'ই জড়তা — বল নয়, ধর্ম।",
+    "related_formula_ids": [],
+    "evidence_source": "education_research",
+    "evidence_tier": "B",
+    "evidence_ref": "Khandagale & Chavan (2017), ERIC ED593127, India Class IX, N=140 — https://eric.ed.gov/?id=ED593127 (abstract-only) ('inertia is the force that keep objects in motion')",
+    "difficulty_level": "basic",
+    "book_page": 64,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M006",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C012",
+    "misconception_name_bn": "মহাকাশে ভাসা মানে মাধ্যাকর্ষণ নেই",
+    "incorrect_belief_bn": "স্পেস স্টেশনে মহাকাশচারীরা ভাসেন কারণ সেখানে মাধ্যাকর্ষণ শূন্য।",
+    "incorrect_reasoning_bn": "ভাসমান ছবি দেখে 'শূন্য অভিকর্ষ' কথাটা মনে বসে যায়।",
+    "correct_understanding_bn": "400 km উঁচুতে g প্রায় 8.7 m/s², ভূপৃষ্ঠের প্রায় 89%। মহাকাশচারী ও স্টেশন দুটিই একসাথে অবিরাম পৃথিবীর দিকে পড়ছে (মুক্ত পতন), তাই একে অপরের তুলনায় ভাসমান মনে হয়।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q026",
+      "PHY_CH03_Q029"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "answers g = 0 in orbit or 'no gravity in space'",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "g′ = g/(1 + h/R)² সূত্রে h = 400 km বসালে g′ কি শূন্য হয়?",
+    "remediation_bn": "হিসাব করলে g′ ≈ 8.68 m/s² — শূন্যের ধারেকাছেও নয়। মাধ্যাকর্ষণ আছে বলেই স্টেশন পৃথিবীকে ঘিরে ঘুরছে। সবাই একসাথে পড়ছে বলে মেঝেতে চাপ পড়ে না, তাই ভাসা।",
+    "related_formula_ids": [
+      "PHY_CH03_F009"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "C",
+    "evidence_ref": "NASA, 'What Is Microgravity?' — https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/ (search-summary; public explainer, not a research study)",
+    "difficulty_level": "intermediate",
+    "book_page": 80,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M007",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C014",
+    "misconception_name_bn": "ঘর্ষণ সবসময় গতির বিপরীতে কাজ করে",
+    "incorrect_belief_bn": "ঘর্ষণ সবসময় চলার বিপরীতে কাজ করে, তাই হাঁটার সময়ও ঘর্ষণ পেছনের দিকে আমাদের থামাতে চায়।",
+    "incorrect_reasoning_bn": "বই বলে ঘর্ষণ 'প্রয়োগ করা বলের বিপরীতে', আর সেটা মুখস্থ হয় 'গতির বিপরীতে' হিসেবে।",
+    "correct_understanding_bn": "ঘর্ষণ দুটি তলের আপেক্ষিক পিছলানোর বিপরীতে কাজ করে। হাঁটার সময় পা মাটিকে পেছনে ঠেলে; পা যেন পেছনে না পিছলায় সেজন্য স্থিতি ঘর্ষণ সামনের দিকে কাজ করে — এই সামনের বলই আমাদের এগিয়ে নেয়।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q032"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH03_CH014"
+    ],
+    "incorrect_answer_pattern": "says friction on a walking foot points backward / walking is easier with no friction",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "সাবান পানিতে পিচ্ছিল মেঝেতে পা পেছনে ঠেললে কী হয় — তুমি এগোও, না পা পিছলে যায়?",
+    "remediation_bn": "ঘর্ষণ না থাকলে পা পেছনে পিছলে যায়, শরীর এগোয় না। অর্থাৎ হাঁটার সময় ঘর্ষণই সামনে ঠেলে। নিয়মটা হলো: ঘর্ষণ পিছলানোর বিপরীতে, সবসময় চলার বিপরীতে নয়।",
+    "related_formula_ids": [
+      "PHY_CH03_F012"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "No research source opened (gap noted in misconceptions_evidence.md); teacher-experience item.",
+    "difficulty_level": "advanced",
+    "book_page": 86,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M008",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C006",
+    "misconception_name_bn": "ফিরে আসা বস্তুর ভরবেগের পরিবর্তন শূন্য",
+    "incorrect_belief_bn": "বল একই দ্রুতিতে ফিরে এলে ভরবেগের মান একই থাকে, তাই ভরবেগের পরিবর্তন শূন্য।",
+    "incorrect_reasoning_bn": "ভরবেগকে শুধু মান হিসেবে দেখা হয়; দিক বদলালেও যে ভেক্টর বদলায় তা ভুলে যাওয়া হয়।",
+    "correct_understanding_bn": "ভরবেগ ভেক্টর। মুখোমুখি দিকে ফিরে এলে ভরবেগ +mv থেকে −mv হয়, তাই Δp = −2mv (মান 2mv)। দিক বদলানোও ভরবেগের পরিবর্তন।",
+    "trigger_question_ids": [
+      "PHY_CH03_Q021"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH03_CH009"
+    ],
+    "incorrect_answer_pattern": "Δp = 0 for a rebound, or Δp = mv instead of 2mv",
+    "error_category": "incorrect_substitution",
+    "hint_bn": "যাওয়ার সময়কে ধনাত্মক দিক ধরলে, ফেরার সময় বেগের চিহ্ন কী হবে?",
+    "remediation_bn": "যাওয়ার বেগ +10 m/s, ফেরার বেগ −10 m/s ধরো। Δp = m(v − u) = 0.1 × (−10 − 10) = −2 kg m/s; মান 2 kg m/s। চিহ্ন বাদ দিলেই 0 আসে — সেটাই ভুল।",
+    "related_formula_ids": [
+      "PHY_CH03_F002",
+      "PHY_CH03_F001"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "No research source opened; textbook worked example p.৭২ stresses p′ = −mv.",
+    "difficulty_level": "intermediate",
+    "book_page": 72,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH03_M009",
+    "chapter_id": "PHY_CH03",
+    "concept_id": "PHY_CH03_C015",
+    "misconception_name_bn": "স্থিতি ঘর্ষণের মান সবসময় μsN",
+    "incorrect_belief_bn": "স্থির বস্তুর ওপর ঘর্ষণ বল সবসময় μsN এর সমান, যত কম বলেই ঠেলি না কেন।",
+    "incorrect_reasoning_bn": "সূত্র fs = μsN মুখস্থ থাকে; এটা যে শুধু সর্বোচ্চ মান, তা বাদ পড়ে যায়।",
+    "correct_understanding_bn": "স্থিতি ঘর্ষণের মান নির্দিষ্ট নয়। বস্তু না নড়া পর্যন্ত ঘর্ষণ ঠিক প্রয়োগ করা বলের সমান থাকে, আর না ঠেললে শূন্য। μsN হলো এর সর্বোচ্চ মান; তার চেয়ে বেশি বলে ঠেললে তবেই বস্তু নড়ে।",
+    "trigger_question_ids": [],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "gives mu_s*N as friction although the applied force is smaller",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "মেঝেতে রাখা বাক্সে কেউ হাত না দিলে ঘর্ষণ যদি থাকত, বাক্সটা কোন দিকে যেত?",
+    "remediation_bn": "আগে দেখো বস্তু নড়ছে কি না। না নড়লে ঘর্ষণ = প্রয়োগ করা বল। নড়ার ঠিক আগের মুহূর্তে ঘর্ষণ = μsN।",
+    "related_formula_ids": [
+      "PHY_CH03_F012"
+    ],
+    "evidence_source": "textbook_stated",
+    "evidence_tier": "C",
+    "evidence_ref": "NCTB Physics 9-10, Ch 3, p. 89: 'স্থিতি ঘর্ষণ বলের পরিমাণ নির্দিষ্ট নয়'; the formula is for the maximum.",
+    "difficulty_level": "advanced",
+    "book_page": 89,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M001",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C001",
+    "misconception_name_bn": "বল প্রয়োগ করলেই কাজ হয়",
+    "incorrect_belief_bn": "কোনো কিছুর উপর বল প্রয়োগ করলেই কাজ হয়, বস্তু না সরলেও।",
+    "incorrect_reasoning_bn": "দেয়াল ঠেললে বা ভারী ব্যাগ ধরে দাঁড়িয়ে থাকলে আমরা ক্লান্ত হই, তাই মনে হয় অনেক কাজ করেছি।",
+    "correct_understanding_bn": "পদার্থবিজ্ঞানে কাজ W = Fs; বলের দিকে সরণ s না হলে কাজ শূন্য। ক্লান্তি আসে শরীরের ভেতরের পেশির কারণে, বস্তুর উপর কাজের কারণে নয়।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q031",
+      "PHY_CH04_Q007"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "answer says work > 0 when displacement s = 0",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "বস্তুটি কি বলের দিকে একটুও সরেছে? সরণ কত?",
+    "remediation_bn": "W = F × s সূত্রে s = 0 বসিয়ে দেখো। দারোয়ান সারাদিন বসে থাকলে টুলের উপর তার ওজনের বল আছে, কিন্তু সরণ নেই — তাই কাজ শূন্য। তুমি দেয়াল ঠেললে ক্লান্ত হও কারণ পেশি ভেতরে শক্তি খরচ করে তাপ বানায়।",
+    "related_formula_ids": [
+      "PHY_CH04_F001"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "C",
+    "evidence_ref": "TESS-India/The Open University, 'TI-AIE: Probing understanding: work and energy' (teacher-education unit for India Class IX), https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64825&printable=1 — read-directly (teacher resource, not a prevalence study)",
+    "difficulty_level": "basic",
+    "book_page": 100,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M002",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C010",
+    "misconception_name_bn": "শক্তি খরচ হয়ে শেষ হয়ে যায়",
+    "incorrect_belief_bn": "কোনো কাজ শেষ হলে শক্তি 'খরচ হয়ে' বা 'শেষ হয়ে' যায়, আর থাকে না।",
+    "incorrect_reasoning_bn": "দৈনন্দিন কথায় আমরা বলি 'ব্যাটারির শক্তি শেষ', 'শক্তি ফুরিয়ে গেছে'।",
+    "correct_understanding_bn": "শক্তির সৃষ্টি বা বিনাশ নেই; শুধু এক রূপ থেকে অন্য রূপে বদলায়। পাথর মাটিতে পড়ে থামলে তার গতিশক্তি শব্দ ও তাপশক্তিতে রূপান্তরিত হয়।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q032",
+      "PHY_CH04_Q006",
+      "PHY_CH04_Q016"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH04_CH011"
+    ],
+    "incorrect_answer_pattern": "explanation says energy 'disappeared'/'used up' without naming a new form",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "পাথরটা থামার পর আশপাশে কী শুনলে বা কী অনুভব করলে? সেটাও কি শক্তির কোনো রূপ?",
+    "remediation_bn": "শক্তির নিত্যতার সূত্র (পৃষ্ঠা ১১৫) পড়ো। প্রতিটি ঘটনায় জিজ্ঞেস করো: শুরুতে শক্তি কোন রূপে ছিল, শেষে কোন রূপে গেল? 'শেষ হয়ে গেল' না বলে বলো 'তাপ ও শব্দে রূপান্তরিত হলো'।",
+    "related_formula_ids": [],
+    "evidence_source": "education_research",
+    "evidence_tier": "C",
+    "evidence_ref": "TESS-India/The Open University, 'TI-AIE: Probing understanding: work and energy' (teacher-education unit for India Class IX), https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64825&printable=1 — read-directly (teacher resource, not a prevalence study); Sabo et al. (2016), PRPER 12, 010126 — search-summary only",
+    "difficulty_level": "basic",
+    "book_page": 115,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M003",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C003",
+    "misconception_name_bn": "বল, কাজ আর শক্তি একই জিনিস",
+    "incorrect_belief_bn": "বল, কাজ, শক্তি (আর ক্ষমতা) — সবই একই জিনিস, শুধু নাম আলাদা।",
+    "incorrect_reasoning_bn": "সাধারণ কথায় 'গায়ে শক্তি আছে', 'জোর দিয়ে কাজ করো' — এগুলো মিশিয়ে ব্যবহার করা হয়।",
+    "correct_understanding_bn": "বল হলো ধাক্কা বা টান (একক N); কাজ হলো বল × বলের দিকে সরণ (একক J); শক্তি হলো কাজ করার সামর্থ্য (একক J); ক্ষমতা হলো কাজ করার হার (একক W = J/s)।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q012",
+      "PHY_CH04_Q001"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "uses N for work/energy or J for force",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "প্রতিটি রাশির একক কী? N আর J কি একই একক?",
+    "remediation_bn": "চারটি রাশির একটি ছক বানাও: নাম, সংজ্ঞা, একক, উদাহরণ। একক মেলালেই বোঝা যায় এরা আলাদা।",
+    "related_formula_ids": [
+      "PHY_CH04_F001",
+      "PHY_CH04_F009"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "A",
+    "evidence_ref": "Hestenes, Wells & Swackhamer (1992), 'Force Concept Inventory', The Physics Teacher 30, 141 — read-directly: commonsense use of 'force', 'energy', 'power' interchangeably; TESS-India/The Open University, 'TI-AIE: Probing understanding: work and energy' (teacher-education unit for India Class IX), https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64825&printable=1 — read-directly (teacher resource, not a prevalence study)",
+    "difficulty_level": "basic",
+    "book_page": 102,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M004",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C015",
+    "misconception_name_bn": "ক্ষমতা আর শক্তি একই (ওয়াটকে কাজের পরিমাণ ভাবা)",
+    "incorrect_belief_bn": "1 W মানে 1 ওয়াট পরিমাণ কাজ; ক্ষমতা যত বেশি, মোট শক্তিও তত বেশি।",
+    "incorrect_reasoning_bn": "বই নিজেই এক জায়গায় লিখেছে '1 ওয়াট (W) কাজ করা হয়েছে' (পৃষ্ঠা ১২০), তাই ওয়াটকে কাজের একক মনে হতে পারে।",
+    "correct_understanding_bn": "ক্ষমতা হলো কাজ করার হার: P = W/t। 1 W মানে প্রতি সেকেন্ডে 1 J কাজ। মোট শক্তি = ক্ষমতা × সময়। 1,200 MW কেন্দ্র এক ঘণ্টায় 1,200 MWh শক্তি দেয়।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q014",
+      "PHY_CH04_Q001"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH04_CH014"
+    ],
+    "incorrect_answer_pattern": "picks watt as unit of work; multiplies/ignores time when power asked",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "ক্ষমতার সংজ্ঞায় 'হার' শব্দটা আছে — হার মানে কিসের সাপেক্ষে?",
+    "remediation_bn": "P = W/t থেকে W = P × t। একই 100 J কাজ 1 s এ করলে ক্ষমতা 100 W, 10 s এ করলে 10 W — কাজ একই, ক্ষমতা আলাদা।",
+    "related_formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "evidence_source": "textbook_error_induced",
+    "evidence_tier": "A",
+    "evidence_ref": "PHY_CH04_E02; Hestenes, Wells & Swackhamer (1992), 'Force Concept Inventory', The Physics Teacher 30, 141 — read-directly: commonsense use of 'force', 'energy', 'power' interchangeably",
+    "difficulty_level": "intermediate",
+    "book_page": 120,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M005",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C005",
+    "misconception_name_bn": "বেগ দ্বিগুণ হলে গতিশক্তিও দ্বিগুণ",
+    "incorrect_belief_bn": "বেগ দ্বিগুণ করলে গতিশক্তিও দ্বিগুণ হয় (গতিশক্তি বেগের সমানুপাতিক)।",
+    "incorrect_reasoning_bn": "অনেক রাশি সরল সমানুপাতিক হয়, তাই বর্গের কথা খেয়াল থাকে না। বইয়ের পৃষ্ঠা ১০৪ এ লেখা আছে 'গতিশক্তিকে দ্বিগুণ বাড়াতে চার গুণ শক্তি দিতে হয়' — যা ভুল এবং বিভ্রান্তি বাড়ায়।",
+    "correct_understanding_bn": "Eₖ = ½mv²; বেগ দ্বিগুণ হলে গতিশক্তি 2² = 4 গুণ হয়। আর গতিশক্তি দ্বিগুণ করতে দ্বিগুণ শক্তিই লাগে।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q030",
+      "PHY_CH04_Q009"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "KE ratio = 2 when v doubles; or KE computed with v instead of v²",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "সূত্রে v এর মাথায় কোনো ঘাত আছে কি? 2 এর বর্গ কত?",
+    "remediation_bn": "একই অটোরিকশার জন্য v = 5 m/s আর v = 10 m/s এ গতিশক্তি হিসাব করে তুলনা করো। অনুপাত 4 আসবে। এজন্যই দ্রুত গাড়ির দুর্ঘটনা অনেক বেশি ভয়াবহ।",
+    "related_formula_ids": [
+      "PHY_CH04_F002"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "কোনো খোলা গবেষণা-উৎস নেই; সম্পর্কিত: PRPER 19, 010127 (2023) — search-summary only। বইয়ের PHY_CH04_E01 বাক্যটি ভিন্ন কিন্তু সম্পর্কিত ভুল।",
+    "difficulty_level": "intermediate",
+    "book_page": 104,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M006",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C006",
+    "misconception_name_bn": "শুধু চলমান বস্তুরই শক্তি থাকে",
+    "incorrect_belief_bn": "স্থির বস্তুর কোনো শক্তি নেই; শক্তি থাকে শুধু যা চলছে তার।",
+    "incorrect_reasoning_bn": "শক্তি বলতে আমরা সাধারণত গতি বা কাজ চলতে দেখাকেই বুঝি।",
+    "correct_understanding_bn": "উঁচুতে রাখা বস্তু বা সংকুচিত স্প্রিং স্থির থাকলেও তার বিভব শক্তি আছে (mgh, ½kx²)। ছেড়ে দিলে সেটি গতিশক্তিতে বদলায়।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q003"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "says object at rest at height has zero energy",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "তাকের উপর রাখা বইটা ছেড়ে দিলে কী হবে? তখন গতিশক্তি কোথা থেকে এল?",
+    "remediation_bn": "বিভব শক্তির অংশ (পৃষ্ঠা ১০৬–১০৮) দেখো। কাপ্তাই হ্রদের উঁচুতে জমা পানি স্থির, কিন্তু নিচে নামলে টারবাইন ঘোরায় — শক্তি আগেই জমা ছিল।",
+    "related_formula_ids": [
+      "PHY_CH04_F004",
+      "PHY_CH04_F006"
+    ],
+    "evidence_source": "education_research",
+    "evidence_tier": "C",
+    "evidence_ref": "TESS-India/The Open University, 'TI-AIE: Probing understanding: work and energy' (teacher-education unit for India Class IX), https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64825&printable=1 — read-directly (teacher resource, not a prevalence study)",
+    "difficulty_level": "basic",
+    "book_page": 106,
+    "source_type": "research_cited",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M007",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C016",
+    "misconception_name_bn": "কর্মদক্ষতা 100% এর বেশি হতে পারে / চিরস্থায়ী যন্ত্র সম্ভব",
+    "incorrect_belief_bn": "ভালো যন্ত্র দেওয়া শক্তির চেয়ে বেশি কাজ দিতে পারে, অথবা মোটর-জেনারেটর জুড়ে চিরকাল চালানো যায়।",
+    "incorrect_reasoning_bn": "সূত্রে ভাগ উল্টো করলে 100% এর বেশি মান আসে, আর 'বিনা খরচে বিদ্যুৎ' ধারণাটা আকর্ষণীয় লাগে।",
+    "correct_understanding_bn": "শক্তির নিত্যতা অনুযায়ী প্রাপ্ত কাজ কখনো প্রদত্ত শক্তির চেয়ে বেশি হতে পারে না; প্রতিটি রূপান্তরে কিছু শক্তি তাপে অপচয় হয়। তাই কর্মদক্ষতা সবসময় 100% এর কম।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q033",
+      "PHY_CH04_Q028",
+      "PHY_CH04_Q029",
+      "PHY_CH04_Q008",
+      "PHY_CH04_Q018"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH04_CH004",
+      "PHY_CH04_CH008"
+    ],
+    "incorrect_answer_pattern": "efficiency > 100 (input/output inverted)",
+    "error_category": "incorrect_formula_selection",
+    "hint_bn": "কর্মদক্ষতা কি কখনো 100% এর বেশি হওয়া সম্ভব? ভাগের উপরে কোনটা, নিচে কোনটা রেখেছ?",
+    "remediation_bn": "কর্মদক্ষতা = (প্রাপ্ত কাজ / প্রদত্ত শক্তি) × 100%। প্রাপ্ত কাজ সবসময় ছোট সংখ্যা। উত্তর 100% এর বেশি এলে বুঝবে ভাগ উল্টো হয়েছে।",
+    "related_formula_ids": [
+      "PHY_CH04_F010",
+      "PHY_CH04_F011"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "",
+    "difficulty_level": "intermediate",
+    "book_page": 121,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M008",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C006",
+    "misconception_name_bn": "ভারী বস্তু একই বেগে ছুড়লে কম/বেশি উঁচুতে ওঠে",
+    "incorrect_belief_bn": "একই বেগে উপরে ছুড়লে ভারী বস্তু কম উঁচুতে ওঠে (বা বেশি উঁচুতে ওঠে) — উচ্চতা ভরের উপর নির্ভর করে।",
+    "incorrect_reasoning_bn": "ভারী জিনিস তুলতে বেশি কষ্ট হয়, তাই মনে হয় সেটা কম উঠবে।",
+    "correct_understanding_bn": "½mv² = mgh থেকে m কেটে যায়: h = v²/2g। একই বেগে ছুড়লে বাতাসের বাধা না থাকলে সব বস্তু একই উচ্চতায় ওঠে।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q026",
+      "PHY_CH04_Q027"
+    ],
+    "trigger_challenge_ids": [
+      "PHY_CH04_CH010"
+    ],
+    "incorrect_answer_pattern": "different h computed for different m at same u",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "সমীকরণ ½mv² = mgh এর দুই পাশে কোন রাশি একই আছে?",
+    "remediation_bn": "দুই পাশে m কেটে দিয়ে দেখো কী বাকি থাকে। বই নিজেও বলেছে উত্তরটি ভরের উপর নির্ভর করে না (পৃষ্ঠা ১০৯)।",
+    "related_formula_ids": [
+      "PHY_CH04_F007",
+      "PHY_CH04_F006"
+    ],
+    "evidence_source": "textbook_stated",
+    "evidence_tier": "C",
+    "evidence_ref": "Textbook p.১০৯: 'এটা কিন্তু ভরের উপর নির্ভর করে না'",
+    "difficulty_level": "intermediate",
+    "book_page": 109,
+    "source_type": "textbook_derived",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M009",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C002",
+    "misconception_name_bn": "কাজ কখনো ঋণাত্মক হতে পারে না",
+    "incorrect_belief_bn": "কাজ মানেই ধনাত্মক; বলের উল্টো দিকে সরলে কাজ হয় না, অথবা চিহ্ন লেখার দরকার নেই।",
+    "incorrect_reasoning_bn": "দৈনন্দিন কথায় 'ঋণাত্মক কাজ' বলে কিছু নেই, তাই বিয়োগ চিহ্নটা হিসাবের ভুল মনে হয়।",
+    "correct_understanding_bn": "সরণ বলের বিপরীত দিকে হলে সেই বলের কাজ ঋণাত্মক: W = −Fs। যেমন মেঝেতে পিছলে চলা বাক্সে ঘর্ষণ বল চলার উল্টো দিকে কাজ করে, তাই ঘর্ষণের কাজ ঋণাত্মক।",
+    "trigger_question_ids": [
+      "PHY_CH04_Q021"
+    ],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "drops the minus sign for work done by an opposing force, or answers 0",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "বলটা কোন দিকে, আর বস্তুটা সরছে কোন দিকে — একই দিকে, নাকি উল্টো?",
+    "remediation_bn": "একটা ছবিতে বলের তীর আর সরণের তীর আঁকো। একই দিকে হলে কাজ ধনাত্মক, উল্টো দিকে হলে ঋণাত্মক।",
+    "related_formula_ids": [
+      "PHY_CH04_F001"
+    ],
+    "evidence_source": "pedagogical_inference",
+    "evidence_tier": "D",
+    "evidence_ref": "No research source opened; teaching-judgement item based on the book's treatment of the topic. Book: p. 101 derives W = -Fs.",
+    "difficulty_level": "intermediate",
+    "book_page": 101,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "misconception_id": "PHY_CH04_M010",
+    "chapter_id": "PHY_CH04",
+    "concept_id": "PHY_CH04_C012",
+    "misconception_name_bn": "নবায়নযোগ্য শক্তি পরিবেশের কোনো ক্ষতি করে না",
+    "incorrect_belief_bn": "শক্তি নবায়নযোগ্য হলেই সেটা পরিবেশের একদম কোনো ক্ষতি করে না।",
+    "incorrect_reasoning_bn": "'ফুরিয়ে যায় না' আর 'ক্ষতি করে না' — এই দুটো আলাদা কথা এক হয়ে যায়।",
+    "correct_understanding_bn": "নবায়নযোগ্য মানে উৎসটা ফুরিয়ে যায় না; ক্ষতি একেবারে নেই, তা নয়। তুলনায় ক্ষতি কম, কিন্তু জলবিদ্যুতের জন্য নদীতে বাঁধ দিলে বড় এলাকা ডুবে যায়, আর বাঁধের পরের এলাকায় খরা হতে পারে।",
+    "trigger_question_ids": [],
+    "trigger_challenge_ids": [],
+    "incorrect_answer_pattern": "equates renewable with zero environmental harm",
+    "error_category": "conceptual_misunderstanding",
+    "hint_bn": "'নবায়নযোগ্য' কথাটা উৎস ফুরানো নিয়ে বলে, নাকি পরিবেশের ক্ষতি নিয়ে?",
+    "remediation_bn": "প্রতিটি উৎসের জন্য দুটো প্রশ্ন আলাদা করে করো: এটা কি ফুরিয়ে যাবে? এটা ব্যবহারে পরিবেশের কী হয়?",
+    "related_formula_ids": [],
+    "evidence_source": "textbook_stated",
+    "evidence_tier": "C",
+    "evidence_ref": "NCTB Physics 9-10, Ch 4, p. 111 (dams) and p. 113 (flooding and drought from hydropower).",
+    "difficulty_level": "basic",
+    "book_page": 111,
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  }
+]

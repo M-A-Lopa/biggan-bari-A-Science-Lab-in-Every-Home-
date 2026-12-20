@@ -1,0 +1,4 @@
+.venv/
+model/e5-small-ft/
+eval/raw.json
+__pycache__/

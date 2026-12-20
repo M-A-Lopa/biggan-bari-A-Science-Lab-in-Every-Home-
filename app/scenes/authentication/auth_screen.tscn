@@ -206,9 +206,9 @@ text = "লগইন ইমেইল"
 [node name="EmailHint" type="Label" parent="ScrollContainer/VBox/FormCard/FormVBox"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(0.502, 0.435, 0.360, 1)
+theme_override_colors/font_color = Color(0.25, 0.2, 0.15, 1)
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 11
+theme_override_font_sizes/font_size = 12
 text = "সতর্কতা: অ্যাকাউন্ট যাচাই ও পাসওয়ার্ড রিসেটের মেইল এই ইমেইলেই যাবে।"
 autowrap_mode = 3
 
@@ -287,9 +287,9 @@ text = "লগইন করো"
 [node name="ResetBtn" type="Button" parent="ScrollContainer/VBox/FormCard/FormVBox"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(0.502, 0.435, 0.360, 1)
+theme_override_colors/font_color = Color(0.25, 0.2, 0.15, 1)
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 13
+theme_override_font_sizes/font_size = 16
 text = "পাসওয়ার্ড ভুলে গেছি?"
 flat = true
 
@@ -298,8 +298,8 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.980, 0.898, 1)
 theme_override_colors/font_outline_color = Color(0.098, 0.070, 0.047, 0.9)
-theme_override_constants/outline_size = 3
+theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 13
+theme_override_font_sizes/font_size = 17
 text = "← স্বাগতম স্ক্রিনে ফিরে যাও"
 flat = true

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>বিজ্ঞান বাড়ি · লগইন ও নিবন্ধন</title>
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+  .auth-wrap { position: absolute; inset: 12px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+  .tab-row { display: flex; gap: 8px; }
+  .tab-btn { flex: 1; height: 42px; border-radius: 12px; border: 3px solid #3B2A1E; background: #E2C98F; font-weight: 800; font-size: 15px; cursor: pointer; box-shadow: 0 3px 0 #3B2A1E; }
+  .tab-btn.active { background: #FFC93C; }
+  .fld { display: flex; flex-direction: column; gap: 3px; margin-bottom: 8px; }
+  .fld label { font-size: 12.5px; font-weight: 800; }
+  .fld input, .fld select { height: 38px; border-radius: 10px; border: 2.5px solid #3B2A1E; padding: 0 10px; font-family: inherit; font-size: 14px; font-weight: 700; background: #FFFDF7; color: #3B2A1E; }
+  .warn { font-size: 11px; font-weight: 700; color: #B4441F; line-height: 1.25; }
+  .privacy { font-size: 11px; font-weight: 700; color: #1F7A74; line-height: 1.3; background: #EAF7F5; border: 2px solid #2FA7A0; border-radius: 10px; padding: 8px; margin: 6px 0; }
+  .status { font-size: 13px; font-weight: 800; min-height: 18px; margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage">
+  <div class="auth-wrap">
+    <div class="wood card" style="text-align:center;">
+      <div class="ol" style="font-size:22px;font-weight:800;">বিজ্ঞান বাড়ি</div>
+      <div style="font-size:12px;font-weight:800;color:#F7E7C4;">এসএসসি পদার্থবিজ্ঞান · প্রতিটি ঘরে বিজ্ঞানাগার</div>
+    </div>
+
+    <div class="tab-row">
+      <button id="tabLogin" class="tab-btn active" type="button">লগইন</button>
+      <button id="tabReg" class="tab-btn" type="button">নতুন নিবন্ধন</button>
+    </div>
+
+    <form id="authForm" class="plank card">
+      <div id="regOnly">
+        <div class="fld">
+          <label for="fullName">শিক্ষার্থীর পূর্ণ নাম</label>
+          <input id="fullName" type="text" placeholder="যেমন: নুসরাত জাহান">
+        </div>
+        <div class="fld">
+          <label for="schoolName">স্কুলের নাম</label>
+          <input id="schoolName" type="text" placeholder="যেমন: মিরপুর সরকারি উচ্চ বিদ্যালয়">
+        </div>
+        <div class="fld">
+          <label for="classGrade">শ্রেণি</label>
+          <select id="classGrade">
+            <option value="9">৯ম শ্রেণি</option>
+            <option value="10">১০ম শ্রেণি</option>
+          </select>
+        </div>
+        <div class="fld">
+          <label for="guardianContact">অভিভাবকের যোগাযোগ (লগইন ইমেইল থেকে আলাদা)</label>
+          <input id="guardianContact" type="text" placeholder="অভিভাবকের নাম ও ফোন/ইমেইল">
+        </div>
+      </div>
+
+      <div class="fld">
+        <label for="email">লগইন ইমেইল (নিজের বা অভিভাবকের ইমেইল)</label>
+        <div class="warn">সতর্কতা: অ্যাকাউন্ট যাচাই ও পাসওয়ার্ড রিসেটের মেইল এই ইমেইলেই যাবে।</div>
+        <input id="email" type="email" required placeholder="example@gmail.com">
+      </div>
+
+      <div class="fld">
+        <label for="password">পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর)</label>
+        <input id="password" type="password" required placeholder="******">
+      </div>
+
+      <div id="regConfirm">
+        <div class="fld">
+          <label for="confirmPassword">পাসওয়ার্ড নিশ্চিত করো</label>
+          <input id="confirmPassword" type="password" placeholder="আবার পাসওয়ার্ড লেখো">
+        </div>
+        <div class="privacy">
+          গোপনীয়তা নোট: তোমার নাম, স্কুল, শ্রেণি ও অভিভাবকের যোগাযোগ সংরক্ষিত হয়। শেখার তথ্য ও ভুলের খাতা ফোনেই থাকবে এবং অভিভাবকের লিখিত সম্মতি শিক্ষক অনুমোদন না করা পর্যন্ত ক্লাউডে পাঠানো হবে না।
+        </div>
+        <label style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;margin-bottom:8px;">
+          <input id="privacyOk" type="checkbox"> আমি গোপনীয়তা নোট পড়েছি ও সম্মত আছি
+        </label>
+      </div>
+
+      <div id="statusMsg" class="status"></div>
+      <button id="submitBtn" class="big-btn ol" type="submit">লগইন করো</button>
+      <button id="resetBtn" type="button" style="width:100%;margin-top:8px;background:none;border:none;color:#B4441F;font-weight:800;font-size:13px;cursor:pointer;">পাসওয়ার্ড ভুলে গেছি?</button>
+    </form>
+
+    <a href="index.html" class="plank card" style="text-align:center;text-decoration:none;font-weight:800;font-size:13px;">
+      মানচিত্রে ফিরে যাও →
+    </a>
+  </div>
+</div></div></div>
+
+<script src="assets/js/stage.js"></script>
+<script src="assets/js/bb-core.js"></script>
+<script>
+(function () {
+  var core = window.BigganBariCore;
+  if (core.SupabaseClient.hasSavedSession() && new URLSearchParams(location.search).get('switch') !== '1') {
+    location.replace('index.html');
+    return;
+  }
+  var mode = 'login';
+  var tabLogin = document.getElementById('tabLogin');
+  var tabReg = document.getElementById('tabReg');
+  var regOnly = document.getElementById('regOnly');
+  var regConfirm = document.getElementById('regConfirm');
+  var submitBtn = document.getElementById('submitBtn');
+  var resetBtn = document.getElementById('resetBtn');
+  var statusMsg = document.getElementById('statusMsg');
+
+  function setMode(m) {
+    mode = m;
+    var isReg = (m === 'register');
+    regOnly.style.display = isReg ? 'block' : 'none';
+    regConfirm.style.display = isReg ? 'block' : 'none';
+    resetBtn.style.display = isReg ? 'none' : 'block';
+    submitBtn.textContent = isReg ? 'নিবন্ধন করো' : 'লগইন করো';
+    tabLogin.classList.toggle('active', !isReg);
+    tabReg.classList.toggle('active', isReg);
+    statusMsg.textContent = '';
+  }
+  setMode('login');
+  tabLogin.addEventListener('click', function () { setMode('login'); });
+  tabReg.addEventListener('click', function () { setMode('register'); });
+
+  function showStatus(txt, err) {
+    statusMsg.textContent = txt;
+    statusMsg.style.color = err ? '#B4441F' : '#2E7D32';
+  }
+
+  document.getElementById('authForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var password = document.getElementById('password').value;
+    if (mode === 'register') {
+      var fullName = document.getElementById('fullName').value.trim();
+      var schoolName = document.getElementById('schoolName').value.trim();
+      var classGrade = document.getElementById('classGrade').value;
+      var guardianContact = document.getElementById('guardianContact').value.trim();
+      var confirmPass = document.getElementById('confirmPassword').value;
+      var privacyOk = document.getElementById('privacyOk').checked;
+      if (fullName.length < 2 || schoolName.length < 2 || guardianContact.length < 3) {
+        return showStatus('নাম, স্কুল ও অভিভাবকের যোগাযোগ সঠিকভাবে দাও।', true);
+      }
+      if (password.length < 6 || password !== confirmPass) {
+        return showStatus('পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে ও দুবার মিলতে হবে।', true);
+      }
+      if (!privacyOk) return showStatus('গোপনীয়তা নীতিতে টিক দাও।', true);
+      showStatus('অ্যাকাউন্ট তৈরি হচ্ছে...', false);
+      var r = await core.SupabaseClient.signUpStudent({
+        full_name: fullName, school_name: schoolName, class_grade: classGrade,
+        guardian_contact: guardianContact, email: email, password: password, privacy_accepted: true
+      });
+      if (!r.ok) return showStatus(r.message_bn, true);
+      if (r.needs_email_verify) {
+        setMode('login');
+        return showStatus(r.message_bn, false);
+      }
+      location.href = 'index.html';
+    } else {
+      showStatus('লগইন হচ্ছে...', false);
+      var r2 = await core.SupabaseClient.signInStudent(email, password);
+      if (!r2.ok) return showStatus(r2.message_bn, true);
+      location.href = 'index.html';
+    }
+  });
+
+  resetBtn.addEventListener('click', async function () {
+    var email = document.getElementById('email').value.trim();
+    if (!email.includes('@')) return showStatus('আগে ওপরে ইমেইল ঠিকানা দাও।', true);
+    var r = await core.SupabaseClient.sendPasswordReset(email);
+    showStatus(r.message_bn, !r.ok);
+  });
+})();
+</script>
+</body>
+</html>

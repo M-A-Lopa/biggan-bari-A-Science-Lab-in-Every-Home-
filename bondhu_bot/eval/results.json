@@ -1,0 +1,4581 @@
+{
+ "keyword (current bot)": {
+  "new_idea": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.5967213114754099,
+    "top3": 0.7737704918032787,
+    "misconception_macro_f1": 0.6114584402569638,
+    "category_macro_f1": 0.35389977784842064,
+    "answered": 0.4198250728862974,
+    "right_when_answered": 0.8333333333333334,
+    "misconceptions_caught": 0.12595419847328243,
+    "claims_right": 0.6619718309859155,
+    "false_alarm": 0.2564102564102564,
+    "false_alarm_more": 0.30256410256410254,
+    "off_topic_answered": 0.1
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.3770491803278688,
+    "top3": 0.6131147540983607,
+    "misconception_macro_f1": 0.38335910030361087,
+    "category_macro_f1": 0.31359984228945,
+    "answered": 0.22740524781341107,
+    "right_when_answered": 0.5897435897435898,
+    "misconceptions_caught": 0.04580152671755725,
+    "claims_right": 0.29411764705882354,
+    "false_alarm": 0.48717948717948717,
+    "false_alarm_more": 0.3230769230769231,
+    "off_topic_answered": 0.05
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.48688524590163934,
+    "top3": 0.6934426229508197,
+    "misconception_macro_f1": 0.5005474121381902,
+    "category_macro_f1": 0.33774104120415466,
+    "answered": 0.3236151603498542,
+    "right_when_answered": 0.7477477477477478,
+    "misconceptions_caught": 0.08587786259541985,
+    "claims_right": 0.5081967213114754,
+    "false_alarm": 0.3717948717948718,
+    "false_alarm_more": 0.3128205128205128,
+    "off_topic_answered": 0.075
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.05102040816326531,
+    "right_when_answered": 0.9142857142857143
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.7779661016949152,
+     "accuracy": 0.33986928104575165,
+     "flag_precision": 0.12547528517110265,
+     "hidden_found": 0.38372093023255816,
+     "sound_called_flawed": 0.9743589743589743
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.3728813559322034,
+     "accuracy": 0.2409090909090909,
+     "flag_precision": 0.07096774193548387,
+     "hidden_found": 0.12790697674418605,
+     "sound_called_flawed": 0.6153846153846154
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.13220338983050847,
+     "accuracy": 0.11538461538461539,
+     "flag_precision": 0.03278688524590164,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.25213675213675213
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.7708333333333334,
+     "accuracy": 0.972972972972973,
+     "flag_precision": 0.9375,
+     "hidden_found": 0.9375,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.5833333333333334,
+     "accuracy": 0.9642857142857143,
+     "flag_precision": 0.9230769230769231,
+     "hidden_found": 0.75,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.3333333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.020833333333333332,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.0625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.020833333333333332,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.0625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.020833333333333332,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.0625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  },
+  "reworded": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.7016393442622951,
+    "top3": 0.8557377049180328,
+    "misconception_macro_f1": 0.7160116069618333,
+    "category_macro_f1": 0.47480844087900803,
+    "answered": 0.5626822157434402,
+    "right_when_answered": 0.8497409326424871,
+    "misconceptions_caught": 0.21755725190839695,
+    "claims_right": 0.7714285714285715,
+    "false_alarm": 0.23076923076923078,
+    "false_alarm_more": 0.3333333333333333,
+    "off_topic_answered": 0.3
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.5704918032786885,
+    "top3": 0.7737704918032787,
+    "misconception_macro_f1": 0.5690562696456956,
+    "category_macro_f1": 0.45072221113424693,
+    "answered": 0.41690962099125367,
+    "right_when_answered": 0.7342657342657343,
+    "misconceptions_caught": 0.17938931297709923,
+    "claims_right": 0.6060606060606061,
+    "false_alarm": 0.4358974358974359,
+    "false_alarm_more": 0.38461538461538464,
+    "off_topic_answered": 0.1
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.6360655737704918,
+    "top3": 0.8147540983606557,
+    "misconception_macro_f1": 0.644918093820493,
+    "category_macro_f1": 0.4658866572713936,
+    "answered": 0.4897959183673469,
+    "right_when_answered": 0.8005952380952381,
+    "misconceptions_caught": 0.1984732824427481,
+    "claims_right": 0.6911764705882353,
+    "false_alarm": 0.3333333333333333,
+    "false_alarm_more": 0.358974358974359,
+    "off_topic_answered": 0.2
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.056851311953352766,
+    "right_when_answered": 0.9230769230769231
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.7694915254237288,
+     "accuracy": 0.46255506607929514,
+     "flag_precision": 0.1588785046728972,
+     "hidden_found": 0.3953488372093023,
+     "sound_called_flawed": 0.7692307692307693
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.27627118644067794,
+     "accuracy": 0.37423312883435583,
+     "flag_precision": 0.1368421052631579,
+     "hidden_found": 0.1511627906976744,
+     "sound_called_flawed": 0.3504273504273504
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.09322033898305085,
+     "accuracy": 0.21818181818181817,
+     "flag_precision": 0.05555555555555555,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.1452991452991453
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.7708333333333334,
+     "accuracy": 0.972972972972973,
+     "flag_precision": 0.9375,
+     "hidden_found": 0.9375,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.5833333333333334,
+     "accuracy": 0.9642857142857143,
+     "flag_precision": 0.9230769230769231,
+     "hidden_found": 0.75,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.3333333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.020833333333333332,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.0625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.020833333333333332,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.0625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.020833333333333332,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.0625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  }
+ },
+ "character TF-IDF": {
+  "new_idea": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.6426229508196721,
+    "top3": 0.8557377049180328,
+    "misconception_macro_f1": 0.6738740747314218,
+    "category_macro_f1": 0.3149635015745316,
+    "answered": 0.49271137026239065,
+    "right_when_answered": 0.8165680473372781,
+    "misconceptions_caught": 0.11450381679389313,
+    "claims_right": 0.5285714285714286,
+    "false_alarm": 0.46153846153846156,
+    "false_alarm_more": 0.4,
+    "off_topic_answered": 0.3
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.5016393442622951,
+    "top3": 0.7180327868852459,
+    "misconception_macro_f1": 0.5058129300687053,
+    "category_macro_f1": 0.3564148465271645,
+    "answered": 0.37317784256559766,
+    "right_when_answered": 0.6640625,
+    "misconceptions_caught": 0.04961832061068702,
+    "claims_right": 0.3,
+    "false_alarm": 0.41025641025641024,
+    "false_alarm_more": 0.4564102564102564,
+    "off_topic_answered": 0.1
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.5721311475409836,
+    "top3": 0.7868852459016393,
+    "misconception_macro_f1": 0.5911873215972071,
+    "category_macro_f1": 0.3424324598581981,
+    "answered": 0.4329446064139942,
+    "right_when_answered": 0.7508417508417509,
+    "misconceptions_caught": 0.08206106870229007,
+    "claims_right": 0.4230769230769231,
+    "false_alarm": 0.4358974358974359,
+    "false_alarm_more": 0.4282051282051282,
+    "off_topic_answered": 0.2
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.3673469387755102,
+    "right_when_answered": 0.7222222222222222
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.7864406779661017,
+     "accuracy": 0.3620689655172414,
+     "flag_precision": 0.14652014652014653,
+     "hidden_found": 0.46511627906976744,
+     "sound_called_flawed": 0.9700854700854701
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.5610169491525424,
+     "accuracy": 0.28700906344410876,
+     "flag_precision": 0.11061946902654868,
+     "hidden_found": 0.29069767441860467,
+     "sound_called_flawed": 0.8589743589743589
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.3152542372881356,
+     "accuracy": 0.1881720430107527,
+     "flag_precision": 0.04929577464788732,
+     "hidden_found": 0.08139534883720931,
+     "sound_called_flawed": 0.5769230769230769
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.03898305084745763,
+     "accuracy": 0.30434782608695654,
+     "flag_precision": 0.125,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.03559322033898305,
+     "accuracy": 0.23809523809523808,
+     "flag_precision": 0.125,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.03559322033898305,
+     "accuracy": 0.23809523809523808,
+     "flag_precision": 0.125,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.001694915254237288,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.004273504273504274
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.001694915254237288,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.004273504273504274
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.001694915254237288,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.004273504273504274
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.875,
+     "accuracy": 0.9523809523809523,
+     "flag_precision": 0.8888888888888888,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.75,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.9375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.7291666666666666,
+     "accuracy": 0.9142857142857143,
+     "flag_precision": 0.8125,
+     "hidden_found": 0.8125,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.7083333333333334,
+     "accuracy": 0.9411764705882353,
+     "flag_precision": 0.8666666666666667,
+     "hidden_found": 0.8125,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.75,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.5625,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.7857142857142857,
+     "hidden_found": 0.6875,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.5416666666666666,
+     "accuracy": 0.9230769230769231,
+     "flag_precision": 0.8461538461538461,
+     "hidden_found": 0.6875,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.4791666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.6875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.3333333333333333,
+     "accuracy": 0.875,
+     "flag_precision": 0.8181818181818182,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.3333333333333333,
+     "accuracy": 0.875,
+     "flag_precision": 0.8181818181818182,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.1875,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.8333333333333334,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.1875,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.8333333333333334,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.16666666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.10416666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.10416666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.10416666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  },
+  "reworded": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.7081967213114754,
+    "top3": 0.898360655737705,
+    "misconception_macro_f1": 0.7344618197023532,
+    "category_macro_f1": 0.41460507063084834,
+    "answered": 0.6793002915451894,
+    "right_when_answered": 0.8369098712446352,
+    "misconceptions_caught": 0.25572519083969464,
+    "claims_right": 0.7033898305084746,
+    "false_alarm": 0.4358974358974359,
+    "false_alarm_more": 0.47692307692307695,
+    "off_topic_answered": 0.3
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.6721311475409836,
+    "top3": 0.8557377049180328,
+    "misconception_macro_f1": 0.6764127837180945,
+    "category_macro_f1": 0.4774818519538851,
+    "answered": 0.6239067055393586,
+    "right_when_answered": 0.7710280373831776,
+    "misconceptions_caught": 0.27099236641221375,
+    "claims_right": 0.6691729323308271,
+    "false_alarm": 0.48717948717948717,
+    "false_alarm_more": 0.5333333333333333,
+    "off_topic_answered": 0.3
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.6901639344262295,
+    "top3": 0.8770491803278688,
+    "misconception_macro_f1": 0.7042505336459952,
+    "category_macro_f1": 0.44850248202745624,
+    "answered": 0.6516034985422741,
+    "right_when_answered": 0.8053691275167785,
+    "misconceptions_caught": 0.2633587786259542,
+    "claims_right": 0.6852589641434262,
+    "false_alarm": 0.46153846153846156,
+    "false_alarm_more": 0.5051282051282051,
+    "off_topic_answered": 0.3
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.446064139941691,
+    "right_when_answered": 0.8071895424836601
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.7508474576271187,
+     "accuracy": 0.44243792325056436,
+     "flag_precision": 0.16,
+     "hidden_found": 0.4186046511627907,
+     "sound_called_flawed": 0.7905982905982906
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.423728813559322,
+     "accuracy": 0.384,
+     "flag_precision": 0.13194444444444445,
+     "hidden_found": 0.22093023255813954,
+     "sound_called_flawed": 0.5341880341880342
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.19661016949152543,
+     "accuracy": 0.2672413793103448,
+     "flag_precision": 0.1111111111111111,
+     "hidden_found": 0.10465116279069768,
+     "sound_called_flawed": 0.3076923076923077
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.030508474576271188,
+     "accuracy": 0.3333333333333333,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.042735042735042736
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.023728813559322035,
+     "accuracy": 0.2857142857142857,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.042735042735042736
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.023728813559322035,
+     "accuracy": 0.2857142857142857,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.042735042735042736
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.875,
+     "accuracy": 0.9523809523809523,
+     "flag_precision": 0.8888888888888888,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.75,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.9375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.7291666666666666,
+     "accuracy": 0.9142857142857143,
+     "flag_precision": 0.8125,
+     "hidden_found": 0.8125,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.7083333333333334,
+     "accuracy": 0.9411764705882353,
+     "flag_precision": 0.8666666666666667,
+     "hidden_found": 0.8125,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.75,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.5625,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.7857142857142857,
+     "hidden_found": 0.6875,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.5416666666666666,
+     "accuracy": 0.9230769230769231,
+     "flag_precision": 0.8461538461538461,
+     "hidden_found": 0.6875,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.4791666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.6875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.3333333333333333,
+     "accuracy": 0.875,
+     "flag_precision": 0.8181818181818182,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.3333333333333333,
+     "accuracy": 0.875,
+     "flag_precision": 0.8181818181818182,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.07407407407407407
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.1875,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.8333333333333334,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.1875,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.8333333333333334,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.037037037037037035
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.16666666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.10416666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.10416666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.10416666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  }
+ },
+ "LaBSE": {
+  "new_idea": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.5868852459016394,
+    "top3": 0.7672131147540984,
+    "misconception_macro_f1": 0.6036765559509071,
+    "category_macro_f1": 0.38076088760997845,
+    "answered": 0.42565597667638483,
+    "right_when_answered": 0.8287671232876712,
+    "misconceptions_caught": 0.015267175572519083,
+    "claims_right": 0.5384615384615384,
+    "false_alarm": 0.02564102564102564,
+    "false_alarm_more": 0.02564102564102564,
+    "off_topic_answered": 0.0
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.23278688524590163,
+    "top3": 0.4131147540983607,
+    "misconception_macro_f1": 0.23964983245169003,
+    "category_macro_f1": 0.3105796977230176,
+    "answered": 0.22740524781341107,
+    "right_when_answered": 0.48717948717948717,
+    "misconceptions_caught": 0.0,
+    "claims_right": 0.058823529411764705,
+    "false_alarm": 0.07692307692307693,
+    "false_alarm_more": 0.05128205128205128,
+    "off_topic_answered": 0.1
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.4098360655737705,
+    "top3": 0.5901639344262295,
+    "misconception_macro_f1": 0.4245185811701465,
+    "category_macro_f1": 0.344092775471556,
+    "answered": 0.32653061224489793,
+    "right_when_answered": 0.7098214285714286,
+    "misconceptions_caught": 0.007633587786259542,
+    "claims_right": 0.26666666666666666,
+    "false_alarm": 0.05128205128205128,
+    "false_alarm_more": 0.038461538461538464,
+    "off_topic_answered": 0.05
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.9927113702623906,
+    "right_when_answered": 0.38472834067547723
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.34067796610169493,
+     "accuracy": 0.582089552238806,
+     "flag_precision": 0.2222222222222222,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.07692307692307693
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.21694915254237288,
+     "accuracy": 0.578125,
+     "flag_precision": 0.09090909090909091,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.07692307692307693
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.14067796610169492,
+     "accuracy": 0.5903614457831325,
+     "flag_precision": 0.09090909090909091,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.07692307692307693
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.15932203389830507,
+     "accuracy": 0.5957446808510638,
+     "flag_precision": 0.08333333333333333,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.04700854700854701
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.10508474576271186,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.04700854700854701
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.06271186440677966,
+     "accuracy": 0.40540540540540543,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.04700854700854701
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.07627118644067797,
+     "accuracy": 0.5111111111111111,
+     "flag_precision": 0.2,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.04745762711864407,
+     "accuracy": 0.35714285714285715,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.03559322033898305,
+     "accuracy": 0.2857142857142857,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.010169491525423728,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.00847457627118644,
+     "accuracy": 0.4,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.00847457627118644,
+     "accuracy": 0.4,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.006779661016949152,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.004273504273504274
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.006779661016949152,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.004273504273504274
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.006779661016949152,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.004273504273504274
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.7083333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.5208333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.7083333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.5208333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.7291666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.6458333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.5,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.6041666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.4375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.5,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.4791666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.3958333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.4375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.4166666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.3541666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  },
+  "reworded": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.6557377049180327,
+    "top3": 0.8426229508196721,
+    "misconception_macro_f1": 0.6732812342665103,
+    "category_macro_f1": 0.4729368476771943,
+    "answered": 0.5131195335276968,
+    "right_when_answered": 0.8352272727272727,
+    "misconceptions_caught": 0.04580152671755725,
+    "claims_right": 0.8148148148148148,
+    "false_alarm": 0.0,
+    "false_alarm_more": 0.041025641025641026,
+    "off_topic_answered": 0.05
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.4,
+    "top3": 0.5770491803278689,
+    "misconception_macro_f1": 0.4010543219389528,
+    "category_macro_f1": 0.4047676318503867,
+    "answered": 0.33527696793002915,
+    "right_when_answered": 0.6347826086956522,
+    "misconceptions_caught": 0.026717557251908396,
+    "claims_right": 0.41379310344827586,
+    "false_alarm": 0.07692307692307693,
+    "false_alarm_more": 0.06666666666666667,
+    "off_topic_answered": 0.1
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.5278688524590164,
+    "top3": 0.7098360655737705,
+    "misconception_macro_f1": 0.5367450051730537,
+    "category_macro_f1": 0.4394358938862292,
+    "answered": 0.42419825072886297,
+    "right_when_answered": 0.7560137457044673,
+    "misconceptions_caught": 0.03625954198473282,
+    "claims_right": 0.6071428571428571,
+    "false_alarm": 0.038461538461538464,
+    "false_alarm_more": 0.05384615384615385,
+    "off_topic_answered": 0.075
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.9941690962099126,
+    "right_when_answered": 0.4838709677419355
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.39661016949152544,
+     "accuracy": 0.7008547008547008,
+     "flag_precision": 0.23809523809523808,
+     "hidden_found": 0.05813953488372093,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.2033898305084746,
+     "accuracy": 0.7083333333333334,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.042735042735042736
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.08644067796610169,
+     "accuracy": 0.6274509803921569,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.02564102564102564
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.2,
+     "accuracy": 0.711864406779661,
+     "flag_precision": 0.09090909090909091,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.042735042735042736
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.12033898305084746,
+     "accuracy": 0.6901408450704225,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.029914529914529916
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.061016949152542375,
+     "accuracy": 0.6111111111111112,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.09661016949152543,
+     "accuracy": 0.6666666666666666,
+     "flag_precision": 0.25,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.01282051282051282
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.059322033898305086,
+     "accuracy": 0.6571428571428571,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.03559322033898305,
+     "accuracy": 0.5714285714285714,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.004273504273504274
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.020338983050847456,
+     "accuracy": 0.8333333333333334,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.01694915254237288,
+     "accuracy": 0.9,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.00847457627118644,
+     "accuracy": 0.8,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.015254237288135594,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.015254237288135594,
+     "accuracy": 0.8888888888888888,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.006779661016949152,
+     "accuracy": 0.75,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.001694915254237288,
+     "accuracy": 1.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.001694915254237288,
+     "accuracy": 1.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.7083333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.5208333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.7083333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.5208333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.7291666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.6458333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.5,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.6041666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.4375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.5,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.4791666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.3958333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.4375,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.4166666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.3541666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  }
+ },
+ "e5-small": {
+  "new_idea": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.49508196721311476,
+    "top3": 0.6950819672131148,
+    "misconception_macro_f1": 0.5099379759894169,
+    "category_macro_f1": 0.34763293348911056,
+    "answered": 0.3177842565597668,
+    "right_when_answered": 0.7798165137614679,
+    "misconceptions_caught": 0.019083969465648856,
+    "claims_right": 0.5294117647058824,
+    "false_alarm": 0.02564102564102564,
+    "false_alarm_more": 0.015384615384615385,
+    "off_topic_answered": 0.1
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.30491803278688523,
+    "top3": 0.5508196721311476,
+    "misconception_macro_f1": 0.30408504684522786,
+    "category_macro_f1": 0.34759601521635547,
+    "answered": 0.14285714285714285,
+    "right_when_answered": 0.6326530612244898,
+    "misconceptions_caught": 0.0,
+    "claims_right": 0.0,
+    "false_alarm": 0.07692307692307693,
+    "false_alarm_more": 0.06153846153846154,
+    "off_topic_answered": 0.0
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.4,
+    "top3": 0.6229508196721312,
+    "misconception_macro_f1": 0.4078841310949151,
+    "category_macro_f1": 0.34661798139906264,
+    "answered": 0.2303206997084548,
+    "right_when_answered": 0.7341772151898734,
+    "misconceptions_caught": 0.009541984732824428,
+    "claims_right": 0.391304347826087,
+    "false_alarm": 0.05128205128205128,
+    "false_alarm_more": 0.038461538461538464,
+    "off_topic_answered": 0.05
+   },
+   "shipped_keyword_rule": {
+    "answered": 1.0,
+    "right_when_answered": 0.37755102040816324
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.5474576271186441,
+     "accuracy": 0.4117647058823529,
+     "flag_precision": 0.10714285714285714,
+     "hidden_found": 0.1744186046511628,
+     "sound_called_flawed": 0.5213675213675214
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.28983050847457625,
+     "accuracy": 0.2807017543859649,
+     "flag_precision": 0.04878048780487805,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.49572649572649574
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.28135593220338984,
+     "accuracy": 0.2891566265060241,
+     "flag_precision": 0.05084745762711865,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.47435897435897434
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.5305084745762711,
+     "accuracy": 0.4249201277955272,
+     "flag_precision": 0.10714285714285714,
+     "hidden_found": 0.1744186046511628,
+     "sound_called_flawed": 0.5213675213675214
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.28983050847457625,
+     "accuracy": 0.2807017543859649,
+     "flag_precision": 0.04878048780487805,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.49572649572649574
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.28135593220338984,
+     "accuracy": 0.2891566265060241,
+     "flag_precision": 0.05084745762711865,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.47435897435897434
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.5305084745762711,
+     "accuracy": 0.4249201277955272,
+     "flag_precision": 0.10714285714285714,
+     "hidden_found": 0.1744186046511628,
+     "sound_called_flawed": 0.5213675213675214
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.28983050847457625,
+     "accuracy": 0.2807017543859649,
+     "flag_precision": 0.04878048780487805,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.49572649572649574
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.28135593220338984,
+     "accuracy": 0.2891566265060241,
+     "flag_precision": 0.05084745762711865,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.47435897435897434
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.5305084745762711,
+     "accuracy": 0.4249201277955272,
+     "flag_precision": 0.10714285714285714,
+     "hidden_found": 0.1744186046511628,
+     "sound_called_flawed": 0.5213675213675214
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.28983050847457625,
+     "accuracy": 0.2807017543859649,
+     "flag_precision": 0.04878048780487805,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.49572649572649574
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.28135593220338984,
+     "accuracy": 0.2891566265060241,
+     "flag_precision": 0.05084745762711865,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.47435897435897434
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.5305084745762711,
+     "accuracy": 0.4249201277955272,
+     "flag_precision": 0.10714285714285714,
+     "hidden_found": 0.1744186046511628,
+     "sound_called_flawed": 0.5213675213675214
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.28983050847457625,
+     "accuracy": 0.2807017543859649,
+     "flag_precision": 0.04878048780487805,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.49572649572649574
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.28135593220338984,
+     "accuracy": 0.2891566265060241,
+     "flag_precision": 0.05084745762711865,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.47435897435897434
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.5305084745762711,
+     "accuracy": 0.4249201277955272,
+     "flag_precision": 0.10714285714285714,
+     "hidden_found": 0.1744186046511628,
+     "sound_called_flawed": 0.5213675213675214
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.28983050847457625,
+     "accuracy": 0.2807017543859649,
+     "flag_precision": 0.04878048780487805,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.49572649572649574
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.28135593220338984,
+     "accuracy": 0.2891566265060241,
+     "flag_precision": 0.05084745762711865,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.47435897435897434
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  },
+  "reworded": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.5606557377049181,
+    "top3": 0.760655737704918,
+    "misconception_macro_f1": 0.5674869305674259,
+    "category_macro_f1": 0.4504465499738077,
+    "answered": 0.45481049562682213,
+    "right_when_answered": 0.7756410256410257,
+    "misconceptions_caught": 0.04198473282442748,
+    "claims_right": 0.7586206896551724,
+    "false_alarm": 0.0,
+    "false_alarm_more": 0.03076923076923077,
+    "off_topic_answered": 0.1
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.4721311475409836,
+    "top3": 0.6491803278688525,
+    "misconception_macro_f1": 0.469241342086067,
+    "category_macro_f1": 0.4508622226126148,
+    "answered": 0.26822157434402333,
+    "right_when_answered": 0.782608695652174,
+    "misconceptions_caught": 0.030534351145038167,
+    "claims_right": 0.8235294117647058,
+    "false_alarm": 0.05128205128205128,
+    "false_alarm_more": 0.05641025641025641,
+    "off_topic_answered": 0.0
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.5163934426229508,
+    "top3": 0.7049180327868853,
+    "misconception_macro_f1": 0.5171153986067365,
+    "category_macro_f1": 0.451174821654578,
+    "answered": 0.36151603498542273,
+    "right_when_answered": 0.7782258064516129,
+    "misconceptions_caught": 0.03625954198473282,
+    "claims_right": 0.782608695652174,
+    "false_alarm": 0.02564102564102564,
+    "false_alarm_more": 0.04358974358974359,
+    "off_topic_answered": 0.05
+   },
+   "shipped_keyword_rule": {
+    "answered": 1.0,
+    "right_when_answered": 0.478134110787172
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.6016949152542372,
+     "accuracy": 0.5211267605633803,
+     "flag_precision": 0.15217391304347827,
+     "hidden_found": 0.2441860465116279,
+     "sound_called_flawed": 0.48717948717948717
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.04576271186440678,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08974358974358974
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.04406779661016949,
+     "accuracy": 0.23076923076923078,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08547008547008547
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.6016949152542372,
+     "accuracy": 0.5211267605633803,
+     "flag_precision": 0.15217391304347827,
+     "hidden_found": 0.2441860465116279,
+     "sound_called_flawed": 0.48717948717948717
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.04576271186440678,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08974358974358974
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.04406779661016949,
+     "accuracy": 0.23076923076923078,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08547008547008547
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.6016949152542372,
+     "accuracy": 0.5211267605633803,
+     "flag_precision": 0.15217391304347827,
+     "hidden_found": 0.2441860465116279,
+     "sound_called_flawed": 0.48717948717948717
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.04576271186440678,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08974358974358974
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.04406779661016949,
+     "accuracy": 0.23076923076923078,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08547008547008547
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.6016949152542372,
+     "accuracy": 0.5211267605633803,
+     "flag_precision": 0.15217391304347827,
+     "hidden_found": 0.2441860465116279,
+     "sound_called_flawed": 0.48717948717948717
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.04576271186440678,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08974358974358974
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.04406779661016949,
+     "accuracy": 0.23076923076923078,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08547008547008547
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.6016949152542372,
+     "accuracy": 0.5211267605633803,
+     "flag_precision": 0.15217391304347827,
+     "hidden_found": 0.2441860465116279,
+     "sound_called_flawed": 0.48717948717948717
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.04576271186440678,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08974358974358974
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.04406779661016949,
+     "accuracy": 0.23076923076923078,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08547008547008547
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.6016949152542372,
+     "accuracy": 0.5211267605633803,
+     "flag_precision": 0.15217391304347827,
+     "hidden_found": 0.2441860465116279,
+     "sound_called_flawed": 0.48717948717948717
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.04576271186440678,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08974358974358974
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.04406779661016949,
+     "accuracy": 0.23076923076923078,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.08547008547008547
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 1.0,
+     "accuracy": 0.9375,
+     "flag_precision": 0.8421052631578947,
+     "hidden_found": 1.0,
+     "sound_called_flawed": 0.1111111111111111
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.0625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.1875,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.0,
+     "accuracy": 0.0,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  }
+ },
+ "e5-small fine-tuned": {
+  "new_idea": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.6557377049180327,
+    "top3": 0.8327868852459016,
+    "misconception_macro_f1": 0.6774859600544288,
+    "category_macro_f1": 0.3837348324029667,
+    "answered": 0.6297376093294461,
+    "right_when_answered": 0.7916666666666666,
+    "misconceptions_caught": 0.04580152671755725,
+    "claims_right": 0.6333333333333333,
+    "false_alarm": 0.0,
+    "false_alarm_more": 0.05641025641025641,
+    "off_topic_answered": 0.15
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.46557377049180326,
+    "top3": 0.6852459016393443,
+    "misconception_macro_f1": 0.46313031543443545,
+    "category_macro_f1": 0.3723125770719517,
+    "answered": 0.446064139941691,
+    "right_when_answered": 0.6535947712418301,
+    "misconceptions_caught": 0.026717557251908396,
+    "claims_right": 0.36,
+    "false_alarm": 0.02564102564102564,
+    "false_alarm_more": 0.06153846153846154,
+    "off_topic_answered": 0.2
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.5606557377049181,
+    "top3": 0.759016393442623,
+    "misconception_macro_f1": 0.5735331924616323,
+    "category_macro_f1": 0.37835875925345114,
+    "answered": 0.5379008746355685,
+    "right_when_answered": 0.7344173441734417,
+    "misconceptions_caught": 0.03625954198473282,
+    "claims_right": 0.509090909090909,
+    "false_alarm": 0.01282051282051282,
+    "false_alarm_more": 0.05897435897435897,
+    "off_topic_answered": 0.175
+   },
+   "shipped_keyword_rule": {
+    "answered": 1.0,
+    "right_when_answered": 0.5291545189504373
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.3593220338983051,
+     "accuracy": 0.6084905660377359,
+     "flag_precision": 0.34615384615384615,
+     "hidden_found": 0.10465116279069768,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.20677966101694914,
+     "accuracy": 0.6475409836065574,
+     "flag_precision": 0.2727272727272727,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.13220338983050847,
+     "accuracy": 0.6666666666666666,
+     "flag_precision": 0.2,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.29491525423728815,
+     "accuracy": 0.6206896551724138,
+     "flag_precision": 0.2727272727272727,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.18305084745762712,
+     "accuracy": 0.6018518518518519,
+     "flag_precision": 0.2,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.11016949152542373,
+     "accuracy": 0.6,
+     "flag_precision": 0.15789473684210525,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.2305084745762712,
+     "accuracy": 0.5808823529411765,
+     "flag_precision": 0.15789473684210525,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.1440677966101695,
+     "accuracy": 0.5647058823529412,
+     "flag_precision": 0.1111111111111111,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.08813559322033898,
+     "accuracy": 0.5,
+     "flag_precision": 0.058823529411764705,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.10847457627118644,
+     "accuracy": 0.578125,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.03418803418803419
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.06949152542372881,
+     "accuracy": 0.5609756097560976,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.03418803418803419
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.04067796610169491,
+     "accuracy": 0.3333333333333333,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.03418803418803419
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.04745762711864407,
+     "accuracy": 0.5357142857142857,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.03220338983050847,
+     "accuracy": 0.5789473684210527,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.015254237288135594,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.01694915254237288,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.010169491525423728,
+     "accuracy": 0.6666666666666666,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.006779661016949152,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.7708333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.6041666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.7291666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.5833333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.5208333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.4583333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  },
+  "reworded": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.7475409836065574,
+    "top3": 0.8950819672131147,
+    "misconception_macro_f1": 0.763344981295684,
+    "category_macro_f1": 0.46390277535724805,
+    "answered": 0.7725947521865889,
+    "right_when_answered": 0.7849056603773585,
+    "misconceptions_caught": 0.09541984732824428,
+    "claims_right": 0.7368421052631579,
+    "false_alarm": 0.02564102564102564,
+    "false_alarm_more": 0.035897435897435895,
+    "off_topic_answered": 0.15
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.580327868852459,
+    "top3": 0.7737704918032787,
+    "misconception_macro_f1": 0.5743564264759788,
+    "category_macro_f1": 0.41722900675774305,
+    "answered": 0.6239067055393586,
+    "right_when_answered": 0.7149532710280374,
+    "misconceptions_caught": 0.0916030534351145,
+    "claims_right": 0.6226415094339622,
+    "false_alarm": 0.10256410256410256,
+    "false_alarm_more": 0.08205128205128205,
+    "off_topic_answered": 0.25
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.6639344262295082,
+    "top3": 0.8344262295081967,
+    "misconception_macro_f1": 0.671672338382705,
+    "category_macro_f1": 0.4403898866459954,
+    "answered": 0.6982507288629738,
+    "right_when_answered": 0.7536534446764092,
+    "misconceptions_caught": 0.09351145038167939,
+    "claims_right": 0.6818181818181818,
+    "false_alarm": 0.0641025641025641,
+    "false_alarm_more": 0.05897435897435897,
+    "off_topic_answered": 0.2
+   },
+   "shipped_keyword_rule": {
+    "answered": 1.0,
+    "right_when_answered": 0.6209912536443148
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.42033898305084744,
+     "accuracy": 0.7137096774193549,
+     "flag_precision": 0.2,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.18305084745762712,
+     "accuracy": 0.6018518518518519,
+     "flag_precision": 0.2222222222222222,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.05555555555555555
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.07966101694915254,
+     "accuracy": 0.6170212765957447,
+     "flag_precision": 0.14285714285714285,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.02564102564102564
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.3864406779661017,
+     "accuracy": 0.706140350877193,
+     "flag_precision": 0.16666666666666666,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.18135593220338983,
+     "accuracy": 0.5981308411214953,
+     "flag_precision": 0.17647058823529413,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.05555555555555555
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.07966101694915254,
+     "accuracy": 0.6170212765957447,
+     "flag_precision": 0.14285714285714285,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.02564102564102564
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.30677966101694915,
+     "accuracy": 0.6961325966850829,
+     "flag_precision": 0.21428571428571427,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.04700854700854701
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.14576271186440679,
+     "accuracy": 0.5930232558139535,
+     "flag_precision": 0.21428571428571427,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.04700854700854701
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.06440677966101695,
+     "accuracy": 0.6052631578947368,
+     "flag_precision": 0.16666666666666666,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.021367521367521368
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.15423728813559323,
+     "accuracy": 0.6153846153846154,
+     "flag_precision": 0.125,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.029914529914529916
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.08644067796610169,
+     "accuracy": 0.5686274509803921,
+     "flag_precision": 0.125,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.029914529914529916
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.03898305084745763,
+     "accuracy": 0.5217391304347826,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.021367521367521368
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0711864406779661,
+     "accuracy": 0.7619047619047619,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.04067796610169491,
+     "accuracy": 0.6666666666666666,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.01864406779661017,
+     "accuracy": 0.6363636363636364,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.03220338983050847,
+     "accuracy": 0.7894736842105263,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.01864406779661017,
+     "accuracy": 0.7272727272727273,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.011864406779661017,
+     "accuracy": 0.5714285714285714,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.7708333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.6458333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.4791666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.2708333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.4166666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  }
+ },
+ "fine-tuned + TF-IDF": {
+  "new_idea": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.7278688524590164,
+    "top3": 0.9016393442622951,
+    "misconception_macro_f1": 0.7414834594282081,
+    "category_macro_f1": 0.43898842815242284,
+    "answered": 0.7405247813411079,
+    "right_when_answered": 0.8070866141732284,
+    "misconceptions_caught": 0.061068702290076333,
+    "claims_right": 0.6578947368421053,
+    "false_alarm": 0.0,
+    "false_alarm_more": 0.07179487179487179,
+    "off_topic_answered": 0.3
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.5573770491803278,
+    "top3": 0.7868852459016393,
+    "misconception_macro_f1": 0.5591240324950733,
+    "category_macro_f1": 0.3674559920430759,
+    "answered": 0.60932944606414,
+    "right_when_answered": 0.6363636363636364,
+    "misconceptions_caught": 0.007633587786259542,
+    "claims_right": 0.16,
+    "false_alarm": 0.02564102564102564,
+    "false_alarm_more": 0.07179487179487179,
+    "off_topic_answered": 0.2
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.6426229508196721,
+    "top3": 0.8442622950819673,
+    "misconception_macro_f1": 0.6516723191787188,
+    "category_macro_f1": 0.40614815031914814,
+    "answered": 0.6749271137026239,
+    "right_when_answered": 0.7300215982721382,
+    "misconceptions_caught": 0.03435114503816794,
+    "claims_right": 0.4603174603174603,
+    "false_alarm": 0.01282051282051282,
+    "false_alarm_more": 0.07179487179487179,
+    "off_topic_answered": 0.25
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.9183673469387755,
+    "right_when_answered": 0.6349206349206349
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.3593220338983051,
+     "accuracy": 0.6084905660377359,
+     "flag_precision": 0.34615384615384615,
+     "hidden_found": 0.10465116279069768,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.20677966101694914,
+     "accuracy": 0.6475409836065574,
+     "flag_precision": 0.2727272727272727,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.13220338983050847,
+     "accuracy": 0.6666666666666666,
+     "flag_precision": 0.2,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.29491525423728815,
+     "accuracy": 0.6206896551724138,
+     "flag_precision": 0.2727272727272727,
+     "hidden_found": 0.06976744186046512,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.18305084745762712,
+     "accuracy": 0.6018518518518519,
+     "flag_precision": 0.2,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.11016949152542373,
+     "accuracy": 0.6,
+     "flag_precision": 0.15789473684210525,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.2305084745762712,
+     "accuracy": 0.5808823529411765,
+     "flag_precision": 0.15789473684210525,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.1440677966101695,
+     "accuracy": 0.5647058823529412,
+     "flag_precision": 0.1111111111111111,
+     "hidden_found": 0.023255813953488372,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.08813559322033898,
+     "accuracy": 0.5,
+     "flag_precision": 0.058823529411764705,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.06837606837606838
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.10847457627118644,
+     "accuracy": 0.578125,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.03418803418803419
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.06949152542372881,
+     "accuracy": 0.5609756097560976,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.03418803418803419
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.04067796610169491,
+     "accuracy": 0.3333333333333333,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.03418803418803419
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.04745762711864407,
+     "accuracy": 0.5357142857142857,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.03220338983050847,
+     "accuracy": 0.5789473684210527,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.015254237288135594,
+     "accuracy": 0.2222222222222222,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.017094017094017096
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.01694915254237288,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.010169491525423728,
+     "accuracy": 0.6666666666666666,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.006779661016949152,
+     "accuracy": 0.5,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.0
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.7708333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.6041666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.7291666666666666,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.5833333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.5208333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.4583333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.1875,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.3125,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  },
+  "thresholds": {
+   "calibration": {
+    "mean": [
+     0.5988289175483423,
+     0.10800914221820168
+    ],
+    "std": [
+     0.1134330884835225,
+     0.09589840841910109
+    ],
+    "weights": [
+     0.5931706571669566,
+     1.4292346785524064
+    ],
+    "bias": 1.3180613663953737
+   },
+   "threshold": 0.46,
+   "wrong_cut": 2.202029204368592
+  },
+  "reworded": {
+   "bn": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.8262295081967214,
+    "top3": 0.9508196721311475,
+    "misconception_macro_f1": 0.8371640824665354,
+    "category_macro_f1": 0.5010624674159313,
+    "answered": 0.9154518950437318,
+    "right_when_answered": 0.8248407643312102,
+    "misconceptions_caught": 0.12213740458015267,
+    "claims_right": 0.7571428571428571,
+    "false_alarm": 0.05128205128205128,
+    "false_alarm_more": 0.05641025641025641,
+    "off_topic_answered": 0.35
+   },
+   "banglish": {
+    "n": 343,
+    "n_labelled": 305,
+    "top1": 0.7180327868852459,
+    "top3": 0.8918032786885246,
+    "misconception_macro_f1": 0.7261723135616507,
+    "category_macro_f1": 0.439054491712299,
+    "answered": 0.8688046647230321,
+    "right_when_answered": 0.714765100671141,
+    "misconceptions_caught": 0.14122137404580154,
+    "claims_right": 0.6794871794871795,
+    "false_alarm": 0.15384615384615385,
+    "false_alarm_more": 0.09743589743589744,
+    "off_topic_answered": 0.3
+   },
+   "both": {
+    "n": 686,
+    "n_labelled": 610,
+    "top1": 0.7721311475409836,
+    "top3": 0.921311475409836,
+    "misconception_macro_f1": 0.7821208799514848,
+    "category_macro_f1": 0.47060639061480536,
+    "answered": 0.892128279883382,
+    "right_when_answered": 0.7712418300653595,
+    "misconceptions_caught": 0.1316793893129771,
+    "claims_right": 0.7162162162162162,
+    "false_alarm": 0.10256410256410256,
+    "false_alarm_more": 0.07692307692307693,
+    "off_topic_answered": 0.325
+   },
+   "shipped_keyword_rule": {
+    "answered": 0.956268221574344,
+    "right_when_answered": 0.7484756097560976
+   },
+   "why_unseen": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.42033898305084744,
+     "accuracy": 0.7137096774193549,
+     "flag_precision": 0.2,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.18305084745762712,
+     "accuracy": 0.6018518518518519,
+     "flag_precision": 0.2222222222222222,
+     "hidden_found": 0.046511627906976744,
+     "sound_called_flawed": 0.05555555555555555
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.07966101694915254,
+     "accuracy": 0.6170212765957447,
+     "flag_precision": 0.14285714285714285,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.02564102564102564
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.3864406779661017,
+     "accuracy": 0.706140350877193,
+     "flag_precision": 0.16666666666666666,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.05982905982905983
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.18135593220338983,
+     "accuracy": 0.5981308411214953,
+     "flag_precision": 0.17647058823529413,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.05555555555555555
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.07966101694915254,
+     "accuracy": 0.6170212765957447,
+     "flag_precision": 0.14285714285714285,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.02564102564102564
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.30677966101694915,
+     "accuracy": 0.6961325966850829,
+     "flag_precision": 0.21428571428571427,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.04700854700854701
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.14576271186440679,
+     "accuracy": 0.5930232558139535,
+     "flag_precision": 0.21428571428571427,
+     "hidden_found": 0.03488372093023256,
+     "sound_called_flawed": 0.04700854700854701
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.06440677966101695,
+     "accuracy": 0.6052631578947368,
+     "flag_precision": 0.16666666666666666,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.021367521367521368
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.15423728813559323,
+     "accuracy": 0.6153846153846154,
+     "flag_precision": 0.125,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.029914529914529916
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.08644067796610169,
+     "accuracy": 0.5686274509803921,
+     "flag_precision": 0.125,
+     "hidden_found": 0.011627906976744186,
+     "sound_called_flawed": 0.029914529914529916
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.03898305084745763,
+     "accuracy": 0.5217391304347826,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.021367521367521368
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.0711864406779661,
+     "accuracy": 0.7619047619047619,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.04067796610169491,
+     "accuracy": 0.6666666666666666,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.01864406779661017,
+     "accuracy": 0.6363636363636364,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.03220338983050847,
+     "accuracy": 0.7894736842105263,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.01864406779661017,
+     "accuracy": 0.7272727272727273,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.011864406779661017,
+     "accuracy": 0.5714285714285714,
+     "flag_precision": 0.0,
+     "hidden_found": 0.0,
+     "sound_called_flawed": 0.008547008547008548
+    }
+   ],
+   "why_reworded": [
+    {
+     "t": 0.0,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.0,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.5,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.0,
+     "judged": 0.8125,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.6,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.0,
+     "judged": 0.7708333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.1,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.7,
+     "lead": 0.2,
+     "judged": 0.2916666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.0,
+     "judged": 0.6458333333333334,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.1,
+     "judged": 0.4791666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.75,
+     "lead": 0.2,
+     "judged": 0.2708333333333333,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.0,
+     "judged": 0.5625,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.1,
+     "judged": 0.4166666666666667,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.5625,
+     "sound_called_flawed": 0.0
+    },
+    {
+     "t": 0.8,
+     "lead": 0.2,
+     "judged": 0.25,
+     "accuracy": 1.0,
+     "flag_precision": 1.0,
+     "hidden_found": 0.4375,
+     "sound_called_flawed": 0.0
+    }
+   ]
+  }
+ }
+}

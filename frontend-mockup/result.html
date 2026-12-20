@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biggan Bari · ফলাফল ও এক্সিট টিকিট</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/game.css">
+<style>
+#stage { background: #7A4A26 repeating-linear-gradient(0deg, #8A5A30 0 38px, #7A4A26 38px 41px); }
+.col { position: absolute; left: 10px; right: 10px; top: 70px; bottom: 12px; display: flex; flex-direction: column; gap: 9px; }
+.vs { display: flex; gap: 8px; }
+.vs > div { flex: 1; border-radius: 12px; padding: 6px 9px; border: 2.5px solid #3B2A1E; font-size: 13.5px; font-weight: 700; line-height: 1.3; }
+.vs b { display: block; font-size: 12px; }
+.mine { background: #FFE3D9; } .mine b { color: #B4441F; }
+.real { background: #E3F5D7; } .real b { color: #2E7D32; }
+textarea { width: 100%; box-sizing: border-box; height: 48px; border-radius: 10px; border: 2.5px solid #3B2A1E; background: #FFFDF5; font-family: inherit; font-size: 14px; font-weight: 600; padding: 5px 8px; resize: none; color: #3B2A1E; }
+.row { display: flex; gap: 6px; align-items: center; }
+.small-btn { height: 38px; border-radius: 10px; border: 2.5px solid #3B2A1E; background: #2FA7A0; padding: 0 12px; font-weight: 800; font-size: 14px; cursor: pointer; box-shadow: inset 0 -4px 0 #20837D, 0 3px 0 #3B2A1E; flex: none; }
+.bot { display: flex; gap: 8px; align-items: flex-start; margin-top: 6px; font-size: 13.5px; font-weight: 700; line-height: 1.35; }
+.ct { display: flex; gap: 6px; align-items: flex-start; font-size: 13.5px; font-weight: 700; line-height: 1.35; margin-top: 4px; }
+.badge { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #3B2A1E; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; flex: none; background: #F7E7C4; }
+.badge.done { background: #5DBB46; color: #FFFFFF; }
+.badge.now { background: #FFC93C; }
+input.ans { flex: 1; height: 38px; border-radius: 10px; border: 2.5px solid #3B2A1E; background: #FFFDF5; font-family: inherit; font-size: 15px; font-weight: 700; padding: 0 8px; min-width: 0; color: #3B2A1E; }
+.bar { height: 18px; background: #4A2E18; border: 2.5px solid #3B2A1E; border-radius: 10px; overflow: hidden; display: flex; }
+.btns { display: flex; gap: 8px; margin-top: auto; }
+.btns .big-btn { font-size: 16px; height: 50px; }
+.feedback { font-size: 13px; font-weight: 800; margin-top: 4px; min-height: 18px; }
+</style>
+</head>
+<body>
+<div class="frame"><div class="stage-box"><div id="stage">
+  <div class="topbar">
+    <a href="factory.html" class="wood back" aria-label="কারখানায় ফিরে যাও"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#3B2A1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5 L8 12 L15 19" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <div class="plank title"><b>ফলাফল ও যাচাই</b><small>রসায়ন অধ্যায় ৬ · সীমাবদ্ধ বিক্রিয়ক</small></div>
+    <div class="plank chip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#FFC93C" stroke="#3B2A1E" stroke-width="3"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#D9921B" stroke-width="2.6"/></svg><span id="coins">২৪০</span></div>
+  </div>
+
+  <div class="col">
+    <div class="plank card">
+      <div class="label">তোমার অনুমান বনাম আসল ফল</div>
+      <div class="vs" style="margin-top:5px">
+        <div class="mine"><b>তুমি বলেছিলে</b><span id="mine">NH₃ আগে শেষ<br>৩,৪০০ টন ইউরিয়া</span></div>
+        <div class="real"><b>আসলে হলো</b>CO₂ আগে শেষ<br>২,৪৫৫ টন ইউরিয়া</div>
+      </div>
+    </div>
+
+    <div class="plank card">
+      <div class="label">ব্যাখ্যা দাও</div>
+      <div style="font-size:15px;font-weight:800;line-height:1.3;margin:2px 0 5px">কেন CO₂ আগে শেষ হলো?</div>
+      <style>.ropt{width:100%;text-align:left;font-family:inherit;font-size:12.5px;font-weight:700;line-height:1.25;color:#3B2A1E;background:#F7E7C4;border:2.5px solid #3B2A1E;border-radius:9px;padding:5px 8px;cursor:pointer}.ropt[data-sel="1"]{background:#CFEFC4}.ropt[data-sel="0"]{background:#F6CFC6}</style>
+      <div style="font-size:12.5px;font-weight:800;margin-bottom:3px">১. কারণ বেছে নাও</div>
+      <div id="reasons" style="display:flex;flex-direction:column;gap:4px;margin-bottom:7px">
+        <button type="button" class="ropt" data-ok="0">দুটো গ্যাসই পুরোপুরি খরচ হয়েছে</button>
+        <button type="button" class="ropt" data-ok="1">১ মোল CO₂ এর জন্য ২ মোল NH₃ লাগে, CO₂ কম পড়েছে</button>
+        <button type="button" class="ropt" data-ok="0">দুই গ্যাসের ভর যোগ করলেই ইউরিয়ার ভর</button>
+        <button type="button" class="ropt" data-ok="0">NH₃ এর ভর বেশি, তাই NH₃ আগে শেষ</button>
+      </div>
+      <div style="font-size:12.5px;font-weight:800;margin-bottom:3px">২. এক লাইনে লেখো · শিক্ষক পড়বেন, অ্যাপ নম্বর দেবে না</div>
+      <div class="row"><textarea id="why" aria-label="তোমার ব্যাখ্যা" placeholder="যেমন: ১ মোল CO₂ এর জন্য ২ মোল NH₃ লাগে, তাই..."></textarea><button type="button" class="small-btn ol" id="check">দেখাও</button></div>
+      <div class="bot" aria-live="polite"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" style="flex:none"><rect x="3" y="6" width="24" height="18" rx="5" fill="#F7F4EE" stroke="#3B2A1E" stroke-width="2"/><rect x="7" y="10" width="16" height="10" rx="2" fill="#24361F"/><path d="M10 15 q2 -3 4 0 M16 15 q2 -3 4 0" stroke="#B8F28A" stroke-width="1.6" fill="none"/><path d="M15 6 V2" stroke="#3B2A1E" stroke-width="2"/></svg><span id="botsays"><b style="color:#2FA7A0">বন্ধু বট:</b> ১,৮০০ টন CO₂ কত মোল? সেটা দিয়ে শুরু করো।</span></div>
+    </div>
+
+    <div class="plank card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><div class="label" style="color:#B4441F">এক্সিট টিকিট · সৃজনশীল</div><span style="font-size:11.5px;font-weight:700">খেলার সাহায্য ছাড়া</span></div>
+      <div class="ct"><span class="badge done">ক</span><span>এক মোল কাকে বলে? <span style="color:#2E7D32">✓ সম্পূর্ণ</span></span></div>
+      <div class="ct"><span class="badge done">খ</span><span>ইউরিয়া বানাতে NH₃ ও CO₂ কেন ২ : ১ মোল অনুপাতে লাগে? <span style="color:#2E7D32">✓ সম্পূর্ণ</span></span></div>
+      <div class="ct"><span class="badge now">গ</span><span>যথেষ্ট CO₂ থাকলে, ১,৬০০ টন NH₃ থেকে সর্বোচ্চ কত টন ইউরিয়া হবে?</span></div>
+      <div class="row" style="margin-top:5px"><input class="ans" id="ans" inputmode="numeric" placeholder="উত্তর (টন)" aria-label="গ প্রশ্নের উত্তর, টনে"><button type="button" class="small-btn ol" id="submit" style="background:#E2553A;box-shadow:inset 0 -4px 0 #B8432C,0 3px 0 #3B2A1E">যাচাই</button></div>
+      <div class="feedback" id="fb" aria-live="polite"></div>
+      <div class="ct"><span class="badge">ঘ</span><span>কারখানায় ১,৬০০ টন NH₃ ও ১,৮০০ টন CO₂ এলে কোনটি আগে শেষ হবে, অন্যটির কত টন নষ্ট হবে, আর অপচয় কমাতে তুমি কী বদলাবে?</span></div>
+    </div>
+
+    <div class="wood card">
+      <div class="ol" style="display:flex;justify-content:space-between;font-weight:800;font-size:14px;margin-bottom:5px"><span>অস্থায়ী দক্ষতা · রসায়ন অধ্যায় ৬</span><span id="mtext">৬২%</span></div>
+      <div class="bar"><div style="width:62%;background:#FFC93C;box-shadow:inset 0 4px 0 #FFE590"></div><div id="gain" style="width:0%;background:#5DBB46;transition:width .6s"></div></div>
+      <div class="ol" style="font-size:12.5px;font-weight:700;margin-top:4px">এক সপ্তাহ পরের রিভিউয়ের পর চূড়ান্ত হবে · XP দিয়ে নয়, দক্ষতা দিয়ে</div>
+    </div>
+
+    <div class="btns">
+      <a href="notebook.html" class="big-btn gold" style="color:#3B2A1E">ভুলের খাতা</a>
+      <a href="index.html" class="big-btn ol">মানচিত্রে ফেরো</a>
+    </div>
+  </div>
+</div></div></div>
+<script src="assets/js/stage.js"></script>
+<script>
+(function () {
+  var bn = function (v) { return Number(v).toLocaleString('bn-BD'); };
+  var g = null;
+  try { g = JSON.parse(localStorage.getItem('bigganbari-guess') || 'null'); } catch (e) {}
+  if (g) document.getElementById('mine').innerHTML = (g.pick === 'দুটোই' ? 'দুটো একসাথে শেষ' : g.pick + ' আগে শেষ') + '<br>' + bn(g.amt) + ' টন ইউরিয়া';
+
+  var toEn = function (s) { return s.replace(/[০-৯]/g, function (d) { return '০১২৩৪৫৬৭৮৯'.indexOf(d); }).replace(/[,\s]/g, ''); };
+  var picked = null;
+  Array.prototype.forEach.call(document.querySelectorAll('.ropt'), function (b) {
+    b.onclick = function () {
+      Array.prototype.forEach.call(document.querySelectorAll('.ropt'), function (o) { o.removeAttribute('data-sel'); });
+      picked = b.getAttribute('data-ok') === '1';
+      b.setAttribute('data-sel', picked ? '1' : '0');
+      var say = document.getElementById('botsays');
+      if (picked) say.innerHTML = '<b style="color:#2FA7A0">বন্ধু বট:</b> ঠিক কারণ। এবার এক লাইনে নিজের ভাষায় লেখো।';
+      else say.innerHTML = '<b style="color:#2FA7A0">বন্ধু বট:</b> উত্তর ঠিক হলেও কারণ মেলেনি, তাই অধ্যায়টি এখনো সম্পূর্ণ নয়। দুটো গ্যাসকে মোলে বদলে তুলনা করো।';
+    };
+  });
+  document.getElementById('check').onclick = function () {
+    var t = document.getElementById('why').value;
+    var tEn = toEn(t);
+    var hasRatio = /২|2/.test(t) || /2/.test(tEn);
+    var hasIdea = /মোল|অনুপাত|ratio|mol/i.test(t);
+    var say = document.getElementById('botsays');
+    if (hasRatio && hasIdea) say.innerHTML = '<b style="color:#2FA7A0">বন্ধু বট:</b> ঠিক! ১,৮০০ টন CO₂ = ৪.০৯ কোটি মোল, এর জন্য ৮.১৮ কোটি মোল NH₃ লাগে। NH₃ বেশি ছিল, তাই CO₂ আগে শেষ।';
+    else if (t.trim()) say.innerHTML = '<b style="color:#2FA7A0">বন্ধু বট:</b> কাছাকাছি! সমীকরণে ২ মোল NH₃ আর ১ মোল CO₂ লাগে। দুটোকে মোলে বদলে তুলনা করো।';
+    else say.innerHTML = '<b style="color:#2FA7A0">বন্ধু বট:</b> আগে এক লাইনে লেখো, তারপর আমি দেখব।';
+  };
+  document.getElementById('submit').onclick = function () {
+    var v = parseFloat(toEn(document.getElementById('ans').value));
+    var fb = document.getElementById('fb');
+    if (v >= 2790 && v <= 2850) {
+      fb.style.color = '#2E7D32';
+      fb.textContent = '✓ সঠিক! ১,৬০০ টন ÷ ১৭ = ৯.৪১ কোটি মোল NH₃ → ৪.৭১ কোটি মোল ইউরিয়া × ৬০ g ≈ ২,৮২৪ টন।';
+      document.getElementById('gain').style.width = '12%';
+      document.getElementById('mtext').textContent = '৬২% → ৭৪%';
+      document.getElementById('coins').textContent = '২৭০';
+    } else if (!isNaN(v)) {
+      fb.style.color = '#B4441F';
+      fb.textContent = '✗ হয়নি। ভুলের খাতায় যোগ হলো। ইঙ্গিত: ২ মোল NH₃ থেকে ১ মোল ইউরিয়া (৬০ g/mol)।';
+    } else { fb.style.color = '#B4441F'; fb.textContent = 'টনে একটি সংখ্যা লেখো।'; }
+  };
+})();
+</script>
+</body>
+</html>

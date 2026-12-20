@@ -1,0 +1,1696 @@
+[
+  {
+    "challenge_id": "PHY_CH01_CH001",
+    "scene_id": "PHY_CH01_SC01",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "পুরো সেতুর দৈর্ঘ্য",
+    "instruction_bn": "তথ্যবোর্ড দেখে স্প্যানগুলোর মোট দৈর্ঘ্য বের করো।",
+    "question_bn": "পদ্মা সেতুতে 150 m দৈর্ঘ্যের 41টি স্প্যান আছে। সেতুর মোট দৈর্ঘ্য কত মিটার?",
+    "given_information_bn": "প্রতিটি স্প্যান = 150 m; স্প্যানের সংখ্যা = 41",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C002"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "সব স্প্যান সমান লম্বা হলে মোট দৈর্ঘ্য বের করতে কোন গাণিতিক কাজটি লাগবে?",
+    "hint_2_bn": "মোট দৈর্ঘ্য = স্প্যানের সংখ্যা × একটি স্প্যানের দৈর্ঘ্য।",
+    "hint_3_bn": "41 × 150 m গুণ করো; উত্তরের একক মিটারই থাকবে।",
+    "verification_id": "PHY_CH01_V501",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 14,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH002",
+    "scene_id": "PHY_CH01_SC01",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "উপসর্গ দিয়ে ছোট করে লেখা",
+    "instruction_bn": "বড় সংখ্যাকে উপযুক্ত উপসর্গ ব্যবহার করে লেখো।",
+    "question_bn": "6150 m দৈর্ঘ্যকে কিলোমিটারে (km) প্রকাশ করো।",
+    "given_information_bn": "1 km = 10³ m",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "কিলো উপসর্গের মান কত? টেবিল ১.০৫ দেখো।",
+    "hint_2_bn": "1 km = 1000 m, তাই মিটার থেকে কিলোমিটারে যেতে 1000 দিয়ে ভাগ করতে হবে।",
+    "hint_3_bn": "6150 ÷ 1000 = ?",
+    "verification_id": "PHY_CH01_V502",
+    "misconception_ids": [
+      "PHY_CH01_M010"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 18,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH003",
+    "scene_id": "PHY_CH01_SC01",
+    "challenge_order": 3,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "সঠিক SI একক বাছাই",
+    "instruction_bn": "সেতু নিয়ে তিনটি রাশির SI একক বেছে নাও।",
+    "question_bn": "সেতুর দৈর্ঘ্য, একটি ইস্পাতের খণ্ডের ভর আর ট্রেনের সেতু পার হওয়ার সময় — এই তিনটির SI একক কোন সারিতে ঠিকভাবে লেখা?",
+    "given_information_bn": "",
+    "options_bn": [
+      "km, ton, minute",
+      "m, kg, s",
+      "m, g, h",
+      "cm, kg, minute"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C003"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "SI একক হলো সাতটি মৌলিক এককের সেট — টেবিল ১.০১ মনে করো।",
+    "hint_2_bn": "দৈর্ঘ্যের SI একক মিটার, ভরের কিলোগ্রাম। সময়ের?",
+    "hint_3_bn": "km, g (গ্রাম), minute, h — এগুলো ব্যবহৃত হয়, কিন্তু SI মৌলিক একক নয়।",
+    "verification_id": "PHY_CH01_V503",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 14,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH004",
+    "scene_id": "PHY_CH01_SC02",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "ভার্নিয়ার ধ্রুবক বের করো",
+    "instruction_bn": "ক্যালিপার্সটা জুম করে দেখো — ভার্নিয়ার স্কেলে কয়টি ভাগ আছে।",
+    "question_bn": "সুমির স্লাইড ক্যালিপার্সের প্রধান স্কেলের ক্ষুদ্রতম এক ঘরের মান 1 mm এবং ভার্নিয়ার স্কেলে মোট 10টি ভাগ। ভার্নিয়ার ধ্রুবক কত mm?",
+    "given_information_bn": "S = 1 mm; n = 10",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C009"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F001"
+    ],
+    "hint_1_bn": "ভার্নিয়ার স্কেল কি প্রধান স্কেলের চেয়ে বেশি সূক্ষ্ম মাপ দেয়, নাকি কম?",
+    "hint_2_bn": "সূত্রটি হলো VC = S/n — প্রধান স্কেলের এক ঘরকে ভার্নিয়ারের ভাগসংখ্যা দিয়ে ভাগ।",
+    "hint_3_bn": "1 mm-কে 10 দিয়ে ভাগ করো; উত্তর 1 mm-এর চেয়ে ছোট হবে।",
+    "verification_id": "PHY_CH01_V504",
+    "misconception_ids": [
+      "PHY_CH01_M004"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 21,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH005",
+    "scene_id": "PHY_CH01_SC02",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "তক্তার পুরুত্ব",
+    "instruction_bn": "তক্তাটা চোয়ালের মাঝে রাখো, তারপর দুটি পাঠ নাও।",
+    "question_bn": "ভার্নিয়ারের শূন্য দাগ প্রধান স্কেলের 24 mm দাগ পেরিয়েছে, আর ভার্নিয়ারের 7 নম্বর দাগটি প্রধান স্কেলের একটি দাগের সাথে মিলে গেছে। VC = 0.1 mm হলে তক্তার পুরুত্ব কত mm?",
+    "given_information_bn": "M = 24 mm; V = 7; VC = 0.1 mm",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C010",
+      "PHY_CH01_C009"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F002"
+    ],
+    "hint_1_bn": "সমপাতন 7 মানে কি 7 mm, নাকি 7 নম্বর দাগ?",
+    "hint_2_bn": "পাঠ = M + (V × VC)। আগে V × VC বের করো।",
+    "hint_3_bn": "7 × 0.1 mm = 0.7 mm; এটাকে 24 mm-এর সাথে যোগ করো।",
+    "verification_id": "PHY_CH01_V505",
+    "misconception_ids": [
+      "PHY_CH01_M003"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 21,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH006",
+    "scene_id": "PHY_CH01_SC02",
+    "challenge_order": 3,
+    "challenge_type": "decision",
+    "challenge_title_bn": "একবার মাপাই কি যথেষ্ট?",
+    "instruction_bn": "সুমি একবার মেপেই খাতায় লিখে ফেলেছে। তুমি কী পরামর্শ দেবে?",
+    "question_bn": "তক্তার পুরুত্ব সবচেয়ে নির্ভরযোগ্যভাবে জানাতে সুমির কী করা উচিত?",
+    "given_information_bn": "",
+    "options_bn": [
+      "একবার মাপাই যথেষ্ট, ক্যালিপার্স তো নির্ভুল যন্ত্র",
+      "তক্তার কয়েক জায়গায় কয়েকবার মেপে গড় নেওয়া",
+      "ভার্নিয়ার ধ্রুবক বাদ দিয়ে শুধু প্রধান স্কেল পাঠ লেখা",
+      "প্রধান স্কেল পাঠ দুবার যোগ করা"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C013",
+      "PHY_CH01_C010"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "কোনো যন্ত্র কি পুরোপুরি নির্ভুল? তক্তার সব জায়গা কি সমান পুরু?",
+    "hint_2_bn": "অনুসন্ধান ১.০১-এ বইয়ে কী বলা আছে — 'একাধিকবার বস্তুটির দৈর্ঘ্য মাপো।'",
+    "hint_3_bn": "কয়েকটি পাঠের গড় নিলে একক কোনো ভুলের প্রভাব কমে।",
+    "verification_id": "PHY_CH01_V506",
+    "misconception_ids": [
+      "PHY_CH01_M007"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 25,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH007",
+    "scene_id": "PHY_CH01_SC03",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক",
+    "instruction_bn": "বৃত্তাকার স্কেলটি জুম করে ভাগগুলো গোনো।",
+    "question_bn": "স্ক্রু-গেইজের পিচ 1 mm এবং বৃত্তাকার স্কেলে 100টি সমান ভাগ আছে। এর ন্যূনাঙ্ক কত mm?",
+    "given_information_bn": "P = 1 mm; N = 100",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "hint_1_bn": "পুরো একবার না ঘুরিয়ে মাত্র এক ঘর ঘোরালে স্ক্রু কতটা এগোবে?",
+    "hint_2_bn": "ন্যূনাঙ্ক = পিচ ÷ বৃত্তাকার স্কেলের ভাগসংখ্যা।",
+    "hint_3_bn": "1 mm ÷ 100 = ?",
+    "verification_id": "PHY_CH01_V507",
+    "misconception_ids": [
+      "PHY_CH01_M005"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 22,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH008",
+    "scene_id": "PHY_CH01_SC03",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "ইস্পাতের পাতের পুরুত্ব",
+    "instruction_bn": "পাতটি স্ক্রু-গেইজের দুই মাথার মাঝে আটকে পাঠ নাও।",
+    "question_bn": "পাতটি আটকানোর পর রৈখিক (প্রধান) স্কেলে 3 mm দাগ দেখা যাচ্ছে এবং বৃত্তাকার স্কেলের 42 নম্বর দাগটি রেখার সাথে মিলেছে। ন্যূনাঙ্ক 0.01 mm হলে পাতের পুরুত্ব কত mm?",
+    "given_information_bn": "রৈখিক স্কেল পাঠ = 3 mm; বৃত্তাকার স্কেল পাঠ = 42; ন্যূনাঙ্ক = 0.01 mm",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F003"
+    ],
+    "hint_1_bn": "বৃত্তাকার স্কেলের প্রতিটি ঘর কত mm বোঝায়?",
+    "hint_2_bn": "বৃত্তাকার স্কেলের 42 ঘর = 42 × ন্যূনাঙ্ক। এটা রৈখিক স্কেল পাঠের সাথে যোগ হবে।",
+    "hint_3_bn": "42 × 0.01 mm = 0.42 mm; 3 mm + 0.42 mm = ?",
+    "verification_id": "PHY_CH01_V508",
+    "misconception_ids": [
+      "PHY_CH01_M005",
+      "PHY_CH01_M009"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 22,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH009",
+    "scene_id": "PHY_CH01_SC03",
+    "challenge_order": 3,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "মিটারে প্রকাশ",
+    "instruction_bn": "নকশার কাগজে সব মাপ মিটারে লিখতে হবে।",
+    "question_bn": "3.42 mm পুরুত্বকে মিটারে (m) প্রকাশ করো।",
+    "given_information_bn": "1 mm = 10⁻³ m",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "মিলি উপসর্গের মান কত?",
+    "hint_2_bn": "1 mm = 10⁻³ m = 0.001 m, তাই mm থেকে m-এ যেতে 1000 দিয়ে ভাগ।",
+    "hint_3_bn": "3.42 ÷ 1000 = ?",
+    "verification_id": "PHY_CH01_V509",
+    "misconception_ids": [
+      "PHY_CH01_M006",
+      "PHY_CH01_M010"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 18,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH010",
+    "scene_id": "PHY_CH01_SC04",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বাহুর আপেক্ষিক ত্রুটি",
+    "instruction_bn": "দড়িতে শুধু মিটারে গিঁট — তাই চূড়ান্ত ত্রুটি ±0.5 m।",
+    "question_bn": "মাঠের এক বাহু মেপে পাওয়া গেল 20 m, চূড়ান্ত ত্রুটি 0.5 m। বাহুর মাপে শতকরা আপেক্ষিক ত্রুটি কত?",
+    "given_information_bn": "মাপা মান = 20 m; চূড়ান্ত ত্রুটি = 0.5 m",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "hint_1_bn": "আপেক্ষিক ত্রুটি মানে চূড়ান্ত ত্রুটিকে কোন মানের সাথে তুলনা করা?",
+    "hint_2_bn": "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/মাপা মান; তারপর 100% দিয়ে গুণ।",
+    "hint_3_bn": "0.5 ÷ 20 = 0.025; একে শতকরায় লেখো।",
+    "verification_id": "PHY_CH01_V510",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 27,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH011",
+    "scene_id": "PHY_CH01_SC04",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "ক্ষেত্রফলের আপেক্ষিক ত্রুটি",
+    "instruction_bn": "মাঠটি বর্গাকার। এবার ক্ষেত্রফলের ত্রুটি বের করো — বইয়ের ২৭ পৃষ্ঠার উদাহরণের মতো।",
+    "question_bn": "বর্গাকার মাঠের বাহু 20 m ± 0.5 m। ক্ষেত্রফল 400 m² ধরলে সর্বোচ্চ সম্ভাব্য ক্ষেত্রফল থেকে শতকরা আপেক্ষিক ত্রুটি কত?",
+    "given_information_bn": "বাহু = 20 m; চূড়ান্ত ত্রুটি = 0.5 m; মাপা ক্ষেত্রফল = 400 m²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH01_F004",
+      "PHY_CH01_F005"
+    ],
+    "hint_1_bn": "বাহু সবচেয়ে বেশি কত হতে পারে? সেই বাহু দিয়ে ক্ষেত্রফল কত?",
+    "hint_2_bn": "সর্বোচ্চ ক্ষেত্রফল = 20.5 m × 20.5 m। এখান থেকে 400 m² বাদ দিলে চূড়ান্ত ত্রুটি।",
+    "hint_3_bn": "চূড়ান্ত ত্রুটি = 420.25 − 400 = 20.25 m²; এটাকে 400 m² দিয়ে ভাগ করে 100% দিয়ে গুণ করো।",
+    "verification_id": "PHY_CH01_V511",
+    "misconception_ids": [
+      "PHY_CH01_M008"
+    ],
+    "difficulty_level": "advanced",
+    "book_page": 27,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH01_CH012",
+    "scene_id": "PHY_CH01_SC04",
+    "challenge_order": 3,
+    "challenge_type": "decision",
+    "challenge_title_bn": "পুকুর মাপতে কোন যন্ত্র?",
+    "instruction_bn": "মাঠের পাশের পুকুরটির দৈর্ঘ্যও মাপতে হবে।",
+    "question_bn": "স্কুলের পুকুরের দৈর্ঘ্য মাপার জন্য কোন যন্ত্রটি সবচেয়ে যুক্তিসংগত?",
+    "given_information_bn": "",
+    "options_bn": [
+      "স্ক্রু-গেইজ",
+      "স্লাইড ক্যালিপার্স",
+      "মিটার দাগ কাটা লম্বা ফিতা",
+      "থামা ঘড়ি"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C008",
+      "PHY_CH01_C014"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "পুকুর কত বড়? স্ক্রু-গেইজের দুই মাথার মাঝে কি পুকুর ঢুকবে?",
+    "hint_2_bn": "বড় দূরত্বে ±0.5 m ত্রুটিও মোট দৈর্ঘ্যের তুলনায় ছোট — তাই আপেক্ষিক ত্রুটি কম।",
+    "hint_3_bn": "প্রতিটি যন্ত্র সর্বোচ্চ কত লম্বা জিনিস মাপতে পারে তুলনা করো — পুকুরটি কয়েক দশ মিটার লম্বা।",
+    "verification_id": "PHY_CH01_V512",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 20,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH001",
+    "scene_id": "PHY_CH02_SC01",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "মানচিত্রের দূরত্ব মিটারে",
+    "instruction_bn": "মানচিত্রের দূরত্বকে মিটারে লিখে ভাইকে দেখাও।",
+    "question_bn": "লাইনের দৈর্ঘ্য 20.1 km। এটি কত মিটার?",
+    "given_information_bn": "দূরত্ব = 20.1 km",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "কিলো (k) উপসর্গ মানে কত?",
+    "hint_2_bn": "1 km = 10³ m = 1000 m।",
+    "hint_3_bn": "20.1 কে 1000 দিয়ে গুণ করো।",
+    "verification_id": "PHY_CH02_V501",
+    "misconception_ids": [
+      "PHY_CH02_M007"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 18,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH002",
+    "scene_id": "PHY_CH02_SC01",
+    "challenge_order": 2,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "উপসর্গের মান",
+    "instruction_bn": "সঠিক বিকল্পটি বেছে নাও।",
+    "question_bn": "কিলো (k) উপসর্গের মান কোনটি?",
+    "given_information_bn": "",
+    "options_bn": [
+      "10²",
+      "10³",
+      "10⁶",
+      "10⁻³"
+    ],
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "টেবিল ১.০৫ মনে করো।",
+    "hint_2_bn": "মেগা হলো 10⁶, মিলি হলো 10⁻³।",
+    "hint_3_bn": "কিলোগ্রাম = 1000 গ্রাম।",
+    "verification_id": "PHY_CH02_V502",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 18,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH003",
+    "scene_id": "PHY_CH02_SC02",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "মেট্রোর গড় দ্রুতি",
+    "instruction_bn": "মোট দূরত্ব ও মোট সময় ব্যবহার করে গড় দ্রুতি বের করো।",
+    "question_bn": "মেট্রো 20.1 km পথ প্রায় 40 মিনিটে যায়। গড় দ্রুতি কত m/s?",
+    "given_information_bn": "দূরত্ব = 20.1 km, সময় = 40 min",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "hint_1_bn": "গড় দ্রুতি = মোট দূরত্ব ÷ মোট সময়।",
+    "hint_2_bn": "আগে km কে m এবং min কে s এ বদলাও।",
+    "hint_3_bn": "20.1 km = 20100 m, 40 min = 2400 s; এবার ভাগ করো।",
+    "verification_id": "PHY_CH02_V503",
+    "misconception_ids": [
+      "PHY_CH02_M007"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 41,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH004",
+    "scene_id": "PHY_CH02_SC02",
+    "challenge_order": 2,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "গড় দ্রুতি এত কম কেন?",
+    "instruction_bn": "সবচেয়ে ভালো ব্যাখ্যাটি বেছে নাও।",
+    "question_bn": "ট্রেনের সর্বোচ্চ বেগ 100 km/h, অথচ গড় দ্রুতি মাত্র প্রায় 30 km/h। কেন?",
+    "given_information_bn": "",
+    "options_bn": [
+      "ট্রেনের ইঞ্জিন দুর্বল",
+      "মাঝের 14টি স্টেশনে থামা এবং প্রতিবার থামা-ছাড়ার সময় বেগ কম থাকে",
+      "গড় দ্রুতি সবসময় সর্বোচ্চ বেগের চেয়ে বেশি হয়",
+      "40 মিনিটে ট্রেন আসলে বেশি দূরত্ব যায়"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C016"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "hint_1_bn": "গড় দ্রুতি হিসাবে পুরো সময় ধরা হয় — থেমে থাকার সময়ও।",
+    "hint_2_bn": "স্টেশনে দাঁড়িয়ে থাকার সময় দূরত্ব বাড়ে কি?",
+    "hint_3_bn": "থামা আর ধীরে বেগ বাড়ানো-কমানোর সময়টা মোট সময় বাড়ায়, দূরত্ব খুব বাড়ায় না।",
+    "verification_id": "PHY_CH02_V504",
+    "misconception_ids": [
+      "PHY_CH02_M004"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 41,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH005",
+    "scene_id": "PHY_CH02_SC02",
+    "challenge_order": 3,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "স্টেশন ছাড়ার ত্বরণ",
+    "instruction_bn": "km/h কে m/s এ বদলে ত্বরণ বের করো।",
+    "question_bn": "মেট্রো ট্রেন প্রতি সেকেন্ডে 3.5 km/h করে বেগ বাড়াতে পারে। এই ত্বরণ কত m/s²?",
+    "given_information_bn": "প্রতি 1 s এ বেগ বাড়ে 3.5 km/h",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "hint_1_bn": "ত্বরণ = বেগের পরিবর্তন ÷ সময়।",
+    "hint_2_bn": "1 s এ বেগের পরিবর্তন 3.5 km/h — এটাকে m/s এ বদলাও (÷ 3.6)।",
+    "hint_3_bn": "3.5 km/h = 3.5 × 1000 / 3600 m/s; এরপর 1 s দিয়ে ভাগ করো।",
+    "verification_id": "PHY_CH02_V505",
+    "misconception_ids": [
+      "PHY_CH02_M007"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 44,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH006",
+    "scene_id": "PHY_CH02_SC03",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "শাপলার গড় দ্রুতি",
+    "instruction_bn": "পুরো পথের দৈর্ঘ্য দিয়ে গড় দ্রুতি বের করো।",
+    "question_bn": "শাপলা 1.2 km আঁকাবাঁকা পথ 20 মিনিটে হাঁটে। তার গড় দ্রুতি কত m/s?",
+    "given_information_bn": "পথের দৈর্ঘ্য = 1.2 km, সময় = 20 min",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F003"
+    ],
+    "hint_1_bn": "দ্রুতির হিসাবে দূরত্ব লাগে, অর্থাৎ পুরো পথ।",
+    "hint_2_bn": "1.2 km = 1200 m, 20 min = 1200 s।",
+    "hint_3_bn": "1200 m কে 1200 s দিয়ে ভাগ করো।",
+    "verification_id": "PHY_CH02_V506",
+    "misconception_ids": [
+      "PHY_CH02_M007"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 41,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH007",
+    "scene_id": "PHY_CH02_SC03",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "শাপলার গড় বেগ",
+    "instruction_bn": "সরণ ব্যবহার করে গড় বেগের মান বের করো।",
+    "question_bn": "বাড়ি থেকে স্কুল সোজা পূর্ব দিকে 0.6 km। একই 20 মিনিটের যাত্রায় শাপলার গড় বেগের মান কত m/s?",
+    "given_information_bn": "সরণ = 0.6 km পূর্ব দিকে, সময় = 20 min",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C012",
+      "PHY_CH02_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F004"
+    ],
+    "hint_1_bn": "বেগের হিসাবে দূরত্ব নয়, সরণ লাগে।",
+    "hint_2_bn": "সরণ মানে বাড়ি থেকে স্কুলের সোজা দূরত্ব: 0.6 km = 600 m।",
+    "hint_3_bn": "600 m কে 1200 s দিয়ে ভাগ করো, দিকটাও লিখো।",
+    "verification_id": "PHY_CH02_V507",
+    "misconception_ids": [
+      "PHY_CH02_M001"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 41,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH008",
+    "scene_id": "PHY_CH02_SC03",
+    "challenge_order": 3,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "বাড়ি ফেরার পর সরণ",
+    "instruction_bn": "সঠিক বিকল্পটি বেছে নাও।",
+    "question_bn": "বিকেলে শাপলা একই পথে বাড়ি ফিরল। সারাদিনের যাওয়া-আসায় তার মোট সরণ কত?",
+    "given_information_bn": "",
+    "options_bn": [
+      "0 km",
+      "1.2 km",
+      "2.4 km",
+      "0.6 km"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C012"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F004"
+    ],
+    "hint_1_bn": "সরণ শুধু শুরু আর শেষ অবস্থানের ওপর নির্ভর করে।",
+    "hint_2_bn": "দিনের শেষে শাপলা কোথায় আছে?",
+    "hint_3_bn": "শুরু আর শেষ অবস্থান একই হলে তীরটা কত লম্বা হয়?",
+    "verification_id": "PHY_CH02_V508",
+    "misconception_ids": [
+      "PHY_CH02_M001"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 39,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH009",
+    "scene_id": "PHY_CH02_SC04",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "নতুন সেতু পার হতে কত সময়",
+    "instruction_bn": "সমবেগে চলা ধরে সময় বের করো।",
+    "question_bn": "ট্রেন 4.8 km লম্বা যমুনা রেলসেতু 100 km/h সমবেগে পার হলে কত মিনিট লাগবে?",
+    "given_information_bn": "দূরত্ব = 4.8 km, বেগ = 100 km/h",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F007"
+    ],
+    "hint_1_bn": "s = vt থেকে t = s/v।",
+    "hint_2_bn": "km ও km/h একসাথে থাকলে সময় আসবে ঘণ্টায়।",
+    "hint_3_bn": "4.8/100 ঘণ্টাকে 60 দিয়ে গুণ করে মিনিট করো।",
+    "verification_id": "PHY_CH02_V509",
+    "misconception_ids": [
+      "PHY_CH02_M007"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 45,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH010",
+    "scene_id": "PHY_CH02_SC04",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "কত সময় বাঁচল",
+    "instruction_bn": "পুরোনো ও নতুন বেগে সেতুর ওপর চলার সময়ের পার্থক্য বের করো।",
+    "question_bn": "পুরোনো সেতুতে ট্রেন 20 km/h বেগে চলত। শুধু 4.8 km সেতুর ওপর চলার হিসাবে নতুন সেতুতে (100 km/h) কত মিনিট সময় বাঁচে?",
+    "given_information_bn": "দূরত্ব = 4.8 km, পুরোনো বেগ = 20 km/h, নতুন বেগ = 100 km/h",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F007"
+    ],
+    "hint_1_bn": "দুই বেগে আলাদা করে সময় বের করো।",
+    "hint_2_bn": "পুরোনো: 4.8/20 h; নতুন: 4.8/100 h।",
+    "hint_3_bn": "দুটোকে মিনিটে বদলে বিয়োগ করো: 14.4 − 2.88।",
+    "verification_id": "PHY_CH02_V510",
+    "misconception_ids": [],
+    "difficulty_level": "intermediate",
+    "book_page": 45,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH011",
+    "scene_id": "PHY_CH02_SC04",
+    "challenge_order": 3,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "স্টেশন ছেড়ে ট্রেনের ত্বরণ",
+    "instruction_bn": "স্থির অবস্থা থেকে ত্বরণ বের করো।",
+    "question_bn": "সেতুর আগের স্টেশন থেকে ট্রেন স্থির অবস্থা থেকে সমত্বরণে চলে 50 s এ 72 km/h বেগে পৌঁছাল। ত্বরণ কত m/s²?",
+    "given_information_bn": "u = 0, v = 72 km/h, t = 50 s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F005"
+    ],
+    "hint_1_bn": "'স্থির অবস্থা থেকে' মানে u কত?",
+    "hint_2_bn": "72 km/h কে m/s এ বদলাও: 72 ÷ 3.6।",
+    "hint_3_bn": "a = (20 − 0)/50।",
+    "verification_id": "PHY_CH02_V511",
+    "misconception_ids": [
+      "PHY_CH02_M007"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 44,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH012",
+    "scene_id": "PHY_CH02_SC04",
+    "challenge_order": 4,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "ত্বরণের সময়ে অতিক্রান্ত দূরত্ব",
+    "instruction_bn": "s = ut + ½at² ব্যবহার করো।",
+    "question_bn": "আগের ট্রেনটি 0.4 m/s² ত্বরণে স্থির অবস্থা থেকে 50 s চলেছে। এই সময়ে কত দূরত্ব অতিক্রম করেছে?",
+    "given_information_bn": "u = 0, a = 0.4 m/s², t = 50 s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F009"
+    ],
+    "hint_1_bn": "সমত্বরণে দূরত্বের সূত্রটা মনে করো।",
+    "hint_2_bn": "s = ut + ½at², এখানে u = 0।",
+    "hint_3_bn": "s = ½ × 0.4 × 50² — আগে 50² বের করো।",
+    "verification_id": "PHY_CH02_V512",
+    "misconception_ids": [],
+    "difficulty_level": "intermediate",
+    "book_page": 46,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH013",
+    "scene_id": "PHY_CH02_SC05",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "আমটি কত বেগে মাটিতে পড়ল",
+    "instruction_bn": "বাতাসের বাধা উপেক্ষা করে শেষ বেগ বের করো।",
+    "question_bn": "5 m উঁচু ডাল থেকে একটি আম স্থির অবস্থা থেকে পড়ল। মাটিতে পৌঁছানোর মুহূর্তে আমটির বেগ কত? (g = 9.8 m/s²)",
+    "given_information_bn": "u = 0, h = 5 m, g = 9.8 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C019",
+      "PHY_CH02_C020"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F013"
+    ],
+    "hint_1_bn": "সময় দেওয়া নেই — কোন সূত্রে সময় লাগে না?",
+    "hint_2_bn": "v² = u² + 2gh।",
+    "hint_3_bn": "v² = 0 + 2 × 9.8 × 5 = 98; এবার বর্গমূল নাও।",
+    "verification_id": "PHY_CH02_V513",
+    "misconception_ids": [
+      "PHY_CH02_M005"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 49,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH014",
+    "scene_id": "PHY_CH02_SC05",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বলটি কত উঁচুতে উঠবে",
+    "instruction_bn": "খাড়া উপরে ছোড়া বস্তুর সর্বোচ্চ উচ্চতা বের করো।",
+    "question_bn": "শাপলা ক্রিকেট বলটি 14 m/s বেগে খাড়া উপরে ছুড়ল। বলটি সর্বোচ্চ কত উচ্চতায় উঠবে? (g = 9.8 m/s²)",
+    "given_information_bn": "u = 14 m/s, সর্বোচ্চ বিন্দুতে v = 0, g = 9.8 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C019"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F014"
+    ],
+    "hint_1_bn": "সর্বোচ্চ বিন্দুতে বলের বেগ কত?",
+    "hint_2_bn": "h = u²/2g।",
+    "hint_3_bn": "14² = 196; 2 × 9.8 = 19.6।",
+    "verification_id": "PHY_CH02_V514",
+    "misconception_ids": [
+      "PHY_CH02_M003"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 50,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH02_CH015",
+    "scene_id": "PHY_CH02_SC05",
+    "challenge_order": 3,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "সর্বোচ্চ বিন্দুতে বেগ ও ত্বরণ",
+    "instruction_bn": "সঠিক বিকল্পটি বেছে নাও।",
+    "question_bn": "বলটি যখন ঠিক সর্বোচ্চ বিন্দুতে, তখন তার বেগ ও ত্বরণ কত?",
+    "given_information_bn": "",
+    "options_bn": [
+      "বেগ 0, ত্বরণ 0",
+      "বেগ 0, ত্বরণ 9.8 m/s² নিচের দিকে",
+      "বেগ 14 m/s, ত্বরণ 0",
+      "বেগ 0, ত্বরণ 9.8 m/s² উপরের দিকে"
+    ],
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C019"
+    ],
+    "formula_ids": [
+      "PHY_CH02_F011"
+    ],
+    "hint_1_bn": "ত্বরণ মানে বেগের পরিবর্তনের হার — বেগ নিজে নয়।",
+    "hint_2_bn": "সর্বোচ্চ বিন্দুর পরের মুহূর্তে বলটি কী করে?",
+    "hint_3_bn": "বল আবার নামে, মানে বেগ বদলাচ্ছে; মাধ্যাকর্ষণ কোন দিকে টানে?",
+    "verification_id": "PHY_CH02_V515",
+    "misconception_ids": [
+      "PHY_CH02_M003"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 45,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH001",
+    "scene_id": "PHY_CH03_SC01",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "স্পিডোমিটারের পাঠ",
+    "instruction_bn": "স্পিডোমিটারের মানকে SI এককে বদলাও।",
+    "question_bn": "বাসের স্পিডোমিটারে 54 km/h দেখাচ্ছে। এই বেগ কত m/s?",
+    "given_information_bn": "বেগ = 54 km/h",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C014"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "1 km এ কত মিটার আর 1 ঘণ্টায় কত সেকেন্ড, মনে করো।",
+    "hint_2_bn": "km/h কে m/s করতে 1000 দিয়ে গুণ আর 3600 দিয়ে ভাগ করতে হয়।",
+    "hint_3_bn": "54 × 1000 / 3600 = ? হিসাবটা শেষ করো।",
+    "verification_id": "PHY_CH03_V501",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 47,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH002",
+    "scene_id": "PHY_CH03_SC01",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বাস ছাড়ার ত্বরণ",
+    "instruction_bn": "আদিবেগ, শেষবেগ ও সময় থেকে ত্বরণ বের করো।",
+    "question_bn": "স্থির অবস্থা থেকে বাসটি 10 s এ 15 m/s বেগে পৌঁছাল। বাসের গড় ত্বরণ কত?",
+    "given_information_bn": "u = 0, v = 15 m/s, t = 10 s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "ত্বরণ মানে প্রতি সেকেন্ডে বেগ কতটুকু বাড়ে।",
+    "hint_2_bn": "a = (v − u)/t সূত্রটা ব্যবহার করো।",
+    "hint_3_bn": "a = (15 − 0)/10 — ভাগটা করো, একক m/s² ভুলো না।",
+    "verification_id": "PHY_CH03_V502",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 44,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH003",
+    "scene_id": "PHY_CH03_SC02",
+    "challenge_order": 1,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "কে কাকে বেশি বল দেয়?",
+    "instruction_bn": "সঠিক উত্তরটি বেছে নাও।",
+    "question_bn": "8000 kg ভরের একটি ট্রাক ও 600 kg ভরের একটি সিএনজি মুখোমুখি ধাক্কা খেলে, ধাক্কার মুহূর্তে কোনটি সত্য?",
+    "given_information_bn": "",
+    "options_bn": [
+      "ট্রাক সিএনজিকে বেশি বল দেয়",
+      "সিএনজি ট্রাককে বেশি বল দেয়",
+      "দুটি একে অপরকে সমান মানের বিপরীতমুখী বল দেয়",
+      "ট্রাকের ওপর কোনো বল কাজ করে না"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C013"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "কোন সূত্র দুটি বস্তুর পারস্পরিক বলের কথা বলে?",
+    "hint_2_bn": "নিউটনের তৃতীয় সূত্রে বলের মান নিয়ে কী বলা আছে, মনে করো — ভরের কথা কি সেখানে আছে?",
+    "hint_3_bn": "সূত্রটা বলে: A যদি B কে F বল দেয়, B-ও A কে ঠিক F মানের বল দেয়। ট্রাক সিএনজিকে যে বল দিল, সিএনজি ট্রাককে কত বল দিল?",
+    "verification_id": "PHY_CH03_V503",
+    "misconception_ids": [
+      "PHY_CH03_M003"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 84,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH004",
+    "scene_id": "PHY_CH03_SC02",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "ট্রাকের ভরবেগ",
+    "instruction_bn": "ভর ও বেগ থেকে ভরবেগ বের করো।",
+    "question_bn": "8000 kg ভরের ট্রাকটি 36 km/h বেগে চলছে। ট্রাকটির ভরবেগ কত kg m/s?",
+    "given_information_bn": "m = 8000 kg, v = 36 km/h",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F001"
+    ],
+    "hint_1_bn": "ভরবেগ = ভর × বেগ — কিন্তু বেগ কোন এককে থাকতে হবে?",
+    "hint_2_bn": "আগে 36 km/h কে m/s এ নাও: 36 × 1000/3600।",
+    "hint_3_bn": "v = 10 m/s পেলে p = 8000 × 10 — গুণটা করো।",
+    "verification_id": "PHY_CH03_V504",
+    "misconception_ids": [],
+    "difficulty_level": "intermediate",
+    "book_page": 71,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH005",
+    "scene_id": "PHY_CH03_SC02",
+    "challenge_order": 3,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "গতিসীমা কেন?",
+    "instruction_bn": "বেগ বাড়লে গতিশক্তি কত গুণ হয়, হিসাব করো।",
+    "question_bn": "একটি বাস 40 km/h থেকে বেগ বাড়িয়ে 80 km/h করল। বাসের গতিশক্তি কত গুণ হলো?",
+    "given_information_bn": "v₁ = 40 km/h, v₂ = 80 km/h, ভর একই",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C009"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "গতিশক্তিতে বেগ কীভাবে আছে — v, না v²?",
+    "hint_2_bn": "গতিশক্তি = ½mv²; ভর একই হলে অনুপাত = (v₂/v₁)²।",
+    "hint_3_bn": "(80/40)² = 2² — মানটা কত?",
+    "verification_id": "PHY_CH03_V505",
+    "misconception_ids": [],
+    "difficulty_level": "intermediate",
+    "book_page": 74,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH006",
+    "scene_id": "PHY_CH03_SC03",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বার্জের ত্বরণ",
+    "instruction_bn": "লব্ধি বল ও ভর থেকে ত্বরণ বের করো।",
+    "question_bn": "পানির বাধা বাদ দিয়ে টাগবোটের দড়ি 500000 kg ভরের একটি বার্জের ওপর 100000 N লব্ধি বল প্রয়োগ করছে। বার্জের ত্বরণ কত?",
+    "given_information_bn": "F = 100000 N, m = 500000 kg",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "hint_1_bn": "বল, ভর আর ত্বরণ — কোন সূত্রে তিনটি একসাথে আছে?",
+    "hint_2_bn": "F = ma থেকে a = F/m।",
+    "hint_3_bn": "a = 100000/500000 — ভাগফলটা বের করো।",
+    "verification_id": "PHY_CH03_V506",
+    "misconception_ids": [
+      "PHY_CH03_M002"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 77,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH007",
+    "scene_id": "PHY_CH03_SC03",
+    "challenge_order": 2,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "দড়ির দুই প্রান্তের বল",
+    "instruction_bn": "সঠিক উত্তরটি বেছে নাও।",
+    "question_bn": "টাগবোট দড়ি দিয়ে বার্জকে টানছে, আর বার্জও দড়ি দিয়ে টাগবোটকে সমান মানের বলে পেছনে টানছে। তবু দুটি সামনে এগোচ্ছে কেন?",
+    "given_information_bn": "",
+    "options_bn": [
+      "বল দুটি কাটাকাটি হয়, তাই আসলে কেউ এগোচ্ছে না",
+      "বল দুটি দুটি ভিন্ন বস্তুর ওপর কাজ করে, তাই কাটাকাটি হয় না; টাগবোটের প্রপেলার পানিকে পেছনে ঠেলে বাড়তি সামনের বল পায়",
+      "টাগবোট বার্জকে বেশি বল দেয়, বার্জ কম",
+      "বার্জের ভর বেশি বলে বার্জের বল বেশি"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C013",
+      "PHY_CH03_C005"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "দড়ির দুই বল কোন কোন বস্তুর ওপর কাজ করছে?",
+    "hint_2_bn": "কাটাকাটি হতে হলে বল দুটোকে একই বস্তুর ওপর থাকতে হয় — এখানে কি তাই?",
+    "hint_3_bn": "টাগবোট নিজে সামনে যায় কীভাবে? প্রপেলার পানিকে কোন দিকে ঠেলে, আর পানি টাগবোটকে কোন দিকে?",
+    "verification_id": "PHY_CH03_V507",
+    "misconception_ids": [
+      "PHY_CH03_M004",
+      "PHY_CH03_M003"
+    ],
+    "difficulty_level": "advanced",
+    "book_page": 85,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH008",
+    "scene_id": "PHY_CH03_SC03",
+    "challenge_order": 3,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "কনটেইনার-ট্রলি ঠেলা",
+    "instruction_bn": "ঘর্ষণ বাদ দিয়ে লব্ধি বল বের করে ত্বরণ নির্ণয় করো।",
+    "question_bn": "1000 kg ভরের চাকাওয়ালা কনটেইনার-ট্রলিকে শ্রমিকেরা মিলে 500 N বলে ঠেলছেন। চাকা গড়ানোর বাধা (আবর্ত ঘর্ষণ) ট্রলির ওজনের 0.02 গুণ। ট্রলির ত্বরণ কত? (g = 9.8 m/s²)",
+    "given_information_bn": "m = 1000 kg, F = 500 N, আবর্ত ঘর্ষণ = 0.02 × mg, g = 9.8 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_C005",
+      "PHY_CH03_C010"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "hint_1_bn": "ট্রলির ওপর অনুভূমিক দিকে কয়টি বল কাজ করছে, কোন দিকে?",
+    "hint_2_bn": "আবর্ত ঘর্ষণ = 0.02 × ওজন; ওজন = mg।",
+    "hint_3_bn": "আবর্ত ঘর্ষণ = 0.02 × 1000 × 9.8 = 196 N; লব্ধি বল = 500 − 196; এবার a = F/m বসাও।",
+    "verification_id": "PHY_CH03_V508",
+    "misconception_ids": [
+      "PHY_CH03_M001",
+      "PHY_CH03_M002"
+    ],
+    "difficulty_level": "advanced",
+    "book_page": 90,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH009",
+    "scene_id": "PHY_CH03_SC04",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "ক্যাচে ভরবেগের পরিবর্তন",
+    "instruction_bn": "থেমে যাওয়া বলের ভরবেগের পরিবর্তনের মান বের করো।",
+    "question_bn": "0.16 kg ভরের একটি ক্রিকেট বল 30 m/s বেগে এসে ফিল্ডারের হাতে থেমে গেল। বলের ভরবেগের পরিবর্তনের মান কত?",
+    "given_information_bn": "m = 0.16 kg, u = 30 m/s, v = 0",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F001"
+    ],
+    "hint_1_bn": "ভরবেগের পরিবর্তন = শেষ ভরবেগ − আদি ভরবেগ।",
+    "hint_2_bn": "আদি ভরবেগ mu, শেষ ভরবেগ m × 0।",
+    "hint_3_bn": "পরিবর্তন = 0 − 0.16 × 30; মানটা (চিহ্ন ছাড়া) লেখো।",
+    "verification_id": "PHY_CH03_V509",
+    "misconception_ids": [
+      "PHY_CH03_M008"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 71,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH010",
+    "scene_id": "PHY_CH03_SC04",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "হাত না টানলে বল কত?",
+    "instruction_bn": "ভরবেগের পরিবর্তনের হার থেকে বল বের করো।",
+    "question_bn": "হাত শক্ত করে রাখলে বলটি মাত্র 0.02 s এ থেমে যায়। হাতের ওপর গড় বল কত?",
+    "given_information_bn": "Δp = 4.8 kg m/s, t = 0.02 s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C010",
+      "PHY_CH03_C006"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "hint_1_bn": "দ্বিতীয় সূত্র: বল = ভরবেগের পরিবর্তনের হার।",
+    "hint_2_bn": "F = Δp / t।",
+    "hint_3_bn": "F = 4.8 / 0.02 — ভাগ করো; একক নিউটন।",
+    "verification_id": "PHY_CH03_V510",
+    "misconception_ids": [],
+    "difficulty_level": "intermediate",
+    "book_page": 76,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH011",
+    "scene_id": "PHY_CH03_SC04",
+    "challenge_order": 3,
+    "challenge_type": "prediction",
+    "challenge_title_bn": "হাত পেছনে টানার রহস্য",
+    "instruction_bn": "অনুমান করো, তারপর কারণ মেলাও।",
+    "question_bn": "ফিল্ডার হাত পেছনে টেনে থামার সময় 0.02 s থেকে বাড়িয়ে 0.2 s করলেন। হাতের ওপর গড় বলের কী হবে?",
+    "given_information_bn": "Δp একই থাকে = 4.8 kg m/s",
+    "options_bn": [
+      "বল একই থাকবে, কারণ ভরবেগের পরিবর্তন একই",
+      "বল 10 গুণ কমে 24 N হবে",
+      "বল 10 গুণ বেড়ে 2400 N হবে",
+      "বল শূন্য হয়ে যাবে"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "hint_1_bn": "ভরবেগের পরিবর্তন কি বদলাচ্ছে, নাকি শুধু সময়?",
+    "hint_2_bn": "F = Δp/t — হর বড় হলে ভাগফল কী হয়?",
+    "hint_3_bn": "সময় 10 গুণ হলে বল কত গুণ হবে, ভাবো।",
+    "verification_id": "PHY_CH03_V511",
+    "misconception_ids": [],
+    "difficulty_level": "intermediate",
+    "book_page": 76,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH012",
+    "scene_id": "PHY_CH03_SC05",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বস্তা কখন পিছলাবে?",
+    "instruction_bn": "সর্বোচ্চ স্থিতি ঘর্ষণ বল বের করো।",
+    "question_bn": "রিকশাভ্যানের কাঠের পাটাতনে 50 kg এর একটি ধানের বস্তা। বস্তা ও পাটাতনের মধ্যে স্থিতি ঘর্ষণ সহগ μs = 0.4। সর্বোচ্চ কত বল পর্যন্ত বস্তাটি পিছলাবে না? (g = 9.8 m/s²)",
+    "given_information_bn": "m = 50 kg, μs = 0.4, g = 9.8 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F012",
+      "PHY_CH03_F010"
+    ],
+    "hint_1_bn": "সর্বোচ্চ স্থিতি ঘর্ষণের সূত্রটা মনে করো।",
+    "hint_2_bn": "fs = μs N, আর অনুভূমিক পাটাতনে N = mg।",
+    "hint_3_bn": "fs = 0.4 × 50 × 9.8 — গুণটা করো।",
+    "verification_id": "PHY_CH03_V512",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 89,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH013",
+    "scene_id": "PHY_CH03_SC05",
+    "challenge_order": 2,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "কাদায় চাকা পিছলায় কেন?",
+    "instruction_bn": "সঠিক কারণটি বেছে নাও।",
+    "question_bn": "কাদায় রিকশাভ্যানের চাকা ঘুরছে, কিন্তু ভ্যান এগোচ্ছে না। কারণ কী?",
+    "given_information_bn": "",
+    "options_bn": [
+      "কাদায় ঘর্ষণ বেড়ে যায়, তাই চাকা আটকে যায়",
+      "কাদায় চাকা ও মাটির মধ্যে ঘর্ষণ কমে যায়, তাই চাকা মাটিকে পেছনে ঠেলতে পারে না",
+      "কাদায় ভ্যানের ভর বেড়ে যায়",
+      "কাদায় মাধ্যাকর্ষণ কমে যায়"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_C016"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "গাড়ি সামনে এগোয় কোন বলের জন্য — ইঞ্জিন বা প্যাডেলের, নাকি মাটি থেকে পাওয়া বলের?",
+    "hint_2_bn": "চাকা মাটিকে পেছনে ঠেলে; তৃতীয় সূত্র অনুযায়ী মাটি চাকাকে সামনে ঠেলে — এটা ঘর্ষণের মাধ্যমে।",
+    "hint_3_bn": "পানি ও কাদা তলকে পিচ্ছিল করলে ঘর্ষণ বাড়ে না কমে? বই পৃষ্ঠা ৯২ দেখো।",
+    "verification_id": "PHY_CH03_V513",
+    "misconception_ids": [
+      "PHY_CH03_M007"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 92,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH014",
+    "scene_id": "PHY_CH03_SC05",
+    "challenge_order": 3,
+    "challenge_type": "decision",
+    "challenge_title_bn": "রহিম চাচার সিদ্ধান্ত",
+    "instruction_bn": "কোনটি করলে ভ্যান সবচেয়ে ভালোভাবে পিছলানো এড়াবে, বেছে নাও।",
+    "question_bn": "কাদা-পথে ভ্যান যেন না পিছলায় এবং বস্তা যেন পড়ে না যায়, তার জন্য সবচেয়ে ভালো সিদ্ধান্ত কোনটি?",
+    "given_information_bn": "",
+    "options_bn": [
+      "চাকায় তেল দিয়ে মসৃণ করে জোরে চালানো",
+      "বস্তাগুলো পাটাতনে আলগা রেখে দ্রুত টান দেওয়া",
+      "টায়ারের খাঁজ ঘষে সমান করে নেওয়া",
+      "চাকার নিচে খড় বা ইটের টুকরো বিছিয়ে ধীরে চালানো"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C016",
+      "PHY_CH03_C009"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "ঘর্ষণ বাড়ানোর উপায়গুলো কী কী, বইয়ের ৩.৯.৩ অংশে দেখো।",
+    "hint_2_bn": "তল খসখসে করলে ঘর্ষণ বাড়ে; তেল বা মসৃণ তল ঘর্ষণ কমায়।",
+    "hint_3_bn": "ধীরে চালালে নিয়ন্ত্রণ সহজ আর হঠাৎ টানে বস্তা পিছলায় না — কোন বিকল্পে দুটোই আছে?",
+    "verification_id": "PHY_CH03_V514",
+    "misconception_ids": [
+      "PHY_CH03_M007"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 93,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH015",
+    "scene_id": "PHY_CH03_SC06",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "রকেটের ধাক্কা ও ভরবেগ",
+    "instruction_bn": "ভরবেগের সংরক্ষণ সূত্র ব্যবহার করে রকেটের বেগ নির্ণয় করো।",
+    "question_bn": "একটি মডেল রকেট স্থির অবস্থা থেকে নিচের দিকে 2 kg গ্যাস 300 m/s বেগে ছুড়ে দেয়। রকেটটির অবশিষ্ট ভর 120 kg হলে, গ্যাস ছোড়ার ঠিক পর রকেটটি কত বেগে ওপরে উঠবে?",
+    "given_information_bn": "m₁ = 120 kg, u₁ = 0 m/s, m₂ = 2 kg, u₂ = 0 m/s, v₂ = −300 m/s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C007",
+      "PHY_CH03_C013"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F003"
+    ],
+    "hint_1_bn": "শুরুতে রকেট ও গ্যাস স্থির থাকায় মোট আদি ভরবেগ শূন্য — শেষ ভরবেগের যোগফল কী হবে?",
+    "hint_2_bn": "ভরবেগের সংরক্ষণ সূত্র m₁v₁ + m₂v₂ = 0 বসাও; গ্যাস নিচে (−) গেলে রকেট ওপরে (+) যাবে।",
+    "hint_3_bn": "120 × v₁ + 2 × (−300) = 0; এখান থেকে v₁ এর মান বের করো।",
+    "verification_id": "PHY_CH03_V515",
+    "misconception_ids": [
+      "PHY_CH03_M003",
+      "PHY_CH03_M004"
+    ],
+    "difficulty_level": "advanced",
+    "book_page": 75,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH03_CH016",
+    "scene_id": "PHY_CH03_SC06",
+    "challenge_order": 2,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "শূন্যস্থানে রকেট চলে কীভাবে?",
+    "instruction_bn": "তুহিনের প্রশ্নের সঠিক বৈজ্ঞানিক ব্যাখ্যা বেছে নাও।",
+    "question_bn": "মহাকাশের প্রায় শূন্যস্থানে কোনো বাতাস না থাকলেও রকেট ওপরে উঠতে পারে কেন?",
+    "given_information_bn": "",
+    "options_bn": [
+      "রকেটের আগুন আশপাশের বাতাসকে ঠেলে ওপর দিকে ওঠে",
+      "রকেট নিজের গ্যাসকে নিচে ধাক্কা দেয় (ক্রিয়া), আর গ্যাস রকেটকে সমান বিপরীত বলে ওপরে ধাক্কা দেয় (প্রতিক্রিয়া)",
+      "পৃথিবীর মহাকর্ষ মহাকাশে শূন্য হয়ে যায়",
+      "রকেটের ভেতরের বাতাস রকেটকে ভাসিয়ে রাখে"
+    ],
+    "concept_ids": [
+      "PHY_CH03_C013",
+      "PHY_CH03_C007"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "নিউটনের তৃতীয় সূত্র অনুযায়ী ক্রিয়া ও প্রতিক্রিয়া কোন দুটি বস্তুর মধ্যে কাজ করে ভাবো।",
+    "hint_2_bn": "রকেট কি বাইরের বাতাসকে ধাক্কা দেয়, নাকি নিজের ভেতরে তৈরি গ্যাসকে?",
+    "hint_3_bn": "রকেট গ্যাসকে নিচে ধাক্কা দিলে গ্যাসও রকেটকে ওপরে সমান প্রতিক্রিয়া বল দেয় — বাতাসের দরকার নেই।",
+    "verification_id": "PHY_CH03_V516",
+    "misconception_ids": [
+      "PHY_CH03_M004"
+    ],
+    "difficulty_level": "advanced",
+    "book_page": 67,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH001",
+    "scene_id": "PHY_CH04_SC01",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বস্তা টানার বল",
+    "instruction_bn": "আগের অধ্যায়ের সূত্র মনে করে হিসাব করো।",
+    "question_bn": "মাঝি 50 kg ভরের একটি চালের বস্তাকে মসৃণ পাটাতনের উপর 2 m/s² ত্বরণে টেনে নিচ্ছেন। বস্তার উপর লব্ধি বল কত?",
+    "given_information_bn": "ভর m = 50 kg, ত্বরণ a = 2 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "formula_ids": [
+      "PHY_CH03_F006"
+    ],
+    "hint_1_bn": "বল, ভর আর ত্বরণ — এই তিনটিকে কোন সূত্র যুক্ত করে? নিউটনের কোন সূত্র?",
+    "hint_2_bn": "নিউটনের দ্বিতীয় সূত্র: F = ma। মানগুলো বসাও।",
+    "hint_3_bn": "F = 50 kg × 2 m/s² — গুণ করে একক N লেখো।",
+    "verification_id": "PHY_CH04_V501",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 76,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH002",
+    "scene_id": "PHY_CH04_SC01",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "নৌকার বেগ m/s এ",
+    "instruction_bn": "এককটি বদলাও।",
+    "question_bn": "নৌকার বোর্ডে লেখা: বেগ 18 km/h। এই বেগ m/s এ কত?",
+    "given_information_bn": "বেগ = 18 km/h; 1 km = 1000 m, 1 h = 3600 s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "km কে m এ আর ঘণ্টাকে সেকেন্ডে বদলাতে হবে।",
+    "hint_2_bn": "18 km = 18 × 1000 m, আর 1 h = 3600 s।",
+    "hint_3_bn": "বেগ = (18 × 1000)/3600 m/s — ভাগ করো।",
+    "verification_id": "PHY_CH04_V502",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 47,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH003",
+    "scene_id": "PHY_CH04_SC02",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বাতির এক রাতের শক্তি",
+    "instruction_bn": "শক্তি = ক্ষমতা × সময়।",
+    "question_bn": "মিতুর 10 W এর LED বাতিটি এক রাতে 5 ঘণ্টা জ্বলে। এক রাতে বাতিটি কত জুল বিদ্যুৎশক্তি ব্যবহার করে?",
+    "given_information_bn": "ক্ষমতা P = 10 W, সময় t = 5 h",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "hint_1_bn": "1 W মানে প্রতি সেকেন্ডে কত জুল?",
+    "hint_2_bn": "W = P × t, কিন্তু t কে সেকেন্ডে নিতে হবে: 5 h = 5 × 3600 s।",
+    "hint_3_bn": "W = 10 × 5 × 3600 J — গুণ করো।",
+    "verification_id": "PHY_CH04_V503",
+    "misconception_ids": [
+      "PHY_CH04_M004"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH004",
+    "scene_id": "PHY_CH04_SC02",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "সৌর প্যানেলের কর্মদক্ষতা",
+    "instruction_bn": "কর্মদক্ষতা = প্রাপ্ত শক্তি / প্রদত্ত শক্তি × 100%।",
+    "question_bn": "দুপুরে প্রতি সেকেন্ডে প্যানেলের উপর 500 J সূর্যালোক পড়ে, আর প্যানেল প্রতি সেকেন্ডে 75 J বিদ্যুৎশক্তি দেয়। প্যানেলের কর্মদক্ষতা কত শতাংশ?",
+    "given_information_bn": "প্রদত্ত শক্তি প্রতি সেকেন্ডে 500 J, প্রাপ্ত বিদ্যুৎশক্তি প্রতি সেকেন্ডে 75 J",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C016",
+      "PHY_CH04_C012"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F010"
+    ],
+    "hint_1_bn": "কোনটা প্রদত্ত শক্তি আর কোনটা কাজে লাগা (প্রাপ্ত) শক্তি?",
+    "hint_2_bn": "কর্মদক্ষতা = (প্রাপ্ত ÷ প্রদত্ত) × 100%। প্রাপ্তটা ছোট সংখ্যা।",
+    "hint_3_bn": "(75 ÷ 500) × 100% — হিসাব করো।",
+    "verification_id": "PHY_CH04_V504",
+    "misconception_ids": [
+      "PHY_CH04_M007"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 121,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH005",
+    "scene_id": "PHY_CH04_SC02",
+    "challenge_order": 3,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "গ্রিড থেকে কিনলে মাসের বিল",
+    "instruction_bn": "kWh × দাম = টাকা।",
+    "question_bn": "বাতিটি প্রতি রাতে 0.05 kWh শক্তি ব্যবহার করে। একই শক্তি 30 দিন গ্রিড থেকে কিনলে, প্রতি kWh 5.26 টাকা দরে মোট কত টাকা লাগবে?",
+    "given_information_bn": "প্রতি রাতে 0.05 kWh, 30 দিন, দাম 5.26 টাকা/kWh (জুন 2026 থেকে প্রথম ধাপ)",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C012"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "hint_1_bn": "প্রথমে 30 দিনে মোট কত kWh লাগল বের করো।",
+    "hint_2_bn": "মোট শক্তি = 0.05 × 30 kWh। তারপর দাম দিয়ে গুণ করো।",
+    "hint_3_bn": "মোট খরচ = 0.05 × 30 × 5.26 টাকা।",
+    "verification_id": "PHY_CH04_V505",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH006",
+    "scene_id": "PHY_CH04_SC03",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "পড়ন্ত পানির বিভব শক্তি",
+    "instruction_bn": "বিভব শক্তি = mgh।",
+    "question_bn": "ধরো হ্রদের 1 kg পানি 30 m নিচে টারবাইনে নেমে আসে। পানির বিভব শক্তি কত কমে? (g = 9.8 m/s²)",
+    "given_information_bn": "m = 1 kg, h = 30 m, g = 9.8 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C006"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F006"
+    ],
+    "hint_1_bn": "উঁচুতে থাকা পানির কোন শক্তি জমা থাকে?",
+    "hint_2_bn": "বিভব শক্তি = mgh।",
+    "hint_3_bn": "1 × 9.8 × 30 J — গুণ করো।",
+    "verification_id": "PHY_CH04_V506",
+    "misconception_ids": [
+      "PHY_CH04_M006"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 108,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH007",
+    "scene_id": "PHY_CH04_SC03",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "টারবাইনে পৌঁছানোর বেগ",
+    "instruction_bn": "শক্তির নিত্যতা: mgh = ½mv²।",
+    "question_bn": "ঘর্ষণ ও বাধা না থাকলে 30 m নিচে নামার পর পানির বেগ কত হবে? (g = 9.8 m/s²)",
+    "given_information_bn": "h = 30 m, g = 9.8 m/s², শুরুতে বেগ শূন্য ধরো",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C005",
+      "PHY_CH04_C010"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F007"
+    ],
+    "hint_1_bn": "নামার সময় বিভব শক্তি কোন শক্তিতে বদলায়?",
+    "hint_2_bn": "½mv² = mgh থেকে v² = 2gh — ভর কেটে যায়।",
+    "hint_3_bn": "v = √(2 × 9.8 × 30) — বর্গমূল নাও।",
+    "verification_id": "PHY_CH04_V507",
+    "misconception_ids": [
+      "PHY_CH04_M008"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 108,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH008",
+    "scene_id": "PHY_CH04_SC03",
+    "challenge_order": 3,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "শক্তির রূপান্তরের ধাপ",
+    "instruction_bn": "সঠিক ক্রমটি বেছে নাও।",
+    "question_bn": "কাপ্তাই জলবিদ্যুৎ কেন্দ্রে শক্তির রূপান্তরের সঠিক ক্রম কোনটি?",
+    "given_information_bn": "",
+    "options_bn": [
+      "বিদ্যুৎশক্তি → পানির গতিশক্তি → টারবাইনের যান্ত্রিক শক্তি → বিভব শক্তি",
+      "পানির রাসায়নিক শক্তি → তাপশক্তি → বিদ্যুৎশক্তি",
+      "পানির বিভব শক্তি → পানির গতিশক্তি → টারবাইনের যান্ত্রিক শক্তি → বিদ্যুৎশক্তি",
+      "পানির গতিশক্তি → বিভব শক্তি → বিদ্যুৎশক্তি, কোনো অপচয় ছাড়া"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C009",
+      "PHY_CH04_C010"
+    ],
+    "formula_ids": [],
+    "hint_1_bn": "পানি শুরুতে কোথায় আছে — উঁচুতে না নিচে? সেখানে কোন শক্তি জমা?",
+    "hint_2_bn": "নামার সময় পানির বেগ বাড়ে, তারপর পানি টারবাইন ঘোরায়।",
+    "hint_3_bn": "ঘুরন্ত টারবাইন জেনারেটর ঘোরায় — শেষে কোন শক্তি পাওয়া যায়?",
+    "verification_id": "PHY_CH04_V508",
+    "misconception_ids": [
+      "PHY_CH04_M002"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 115,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH009",
+    "scene_id": "PHY_CH04_SC04",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "এক ঘণ্টায় কত শক্তি?",
+    "instruction_bn": "শক্তি = ক্ষমতা × সময়, সময় সেকেন্ডে।",
+    "question_bn": "প্রথম পরীক্ষামূলক সংযোগে রূপপুরের প্রথম ইউনিট 350 MW ক্ষমতায় বিদ্যুৎ দিয়েছিল। এই ক্ষমতায় 1 ঘণ্টা চললে কত জুল বিদ্যুৎশক্তি পাওয়া যায়?",
+    "given_information_bn": "P = 350 MW = 350 × 10⁶ W, t = 1 h = 3600 s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "hint_1_bn": "MW কে W এ বদলাও: 1 MW = 10⁶ W।",
+    "hint_2_bn": "W = P × t, আর t = 3600 s।",
+    "hint_3_bn": "W = 350 × 10⁶ × 3600 J।",
+    "verification_id": "PHY_CH04_V509",
+    "misconception_ids": [
+      "PHY_CH04_M004"
+    ],
+    "difficulty_level": "advanced",
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH010",
+    "scene_id": "PHY_CH04_SC04",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "1 g ভরে কত শক্তি?",
+    "instruction_bn": "E = mc²।",
+    "question_bn": "ধরো কোনো নিউক্লীয় বিক্রিয়ায় মোট 1 g ভর পুরোপুরি শক্তিতে রূপান্তরিত হলো। কত শক্তি পাওয়া যাবে? (c = 3 × 10⁸ m/s)",
+    "given_information_bn": "m = 1 g = 0.001 kg (শেখার জন্য বানানো মান), c = 3 × 10⁸ m/s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C014"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F008"
+    ],
+    "hint_1_bn": "ভরকে kg এ নিতে হবে।",
+    "hint_2_bn": "E = mc², c এর বর্গ নিতে ভুলবে না।",
+    "hint_3_bn": "E = 0.001 × (3 × 10⁸)² J।",
+    "verification_id": "PHY_CH04_V510",
+    "misconception_ids": [],
+    "difficulty_level": "advanced",
+    "book_page": 118,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH011",
+    "scene_id": "PHY_CH04_SC04",
+    "challenge_order": 3,
+    "challenge_type": "mcq",
+    "challenge_title_bn": "'1,200 MW' কথাটার মানে",
+    "instruction_bn": "সঠিক ব্যাখ্যাটি বেছে নাও।",
+    "question_bn": "রূপপুরের প্রতিটি ইউনিটের ক্ষমতা 1,200 MWe। এর সঠিক অর্থ কোনটি?",
+    "given_information_bn": "",
+    "options_bn": [
+      "ইউনিটটি সারা জীবনে মোট 1,200 MJ শক্তি দেবে",
+      "পূর্ণ ক্ষমতায় চললে ইউনিটটি প্রতি সেকেন্ডে 1,200 × 10⁶ J বিদ্যুৎশক্তি সরবরাহ করতে পারে",
+      "ইউনিটটি এখন প্রতিদিন 1,200 MW কাজ করছে",
+      "ইউনিটটির রিঅ্যাক্টরে 1,200 kg জ্বালানি আছে"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "hint_1_bn": "ক্ষমতা কোন রাশির 'হার'?",
+    "hint_2_bn": "1 W = প্রতি সেকেন্ডে 1 J। তাহলে 1 MW = প্রতি সেকেন্ডে কত J?",
+    "hint_3_bn": "ক্ষমতা মোট শক্তির পরিমাণ নয় — 'MW' এর 'W' কোন রাশির একক, সেটা দিয়ে বিকল্পগুলো যাচাই করো।",
+    "verification_id": "PHY_CH04_V511",
+    "misconception_ids": [
+      "PHY_CH04_M004"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH012",
+    "scene_id": "PHY_CH04_SC05",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "ছাদে পানি তোলার কাজ",
+    "instruction_bn": "কাজ = mgh।",
+    "question_bn": "পাম্প 500 L পানি (ভর 500 kg) 20 m উঁচু ছাদের ট্যাংকে তোলে। পানির উপর কত কাজ করা হলো? (g = 9.8 m/s²)",
+    "given_information_bn": "m = 500 kg, h = 20 m, g = 9.8 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C001",
+      "PHY_CH04_C006"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F006"
+    ],
+    "hint_1_bn": "পানি তুলতে কোন বলের বিরুদ্ধে কাজ করতে হয়?",
+    "hint_2_bn": "ওজন = mg, আর কাজ = ওজন × উচ্চতা = mgh।",
+    "hint_3_bn": "W = 500 × 9.8 × 20 J।",
+    "verification_id": "PHY_CH04_V512",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 108,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH013",
+    "scene_id": "PHY_CH04_SC05",
+    "challenge_order": 2,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "পাম্পের প্রাপ্ত ক্ষমতা",
+    "instruction_bn": "ক্ষমতা = কাজ/সময়।",
+    "question_bn": "এই 98000 J কাজ করতে পাম্পের 140 s লাগে। পানি তোলায় পাম্পের প্রাপ্ত ক্ষমতা কত?",
+    "given_information_bn": "W = 98000 J, t = 140 s",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F009"
+    ],
+    "hint_1_bn": "ক্ষমতা মানে প্রতি সেকেন্ডে কত কাজ।",
+    "hint_2_bn": "P = W/t।",
+    "hint_3_bn": "P = 98000 ÷ 140 W।",
+    "verification_id": "PHY_CH04_V513",
+    "misconception_ids": [
+      "PHY_CH04_M004"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH014",
+    "scene_id": "PHY_CH04_SC05",
+    "challenge_order": 3,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "মোটরের কর্মদক্ষতা",
+    "instruction_bn": "কর্মদক্ষতা = প্রাপ্ত ক্ষমতা / প্রদত্ত ক্ষমতা × 100%।",
+    "question_bn": "পাম্পের গায়ে লেখা: বৈদ্যুতিক ক্ষমতা 1000 W। প্রাপ্ত ক্ষমতা 700 W হলে মোটরের কর্মদক্ষতা কত?",
+    "given_information_bn": "প্রদত্ত ক্ষমতা = 1000 W, প্রাপ্ত ক্ষমতা = 700 W",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C016"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F010"
+    ],
+    "hint_1_bn": "কোনটা মোটরে দেওয়া হয়, আর কোনটা পানি তোলায় কাজে লাগে?",
+    "hint_2_bn": "একই সময়ের জন্য কর্মদক্ষতা = (প্রাপ্ত ক্ষমতা ÷ প্রদত্ত ক্ষমতা) × 100%।",
+    "hint_3_bn": "(700 ÷ 1000) × 100%।",
+    "verification_id": "PHY_CH04_V514",
+    "misconception_ids": [
+      "PHY_CH04_M007"
+    ],
+    "difficulty_level": "intermediate",
+    "book_page": 121,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH015",
+    "scene_id": "PHY_CH04_SC06",
+    "challenge_order": 1,
+    "challenge_type": "numerical",
+    "challenge_title_bn": "বন্ধুর শারীরিক ক্ষমতা",
+    "instruction_bn": "P = mgh/t।",
+    "question_bn": "মিতুর বন্ধু রনির ভর 40 kg। সে 3 m উঁচু দোতলায় সিঁড়ি বেয়ে 6 s এ উঠল। তার ক্ষমতা কত? (g = 9.8 m/s²)",
+    "given_information_bn": "m = 40 kg, h = 3 m, t = 6 s, g = 9.8 m/s²",
+    "options_bn": [],
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F012"
+    ],
+    "hint_1_bn": "উঠতে কত কাজ হলো, আগে সেটা ভাবো।",
+    "hint_2_bn": "কাজ = mgh, ক্ষমতা = কাজ/সময়।",
+    "hint_3_bn": "P = (40 × 9.8 × 3) ÷ 6 W।",
+    "verification_id": "PHY_CH04_V515",
+    "misconception_ids": [],
+    "difficulty_level": "basic",
+    "book_page": 122,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  },
+  {
+    "challenge_id": "PHY_CH04_CH016",
+    "scene_id": "PHY_CH04_SC06",
+    "challenge_order": 2,
+    "challenge_type": "prediction",
+    "challenge_title_bn": "কে বেশি ক্ষমতা ব্যবহার করল?",
+    "instruction_bn": "অনুমান করো, তারপর যুক্তি দাও।",
+    "question_bn": "মিতু আর রনির ভর সমান। দুজনেই একই সিঁড়ি বেয়ে দোতলায় উঠল, কিন্তু মিতু দৌড়ে 4 s এ, রনি হেঁটে 8 s এ। কোনটি সঠিক?",
+    "given_information_bn": "",
+    "options_bn": [
+      "মিতুর কাজ রনির দ্বিগুণ, ক্ষমতা সমান",
+      "দুজনের কাজ ও ক্ষমতা দুটোই সমান",
+      "রনির কাজ বেশি কারণ সে বেশি সময় ধরে উঠেছে",
+      "দুজনের কাজ সমান, কিন্তু মিতুর ক্ষমতা রনির দ্বিগুণ"
+    ],
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C001"
+    ],
+    "formula_ids": [
+      "PHY_CH04_F012"
+    ],
+    "hint_1_bn": "কাজ কোন কোন রাশির উপর নির্ভর করে — ভর, উচ্চতা, নাকি সময়ও?",
+    "hint_2_bn": "কাজ = mgh — এখানে সময় নেই। ক্ষমতা = কাজ/সময়।",
+    "hint_3_bn": "একই কাজ অর্ধেক সময়ে করলে ক্ষমতা কত গুণ হয়?",
+    "verification_id": "PHY_CH04_V516",
+    "misconception_ids": [
+      "PHY_CH04_M004"
+    ],
+    "difficulty_level": "basic",
+    "book_page": 120,
+    "source_type": "creative",
+    "review_status": "ai_drafted"
+  }
+]

@@ -42,6 +42,7 @@ func _ready() -> void:
 
 	_progress_item.pressed.connect(func(): get_tree().change_scene_to_file(PROGRESS_SCENE))
 	_refresh_progress_badge()
+	SupabaseClient.progress_downloaded.connect(_refresh_progress_badge)
 	_mission_item.pressed.connect(func(): get_tree().change_scene_to_file(MISSION_SCENE))
 	_lab_item.pressed.connect(func(): get_tree().change_scene_to_file(LAB_SCENE))
 	_adventure_item.pressed.connect(func(): get_tree().change_scene_to_file(JOURNEY_SCENE))

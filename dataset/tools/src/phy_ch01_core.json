@@ -1,0 +1,4080 @@
+{
+  "inventory": [
+    {
+      "content_id": "PHY_CH01_I001",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S00",
+      "section_number_bn": "",
+      "section_title_bn": "অধ্যায় পরিচিতি",
+      "section_title_en": "Chapter introduction",
+      "content_type": "chapter_intro",
+      "content_title_bn": "প্রথম অধ্যায়: ভৌত রাশি এবং তাদের পরিমাপ",
+      "summary_bn": "বিজ্ঞানের আসল বিষয় দৃষ্টিভঙ্গি; এই অধ্যায়ে পদার্থবিজ্ঞানের ক্রমবিকাশ, একক, পরিমাপ ও যন্ত্রপাতি আলোচনা করা হয়েছে। ছবি: অ্যাটমিক ক্লক।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 1,
+      "pdf_page": 1,
+      "related_ids": [],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I002",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S00",
+      "section_number_bn": "",
+      "section_title_bn": "এ অধ্যায় শেষে আমরা",
+      "section_title_en": "Learning outcomes",
+      "content_type": "learning_outcomes",
+      "content_title_bn": "শিখনফল",
+      "summary_bn": "১২টি শিখনফল: পদার্থবিজ্ঞানের পরিসর ও ক্রমবিকাশ, ভৌত রাশি, মৌলিক ও লব্ধ রাশি, SI একক, মাত্রা, উপসর্গ, যন্ত্রপাতি দিয়ে পরিমাপ, পরিমাপে নির্ভুলতা।",
+      "learning_objective_bn": "যন্ত্রপাতি ব্যবহার করে ভৌত রাশি পরিমাপ করতে পারবে এবং পরিমাপের নির্ভুলতা ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 2,
+      "pdf_page": 2,
+      "related_ids": [],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I003",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S01",
+      "section_number_bn": "১.১",
+      "section_title_bn": "পদার্থবিজ্ঞান",
+      "section_title_en": "Physics",
+      "content_type": "theory",
+      "content_title_bn": "পদার্থবিজ্ঞান",
+      "summary_bn": "পদার্থবিজ্ঞান বিজ্ঞানের প্রাচীনতম ও সবচেয়ে মৌলিক শাখা; এটি পদার্থ, শক্তি ও এদের মিথস্ক্রিয়া বোঝার চেষ্টা করে।",
+      "learning_objective_bn": "পদার্থবিজ্ঞান কী তা ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "পদার্থবিজ্ঞান; মিথস্ক্রিয়া",
+      "terminology_en": "Physics; Interaction",
+      "book_page": 3,
+      "pdf_page": 3,
+      "related_ids": [
+        "PHY_CH01_C001"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I004",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S02",
+      "section_number_bn": "১.২",
+      "section_title_bn": "পদার্থবিজ্ঞানের পরিসর",
+      "section_title_en": "Scope of Physics",
+      "content_type": "theory",
+      "content_title_bn": "পদার্থবিজ্ঞানের পরিসর",
+      "summary_bn": "পদার্থবিজ্ঞান থেকে Astrophysics, Biophysics, Chemical Physics, Geophysics, Medical Physics গড়ে উঠেছে; পঠনের সুবিধার জন্য চিরায়ত ও আধুনিক পদার্থবিজ্ঞানে ভাগ।",
+      "learning_objective_bn": "পদার্থবিজ্ঞানের পরিসর ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "চিরায়ত পদার্থবিজ্ঞান; আধুনিক পদার্থবিজ্ঞান",
+      "terminology_en": "Classical physics; Modern physics",
+      "book_page": 3,
+      "pdf_page": 3,
+      "related_ids": [
+        "PHY_CH01_C001"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "ধারণাটি C001-এর ব্যাখ্যায় সংক্ষেপে রাখা হয়েছে।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I005",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S02",
+      "section_number_bn": "১.২",
+      "section_title_bn": "পদার্থবিজ্ঞানের পরিসর",
+      "section_title_en": "Scope of Physics",
+      "content_type": "activity",
+      "content_title_bn": "নিজে করো ও দলীয় কাজ: প্রযুক্তি ভালো না খারাপ",
+      "summary_bn": "প্রযুক্তি ভালো বা খারাপ হতে পারে কিন্তু জ্ঞান নয় — যুক্তি দাও; বিতর্কের আয়োজন।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 4,
+      "pdf_page": 4,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "মতামতভিত্তিক শ্রেণিকাজ; অ্যাপে স্বয়ংক্রিয় মূল্যায়নের উপযোগী নয়।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I006",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S03",
+      "section_number_bn": "১.৩",
+      "section_title_bn": "পদার্থবিজ্ঞানের ক্রমবিকাশ",
+      "section_title_en": "Development of Physics",
+      "content_type": "history",
+      "content_title_bn": "পদার্থবিজ্ঞানের ক্রমবিকাশ",
+      "summary_bn": "আধুনিক বিজ্ঞান হাজার বছরের অসংখ্য বিজ্ঞানীর পরিশ্রমে গড়ে উঠেছে।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 5,
+      "pdf_page": 5,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "সাধারণ ভূমিকা; নির্দিষ্ট পরীক্ষাযোগ্য ধারণা নেই।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I007",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S04",
+      "section_number_bn": "১.৩.১",
+      "section_title_bn": "আদি পর্ব",
+      "section_title_en": "Early period",
+      "content_type": "history",
+      "content_title_bn": "আদি পর্ব (গ্রিক, ভারতবর্ষ, চীন ও মুসলিম সভ্যতা)",
+      "summary_bn": "থেলিস, পিথাগোরাস, ডেমোক্রিটাস, আর্কিমিডিস, আর্যভট্ট, আল খোয়ারিজমি, ইবনে আল হাইয়াম প্রমুখের অবদান।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 5,
+      "pdf_page": 5,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "নাম-সাল তালিকা; প্রয়োজনীয় ধারণার অংশ নয়।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I008",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S05",
+      "section_number_bn": "১.৩.২",
+      "section_title_bn": "বিজ্ঞানের উত্থানপর্ব",
+      "section_title_en": "Rise of science",
+      "content_type": "history",
+      "content_title_bn": "বিজ্ঞানের উত্থানপর্ব",
+      "summary_bn": "কপার্নিকাস, গ্যালিলিও, নিউটন, কুলম্ব, ভোল্টা, ফ্যারাডে, ম্যাক্সওয়েল প্রমুখের অবদান।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 7,
+      "pdf_page": 7,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "নাম-সাল তালিকা।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I009",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S06",
+      "section_number_bn": "১.৩.৩",
+      "section_title_bn": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "section_title_en": "Beginning of modern physics",
+      "content_type": "history",
+      "content_title_bn": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "summary_bn": "১৯০০ সালে ম্যাক্স প্ল্যাঙ্ক কোয়ান্টাম তত্ত্ব আবিষ্কার করেন; ১৯২৪ সালে সত্যেন্দ্রনাথ বসু কোয়ান্টাম সংখ্যায়নতত্ত্ব দেন, তাঁর নামে বোজন কণার নাম।",
+      "learning_objective_bn": "",
+      "terminology_bn": "কোয়ান্টাম তত্ত্ব; বোজন",
+      "terminology_en": "Quantum theory; Boson",
+      "book_page": 8,
+      "pdf_page": 8,
+      "related_ids": [
+        "PHY_CH01_C016",
+        "PHY_CH01_Q001",
+        "PHY_CH01_Q002"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "শুধু প্ল্যাঙ্ক ও সত্যেন্দ্রনাথ বসু/বোজন অংশ রাখা হয়েছে, কারণ নমুনা প্রশ্নে এগুলো আছে; বাকি নাম-সাল বাদ।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I010",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S07",
+      "section_number_bn": "১.৩.৪",
+      "section_title_bn": "সাম্প্রতিক পদার্থবিজ্ঞান",
+      "section_title_en": "Recent physics",
+      "content_type": "history",
+      "content_title_bn": "সাম্প্রতিক পদার্থবিজ্ঞান",
+      "summary_bn": "এক্সেলারেটর, Standard Model, হিগস বোজন, বিগ ব্যাং, ডার্ক ম্যাটার।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 9,
+      "pdf_page": 9,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "তথ্যমূলক; পরীক্ষাযোগ্য প্রয়োজনীয় ধারণা নেই।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I011",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S08",
+      "section_number_bn": "১.৩.৫",
+      "section_title_bn": "জগদীশচন্দ্র বসুর অবদান",
+      "section_title_en": "Contributions of Jagadish Chandra Bose",
+      "content_type": "history",
+      "content_title_bn": "জগদীশচন্দ্র বসুর অবদান",
+      "summary_bn": "১৮৯৫ সালে বেতারে দূরে রেডিও সংকেত পাঠান; মাইক্রোওয়েভ ও অর্ধপরিবাহী জংশনে কাজ; উদ্ভিদের সাড়া নিয়ে গবেষণা; ক্রেস্কোগ্রাফ।",
+      "learning_objective_bn": "এ উপমহাদেশের বিজ্ঞানীর অবদান সম্পর্কে জানবে।",
+      "terminology_bn": "ক্রেস্কোগ্রাফ; অর্ধপরিবাহী",
+      "terminology_en": "Crescograph; Semiconductor",
+      "book_page": 10,
+      "pdf_page": 10,
+      "related_ids": [
+        "PHY_CH01_C015"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I012",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S09",
+      "section_number_bn": "১.৪",
+      "section_title_bn": "পদার্থবিজ্ঞানের উদ্দেশ্য",
+      "section_title_en": "Objectives of Physics",
+      "content_type": "theory",
+      "content_title_bn": "পদার্থবিজ্ঞানের উদ্দেশ্য",
+      "summary_bn": "তিনটি উদ্দেশ্য: প্রকৃতির রহস্য উদঘাটন, প্রকৃতির নিয়মগুলো জানা, প্রাকৃতিক নিয়ম ব্যবহার করে প্রযুক্তির বিকাশ।",
+      "learning_objective_bn": "পদার্থবিজ্ঞান পাঠের উদ্দেশ্য বর্ণনা করতে পারবে।",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 11,
+      "pdf_page": 11,
+      "related_ids": [
+        "PHY_CH01_C001"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "C001-এর ব্যাখ্যায় সংক্ষেপে রাখা হয়েছে।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I013",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S10",
+      "section_number_bn": "১.৪.১",
+      "section_title_bn": "প্রকৃতির রহস্য উদঘাটন",
+      "section_title_en": "Unveiling nature's mysteries",
+      "content_type": "theory",
+      "content_title_bn": "প্রকৃতির রহস্য উদঘাটন",
+      "summary_bn": "চৌম্বকত্ব, বিদ্যুৎ, বিদ্যুৎ চৌম্বকীয় বল ও ইলেকট্রো উইক ফোর্সের ধারণা।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 12,
+      "pdf_page": 12,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "মৌলিক বল তৃতীয় অধ্যায়ে বিস্তারিত আছে।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I014",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S11",
+      "section_number_bn": "১.৪.২",
+      "section_title_bn": "প্রকৃতির নিয়মগুলো জানা",
+      "section_title_en": "Knowing the laws of nature",
+      "content_type": "theory",
+      "content_title_bn": "প্রকৃতির নিয়মগুলো জানা",
+      "summary_bn": "নিউটনের মহাকর্ষ সূত্রের উদাহরণ; তত্ত্ব ও পরীক্ষা—দুই ধারায় গবেষণা।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 12,
+      "pdf_page": 12,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "C001-এর ব্যাখ্যায় সারাংশ আছে।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I015",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S12",
+      "section_number_bn": "১.৪.৩",
+      "section_title_bn": "প্রাকৃতিক নিয়ম ব্যবহার করে প্রযুক্তির বিকাশ",
+      "section_title_en": "Development of technology",
+      "content_type": "theory",
+      "content_title_bn": "প্রযুক্তির বিকাশ",
+      "summary_bn": "E = mc² থেকে নিউক্লিয়ার শক্তি, রূপপুর নিউক্লিয়ার বিদ্যুৎকেন্দ্র; অর্ধপরিবাহী থেকে ট্রানজিস্টর।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 13,
+      "pdf_page": 13,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "E = mc² চতুর্থ অধ্যায়ে আছে।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I016",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S13",
+      "section_number_bn": "১.৫",
+      "section_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "section_title_en": "Physical Quantities and Their Measurement",
+      "content_type": "theory",
+      "content_title_bn": "ভৌত রাশি, মৌলিক রাশি ও লব্ধ রাশি",
+      "summary_bn": "যা কিছু পরিমাপ করা যায় তা রাশি; সাতটি মৌলিক রাশি ও তাদের একক দিয়ে অন্য সব রাশির একক পাওয়া যায় (লব্ধ রাশি)।",
+      "learning_objective_bn": "মৌলিক রাশি ও লব্ধ রাশির পার্থক্য ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "রাশি; মৌলিক রাশি; লব্ধ রাশি",
+      "terminology_en": "Physical quantity; Fundamental quantity; Derived quantity",
+      "book_page": 14,
+      "pdf_page": 14,
+      "related_ids": [
+        "PHY_CH01_C002",
+        "PHY_CH01_C003",
+        "PHY_CH01_C004"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I017",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S13",
+      "section_number_bn": "১.৫",
+      "section_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "section_title_en": "Physical Quantities and Their Measurement",
+      "content_type": "table",
+      "content_title_bn": "টেবিল ১.০১: SI ইউনিটে সাতটি ভৌত রাশি",
+      "summary_bn": "দৈর্ঘ্য-মিটার-m, ভর-কিলোগ্রাম-kg, সময়-সেকেন্ড-s, বৈদ্যুতিক প্রবাহ-অ্যাম্পিয়ার-A, তাপমাত্রা-কেলভিন-K, পদার্থের পরিমাণ-মোল-mol, দীপন তীব্রতা-ক্যান্ডেলা-cd।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 14,
+      "pdf_page": 14,
+      "related_ids": [
+        "PHY_CH01_T01"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I018",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S13",
+      "section_number_bn": "১.৫",
+      "section_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "section_title_en": "Physical Quantities and Their Measurement",
+      "content_type": "table",
+      "content_title_bn": "টেবিল ১.০২: অনেক বড়ো থেকে অনেক ছোটো দূরত্ব, ভর ও সময়",
+      "summary_bn": "নিকটতম গ্যালাক্সি থেকে প্রোটনের ব্যাসার্ধ পর্যন্ত মানের ক্রম।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 15,
+      "pdf_page": 15,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "মানের ক্রম বোঝার জন্য সহায়ক, কিন্তু মুখস্থ করার বিষয় নয়।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I019",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S14",
+      "section_number_bn": "১.৫.১",
+      "section_title_bn": "পরিমাপের একক",
+      "section_title_en": "Units of Measurements",
+      "content_type": "theory",
+      "content_title_bn": "পরিমাপের একক ও নতুন SI সংজ্ঞা",
+      "summary_bn": "২০১৯ সাল থেকে সাতটি এককই নির্দিষ্ট ধ্রুবক দিয়ে সংজ্ঞায়িত; সেকেন্ড, মিটার, কিলোগ্রাম, অ্যাম্পিয়ার, মোল, কেলভিন, ক্যান্ডেলার নতুন সংজ্ঞা; এককগুলোর বাস্তব ধারণা।",
+      "learning_objective_bn": "পরিমাপের আন্তর্জাতিক একক ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "SI একক; ধ্রুবক",
+      "terminology_en": "SI unit; Constant",
+      "book_page": 15,
+      "pdf_page": 15,
+      "related_ids": [
+        "PHY_CH01_C005",
+        "PHY_CH01_T03"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I020",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S14",
+      "section_number_bn": "১.৫.১",
+      "section_title_bn": "পরিমাপের একক",
+      "section_title_en": "Units of Measurements",
+      "content_type": "table",
+      "content_title_bn": "টেবিল 1.03: সাতটি ধ্রুবকের নির্দিষ্ট করে দেওয়া মান",
+      "summary_bn": "c, h, e, Cs133 স্পন্দন কম্পাঙ্ক, k, N_A, K_cd-এর নির্দিষ্ট মান।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 16,
+      "pdf_page": 16,
+      "related_ids": [
+        "PHY_CH01_T03"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I021",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S15",
+      "section_number_bn": "১.৫.২",
+      "section_title_bn": "উপসর্গ বা গুণিতক",
+      "section_title_en": "Prefix",
+      "content_type": "theory",
+      "content_title_bn": "উপসর্গ বা গুণিতক",
+      "summary_bn": "অনেক বড় বা ছোট মান সহজে লিখতে SI উপসর্গ (k = 10³, m = 10⁻³ ইত্যাদি) ব্যবহার হয়।",
+      "learning_objective_bn": "এককের উপসর্গের গুণিতক ও উপগুণিতকের রূপান্তর হিসাব করতে পারবে।",
+      "terminology_bn": "উপসর্গ; গুণিতক",
+      "terminology_en": "Prefix; Multiple",
+      "book_page": 17,
+      "pdf_page": 17,
+      "related_ids": [
+        "PHY_CH01_C006",
+        "PHY_CH01_T02",
+        "PHY_CH01_F007"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I022",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S15",
+      "section_number_bn": "১.৫.২",
+      "section_title_bn": "উপসর্গ বা গুণিতক",
+      "section_title_en": "Prefix",
+      "content_type": "table",
+      "content_title_bn": "টেবিল ১.০৫: SI ইউনিটে ব্যবহৃত গুণিতক বা উপসর্গ",
+      "summary_bn": "ডেকা (da, 10¹) থেকে এক্সা (E, 10¹⁸) এবং ডেসি (d, 10⁻¹) থেকে এটো (a, 10⁻¹⁸)।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 18,
+      "pdf_page": 18,
+      "related_ids": [
+        "PHY_CH01_T02"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I023",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S16",
+      "section_number_bn": "১.৫.৩",
+      "section_title_bn": "মাত্রা",
+      "section_title_en": "Dimension",
+      "content_type": "theory",
+      "content_title_bn": "মাত্রা",
+      "summary_bn": "রাশিতে মৌলিক রাশিগুলো যে সূচকে থাকে তা মাত্রা; [বেগ] = LT⁻¹, [ত্বরণ] = LT⁻², [F] = MLT⁻²; মাত্রা তৃতীয় বন্ধনীতে লেখা হয়।",
+      "learning_objective_bn": "রাশির মাত্রা হিসাব করতে পারবে।",
+      "terminology_bn": "মাত্রা",
+      "terminology_en": "Dimension",
+      "book_page": 18,
+      "pdf_page": 18,
+      "related_ids": [
+        "PHY_CH01_C007"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I024",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S17",
+      "section_number_bn": "১.৫.৪",
+      "section_title_bn": "বৈজ্ঞানিক প্রতীক ও সংকেত",
+      "section_title_en": "Scientific Symbols and Notations",
+      "content_type": "theory",
+      "content_title_bn": "এককের সংকেত লেখার নিয়ম",
+      "summary_bn": "সংখ্যা ও এককের মাঝে ফাঁক; এককের সংকেত সোজা অক্ষরে, রাশির সংকেত বাঁকা অক্ষরে; এককের বহুবচন হয় না (25 kg); উপসর্গ ফাঁক ছাড়া (km)।",
+      "learning_objective_bn": "বৈজ্ঞানিক প্রতীক ও চিহ্ন ব্যবহার করে ধারণা প্রকাশ করতে পারবে।",
+      "terminology_bn": "প্রতীক; সংকেত",
+      "terminology_en": "Symbol; Notation",
+      "book_page": 19,
+      "pdf_page": 19,
+      "related_ids": [],
+      "coverage_status": "included",
+      "coverage_note_bn": "নিয়মগুলো ডেটাসেটে একক লেখার শৈলী হিসেবে প্রয়োগ করা হয়েছে; আলাদা ধারণা করা হয়নি।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I025",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S18",
+      "section_number_bn": "১.৬",
+      "section_title_bn": "পরিমাপের যন্ত্রপাতি",
+      "section_title_en": "Measuring Instruments",
+      "content_type": "theory",
+      "content_title_bn": "পরিমাপের যন্ত্রপাতি",
+      "summary_bn": "এই বইয়ে দূরত্ব, ভর, সময়, তাপমাত্রা, বিদ্যুৎ প্রবাহ ও ভোল্টেজ মাপা হবে।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 20,
+      "pdf_page": 20,
+      "related_ids": [
+        "PHY_CH01_C008"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I026",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S19",
+      "section_number_bn": "১.৬.১",
+      "section_title_bn": "স্কেল বা রুলার",
+      "section_title_en": "Scale or Ruler",
+      "content_type": "theory",
+      "content_title_bn": "মিটার স্কেল ও স্লাইড/ভার্নিয়ার ক্যালিপার্স",
+      "summary_bn": "মিটার স্কেলে মিলিমিটার পর্যন্ত মাপা যায়; ভার্নিয়ার স্কেলে VC = 1 mm/10 = 0.1 mm; পাঠ = মূল স্কেল পাঠ + সমপাতন × VC (উদাহরণ 1.03 cm)। 1 inch = 2.54 cm।",
+      "learning_objective_bn": "যন্ত্রপাতি ব্যবহার করে ভৌত রাশি পরিমাপ করতে পারবে।",
+      "terminology_bn": "ভার্নিয়ার ধ্রুবক; সমপাতন; স্লাইড ক্যালিপার্স",
+      "terminology_en": "Vernier constant; Coincidence; Slide calipers",
+      "book_page": 20,
+      "pdf_page": 20,
+      "related_ids": [
+        "PHY_CH01_C008",
+        "PHY_CH01_C009",
+        "PHY_CH01_C010",
+        "PHY_CH01_F001",
+        "PHY_CH01_F002",
+        "PHY_CH01_F007"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I027",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S19",
+      "section_number_bn": "১.৬.১",
+      "section_title_bn": "স্কেল বা রুলার",
+      "section_title_en": "Scale or Ruler",
+      "content_type": "theory",
+      "content_title_bn": "স্ক্রু-গেইজ",
+      "summary_bn": "স্ক্রু একবার ঘুরলে যতটুকু সরে তা পিচ (যেমন 1 mm); বৃত্তাকার স্কেল 100 ভাগ হলে ন্যূনাঙ্ক 0.01 mm।",
+      "learning_objective_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক বের করতে পারবে।",
+      "terminology_bn": "পিচ; ন্যূনাঙ্ক",
+      "terminology_en": "Pitch; Least count",
+      "book_page": 22,
+      "pdf_page": 22,
+      "related_ids": [
+        "PHY_CH01_C011",
+        "PHY_CH01_F003"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I028",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S20",
+      "section_number_bn": "১.৬.২",
+      "section_title_bn": "ব্যালান্স (ভর মাপার যন্ত্র)",
+      "section_title_en": "Balance",
+      "content_type": "theory",
+      "content_title_bn": "ব্যালান্স ও ভর-ওজন",
+      "summary_bn": "ভর সরাসরি মাপা যায় না, ওজন মেপে ভর বের করা হয়; '1 kg ওজন' বললে আসলে ভর 1 kg বোঝায়; ডিজিটাল ব্যালান্স (চিত্র ১.০৯)।",
+      "learning_objective_bn": "দৈনন্দিন জীবনে ব্যবহৃত বস্তুর ভর নির্ণয় করতে পারবে।",
+      "terminology_bn": "ভর; ওজন; ব্যালান্স",
+      "terminology_en": "Mass; Weight; Balance",
+      "book_page": 23,
+      "pdf_page": 23,
+      "related_ids": [
+        "PHY_CH01_C012"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I029",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S21",
+      "section_number_bn": "১.৬.৩",
+      "section_title_bn": "থামা ঘড়ি",
+      "section_title_en": "Stop Watch",
+      "content_type": "theory",
+      "content_title_bn": "থামা ঘড়ি",
+      "summary_bn": "সময়কাল মাপতে স্টপ ওয়াচ; মোবাইল ফোনেও থাকে; হাতে চালু-বন্ধ করার সীমাবদ্ধতা।",
+      "learning_objective_bn": "",
+      "terminology_bn": "স্টপ ওয়াচ",
+      "terminology_en": "Stop watch",
+      "book_page": 23,
+      "pdf_page": 23,
+      "related_ids": [],
+      "coverage_status": "omitted_nonessential",
+      "coverage_note_bn": "সাধারণ তথ্য; দ্বিতীয় অধ্যায়ের ল্যাবে সময় মাপায় ব্যবহৃত।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I030",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S19",
+      "section_number_bn": "১.৬.১",
+      "section_title_bn": "স্কেল বা রুলার",
+      "section_title_en": "Scale or Ruler",
+      "content_type": "activity",
+      "content_title_bn": "নিজে করো: কাগজ দিয়ে স্লাইড ক্যালিপার্স তৈরি (চিত্র ১.১১)",
+      "summary_bn": "ছবি ফটোকপি করে কেটে-ভাঁজ করে স্লাইড ক্যালিপার্স বানানো; এটি ইঞ্চিতে, তাই সেন্টিমিটারে নিতে 2.54 দিয়ে গুণ।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 23,
+      "pdf_page": 23,
+      "related_ids": [
+        "PHY_CH01_L01",
+        "PHY_CH01_F007"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "অনুসন্ধান ১.০১-এ যন্ত্র না থাকলে বিকল্প হিসেবে ল্যাবের সাথে যুক্ত।",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I031",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S19",
+      "section_number_bn": "১.৬.১",
+      "section_title_bn": "স্কেল বা রুলার",
+      "section_title_en": "Scale or Ruler",
+      "content_type": "investigation",
+      "content_title_bn": "অনুসন্ধান ১.০১: স্লাইড ক্যালিপার্স দিয়ে ম্যাচ বাক্সের আয়তন নির্ণয়",
+      "summary_bn": "ম্যাচ বাক্সের দৈর্ঘ্য, প্রস্থ ও উচ্চতা স্লাইড ক্যালিপার্সে মেপে আয়তন বের করা; VC = S/n, পাঠ = M + (V × VC); টেবিল 1.06 ছক।",
+      "learning_objective_bn": "সরল যন্ত্রপাতি ব্যবহার করে সুষম আকৃতির বস্তুর আয়তন নির্ণয় করতে পারবে।",
+      "terminology_bn": "প্রধান স্কেল পাঠ; ভার্নিয়ার সমপাতন",
+      "terminology_en": "Main scale reading; Vernier coincidence",
+      "book_page": 25,
+      "pdf_page": 25,
+      "related_ids": [
+        "PHY_CH01_L01",
+        "PHY_CH01_F001",
+        "PHY_CH01_F002",
+        "PHY_CH01_F006"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I032",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S22",
+      "section_number_bn": "১.৭",
+      "section_title_bn": "পরিমাপের ত্রুটি ও নির্ভুলতা",
+      "section_title_en": "Error and accuracy of measurements",
+      "content_type": "theory",
+      "content_title_bn": "পরিমাপের ত্রুটি ও নির্ভুলতা",
+      "summary_bn": "যন্ত্র কখনো নির্ভুল নয়, তাই পরিমাপে ত্রুটি স্বাভাবিক; মান লেখা হয় (4.0 ± 0.5) cm আকারে; চূড়ান্ত ত্রুটি ও আপেক্ষিক ত্রুটি।",
+      "learning_objective_bn": "পরিমাপে যথার্থতা ও নির্ভুলতা বজায় রাখার কৌশল ব্যাখ্যা করতে পারবে।",
+      "terminology_bn": "চূড়ান্ত ত্রুটি; আপেক্ষিক ত্রুটি",
+      "terminology_en": "Absolute error; Relative error",
+      "book_page": 26,
+      "pdf_page": 26,
+      "related_ids": [
+        "PHY_CH01_C013",
+        "PHY_CH01_C014",
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I033",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S22",
+      "section_number_bn": "১.৭",
+      "section_title_bn": "পরিমাপের ত্রুটি ও নির্ভুলতা",
+      "section_title_en": "Error and accuracy of measurements",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: চিত্র ১.১২-এর বস্তুর দৈর্ঘ্য ও আপেক্ষিক ত্রুটি",
+      "summary_bn": "দৈর্ঘ্য 7 ± 0.5 mm; চূড়ান্ত ত্রুটি 0.5 mm; আপেক্ষিক ত্রুটি 0.5/7 = 0.071 = 7.1%।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 26,
+      "pdf_page": 26,
+      "related_ids": [
+        "PHY_CH01_Q019"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I034",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S22",
+      "section_number_bn": "১.৭",
+      "section_title_bn": "পরিমাপের ত্রুটি ও নির্ভুলতা",
+      "section_title_en": "Error and accuracy of measurements",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: বর্গাকৃতি বইয়ের ক্ষেত্রফলে আপেক্ষিক ত্রুটি",
+      "summary_bn": "দৈর্ঘ্য 10 cm, 10% ত্রুটি → ক্ষেত্রফল 81 cm² থেকে 121 cm²; চূড়ান্ত ত্রুটি 21 cm²; আপেক্ষিক ত্রুটি 21%।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 27,
+      "pdf_page": 27,
+      "related_ids": [
+        "PHY_CH01_Q020"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I035",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S22",
+      "section_number_bn": "১.৭",
+      "section_title_bn": "পরিমাপের ত্রুটি ও নির্ভুলতা",
+      "section_title_en": "Error and accuracy of measurements",
+      "content_type": "worked_example",
+      "content_title_bn": "উদাহরণ: cm দাগের রুলারে বাক্সের আয়তনের ত্রুটি",
+      "summary_bn": "10, 5, 4 cm (±0.5 cm) → 149.625 cm³ < V < 259.875 cm³; চূড়ান্ত ত্রুটি 59.875 cm³; আপেক্ষিক ত্রুটি ≈ 30%।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 28,
+      "pdf_page": 28,
+      "related_ids": [
+        "PHY_CH01_Q021"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "content_id": "PHY_CH01_I036",
+      "subject_id": "PHY",
+      "grade": "9-10",
+      "chapter_id": "PHY_CH01",
+      "chapter_number": 1,
+      "chapter_title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "chapter_title_en": "Physical Quantities and Their Measurement",
+      "section_id": "PHY_CH01_S23",
+      "section_number_bn": "",
+      "section_title_bn": "নমুনা প্রশ্ন",
+      "section_title_en": "Sample questions",
+      "content_type": "exercise_set",
+      "content_title_bn": "নমুনা প্রশ্ন: ৬টি বহুনির্বাচনি, ২টি সৃজনশীল, ৪টি সংক্ষিপ্ত উত্তর",
+      "summary_bn": "বইয়ে উত্তরমালা নেই; সব উত্তর হিসাব করে নির্ধারিত। বহুনির্বাচনি ৪-এর পুনরাবৃত্ত বিকল্প সংশোধিত।",
+      "learning_objective_bn": "",
+      "terminology_bn": "",
+      "terminology_en": "",
+      "book_page": 29,
+      "pdf_page": 29,
+      "related_ids": [
+        "PHY_CH01_Q001",
+        "PHY_CH01_Q002",
+        "PHY_CH01_Q003",
+        "PHY_CH01_Q004",
+        "PHY_CH01_Q005",
+        "PHY_CH01_Q006",
+        "PHY_CH01_Q007",
+        "PHY_CH01_Q008",
+        "PHY_CH01_Q009",
+        "PHY_CH01_Q010",
+        "PHY_CH01_Q011",
+        "PHY_CH01_Q012",
+        "PHY_CH01_Q013",
+        "PHY_CH01_Q014",
+        "PHY_CH01_Q015",
+        "PHY_CH01_Q016",
+        "PHY_CH01_Q017",
+        "PHY_CH01_Q018"
+      ],
+      "coverage_status": "included",
+      "coverage_note_bn": "",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "concepts": [
+    {
+      "concept_id": "PHY_CH01_C001",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S01",
+      "concept_name_bn": "পদার্থবিজ্ঞান",
+      "concept_name_en": "Physics",
+      "definition_bn": "বিজ্ঞানের যে শাখা পদার্থ আর শক্তি এবং এ দুইয়ের মাঝে যে মিথস্ক্রিয়া (Interaction) তাকে বোঝার চেষ্টা করে সেটা হচ্ছে পদার্থবিজ্ঞান।",
+      "definition_source": "verbatim",
+      "explanation_bn": "এখানে পদার্থ মানে অণু-পরমাণু থেকে ইলেকট্রন, প্রোটন, কোয়ার্ক পর্যন্ত; শক্তি মানে স্থিতিশক্তি, গতিশক্তি থেকে নিউক্লিয়ার শক্তি পর্যন্ত। পড়ার সুবিধার জন্য একে চিরায়ত (বলবিজ্ঞান, শব্দ, তাপ, বিদ্যুৎ-চৌম্বক, আলো) ও আধুনিক (কোয়ান্টাম ও আপেক্ষিক তত্ত্বভিত্তিক) ভাগে ভাগ করা হয়। পদার্থবিজ্ঞানের উদ্দেশ্য তিনটি: প্রকৃতির রহস্য উদঘাটন, প্রকৃতির নিয়ম জানা এবং সেই নিয়ম ব্যবহার করে প্রযুক্তি তৈরি।",
+      "example_bn": "মোবাইল ফোন, বৈদ্যুতিক পাখা, সোলার প্যানেল—সবই পদার্থবিজ্ঞানের সূত্র ব্যবহার করে তৈরি প্রযুক্তি।",
+      "importance_bn": "এটি বিজ্ঞানের সবচেয়ে মৌলিক শাখা; রসায়ন, জীববিজ্ঞানসহ অন্য শাখা এর ওপর দাঁড়িয়ে আছে।",
+      "prerequisite_concept_ids": [],
+      "related_concept_ids": [
+        "PHY_CH01_C002"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 3,
+      "pdf_page": 3,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C002",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S13",
+      "concept_name_bn": "ভৌত রাশি",
+      "concept_name_en": "Physical quantity",
+      "definition_bn": "এই জগতে যা কিছু আমরা পরিমাপ করতে পারি, তাকে আমরা রাশি বলি।",
+      "definition_source": "verbatim",
+      "explanation_bn": "দৈর্ঘ্য, ভর, সময়, তাপমাত্রা, বেগ—এগুলো মেপে একটি মান ও একক দিয়ে প্রকাশ করা যায়, তাই এগুলো রাশি। আনন্দ বা দুঃখ মাপা যায় না, তাই এগুলো রাশি নয়। রাশির মান লিখতে সংখ্যা ও একক দুটোই লাগে, যেমন 5 kg।",
+      "example_bn": "একটি চালের বস্তার ভর 25 kg — এখানে 25 হলো মান, kg হলো একক।",
+      "importance_bn": "কোনো কিছু নিখুঁতভাবে ব্যাখ্যা করতে হলে আগে সেটি মাপতে হয়; বিজ্ঞানের ভিত্তিই পরিমাপ।",
+      "prerequisite_concept_ids": [],
+      "related_concept_ids": [
+        "PHY_CH01_C003",
+        "PHY_CH01_C004"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 14,
+      "pdf_page": 14,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C003",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S13",
+      "concept_name_bn": "মৌলিক রাশি",
+      "concept_name_en": "Fundamental quantity",
+      "definition_bn": "যে সাতটি রাশির সাতটি একক ঠিক করে নিলে সেগুলো ব্যবহার করে অন্য সব রাশির একক বের করা যায়, সেই সাতটি রাশিকে মৌলিক রাশি বলে।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "মৌলিক রাশি সাতটি: দৈর্ঘ্য, ভর, সময়, বৈদ্যুতিক প্রবাহ, তাপমাত্রা, পদার্থের পরিমাণ এবং দীপন তীব্রতা। এগুলো অন্য কোনো রাশির ওপর নির্ভর করে না। তাপ মৌলিক রাশি নয় (তাপ এক ধরনের শক্তি, এর একক J), কিন্তু তাপমাত্রা মৌলিক রাশি।",
+      "example_bn": "একটি ক্রিকেট পিচের দৈর্ঘ্য (মিটার), একটি তরমুজের ভর (কিলোগ্রাম) মৌলিক রাশি।",
+      "importance_bn": "সব এককের ভিত্তি এই সাতটি একক; এগুলো না জানলে লব্ধ রাশির একক বোঝা যায় না।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C002"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C004",
+        "PHY_CH01_C005"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 14,
+      "pdf_page": 14,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C004",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S13",
+      "concept_name_bn": "লব্ধ রাশি",
+      "concept_name_en": "Derived quantity",
+      "definition_bn": "এই মৌলিক রাশি ব্যবহার করে যখন অন্য কোনো রাশি প্রকাশ করি সেটি হচ্ছে লব্ধ রাশি।",
+      "definition_source": "verbatim",
+      "explanation_bn": "লব্ধ রাশি এক বা একাধিক মৌলিক রাশি থেকে পাওয়া যায়। যেমন বেগ = দূরত্ব/সময়, তাই বেগের একক m/s; ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ, একক m²।",
+      "example_bn": "একটি ঘরের মেঝের ক্ষেত্রফল (m²) বা বাসের বেগ (m/s) লব্ধ রাশি।",
+      "importance_bn": "পদার্থবিজ্ঞানের বেশির ভাগ রাশিই লব্ধ রাশি; এদের একক ও মাত্রা মৌলিক রাশি থেকে বের করতে হয়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C003",
+        "PHY_CH01_C007"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 15,
+      "pdf_page": 15,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C005",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S14",
+      "concept_name_bn": "SI একক",
+      "concept_name_en": "SI unit",
+      "definition_bn": "এই সাতটি মৌলিক রাশির আন্তর্জাতিকভাবে স্বীকৃত সাতটি একককে বলে SI একক।",
+      "definition_source": "verbatim",
+      "explanation_bn": "SI এসেছে ফরাসি Système International d'Unités থেকে। সাতটি একক: মিটার (m), কিলোগ্রাম (kg), সেকেন্ড (s), অ্যাম্পিয়ার (A), কেলভিন (K), মোল (mol), ক্যান্ডেলা (cd)। ২০১৯ সাল থেকে সাতটি এককই কয়েকটি নির্দিষ্ট ধ্রুবক (যেমন আলোর বেগ c, প্ল্যাঙ্কের ধ্রুবক h) দিয়ে সংজ্ঞায়িত, তাই পৃথিবীর যেকোনো ল্যাবরেটরিতে এগুলো সূক্ষ্মভাবে মাপা যায়।",
+      "example_bn": "বাংলাদেশে দোকানে চাল কেজিতে আর কাপড় মিটারে কেনা হয়—দুটোই SI একক বা তার থেকে পাওয়া।",
+      "importance_bn": "সারা পৃথিবীর বিজ্ঞানীরা একই একক ব্যবহার করলে ফলাফল তুলনা ও যাচাই করা যায়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C003"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C006"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 15,
+      "pdf_page": 15,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C006",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S15",
+      "concept_name_bn": "উপসর্গ বা গুণিতক",
+      "concept_name_en": "Prefix",
+      "definition_bn": "অনেক বড় বা অনেক ছোট মান সহজে লেখার জন্য এককের আগে যে আন্তর্জাতিকভাবে স্বীকৃত SI উপসর্গ বসানো হয় (যেমন কিলো k = 10³, মিলি m = 10⁻³), তাকে উপসর্গ বা গুণিতক বলে।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "এক হাজার মিটার না বলে 1 km বলি; এক লিটারের এক শতাংশ না বলে 10 mL বলি। কিলো (10³) থেকে বড় সব উপসর্গের সংকেত বড় হাতের অক্ষরে (M, G, T); উপসর্গ এককের সাথে ফাঁক ছাড়া লেখা হয় (km, MHz)।",
+      "example_bn": "ঢাকা থেকে চট্টগ্রামের দূরত্ব কিলোমিটারে, আর পেনসিলের সিসার পুরুত্ব মিলিমিটারে বলা সুবিধাজনক।",
+      "importance_bn": "উপসর্গ না জানলে km, mm, μm-এর মতো এককে রূপান্তরের হিসাব ভুল হয়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C005"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C005"
+      ],
+      "related_formula_ids": [
+        "PHY_CH01_F007"
+      ],
+      "misconception_ids": [
+        "PHY_CH01_M006",
+        "PHY_CH01_M010"
+      ],
+      "difficulty_level": "basic",
+      "book_page": 17,
+      "pdf_page": 17,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C007",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S16",
+      "concept_name_bn": "মাত্রা",
+      "concept_name_en": "Dimension",
+      "definition_bn": "একটা রাশিতে বিভিন্ন মৌলিক রাশি যে সূচকে (পাওয়ারে) আছে, সেটাকে তার মাত্রা বলে।",
+      "definition_source": "verbatim",
+      "explanation_bn": "দৈর্ঘ্যকে L, ভরকে M, সময়কে T দিয়ে লেখা হয়। বেগ = দূরত্ব/সময়, তাই [বেগ] = LT⁻¹; ত্বরণ = বেগ/সময়, তাই [ত্বরণ] = LT⁻²; বল = ভর × ত্বরণ, তাই [F] = MLT⁻²। মাত্রা বোঝাতে রাশিকে তৃতীয় বন্ধনী [ ] এর ভেতর লেখা হয়। একক আর মাত্রা এক জিনিস নয়: m/s একক, LT⁻¹ মাত্রা।",
+      "example_bn": "রিকশার বেগ km/h বা m/s যে এককেই বলি না কেন, তার মাত্রা সবসময় LT⁻¹।",
+      "importance_bn": "মাত্রা দিয়ে কোনো সূত্র ঠিক আছে কি না সহজে যাচাই করা যায় এবং নতুন রাশি বুঝতে সাহায্য হয়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C003",
+        "PHY_CH01_C004"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C004"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [
+        "PHY_CH01_M001"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 18,
+      "pdf_page": 18,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C008",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_name_bn": "মিটার স্কেল ও তার সূক্ষ্মতার সীমা",
+      "concept_name_en": "Metre scale and its limit of precision",
+      "definition_bn": "একটা স্কেলে সবচেয়ে যে সূক্ষ্ম দাগ থাকে আমরা সে পর্যন্ত মাপতে পারি।",
+      "definition_source": "verbatim",
+      "explanation_bn": "মিটার স্কেল সাধারণত মিলিমিটার পর্যন্ত দাগ কাটা থাকে, তাই এটি দিয়ে মিলিমিটার পর্যন্ত মাপা যায়। 0.364 m লেখা যায়, কিন্তু 0.3643 m লেখা যায় না—শেষ অঙ্কটি অনুমান। আরও সূক্ষ্মভাবে মাপতে ভার্নিয়ার স্কেল বা স্ক্রু-গেইজ লাগে। এক ইঞ্চি = 2.54 cm।",
+      "example_bn": "জ্যামিতি বক্সের 15 cm স্কেলে একটি পেনসিল মাপলে 14.6 cm বলা যায়, 14.63 cm নয়।",
+      "importance_bn": "কোন যন্ত্রে কত সূক্ষ্মভাবে মাপা যায় তা না জানলে ফলাফলে ভুল সংখ্যক অঙ্ক লেখা হয়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C002"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C009",
+        "PHY_CH01_C013"
+      ],
+      "related_formula_ids": [
+        "PHY_CH01_F007"
+      ],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 20,
+      "pdf_page": 20,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C009",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_name_bn": "ভার্নিয়ার ধ্রুবক",
+      "concept_name_en": "Vernier constant",
+      "definition_bn": "ভার্নিয়ার স্কেলের একটি ভাগ এবং মূল স্কেলের একটি ভাগের মাঝে পার্থক্য কতটুকু—এটাকে বলে ভার্নিয়ার ধ্রুবক (Vernier Constant সংক্ষেপে VC)।",
+      "definition_source": "verbatim",
+      "explanation_bn": "মূল স্কেলের সবচেয়ে ছোট ভাগের মানকে (S) ভার্নিয়ার স্কেলের ভাগসংখ্যা (n) দিয়ে ভাগ করলে VC পাওয়া যায়: VC = S/n। মূল স্কেলের 9 mm-কে ভার্নিয়ারে 10 ভাগ করা হলে প্রতিটি ভার্নিয়ার ভাগ 9/10 mm, অর্থাৎ VC = 1 mm/10 = 0.1 mm। VC যত ছোট, পরিমাপ তত সূক্ষ্ম।",
+      "example_bn": "ভার্নিয়ার ধ্রুবক 0.1 mm মানে এই যন্ত্রে 0.1 mm পর্যন্ত মাপা যায়—একটি চুলের পুরুত্বের কাছাকাছি।",
+      "importance_bn": "স্লাইড ক্যালিপার্সের যেকোনো পাঠ নিতে VC লাগে; এটি ভুল হলে সব পাঠ ভুল হয়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C008"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C010",
+        "PHY_CH01_C011"
+      ],
+      "related_formula_ids": [
+        "PHY_CH01_F001",
+        "PHY_CH01_F002"
+      ],
+      "misconception_ids": [
+        "PHY_CH01_M004"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 21,
+      "pdf_page": 21,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C010",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_name_bn": "প্রধান স্কেল পাঠ ও ভার্নিয়ার সমপাতন",
+      "concept_name_en": "Main scale reading and vernier coincidence",
+      "definition_bn": "ভার্নিয়ারের শূন্য দাগ মূল স্কেলের কোন দাগ সম্পূর্ণ অতিক্রম করেছে সেটি হবে প্রধান স্কেলের পাঠ M; আর ভার্নিয়ার স্কেলের কোন দাগটি মূল স্কেলের যেকোনো একটি দাগের সাথে মিলে যায় সেটি হচ্ছে ভার্নিয়ার সমপাতন V।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "মূল স্কেলের যে দাগ বেশি কাছে সেটি নয়, যে দাগটি সম্পূর্ণ অতিক্রম করেছে সেটিই M। সমপাতন V একটি দাগ-সংখ্যা, মিলিমিটার নয়। প্রকৃত দৈর্ঘ্য = M + (V × VC)। একাধিকবার মেপে গড় নিতে হয়।",
+      "example_bn": "একটি কলমের ব্যাস মাপতে M = 8 mm এবং ভার্নিয়ারের 13 নম্বর দাগ মিলে গেলে (VC = 0.05 mm) ব্যাস = 8 + 13 × 0.05 = 8.65 mm।",
+      "importance_bn": "স্লাইড ক্যালিপার্সের পাঠ নেওয়ার মূল দক্ষতা; সমপাতনকে সরাসরি মিলিমিটার ধরা সবচেয়ে সাধারণ ভুল।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C009"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C009"
+      ],
+      "related_formula_ids": [
+        "PHY_CH01_F002"
+      ],
+      "misconception_ids": [
+        "PHY_CH01_M003"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 25,
+      "pdf_page": 25,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C011",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_name_bn": "স্ক্রু-গেইজের পিচ ও ন্যূনাঙ্ক",
+      "concept_name_en": "Pitch and least count of screw gauge",
+      "definition_bn": "পুরো একবার ঘোরানোর পর স্কেল লাগানো স্ক্রুটি যতটুকু অগ্রসর হয়, স্ক্রুর এই সরণকে স্ক্রুর পিচ (pitch) বলে; বৃত্তাকার স্কেলের এক ভাগ ঘোরালে যতটুকু সরে, সেটি স্ক্রু-গেইজের ন্যূনাঙ্ক।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "পিচ 1 mm এবং বৃত্তাকার স্কেল 100 ভাগে ভাগ করা থাকলে এক ঘর ঘোরালে স্কেল 1/100 mm সরে, তাই ন্যূনাঙ্ক = পিচ/ভাগসংখ্যা = 0.01 mm। স্ক্রু-গেইজ ভার্নিয়ারের চেয়েও সূক্ষ্মভাবে (0.01 mm পর্যন্ত) মাপতে পারে।",
+      "example_bn": "তামার তারের ব্যাস বা কাগজের পুরুত্ব মাপতে স্ক্রু-গেইজ ব্যবহার হয়।",
+      "importance_bn": "খুব ছোট দৈর্ঘ্য মাপার যন্ত্র; ন্যূনাঙ্ক বের করা পরীক্ষায় সাধারণ প্রশ্ন।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C008"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C009"
+      ],
+      "related_formula_ids": [
+        "PHY_CH01_F003"
+      ],
+      "misconception_ids": [
+        "PHY_CH01_M005",
+        "PHY_CH01_M009"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 22,
+      "pdf_page": 22,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C012",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S20",
+      "concept_name_bn": "ভর ও ওজন",
+      "concept_name_en": "Mass and weight",
+      "definition_bn": "ভর একটি মৌলিক রাশি যার একক kg; ওজন হলো বস্তুর ওপর পৃথিবীর আকর্ষণ বল, যা একটি বল এবং এর একক N।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "বই বলছে, ভর সরাসরি মাপা যায় না, তাই সাধারণত ওজন মেপে সেখান থেকে ভর বের করা হয়। দৈনন্দিন কথায় '1 kg ওজন' বললেও আসলে বোঝায় ভর 1 kg। ভর জায়গা বদলালে বদলায় না, কিন্তু ওজন অভিকর্ষজ ত্বরণের ওপর নির্ভর করে (W = mg, তৃতীয় অধ্যায়)। আগে নিক্তি দিয়ে বাটখারার সাথে তুলনা করে ভর মাপা হতো, এখন ইলেকট্রনিক ব্যালান্স।",
+      "example_bn": "দোকানে 1 kg আলু কিনলে আলুর ভর 1 kg; পৃথিবী এর ওপর প্রায় 9.8 N বল দেয়—এটিই ওজন।",
+      "importance_bn": "ভর ও ওজনকে এক মনে করা একটি সাধারণ ভুল; বল ও গতির অধ্যায়ে এই পার্থক্য দরকার হবে।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C003"
+      ],
+      "related_concept_ids": [],
+      "related_formula_ids": [],
+      "misconception_ids": [
+        "PHY_CH01_M002"
+      ],
+      "difficulty_level": "basic",
+      "book_page": 23,
+      "pdf_page": 23,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C013",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_name_bn": "চূড়ান্ত ত্রুটি",
+      "concept_name_en": "Absolute error",
+      "definition_bn": "প্রকৃত মানের তুলনায় পরিমাপ করা মাপের পার্থক্যটুকুই চূড়ান্ত ত্রুটি।",
+      "definition_source": "verbatim",
+      "explanation_bn": "প্রকৃত মান আমরা জানি না, তাই সবচেয়ে বেশি সম্ভাব্য ত্রুটিকেই চূড়ান্ত ত্রুটি ধরা হয়। স্কেলে প্রতি 1 mm পরপর দাগ থাকলে মাপ ±0.5 mm পর্যন্ত ভুল হতে পারে; তাই দৈর্ঘ্য লেখা হয় 7 ± 0.5 mm, অর্থাৎ 6.5 mm থেকে 7.5 mm-এর মধ্যে যেকোনো মান। চূড়ান্ত ত্রুটির একক পরিমাপের এককের মতোই।",
+      "example_bn": "শুধু cm দাগের রুলারে টেবিলের দৈর্ঘ্য 120 cm মাপলে চূড়ান্ত ত্রুটি ±0.5 cm।",
+      "importance_bn": "ফলাফল কতটা বিশ্বাসযোগ্য তা জানাতে ত্রুটি উল্লেখ করতে হয়; ত্রুটি মানে মাপকের অবহেলা নয়।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C008"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C014"
+      ],
+      "related_formula_ids": [
+        "PHY_CH01_F004"
+      ],
+      "misconception_ids": [
+        "PHY_CH01_M007"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 27,
+      "pdf_page": 27,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C014",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_name_bn": "আপেক্ষিক ত্রুটি",
+      "concept_name_en": "Relative error",
+      "definition_bn": "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/পরিমাপ করা মান",
+      "definition_source": "verbatim",
+      "explanation_bn": "একই ±0.5 mm ত্রুটি 1 mm দৈর্ঘ্যের জন্য খুব বড়, কিন্তু 1 m দৈর্ঘ্যের জন্য নগণ্য। তাই চূড়ান্ত ত্রুটিকে পরিমাপ করা মান দিয়ে ভাগ করে আপেক্ষিক ত্রুটি বের করা হয়; একে 100% দিয়ে গুণ করলে শতকরা ত্রুটি। এর কোনো একক নেই। প্রতিটি বাহুর আপেক্ষিক ত্রুটি সমান হলে ক্ষেত্রফলে আপেক্ষিক ত্রুটি প্রায় দ্বিগুণ এবং আয়তনে প্রায় তিন গুণ হয়; বাহুগুলোর ত্রুটি আলাদা হলে প্রতিটির আপেক্ষিক ত্রুটি যোগ করতে হয়।",
+      "example_bn": "7 ± 0.5 mm মাপে আপেক্ষিক ত্রুটি 0.5/7 = 0.071 বা 7.1%।",
+      "importance_bn": "দুটি ভিন্ন আকারের পরিমাপের মধ্যে কোনটি বেশি নির্ভুল তা তুলনা করতে আপেক্ষিক ত্রুটি দরকার।",
+      "prerequisite_concept_ids": [
+        "PHY_CH01_C013"
+      ],
+      "related_concept_ids": [
+        "PHY_CH01_C013"
+      ],
+      "related_formula_ids": [
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "misconception_ids": [
+        "PHY_CH01_M008"
+      ],
+      "difficulty_level": "intermediate",
+      "book_page": 27,
+      "pdf_page": 27,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C015",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S08",
+      "concept_name_bn": "জগদীশচন্দ্র বসুর অবদান",
+      "concept_name_en": "Contributions of Jagadish Chandra Bose",
+      "definition_bn": "আচার্য জগদীশচন্দ্র বসু ছিলেন একজন প্রখ্যাত পদার্থবিজ্ঞানী ও জীববিজ্ঞানী, যিনি বেতার তরঙ্গ, মাইক্রোওয়েভ ও উদ্ভিদের উদ্দীপনায় সাড়া নিয়ে মৌলিক গবেষণা করেন।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "জন্ম ১৮৫৮ সালের ৩০ নভেম্বর, ময়মনসিংহে; পূর্বপুরুষের বাড়ি বিক্রমপুরের রাঢ়িখাল। ১৮৯৫ সালে তিনি প্রথম বেতারে দূরে রেডিও সংকেত পাঠিয়ে দেখান, তড়িৎ চৌম্বক তরঙ্গের তরঙ্গদৈর্ঘ্য প্রায় 5 মিলিমিটারে নামিয়ে আনেন এবং সংকেত শনাক্তে অর্ধপরিবাহী জংশন ব্যবহার করেন। আবিষ্কার পেটেন্ট না করে সবার জন্য উন্মুক্ত করেন; IEEE তাঁকে রেডিও বিজ্ঞানের একজন জনক বলেছে। ক্রেস্কোগ্রাফ দিয়ে উদ্ভিদের বৃদ্ধি মাপেন এবং দেখান উদ্ভিদের সাড়া বৈদ্যুতিক। ১৯১৭ সালে বসু বিজ্ঞান মন্দির প্রতিষ্ঠা করেন।",
+      "example_bn": "আজকের মোবাইল ফোন ও ওয়াই-ফাই যে বেতার তরঙ্গে চলে, তার প্রাথমিক গবেষণায় তাঁর অবদান আছে।",
+      "importance_bn": "এই অঞ্চলের প্রথম আন্তর্জাতিক স্বীকৃতিপ্রাপ্ত বিজ্ঞানী; শিক্ষার্থীদের অনুপ্রেরণা।",
+      "prerequisite_concept_ids": [],
+      "related_concept_ids": [
+        "PHY_CH01_C016"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 10,
+      "pdf_page": 10,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "concept_id": "PHY_CH01_C016",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S06",
+      "concept_name_bn": "বোজন ও সত্যেন্দ্রনাথ বসু",
+      "concept_name_en": "Boson and Satyendra Nath Bose",
+      "definition_bn": "বিজ্ঞানী সত্যেন্দ্রনাথ বসু ১৯২৪ সালে কোয়ান্টাম তত্ত্বের ধারণা ব্যবহার করে কোয়ান্টাম সংখ্যায়নতত্ত্ব প্রদান করেন; তাঁর স্বীকৃতিস্বরূপ একশ্রেণির মৌলিক কণাকে বোজন (Boson) নাম দেওয়া হয়।",
+      "definition_source": "paraphrased",
+      "explanation_bn": "কোয়ান্টাম তত্ত্ব প্রথম দেন ম্যাক্স প্ল্যাঙ্ক (১৯০০ সালে), যা দিয়ে কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যা করা হয়। সত্যেন্দ্রনাথ বসুকে কোয়ান্টাম সংখ্যায়নতত্ত্বের জনক বলা হয়। ২০১২ সালে (৪ জুলাই, CERN) পরীক্ষাগারে শনাক্ত হওয়া হিগস বোজনও এই শ্রেণির কণা।",
+      "example_bn": "বোজন নামটি একজন বাঙালি বিজ্ঞানীর নাম থেকে এসেছে—সত্যেন্দ্রনাথ বসু।",
+      "importance_bn": "নমুনা প্রশ্নে সরাসরি জিজ্ঞাসা করা হয়; বাঙালি বিজ্ঞানীর বৈশ্বিক অবদান।",
+      "prerequisite_concept_ids": [],
+      "related_concept_ids": [
+        "PHY_CH01_C015"
+      ],
+      "related_formula_ids": [],
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "book_page": 8,
+      "pdf_page": 8,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "formulas": [
+    {
+      "formula_id": "PHY_CH01_F001",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C009"
+      ],
+      "formula_name_bn": "ভার্নিয়ার ধ্রুবক",
+      "formula_name_en": "Vernier constant",
+      "expression": "VC = S/n",
+      "latex": "VC = \\frac{S}{n}",
+      "machine_expression": "VC - S/n",
+      "test_values": {
+        "VC": 0.1,
+        "S": 1,
+        "n": 10
+      },
+      "symbols": [
+        {
+          "symbol": "VC",
+          "meaning_bn": "ভার্নিয়ার ধ্রুবক",
+          "unit": "mm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "S",
+          "meaning_bn": "প্রধান স্কেলের ক্ষুদ্রতম এক ঘরের মান",
+          "unit": "mm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "n",
+          "meaning_bn": "ভার্নিয়ার স্কেলের মোট ভাগসংখ্যা",
+          "unit": "",
+          "dimension": "dimensionless"
+        }
+      ],
+      "result_unit": "mm",
+      "dimension": "L",
+      "usage_condition_bn": "ভার্নিয়ার স্কেলের n ভাগ মূল স্কেলের (n − 1) ভাগের সমান হলে প্রযোজ্য।",
+      "sign_convention_bn": "",
+      "common_error_bn": "মূল স্কেলের ভাগ (1 mm) না নিয়ে 1 cm বসানো; অথবা n-এর বদলে n − 1 দিয়ে ভাগ করা।",
+      "derivation_in_book": "yes",
+      "worked_example_ids": [
+        "PHY_CH01_Q013"
+      ],
+      "book_page": 25,
+      "pdf_page": 25,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH01_F002",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C010",
+        "PHY_CH01_C009"
+      ],
+      "formula_name_bn": "স্লাইড ক্যালিপার্সের পাঠ",
+      "formula_name_en": "Slide calipers reading",
+      "expression": "পাঠ L = M + (V × VC)",
+      "latex": "L = M + V \\times VC",
+      "machine_expression": "L - (M + V*VC)",
+      "test_values": {
+        "L": 10.3,
+        "M": 10,
+        "V": 3,
+        "VC": 0.1
+      },
+      "symbols": [
+        {
+          "symbol": "L",
+          "meaning_bn": "বস্তুর প্রকৃত দৈর্ঘ্য (পাঠ)",
+          "unit": "mm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "M",
+          "meaning_bn": "প্রধান স্কেল পাঠ",
+          "unit": "mm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "V",
+          "meaning_bn": "ভার্নিয়ার সমপাতন (দাগ সংখ্যা)",
+          "unit": "",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "VC",
+          "meaning_bn": "ভার্নিয়ার ধ্রুবক",
+          "unit": "mm",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "mm",
+      "dimension": "L",
+      "usage_condition_bn": "M ও VC একই এককে লিখতে হবে; শূন্য ত্রুটি না থাকলে প্রযোজ্য।",
+      "sign_convention_bn": "",
+      "common_error_bn": "সমপাতন V-কে সরাসরি মিলিমিটার ধরে যোগ করা (M + V); অথবা M cm-এ এবং VC mm-এ রেখে যোগ করা।",
+      "derivation_in_book": "yes",
+      "worked_example_ids": [
+        "PHY_CH01_Q022"
+      ],
+      "book_page": 25,
+      "pdf_page": 25,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH01_F003",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C011"
+      ],
+      "formula_name_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক",
+      "formula_name_en": "Least count of screw gauge",
+      "expression": "ন্যূনাঙ্ক LC = P/N",
+      "latex": "LC = \\frac{P}{N}",
+      "machine_expression": "LC - P/N",
+      "test_values": {
+        "LC": 0.01,
+        "P": 1,
+        "N": 100
+      },
+      "symbols": [
+        {
+          "symbol": "LC",
+          "meaning_bn": "স্ক্রু-গেইজের ন্যূনাঙ্ক",
+          "unit": "mm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "P",
+          "meaning_bn": "স্ক্রুর পিচ (এক পূর্ণ ঘূর্ণনে সরণ)",
+          "unit": "mm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "N",
+          "meaning_bn": "বৃত্তাকার স্কেলের মোট ভাগসংখ্যা",
+          "unit": "",
+          "dimension": "dimensionless"
+        }
+      ],
+      "result_unit": "mm",
+      "dimension": "L",
+      "usage_condition_bn": "বৃত্তাকার স্কেল সমান ভাগে ভাগ করা থাকলে প্রযোজ্য।",
+      "sign_convention_bn": "",
+      "common_error_bn": "পিচকে ভাগসংখ্যা দিয়ে গুণ করা।",
+      "derivation_in_book": "yes",
+      "worked_example_ids": [
+        "PHY_CH01_Q025"
+      ],
+      "book_page": 22,
+      "pdf_page": 22,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH01_F004",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C014",
+        "PHY_CH01_C013"
+      ],
+      "formula_name_bn": "আপেক্ষিক ত্রুটি",
+      "formula_name_en": "Relative error",
+      "expression": "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/পরিমাপ করা মান",
+      "latex": "\\varepsilon_r = \\frac{\\Delta x}{x}",
+      "machine_expression": "er - dx/x",
+      "test_values": {
+        "er": 0.1,
+        "dx": 1,
+        "x": 10
+      },
+      "symbols": [
+        {
+          "symbol": "er",
+          "meaning_bn": "আপেক্ষিক ত্রুটি",
+          "unit": "",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "dx",
+          "meaning_bn": "চূড়ান্ত ত্রুটি (Δx)",
+          "unit": "পরিমাপের একক",
+          "dimension": "পরিমাপের মাত্রা"
+        },
+        {
+          "symbol": "x",
+          "meaning_bn": "পরিমাপ করা মান",
+          "unit": "পরিমাপের একক",
+          "dimension": "পরিমাপের মাত্রা"
+        }
+      ],
+      "result_unit": "",
+      "dimension": "dimensionless",
+      "usage_condition_bn": "চূড়ান্ত ত্রুটি ও পরিমাপ করা মান একই এককে থাকতে হবে।",
+      "sign_convention_bn": "",
+      "common_error_bn": "উল্টো ভাগ করা (পরিমাপ/ত্রুটি); অথবা শতকরায় নিতে 100 দিয়ে গুণ করতে ভুলে যাওয়া।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [
+        "PHY_CH01_Q019"
+      ],
+      "book_page": 27,
+      "pdf_page": 27,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH01_F005",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C014"
+      ],
+      "formula_name_bn": "শতকরা আপেক্ষিক ত্রুটি",
+      "formula_name_en": "Percentage relative error",
+      "expression": "শতকরা ত্রুটি = আপেক্ষিক ত্রুটি × 100%",
+      "latex": "\\% = \\varepsilon_r \\times 100\\%",
+      "machine_expression": "pct - er*100",
+      "test_values": {
+        "pct": 7.1,
+        "er": 0.071
+      },
+      "symbols": [
+        {
+          "symbol": "pct",
+          "meaning_bn": "শতকরা আপেক্ষিক ত্রুটি",
+          "unit": "%",
+          "dimension": "dimensionless"
+        },
+        {
+          "symbol": "er",
+          "meaning_bn": "আপেক্ষিক ত্রুটি",
+          "unit": "",
+          "dimension": "dimensionless"
+        }
+      ],
+      "result_unit": "%",
+      "dimension": "dimensionless",
+      "usage_condition_bn": "আপেক্ষিক ত্রুটি দশমিকে জানা থাকলে।",
+      "sign_convention_bn": "",
+      "common_error_bn": "100 দিয়ে গুণ না করে দশমিক মানকেই শতাংশ লেখা।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [
+        "PHY_CH01_Q019",
+        "PHY_CH01_Q021"
+      ],
+      "book_page": 27,
+      "pdf_page": 27,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH01_F006",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C014"
+      ],
+      "formula_name_bn": "আয়তাকার বস্তুর আয়তন",
+      "formula_name_en": "Volume of a rectangular block",
+      "expression": "V = L × W × H",
+      "latex": "V = L \\times W \\times H",
+      "machine_expression": "Vol - L*W*H",
+      "test_values": {
+        "Vol": 200,
+        "L": 10,
+        "W": 5,
+        "H": 4
+      },
+      "symbols": [
+        {
+          "symbol": "V",
+          "symbol_var": "Vol",
+          "meaning_bn": "আয়তন",
+          "unit": "cm³",
+          "dimension": "L³"
+        },
+        {
+          "symbol": "L",
+          "meaning_bn": "দৈর্ঘ্য",
+          "unit": "cm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "W",
+          "meaning_bn": "প্রস্থ",
+          "unit": "cm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "H",
+          "meaning_bn": "উচ্চতা",
+          "unit": "cm",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "cm³",
+      "dimension": "L³",
+      "usage_condition_bn": "সুষম আয়তাকার (ঘনবস্তু) বস্তুর জন্য; তিনটি মাপ একই এককে।",
+      "sign_convention_bn": "",
+      "common_error_bn": "তিনটি মাপ ভিন্ন এককে রেখে গুণ করা; আয়তনের এককে ³ না লেখা।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [
+        "PHY_CH01_Q021",
+        "PHY_CH01_Q017"
+      ],
+      "book_page": 28,
+      "pdf_page": 28,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "formula_id": "PHY_CH01_F007",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C008",
+        "PHY_CH01_C006"
+      ],
+      "formula_name_bn": "ইঞ্চি থেকে সেন্টিমিটার",
+      "formula_name_en": "Inch to centimetre",
+      "expression": "দৈর্ঘ্য (cm) = দৈর্ঘ্য (inch) × 2.54",
+      "latex": "x_{cm} = 2.54\\, x_{inch}",
+      "machine_expression": "x_cm - 2.54*x_inch",
+      "test_values": {
+        "x_cm": 25.4,
+        "x_inch": 10
+      },
+      "symbols": [
+        {
+          "symbol": "x_cm",
+          "meaning_bn": "সেন্টিমিটারে দৈর্ঘ্য",
+          "unit": "cm",
+          "dimension": "L"
+        },
+        {
+          "symbol": "x_inch",
+          "meaning_bn": "ইঞ্চিতে দৈর্ঘ্য",
+          "unit": "inch",
+          "dimension": "L"
+        }
+      ],
+      "result_unit": "cm",
+      "dimension": "L",
+      "usage_condition_bn": "কাগজের স্লাইড ক্যালিপার্স (চিত্র ১.১১) ইঞ্চিতে দাগ কাটা, তাই সেন্টিমিটারে নিতে।",
+      "sign_convention_bn": "",
+      "common_error_bn": "2.54 দিয়ে গুণের বদলে ভাগ করা।",
+      "derivation_in_book": "no",
+      "worked_example_ids": [],
+      "book_page": 20,
+      "pdf_page": 20,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "folafol": [
+    {
+      "question_id": "PHY_CH01_Q001",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S06",
+      "concept_ids": [
+        "PHY_CH01_C016"
+      ],
+      "formula_ids": [],
+      "question_type": "mcq",
+      "question_bn": "কোয়ান্টাম তত্ত্ব প্রথম কে প্রদান করেন?",
+      "scenario_bn": "",
+      "options_bn": [
+        "প্ল্যাঙ্ক",
+        "আইনস্টাইন",
+        "রাদারফোর্ড",
+        "হাইজেনবার্গ"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "১৯০০ সালে ম্যাক্স প্ল্যাঙ্ক কোয়ান্টাম তত্ত্ব আবিষ্কার করেন, যা দিয়ে কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যা করা হয় (পৃষ্ঠা ৮)।",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V001",
+      "book_page": 29,
+      "pdf_page": 29,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q002",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S06",
+      "concept_ids": [
+        "PHY_CH01_C016"
+      ],
+      "formula_ids": [],
+      "question_type": "mcq",
+      "question_bn": "বোজন কার নাম থেকে এসেছে?",
+      "scenario_bn": "",
+      "options_bn": [
+        "জগদীশচন্দ্র বসু",
+        "সুভাষচন্দ্র বসু",
+        "সত্যেন্দ্রনাথ বসু",
+        "শরৎচন্দ্র বসু"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "সত্যেন্দ্রনাথ বসুর কোয়ান্টাম সংখ্যায়নতত্ত্বের স্বীকৃতিতে একশ্রেণির মৌলিক কণার নাম বোজন (পৃষ্ঠা ৮)।",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V002",
+      "book_page": 29,
+      "pdf_page": 29,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q003",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S13",
+      "concept_ids": [
+        "PHY_CH01_C003"
+      ],
+      "formula_ids": [],
+      "question_type": "mcq",
+      "question_bn": "নিচের কোনটি মৌলিক রাশি নয়?",
+      "scenario_bn": "",
+      "options_bn": [
+        "ভর",
+        "তাপ",
+        "তড়িৎ প্রবাহ",
+        "পদার্থের পরিমাণ"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "সাতটি মৌলিক রাশি: দৈর্ঘ্য, ভর, সময়, বৈদ্যুতিক প্রবাহ, তাপমাত্রা, পদার্থের পরিমাণ ও দীপন তীব্রতা। তাপ এক ধরনের শক্তি, মৌলিক রাশি নয়; তাপমাত্রা মৌলিক রাশি।",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V003",
+      "book_page": 29,
+      "pdf_page": 29,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q004",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C010",
+        "PHY_CH01_C009"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F002"
+      ],
+      "question_type": "mcq",
+      "question_bn": "একটি দণ্ডকে স্লাইড ক্যালিপার্সে স্থাপনের পর যে পাঠ পাওয়া গেল তা হচ্ছে প্রধান স্কেল পাঠ 4 cm, ভার্নিয়ার সমপাতন 7 এবং ভার্নিয়ার ধ্রুবক 0.1 mm, দণ্ডটির দৈর্ঘ্য কত?",
+      "scenario_bn": "",
+      "options_bn": [
+        "4.07 cm",
+        "4.7 cm",
+        "0.47 cm",
+        "4.7 mm"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "V × VC = 7 × 0.1 mm = 0.7 mm = 0.07 cm; দৈর্ঘ্য = 4 cm + 0.07 cm = 4.07 cm। (বইয়ে ক ও গ দুটো বিকল্পই 4.07 cm ছাপা ছিল; গ সংশোধন করা হয়েছে।)",
+      "misconception_ids": [
+        "PHY_CH01_M003"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise_corrected",
+      "errata_id": "PHY_CH01_E03",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V004",
+      "book_page": 30,
+      "pdf_page": 30,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q005",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C014"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "question_type": "mcq",
+      "question_bn": "রফিকের দৈর্ঘ্য পরিমাপের আপেক্ষিক ত্রুটি কত?",
+      "scenario_bn": "রফিক স্কেল দিয়ে একটি পেন্সিলের দৈর্ঘ্য 15 cm পরিমাপ করল। [দৈর্ঘ্য মাপার চূড়ান্ত ত্রুটি 0.5 cm]",
+      "options_bn": [
+        "15.5%",
+        "14.5%",
+        "3.44%",
+        "3.33%"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "আপেক্ষিক ত্রুটি = 0.5 cm/15 cm = 0.0333 = 3.33%।",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V005",
+      "book_page": 30,
+      "pdf_page": 30,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q006",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C014"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F006"
+      ],
+      "question_type": "mcq",
+      "question_bn": "চিত্র ১.১৩-এর ক (আয়তাকার ব্লক: 7 cm × 4 cm × 6 cm) ও খ (গোলক, r = 3 cm) এর আয়তনের অনুপাত:",
+      "scenario_bn": "",
+      "options_bn": [
+        "1 : 0.673",
+        "1 : 0.0673",
+        "1 : 0.763",
+        "1 : 0.637"
+      ],
+      "model_answer_bn": "",
+      "explanation_bn": "ব্লকের আয়তন = 7 × 4 × 6 = 168 cm³; গোলকের আয়তন = (4/3)π(3)³ = 113.1 cm³; অনুপাত 168 : 113.1 = 1 : 0.673।",
+      "misconception_ids": [],
+      "difficulty_level": "advanced",
+      "marks": 1,
+      "marking_rubric_bn": "",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V006",
+      "book_page": 30,
+      "pdf_page": 30,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q007",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S13",
+      "concept_ids": [
+        "PHY_CH01_C002"
+      ],
+      "formula_ids": [],
+      "question_type": "short_answer",
+      "question_bn": "রাশি বলতে কী বোঝায়?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "এই জগতে যা কিছু পরিমাপ করা যায়, তাকে রাশি বলে। যেমন দৈর্ঘ্য, ভর, সময়, তাপমাত্রা। আনন্দ বা দুঃখ মাপা যায় না, তাই এগুলো রাশি নয়।",
+      "explanation_bn": "রাশির মূল বৈশিষ্ট্য হলো একে মেপে মান ও একক দিয়ে প্রকাশ করা যায়।",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "সংজ্ঞায় ১, উদাহরণে ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q008",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S13",
+      "concept_ids": [
+        "PHY_CH01_C003",
+        "PHY_CH01_C004"
+      ],
+      "formula_ids": [],
+      "question_type": "short_answer",
+      "question_bn": "মৌলিক ও লব্ধ রাশির মধ্যে দুইটি পার্থক্য লিখ।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "১. মৌলিক রাশি অন্য কোনো রাশির ওপর নির্ভর করে না; লব্ধ রাশি মৌলিক রাশি থেকে পাওয়া যায়। ২. মৌলিক রাশি মাত্র সাতটি (দৈর্ঘ্য, ভর, সময় ইত্যাদি); লব্ধ রাশির সংখ্যা অসংখ্য (বেগ, ত্বরণ, বল, ক্ষেত্রফল ইত্যাদি)।",
+      "explanation_bn": "উদাহরণ: দৈর্ঘ্য মৌলিক; বেগ = দূরত্ব/সময় তাই লব্ধ।",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "প্রতিটি সঠিক পার্থক্যে ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q009",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C009",
+        "PHY_CH01_C008"
+      ],
+      "formula_ids": [],
+      "question_type": "short_answer",
+      "question_bn": "স্লাইড ক্যালিপার্সে প্রধান স্কেলের সাথে ভার্নিয়ার স্কেল সংযুক্ত করা হয় কেন?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "শুধু প্রধান স্কেল দিয়ে মিলিমিটার পর্যন্ত মাপা যায়। মিলিমিটারের ভগ্নাংশ (যেমন 0.1 mm বা 0.05 mm) পর্যন্ত সূক্ষ্মভাবে মাপার জন্য ভার্নিয়ার স্কেল যুক্ত করা হয়।",
+      "explanation_bn": "ভার্নিয়ার স্কেলের এক ভাগ মূল স্কেলের এক ভাগের চেয়ে সামান্য ছোট; এই পার্থক্যই (VC) সূক্ষ্ম পরিমাপ সম্ভব করে।",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "সূক্ষ্ম পরিমাপের কথায় ১, মিলিমিটারের ভগ্নাংশের ব্যাখ্যায় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q010",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C009"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F001"
+      ],
+      "question_type": "short_answer",
+      "question_bn": "ভার্নিয়ার ধ্রুবকের মান 0.1 mm বলতে কী বোঝায়?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "ভার্নিয়ার স্কেলের এক ভাগ মূল স্কেলের এক ভাগের চেয়ে 0.1 mm ছোট; অর্থাৎ এই যন্ত্র দিয়ে 0.1 mm পর্যন্ত সূক্ষ্মভাবে দৈর্ঘ্য মাপা যায়।",
+      "explanation_bn": "VC = S/n = 1 mm/10 = 0.1 mm।",
+      "misconception_ids": [
+        "PHY_CH01_M004"
+      ],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "ভাগের পার্থক্যে ১, সূক্ষ্মতার অর্থে ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q011",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C009"
+      ],
+      "formula_ids": [],
+      "question_type": "short_answer",
+      "question_bn": "(ক) ভার্নিয়ার ধ্রুবক কী?",
+      "scenario_bn": "রাশেদ তার সদ্য কেনা স্কেল দিয়ে পেনসিলের দৈর্ঘ্য মেপে বলল, পেনসিলটির দৈর্ঘ্য 11.73 cm। তার বন্ধু সুজন বলল এই পরিমাপ সঠিক না-ও হতে পারে। রাশেদ বলল যে এই স্কেল দিয়ে কয়েকবার পরিমাপ করে একই ফল পেয়েছে। তারা শিক্ষকের কাছে গেলে শিক্ষক তাদের 0.005 cm ভার্নিয়ার ধ্রুবকবিশিষ্ট ভার্নিয়ার স্কেল ব্যবহার করতে বললেন। রাশেদ ভার্নিয়ার স্কেলের সাহায্যে সঠিক দৈর্ঘ্য পরিমাপ করল। প্রধান স্কেলের ক্ষুদ্রতম এক ভাগের মান 1 mm ছিল।",
+      "options_bn": [],
+      "model_answer_bn": "ভার্নিয়ার স্কেলের একটি ভাগ এবং মূল স্কেলের একটি ভাগের মাঝে পার্থক্যকে ভার্নিয়ার ধ্রুবক (VC) বলে।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH01_M004"
+      ],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "সঠিক সংজ্ঞায় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q012",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S14",
+      "concept_ids": [
+        "PHY_CH01_C005",
+        "PHY_CH01_C002"
+      ],
+      "formula_ids": [],
+      "question_type": "scientific_reasoning",
+      "question_bn": "(খ) কোনো রাশির পরিমাণ প্রকাশ করতে এককের প্রয়োজন হয় কেন?",
+      "scenario_bn": "রাশেদ তার সদ্য কেনা স্কেল দিয়ে পেনসিলের দৈর্ঘ্য মেপে বলল, পেনসিলটির দৈর্ঘ্য 11.73 cm। তার বন্ধু সুজন বলল এই পরিমাপ সঠিক না-ও হতে পারে। রাশেদ বলল যে এই স্কেল দিয়ে কয়েকবার পরিমাপ করে একই ফল পেয়েছে। তারা শিক্ষকের কাছে গেলে শিক্ষক তাদের 0.005 cm ভার্নিয়ার ধ্রুবকবিশিষ্ট ভার্নিয়ার স্কেল ব্যবহার করতে বললেন। রাশেদ ভার্নিয়ার স্কেলের সাহায্যে সঠিক দৈর্ঘ্য পরিমাপ করল। প্রধান স্কেলের ক্ষুদ্রতম এক ভাগের মান 1 mm ছিল।",
+      "options_bn": [],
+      "model_answer_bn": "শুধু সংখ্যা বললে বোঝা যায় না রাশিটি কত বড়—'5' মানে 5 m, 5 cm নাকি 5 km তা অস্পষ্ট। একক হলো তুলনার নির্দিষ্ট মাপকাঠি; মানটি ওই মাপকাঠির কত গুণ তা জানায়। সবাই একই (SI) একক ব্যবহার করলে পরিমাপ তুলনা ও যাচাই করা যায়।",
+      "explanation_bn": "",
+      "misconception_ids": [],
+      "difficulty_level": "basic",
+      "marks": 2,
+      "marking_rubric_bn": "তুলনার মাপকাঠির ধারণায় ১, উদাহরণসহ ব্যাখ্যায় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q013",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C009"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F001"
+      ],
+      "question_type": "numerical",
+      "question_bn": "(গ) ব্যবহৃত ভার্নিয়ার স্কেলের এক ভাগ প্রধান স্কেলের কত ভাগের সমান নির্ণয় করো।",
+      "scenario_bn": "রাশেদ তার সদ্য কেনা স্কেল দিয়ে পেনসিলের দৈর্ঘ্য মেপে বলল, পেনসিলটির দৈর্ঘ্য 11.73 cm। তার বন্ধু সুজন বলল এই পরিমাপ সঠিক না-ও হতে পারে। রাশেদ বলল যে এই স্কেল দিয়ে কয়েকবার পরিমাপ করে একই ফল পেয়েছে। তারা শিক্ষকের কাছে গেলে শিক্ষক তাদের 0.005 cm ভার্নিয়ার ধ্রুবকবিশিষ্ট ভার্নিয়ার স্কেল ব্যবহার করতে বললেন। রাশেদ ভার্নিয়ার স্কেলের সাহায্যে সঠিক দৈর্ঘ্য পরিমাপ করল। প্রধান স্কেলের ক্ষুদ্রতম এক ভাগের মান 1 mm ছিল।",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "VC = 0.005 cm = 0.05 mm। n = S/VC = 1 mm/0.05 mm = 20 ভাগ। ভার্নিয়ারের 20 ভাগ প্রধান স্কেলের 19 ভাগের সমান, তাই এক ভার্নিয়ার ভাগ = S − VC = 1 − 0.05 = 0.95 mm, অর্থাৎ প্রধান স্কেলের 0.95 ভাগ।",
+      "misconception_ids": [
+        "PHY_CH01_M004"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 3,
+      "marking_rubric_bn": "VC-কে mm-এ রূপান্তরে ১, n = 20 বের করায় ১, 0.95 ভাগে ১",
+      "hint_1_bn": "VC-কে প্রথমে মিলিমিটারে লেখো।",
+      "hint_2_bn": "ভার্নিয়ারের এক ভাগ = প্রধান স্কেলের এক ভাগ − VC।",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V007",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q014",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C008",
+        "PHY_CH01_C009",
+        "PHY_CH01_C013"
+      ],
+      "formula_ids": [],
+      "question_type": "justification",
+      "question_bn": "(ঘ) রাশেদের প্রথম দৈর্ঘ্য পরিমাপ সঠিক পরিমাপের সাথে সংগতিপূর্ণ ছিল না—যুক্তি সহকারে লেখো।",
+      "scenario_bn": "রাশেদ তার সদ্য কেনা স্কেল দিয়ে পেনসিলের দৈর্ঘ্য মেপে বলল, পেনসিলটির দৈর্ঘ্য 11.73 cm। তার বন্ধু সুজন বলল এই পরিমাপ সঠিক না-ও হতে পারে। রাশেদ বলল যে এই স্কেল দিয়ে কয়েকবার পরিমাপ করে একই ফল পেয়েছে। তারা শিক্ষকের কাছে গেলে শিক্ষক তাদের 0.005 cm ভার্নিয়ার ধ্রুবকবিশিষ্ট ভার্নিয়ার স্কেল ব্যবহার করতে বললেন। রাশেদ ভার্নিয়ার স্কেলের সাহায্যে সঠিক দৈর্ঘ্য পরিমাপ করল। প্রধান স্কেলের ক্ষুদ্রতম এক ভাগের মান 1 mm ছিল।",
+      "options_bn": [],
+      "model_answer_bn": "রাশেদের সাধারণ স্কেলের সবচেয়ে ছোট দাগ 1 mm (0.1 cm), তাই এটি দিয়ে বড়জোর 11.7 cm পর্যন্ত বলা যায়; 11.73 cm-এর শেষ অঙ্ক 3 অনুমান, মাপা নয়। একই স্কেলে বারবার মাপলে একই অনুমান আসে, তাতে যন্ত্রের সীমা দূর হয় না। ভার্নিয়ার স্কেলের VC = 0.005 cm, তাই এটি দিয়ে 0.005 cm পর্যন্ত সূক্ষ্ম মান পাওয়া যায়; এই সঠিক মান 11.73 cm থেকে ভিন্ন হতে পারে। তাই প্রথম পরিমাপ সঠিক পরিমাপের সাথে সংগতিপূর্ণ ছিল না।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH01_M007"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 4,
+      "marking_rubric_bn": "স্কেলের সীমা (1 mm) চিহ্নিত করায় ১, শেষ অঙ্ক অনুমান বলায় ১, বারবার মাপার যুক্তি খণ্ডনে ১, ভার্নিয়ারের সূক্ষ্মতার তুলনায় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q015",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S16",
+      "concept_ids": [
+        "PHY_CH01_C007"
+      ],
+      "formula_ids": [],
+      "question_type": "short_answer",
+      "question_bn": "(ক) মাত্রা কী?",
+      "scenario_bn": "বিজ্ঞান শিক্ষক রশিদ সাহেব পদার্থবিজ্ঞান ক্লাসে ছাত্র-ছাত্রীদের একটি বাক্স এবং একটি রুলার দিয়ে বাক্সটির আয়তন নির্ণয় করতে বললেন। ছাত্র-ছাত্রীরা লক্ষ করল, রুলারে শুধু cm পর্যন্ত মাপা যায়। ছাত্র-ছাত্রীরা রুলার দিয়ে বাক্সটির দৈর্ঘ্য, প্রস্থ এবং উচ্চতা হিসেবে যথাক্রমে 20 cm, 15 cm এবং 10 cm পেল।",
+      "options_bn": [],
+      "model_answer_bn": "একটা রাশিতে বিভিন্ন মৌলিক রাশি যে সূচকে (পাওয়ারে) আছে, সেটাকে তার মাত্রা বলে। যেমন বেগের মাত্রা LT⁻¹।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH01_M001"
+      ],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "সঠিক সংজ্ঞায় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q016",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S20",
+      "concept_ids": [
+        "PHY_CH01_C012"
+      ],
+      "formula_ids": [],
+      "question_type": "scientific_reasoning",
+      "question_bn": "(খ) ওজন ও ভর কেন একই ধরনের রাশি নয়?",
+      "scenario_bn": "বিজ্ঞান শিক্ষক রশিদ সাহেব পদার্থবিজ্ঞান ক্লাসে ছাত্র-ছাত্রীদের একটি বাক্স এবং একটি রুলার দিয়ে বাক্সটির আয়তন নির্ণয় করতে বললেন। ছাত্র-ছাত্রীরা লক্ষ করল, রুলারে শুধু cm পর্যন্ত মাপা যায়। ছাত্র-ছাত্রীরা রুলার দিয়ে বাক্সটির দৈর্ঘ্য, প্রস্থ এবং উচ্চতা হিসেবে যথাক্রমে 20 cm, 15 cm এবং 10 cm পেল।",
+      "options_bn": [],
+      "model_answer_bn": "ভর একটি মৌলিক রাশি, একক kg, এবং স্থান বদলালে ভর বদলায় না। ওজন হলো বস্তুর ওপর পৃথিবীর আকর্ষণ বল (W = mg), এটি একটি লব্ধ রাশি ও বল, একক N; অভিকর্ষজ ত্বরণ বদলালে ওজনও বদলায়। তাই দুটি ভিন্ন ধরনের রাশি।",
+      "explanation_bn": "",
+      "misconception_ids": [
+        "PHY_CH01_M002"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "ভর মৌলিক ও একক kg বলায় ১, ওজন বল ও একক N বলায় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q017",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C013",
+        "PHY_CH01_C014"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F006",
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "question_type": "numerical",
+      "question_bn": "(গ) বাক্সটির আয়তন পরিমাপে আপেক্ষিক ত্রুটি কত শতাংশ নির্ণয় করো।",
+      "scenario_bn": "বিজ্ঞান শিক্ষক রশিদ সাহেব পদার্থবিজ্ঞান ক্লাসে ছাত্র-ছাত্রীদের একটি বাক্স এবং একটি রুলার দিয়ে বাক্সটির আয়তন নির্ণয় করতে বললেন। ছাত্র-ছাত্রীরা লক্ষ করল, রুলারে শুধু cm পর্যন্ত মাপা যায়। ছাত্র-ছাত্রীরা রুলার দিয়ে বাক্সটির দৈর্ঘ্য, প্রস্থ এবং উচ্চতা হিসেবে যথাক্রমে 20 cm, 15 cm এবং 10 cm পেল।",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "রুলারে শুধু cm দাগ, তাই প্রতিটি মাপে ত্রুটি ±0.5 cm। মাপা আয়তন 20 × 15 × 10 = 3000 cm³। সর্বোচ্চ আয়তন 20.5 × 15.5 × 10.5 = 3336.375 cm³, সর্বনিম্ন 19.5 × 14.5 × 9.5 = 2686.125 cm³। বড় পার্থক্য 336.375 cm³ চূড়ান্ত ত্রুটি। আপেক্ষিক ত্রুটি = 336.375/3000 × 100% = 11.21%।",
+      "misconception_ids": [
+        "PHY_CH01_M008"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 3,
+      "marking_rubric_bn": "±0.5 cm ত্রুটি ধরায় ১, সর্বোচ্চ/সর্বনিম্ন আয়তনে ১, শতকরা ত্রুটিতে ১",
+      "hint_1_bn": "শুধু cm দাগ থাকলে প্রতিটি মাপে কত ত্রুটি হতে পারে?",
+      "hint_2_bn": "সবচেয়ে বড় ও সবচেয়ে ছোট সম্ভাব্য আয়তন বের করে মাপা আয়তনের সাথে তুলনা করো।",
+      "grading_mode": "auto",
+      "origin": "textbook_exercise",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V008",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q018",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C013",
+        "PHY_CH01_C014"
+      ],
+      "formula_ids": [],
+      "question_type": "justification",
+      "question_bn": "(ঘ) এই রুলারটি বইয়ের ক্ষেত্রফল মাপার জন্য ঠিক আছে, কিন্তু ঘরের ক্ষেত্রফল মাপার জন্য ঠিক নেই—উক্তিটি বিশ্লেষণ করো।",
+      "scenario_bn": "বিজ্ঞান শিক্ষক রশিদ সাহেব পদার্থবিজ্ঞান ক্লাসে ছাত্র-ছাত্রীদের একটি বাক্স এবং একটি রুলার দিয়ে বাক্সটির আয়তন নির্ণয় করতে বললেন। ছাত্র-ছাত্রীরা লক্ষ করল, রুলারে শুধু cm পর্যন্ত মাপা যায়। ছাত্র-ছাত্রীরা রুলার দিয়ে বাক্সটির দৈর্ঘ্য, প্রস্থ এবং উচ্চতা হিসেবে যথাক্রমে 20 cm, 15 cm এবং 10 cm পেল।",
+      "options_bn": [],
+      "model_answer_bn": "cm দাগের রুলারে প্রতিটি মাপে ±0.5 cm ত্রুটি। বই (যেমন 25 cm × 20 cm) মাপতে রুলার একবারেই বইয়ের পুরো দৈর্ঘ্য ধরতে পারে, ক্ষেত্রফলে আপেক্ষিক ত্রুটি প্রায় 4.5%—কাজ চলার মতো। ঘরের দৈর্ঘ্য কয়েক মিটার; ছোট রুলারকে বারবার সরিয়ে বসাতে হয়, প্রতিবার নতুন ত্রুটি যোগ হয় এবং রুলার সোজা রাখাও কঠিন, তাই মোট ত্রুটি অনেক বেড়ে যায় এবং কাজটি অবাস্তব; ঘরের জন্য লম্বা মাপের ফিতা উপযুক্ত। তবে লক্ষ করো: শুধু একবারের ±0.5 cm ত্রুটি ধরলে বড় দৈর্ঘ্যে আপেক্ষিক ত্রুটি কম হয়; তাই উক্তিটি সঠিক মূলত বারবার বসানোর ব্যবহারিক কারণে, নির্ভুলতার কারণে নয়।",
+      "explanation_bn": "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/পরিমাপ করা মান; বড় মাপে একই চূড়ান্ত ত্রুটি আপেক্ষিকভাবে ছোট, কিন্তু বারবার বসালে চূড়ান্ত ত্রুটি জমে যায়।",
+      "misconception_ids": [],
+      "difficulty_level": "advanced",
+      "marks": 4,
+      "marking_rubric_bn": "বইয়ের ক্ষেত্রে ত্রুটি হিসাবে ১, ঘরের ক্ষেত্রে বারবার বসানোর ত্রুটি জমায় ১, উপযুক্ত যন্ত্রের কথায় ১, একবারের ত্রুটিতে বড় মাপে আপেক্ষিক ত্রুটি কম—এই সূক্ষ্ম দিক বলায় ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "textbook_exercise",
+      "errata_id": "PHY_CH01_E05",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 31,
+      "pdf_page": 31,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q019",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C013",
+        "PHY_CH01_C014"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "question_type": "numerical",
+      "question_bn": "একটি বস্তুর দৈর্ঘ্য স্কেলে মেপে পাওয়া গেল 7 ± 0.5 mm (চিত্র ১.১২)। পরিমাপের আপেক্ষিক ত্রুটি শতকরা কত?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "চূড়ান্ত ত্রুটি = 0.5 mm; আপেক্ষিক ত্রুটি = 0.5 mm/7 mm = 0.0714; শতকরা 7.14% (বইয়ে আসন্ন মান 7.1%)।",
+      "misconception_ids": [],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "সূত্রে ১, মানে ১",
+      "hint_1_bn": "আপেক্ষিক ত্রুটির সূত্রে কোনটি লবে, কোনটি হরে?",
+      "hint_2_bn": "চূড়ান্ত ত্রুটিকে পরিমাপ করা মান দিয়ে ভাগ করে 100 দিয়ে গুণ করো।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V009",
+      "book_page": 27,
+      "pdf_page": 27,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q020",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C014"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "question_type": "numerical",
+      "question_bn": "একটি বর্গাকৃতি বইয়ের দৈর্ঘ্য মেপে 10 cm পাওয়া গেল এবং পরিমাপে 10% আপেক্ষিক ত্রুটি হয়েছে। বইটির ক্ষেত্রফলে আপেক্ষিক ত্রুটি শতকরা কত?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "দৈর্ঘ্য 9 cm থেকে 11 cm হতে পারে; ক্ষেত্রফল 81 cm² থেকে 121 cm²; মাপা ক্ষেত্রফল 100 cm²; বড় পার্থক্য 21 cm²; আপেক্ষিক ত্রুটি 21/100 = 21%—দৈর্ঘ্যের ত্রুটির প্রায় দ্বিগুণ।",
+      "misconception_ids": [
+        "PHY_CH01_M008"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 3,
+      "marking_rubric_bn": "দৈর্ঘ্যের সীমা বের করায় ১, ক্ষেত্রফলের সীমায় ১, শতকরা ত্রুটিতে ১",
+      "hint_1_bn": "10% ত্রুটি হলে দৈর্ঘ্য সবচেয়ে কম ও সবচেয়ে বেশি কত হতে পারে?",
+      "hint_2_bn": "দুই সীমার ক্ষেত্রফল বের করে 100 cm²-এর সাথে বড় পার্থক্যটি নাও।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V010",
+      "book_page": 27,
+      "pdf_page": 27,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q021",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C013",
+        "PHY_CH01_C014"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F006",
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "question_type": "numerical",
+      "question_bn": "তুমি একটি বাক্স এমন একটি রুলার দিয়ে মেপেছ, যেখানে শুধু cm দিয়ে দাগ। বাক্সটির দৈর্ঘ্য, প্রস্থ ও উচ্চতা পেয়েছ 10 cm, 5 cm, 4 cm। আয়তনের মাপে শতকরা কত ত্রুটি আছে?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "প্রতিটি মাপে ±0.5 cm। মাপা আয়তন 200 cm³; সর্বনিম্ন 149.625 cm³, সর্বোচ্চ 259.875 cm³; চূড়ান্ত ত্রুটি 59.875 cm³; আপেক্ষিক ত্রুটি 59.875/200 × 100% = 29.94% ≈ 30%।",
+      "misconception_ids": [
+        "PHY_CH01_M008"
+      ],
+      "difficulty_level": "advanced",
+      "marks": 3,
+      "marking_rubric_bn": "±0.5 cm ধরায় ১, সীমা আয়তনে ১, শতকরায় ১",
+      "hint_1_bn": "cm দাগের রুলারে প্রতিটি মাপের চূড়ান্ত ত্রুটি কত?",
+      "hint_2_bn": "প্রতিটি মাপে 0.5 cm যোগ করে সর্বোচ্চ আয়তন বের করো এবং 200 cm³-এর সাথে তুলনা করো।",
+      "grading_mode": "auto",
+      "origin": "textbook_example",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V011",
+      "book_page": 28,
+      "pdf_page": 28,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q022",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C010",
+        "PHY_CH01_C009"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F002"
+      ],
+      "question_type": "numerical",
+      "question_bn": "একটি কলমের ব্যাস স্লাইড ক্যালিপার্সে মাপার সময় প্রধান স্কেল পাঠ 8 mm এবং ভার্নিয়ারের 13 নম্বর দাগ মূল স্কেলের একটি দাগের সাথে মিলে গেল। ভার্নিয়ার ধ্রুবক 0.05 mm হলে কলমের ব্যাস কত?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "পাঠ = M + (V × VC) = 8 mm + 13 × 0.05 mm = 8 + 0.65 = 8.65 mm।",
+      "misconception_ids": [
+        "PHY_CH01_M003"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "সূত্রে ১, মানে ও এককে ১",
+      "hint_1_bn": "সমপাতন 13 কি 13 mm, নাকি 13 নম্বর দাগ?",
+      "hint_2_bn": "সমপাতনকে VC দিয়ে গুণ করে প্রধান স্কেল পাঠের সাথে যোগ করো।",
+      "grading_mode": "auto",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V012",
+      "book_page": 25,
+      "pdf_page": 25,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q023",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C010",
+        "PHY_CH01_C009"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F002"
+      ],
+      "question_type": "error_identification",
+      "question_bn": "একজন শিক্ষার্থী স্লাইড ক্যালিপার্সে প্রধান স্কেল পাঠ M = 2 cm, ভার্নিয়ার সমপাতন V = 6 এবং VC = 0.1 mm পেয়ে লিখল: পাঠ = 2 cm + 6 + 0.1 mm = 8.1 cm। তার সমাধানের ভুলগুলো চিহ্নিত করো এবং সঠিক উত্তর দাও।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "ভুল ১: সমপাতন V-কে VC দিয়ে গুণ না করে যোগ করেছে; সঠিক হলো V × VC = 6 × 0.1 mm = 0.6 mm। ভুল ২: ভিন্ন এককের (cm, mm ও দাগ সংখ্যা) রাশি সরাসরি যোগ করেছে। সঠিক: 0.6 mm = 0.06 cm, তাই পাঠ = 2 cm + 0.06 cm = 2.06 cm।",
+      "explanation_bn": "পাঠ = M + (V × VC) এবং যোগের আগে সব রাশি একই এককে আনতে হবে।",
+      "misconception_ids": [
+        "PHY_CH01_M003"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 3,
+      "marking_rubric_bn": "গুণের ভুল চিহ্নিত করায় ১, এককের ভুলে ১, সঠিক উত্তর 2.06 cm-এ ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 25,
+      "pdf_page": 25,
+      "source_type": "pedagogical_inference",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q024",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S22",
+      "concept_ids": [
+        "PHY_CH01_C014",
+        "PHY_CH01_C013"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F004"
+      ],
+      "question_type": "prediction",
+      "question_bn": "একই স্কেল দিয়ে (চূড়ান্ত ত্রুটি 0.5 cm) একটি 5 cm লম্বা চক এবং একটি 150 cm লম্বা টেবিলের দৈর্ঘ্য মাপা হলো। কোন পরিমাপের আপেক্ষিক ত্রুটি বেশি হবে বলে তোমার মনে হয়? কেন?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "চকের পরিমাপে আপেক্ষিক ত্রুটি বেশি হবে। চক: 0.5/5 = 10%; টেবিল: 0.5/150 ≈ 0.33%। চূড়ান্ত ত্রুটি সমান হলেও ছোট দৈর্ঘ্যের তুলনায় তা বড় অংশ।",
+      "explanation_bn": "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/পরিমাপ করা মান; হর ছোট হলে মান বড়।",
+      "misconception_ids": [
+        "PHY_CH01_M008"
+      ],
+      "difficulty_level": "intermediate",
+      "marks": 2,
+      "marking_rubric_bn": "সঠিক অনুমানে ১, হিসাবসহ কারণে ১",
+      "hint_1_bn": "",
+      "hint_2_bn": "",
+      "grading_mode": "self_assessed",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "",
+      "book_page": 27,
+      "pdf_page": 27,
+      "source_type": "pedagogical_inference",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q025",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "concept_ids": [
+        "PHY_CH01_C011"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F003"
+      ],
+      "question_type": "numerical",
+      "question_bn": "একটি স্ক্রু-গেইজের পিচ 1 mm এবং বৃত্তাকার স্কেলে 100টি সমান ভাগ আছে। এর ন্যূনাঙ্ক কত?",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "ন্যূনাঙ্ক = পিচ/ভাগসংখ্যা = 1 mm/100 = 0.01 mm।",
+      "misconception_ids": [
+        "PHY_CH01_M005"
+      ],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "সঠিক মান ও এককে ১",
+      "hint_1_bn": "স্ক্রু একবার পুরো ঘুরলে কত সরে?",
+      "hint_2_bn": "পিচকে বৃত্তাকার স্কেলের ভাগসংখ্যা দিয়ে ভাগ করো।",
+      "grading_mode": "auto",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "yes",
+      "verification_id": "PHY_CH01_V013",
+      "book_page": 22,
+      "pdf_page": 22,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "question_id": "PHY_CH01_Q026",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S15",
+      "concept_ids": [
+        "PHY_CH01_C006"
+      ],
+      "formula_ids": [],
+      "question_type": "numerical",
+      "question_bn": "একটি তারের ব্যাস 0.25 mm। উপসর্গ ব্যবহার করে মানটিকে মিটারে প্রকাশ করো।",
+      "scenario_bn": "",
+      "options_bn": [],
+      "model_answer_bn": "",
+      "explanation_bn": "মিলি = 10⁻³, তাই 0.25 mm = 0.25 × 10⁻³ m = 2.5 × 10⁻⁴ m = 0.00025 m।",
+      "misconception_ids": [
+        "PHY_CH01_M006",
+        "PHY_CH01_M010"
+      ],
+      "difficulty_level": "basic",
+      "marks": 1,
+      "marking_rubric_bn": "সঠিক মান ও এককে ১",
+      "hint_1_bn": "মিলি উপসর্গের মান কত?",
+      "hint_2_bn": "0.25-কে 10⁻³ দিয়ে গুণ করো।",
+      "grading_mode": "auto",
+      "origin": "new",
+      "errata_id": "",
+      "appeared_in_mission": "no",
+      "verification_id": "PHY_CH01_V014",
+      "book_page": 18,
+      "pdf_page": 18,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "verification": [
+    {
+      "verification_id": "PHY_CH01_V001",
+      "refers_to": "PHY_CH01_Q001",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "mcq",
+      "correct_option": "ক",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "খ",
+          "why_bn": "আইনস্টাইন আপেক্ষিক তত্ত্ব দেন; কোয়ান্টাম তত্ত্ব প্রথম দেন প্ল্যাঙ্ক।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! ১৯০০ সালে ম্যাক্স প্ল্যাঙ্ক কোয়ান্টাম তত্ত্ব দেন।",
+      "formula_ids": [],
+      "book_page": 29,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V002",
+      "refers_to": "PHY_CH01_Q002",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "mcq",
+      "correct_option": "গ",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "ক",
+          "why_bn": "জগদীশচন্দ্র বসু বেতার ও উদ্ভিদ নিয়ে কাজ করেছেন; বোজন নাম সত্যেন্দ্রনাথ বসুর নামে।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! সত্যেন্দ্রনাথ বসুর নামে বোজন।",
+      "formula_ids": [],
+      "book_page": 29,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V003",
+      "refers_to": "PHY_CH01_Q003",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "mcq",
+      "correct_option": "খ",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "ঘ",
+          "why_bn": "পদার্থের পরিমাণ (একক mol) সাতটি মৌলিক রাশির একটি।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! তাপ মৌলিক রাশি নয়, তাপমাত্রা মৌলিক রাশি।",
+      "formula_ids": [],
+      "book_page": 29,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V004",
+      "refers_to": "PHY_CH01_Q004",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "mcq",
+      "correct_option": "ক",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [
+        "V × VC = 7 × 0.1 mm = 0.7 mm = 0.07 cm",
+        "L = M + V × VC = 4 cm + 0.07 cm = 4.07 cm"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "খ",
+          "why_bn": "0.7 mm-কে 0.7 cm ধরে যোগ করা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_unit_conversion"
+        },
+        {
+          "value": "ঘ",
+          "why_bn": "M = 4 cm-কে 4 mm ধরা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_unit_conversion"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! সমপাতনকে VC দিয়ে গুণ করে একক মিলিয়ে যোগ করেছ।",
+      "formula_ids": [
+        "PHY_CH01_F002"
+      ],
+      "book_page": 30,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V005",
+      "refers_to": "PHY_CH01_Q005",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "mcq",
+      "correct_option": "ঘ",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [
+        "আপেক্ষিক ত্রুটি = 0.5/15 = 0.0333",
+        "শতকরা = 0.0333 × 100% = 3.33%"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "গ",
+          "why_bn": "15 − 0.5 = 14.5 দিয়ে ভাগ করা হয়েছে (0.5/14.5 ≈ 3.45%, বিকল্প গ-এর 3.44%)—পরিমাপ করা মান 15 cm দিয়ে ভাগ করতে হবে।",
+          "misconception_id": "",
+          "error_category": "incorrect_substitution"
+        },
+        {
+          "value": "ক",
+          "why_bn": "ত্রুটি যোগ করে দৈর্ঘ্যকেই শতাংশ ধরা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 0.5/15 × 100% = 3.33%।",
+      "formula_ids": [
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "book_page": 30,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V006",
+      "refers_to": "PHY_CH01_Q006",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "mcq",
+      "correct_option": "ক",
+      "expected_value": null,
+      "expected_unit": "",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [],
+      "tolerance": 0,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": null,
+      "solution_steps": [
+        "ব্লক: V = 7 × 4 × 6 = 168 cm³",
+        "গোলক: V = (4/3) × π × 3³ = 113.1 cm³",
+        "113.1/168 = 0.673 → 1 : 0.673"
+      ],
+      "stepwise_marks": [],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "ঘ",
+          "why_bn": "দশমিকের অঙ্ক উলটপালট হয়েছে (0.673 এর বদলে 0.637)।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        },
+        {
+          "value": "খ",
+          "why_bn": "গোলকের সূত্রে 4/3 এর বদলে অন্য গুণক বা দশমিক স্থান ভুল।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 113.1/168 = 0.673।",
+      "formula_ids": [
+        "PHY_CH01_F006"
+      ],
+      "book_page": 30,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V007",
+      "refers_to": "PHY_CH01_Q013",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 0.95,
+      "expected_unit": "mm",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "0.95 ভাগ",
+        "19/20 ভাগ",
+        "0.95",
+        "০.৯৫"
+      ],
+      "tolerance": 0.005,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "S": 1,
+          "VC_cm": 0.005
+        },
+        "expr": "S - VC_cm*10",
+        "unit": "mm"
+      },
+      "solution_steps": [
+        "VC = 0.005 cm = 0.05 mm",
+        "n = S/VC = 1 mm/0.05 mm = 20",
+        "ভার্নিয়ারের 20 ভাগ = প্রধান স্কেলের 19 ভাগ",
+        "এক ভার্নিয়ার ভাগ = S − VC = 1 − 0.05 = 0.95 mm = প্রধান স্কেলের 0.95 ভাগ"
+      ],
+      "stepwise_marks": [
+        1,
+        1,
+        1
+      ],
+      "partial_credit_rules_bn": "শুধু n = 20 বের করলে ১; VC-এর একক রূপান্তর ঠিক থাকলে আরও ১।",
+      "common_wrong": [
+        {
+          "value": "20",
+          "why_bn": "ভাগসংখ্যা n বের করে থেমে গেছে; প্রশ্নে এক ভাগের মান চাওয়া হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_question_interpretation"
+        },
+        {
+          "value": "0.995",
+          "why_bn": "VC = 0.005 cm-কে 0.005 mm ধরা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_unit_conversion"
+        },
+        {
+          "value": "1.05",
+          "why_bn": "VC বিয়োগের বদলে যোগ করা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! ভার্নিয়ারের এক ভাগ প্রধান স্কেলের 0.95 ভাগের (0.95 mm) সমান।",
+      "formula_ids": [
+        "PHY_CH01_F001"
+      ],
+      "book_page": 31,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V008",
+      "refers_to": "PHY_CH01_Q017",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 11.21,
+      "expected_unit": "%",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "11.2%",
+        "11.21 %",
+        "১১.২১%",
+        "≈11%"
+      ],
+      "tolerance": 0.05,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "L": 20,
+          "W": 15,
+          "H": 10,
+          "d": 0.5
+        },
+        "expr": "((L+d)*(W+d)*(H+d) - L*W*H)/(L*W*H)*100",
+        "unit": "%"
+      },
+      "solution_steps": [
+        "প্রতিটি মাপে ত্রুটি ±0.5 cm",
+        "মাপা আয়তন = 20 × 15 × 10 = 3000 cm³",
+        "সর্বোচ্চ = 20.5 × 15.5 × 10.5 = 3336.375 cm³; সর্বনিম্ন = 19.5 × 14.5 × 9.5 = 2686.125 cm³",
+        "পার্থক্য: 336.375 cm³ ও 313.875 cm³; বড়টি চূড়ান্ত ত্রুটি = 336.375 cm³",
+        "আপেক্ষিক ত্রুটি = 336.375/3000 × 100% = 11.21%"
+      ],
+      "stepwise_marks": [
+        1,
+        1,
+        1
+      ],
+      "partial_credit_rules_bn": "সর্বনিম্ন দিকের পার্থক্য (313.875 cm³ → 10.46%) নিলে আংশিক নম্বর; বই বড় পার্থক্যটি নিতে বলে।",
+      "common_wrong": [
+        {
+          "value": "10.46",
+          "why_bn": "ছোট পার্থক্যটি (313.875 cm³) নেওয়া হয়েছে; বইয়ের নিয়মে বড়টি নিতে হয়।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "1.67",
+          "why_bn": "শুধু একটি মাপের ত্রুটি (0.5/30) বা ত্রুটিগুলো যোগ করে আয়তন দিয়ে ভাগ করা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "0.1121",
+          "why_bn": "100 দিয়ে গুণ করা হয়নি।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! আয়তনে আপেক্ষিক ত্রুটি প্রায় 11.21%।",
+      "formula_ids": [
+        "PHY_CH01_F006",
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "book_page": 31,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V009",
+      "refers_to": "PHY_CH01_Q019",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 7.14,
+      "expected_unit": "%",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "7.1%",
+        "7.14 %",
+        "৭.১%"
+      ],
+      "tolerance": 0.02,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "dx": 0.5,
+          "x": 7
+        },
+        "expr": "dx/x*100",
+        "unit": "%"
+      },
+      "solution_steps": [
+        "আপেক্ষিক ত্রুটি = চূড়ান্ত ত্রুটি/পরিমাপ করা মান",
+        "= 0.5 mm/7 mm = 0.0714",
+        "শতকরা = 0.0714 × 100% = 7.14%"
+      ],
+      "stepwise_marks": [
+        1,
+        1
+      ],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "0.071",
+          "why_bn": "100 দিয়ে গুণ করা হয়নি—এটি দশমিকে আপেক্ষিক ত্রুটি।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        },
+        {
+          "value": "1400",
+          "why_bn": "উল্টো ভাগ করা হয়েছে (7/0.5 × 100)।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! আপেক্ষিক ত্রুটি প্রায় 7.1%।",
+      "formula_ids": [
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "book_page": 27,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V010",
+      "refers_to": "PHY_CH01_Q020",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 21,
+      "expected_unit": "%",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "21 %",
+        "২১%"
+      ],
+      "tolerance": 0.5,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "L": 10,
+          "e": 0.1
+        },
+        "expr": "((L*(1+e))**2 - L**2)/L**2*100",
+        "unit": "%"
+      },
+      "solution_steps": [
+        "মাপা ক্ষেত্রফল = 10 × 10 = 100 cm²",
+        "সবচেয়ে কম 9 × 9 = 81 cm², সবচেয়ে বেশি 11 × 11 = 121 cm²",
+        "|100 − 81| = 19 cm², |121 − 100| = 21 cm²; বড়টি 21 cm²",
+        "আপেক্ষিক ত্রুটি = 21/100 = 0.21 = 21%"
+      ],
+      "stepwise_marks": [
+        1,
+        1,
+        1
+      ],
+      "partial_credit_rules_bn": "19% লিখলে (ছোট পার্থক্য) আংশিক নম্বর।",
+      "common_wrong": [
+        {
+          "value": "10",
+          "why_bn": "দৈর্ঘ্যের ত্রুটিই ক্ষেত্রফলের ত্রুটি ধরা হয়েছে; ক্ষেত্রফলে তা প্রায় দ্বিগুণ হয়।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        },
+        {
+          "value": "19",
+          "why_bn": "ছোট পার্থক্যটি নেওয়া হয়েছে; বড় পার্থক্য নিতে হবে।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "20",
+          "why_bn": "আসন্ন নিয়ম (দ্বিগুণ) সরাসরি ব্যবহার; সঠিক হিসাবে 21%।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! ক্ষেত্রফলে আপেক্ষিক ত্রুটি 21%।",
+      "formula_ids": [
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "book_page": 27,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V011",
+      "refers_to": "PHY_CH01_Q021",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 29.94,
+      "expected_unit": "%",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "30%",
+        "29.9%",
+        "≈30%",
+        "৩০%"
+      ],
+      "tolerance": 0.02,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "L": 10,
+          "W": 5,
+          "H": 4,
+          "d": 0.5
+        },
+        "expr": "((L+d)*(W+d)*(H+d) - L*W*H)/(L*W*H)*100",
+        "unit": "%"
+      },
+      "solution_steps": [
+        "মাপা আয়তন = 10 × 5 × 4 = 200 cm³",
+        "সর্বনিম্ন = 9.5 × 4.5 × 3.5 = 149.625 cm³",
+        "সর্বোচ্চ = 10.5 × 5.5 × 4.5 = 259.875 cm³",
+        "চূড়ান্ত ত্রুটি = 259.875 − 200 = 59.875 cm³ (বড় পার্থক্য)",
+        "আপেক্ষিক ত্রুটি = 59.875/200 × 100% = 29.94% ≈ 30%"
+      ],
+      "stepwise_marks": [
+        1,
+        1,
+        1
+      ],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "25.19",
+          "why_bn": "ছোট পার্থক্য (50.375 cm³) নেওয়া হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "5",
+          "why_bn": "শুধু দৈর্ঘ্যের আপেক্ষিক ত্রুটি (0.5/10) বলা হয়েছে; আয়তনে ত্রুটি অনেক বেশি।",
+          "misconception_id": "",
+          "error_category": "conceptual_misunderstanding"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! আয়তনে প্রায় 30% ত্রুটি।",
+      "formula_ids": [
+        "PHY_CH01_F006",
+        "PHY_CH01_F004",
+        "PHY_CH01_F005"
+      ],
+      "book_page": 28,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V012",
+      "refers_to": "PHY_CH01_Q022",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 8.65,
+      "expected_unit": "mm",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "8.65 mm",
+        "0.865 cm",
+        "0.00865 m",
+        "৮.৬৫"
+      ],
+      "tolerance": 0.01,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "M": 8,
+          "V": 13,
+          "VC": 0.05
+        },
+        "expr": "M + V*VC",
+        "unit": "mm"
+      },
+      "solution_steps": [
+        "পাঠ = M + (V × VC)",
+        "= 8 mm + 13 × 0.05 mm",
+        "= 8 + 0.65 = 8.65 mm"
+      ],
+      "stepwise_marks": [
+        1,
+        1
+      ],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "21",
+          "why_bn": "সমপাতন 13-কে সরাসরি মিলিমিটার ধরে যোগ করা হয়েছে (8 + 13)।",
+          "misconception_id": "",
+          "error_category": "incorrect_substitution"
+        },
+        {
+          "value": "8.05",
+          "why_bn": "সমপাতন বাদ দিয়ে শুধু VC যোগ করা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_substitution"
+        },
+        {
+          "value": "0.65",
+          "why_bn": "প্রধান স্কেল পাঠ যোগ করা হয়নি।",
+          "misconception_id": "",
+          "error_category": "incorrect_substitution"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! ব্যাস 8.65 mm।",
+      "formula_ids": [
+        "PHY_CH01_F002"
+      ],
+      "book_page": 25,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V013",
+      "refers_to": "PHY_CH01_Q025",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 0.01,
+      "expected_unit": "mm",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "0.01 mm",
+        "0.001 cm",
+        "10⁻⁵ m",
+        "০.০১"
+      ],
+      "tolerance": 0.0001,
+      "tolerance_type": "absolute",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "P": 1,
+          "N": 100
+        },
+        "expr": "P/N",
+        "unit": "mm"
+      },
+      "solution_steps": [
+        "ন্যূনাঙ্ক = পিচ/ভাগসংখ্যা",
+        "= 1 mm/100 = 0.01 mm"
+      ],
+      "stepwise_marks": [
+        1
+      ],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "100",
+          "why_bn": "পিচকে ভাগসংখ্যা দিয়ে গুণ করা হয়েছে।",
+          "misconception_id": "",
+          "error_category": "incorrect_formula_selection"
+        },
+        {
+          "value": "0.1",
+          "why_bn": "দশমিকের স্থান ভুল (1/10 ধরা হয়েছে)।",
+          "misconception_id": "",
+          "error_category": "calculation_error"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! ন্যূনাঙ্ক 0.01 mm।",
+      "formula_ids": [
+        "PHY_CH01_F003"
+      ],
+      "book_page": 22,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    },
+    {
+      "verification_id": "PHY_CH01_V014",
+      "refers_to": "PHY_CH01_Q026",
+      "chapter_id": "PHY_CH01",
+      "answer_type": "numerical",
+      "correct_option": "",
+      "expected_value": 0.00025,
+      "expected_unit": "m",
+      "answer_value_si": null,
+      "si_unit": "",
+      "expected_text_bn": "",
+      "accepted_alternatives": [
+        "2.5 × 10⁻⁴ m",
+        "0.00025 m",
+        "2.5e-4"
+      ],
+      "tolerance": 0.01,
+      "tolerance_type": "relative",
+      "accepted_sign_conventions": [],
+      "calc": {
+        "given": {
+          "x_mm": 0.25
+        },
+        "expr": "x_mm*10**-3",
+        "unit": "m"
+      },
+      "solution_steps": [
+        "মিলি (m) = 10⁻³",
+        "0.25 mm = 0.25 × 10⁻³ m",
+        "= 2.5 × 10⁻⁴ m"
+      ],
+      "stepwise_marks": [
+        1
+      ],
+      "partial_credit_rules_bn": "",
+      "common_wrong": [
+        {
+          "value": "250",
+          "why_bn": "1000 দিয়ে ভাগের বদলে গুণ করা হয়েছে।",
+          "misconception_id": "PHY_CH01_M010",
+          "error_category": "incorrect_unit_conversion"
+        },
+        {
+          "value": "0.0025",
+          "why_bn": "মিলি = 10⁻² ধরা হয়েছে (সেন্টির মান)।",
+          "misconception_id": "",
+          "error_category": "incorrect_unit_conversion"
+        }
+      ],
+      "feedback_correct_bn": "ঠিক! 0.25 mm = 2.5 × 10⁻⁴ m।",
+      "formula_ids": [],
+      "book_page": 18,
+      "source_type": "computed",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "errata": [
+    {
+      "errata_id": "PHY_CH01_E01",
+      "chapter_id": "PHY_CH01",
+      "book_page": 18,
+      "pdf_page": 18,
+      "location_bn": "১.৫.২ উপসর্গ বা গুণিতক, প্রথম অনুচ্ছেদ",
+      "textbook_says": "পানির আয়তন বোঝানোর জন্য এক লিটারের এক শতাংশ না বলে 10 মিলিমিটার বলি",
+      "correction": "10 মিলিলিটার (10 mL) — আয়তনের একক মিলিলিটার, মিলিমিটার দৈর্ঘ্যের একক",
+      "issue_type": "typo",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH01_C006",
+        "PHY_CH01_I021"
+      ],
+      "note": "C006-এর ব্যাখ্যায় সঠিক 10 mL লেখা হয়েছে।"
+    },
+    {
+      "errata_id": "PHY_CH01_E02",
+      "chapter_id": "PHY_CH01",
+      "book_page": 9,
+      "pdf_page": 9,
+      "location_bn": "১.৩.৪ সাম্প্রতিক পদার্থবিজ্ঞান",
+      "textbook_says": "এক্সেলারেটর (Acceleretor)",
+      "correction": "Accelerator",
+      "issue_type": "typo",
+      "severity": "minor",
+      "action": "kept_with_note",
+      "affected_ids": [
+        "PHY_CH01_I010"
+      ],
+      "note": "অংশটি অপ্রয়োজনীয় হিসেবে বাদ, তাই ডেটাসেটে শব্দটি নেই; পর্যালোচকের জন্য লিপিবদ্ধ।"
+    },
+    {
+      "errata_id": "PHY_CH01_E03",
+      "chapter_id": "PHY_CH01",
+      "book_page": 30,
+      "pdf_page": 30,
+      "location_bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৪",
+      "textbook_says": "বিকল্প (ক) 4.07 cm এবং (গ) 4.07 cm — দুটি বিকল্প একই",
+      "correction": "বিকল্প (গ) পরিবর্তন করে 0.47 cm করা হয়েছে; সঠিক উত্তর (ক) 4.07 cm",
+      "issue_type": "typo",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH01_Q004",
+        "PHY_CH01_V004"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH01_E04",
+      "chapter_id": "PHY_CH01",
+      "book_page": 23,
+      "pdf_page": 23,
+      "location_bn": "১.৬.২ ব্যালান্স",
+      "textbook_says": "ইলেকট্রনিক ব্যালান্সের (চিত্র ১.০৮) ব্যবহার অনেক বেড়েছে",
+      "correction": "ছবিটি আসলে চিত্র ১.০৯ (ডিজিটাল ভর মাপার যন্ত্র); চিত্র ১.০৮ হলো স্লাইড ক্যালিপার্স ও স্ক্রু-গেইজ",
+      "issue_type": "figure_numbering",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH01_I028"
+      ],
+      "note": "ইনভেন্টরিতে চিত্র ১.০৯ উল্লেখ করা হয়েছে।"
+    },
+    {
+      "errata_id": "PHY_CH01_E05",
+      "chapter_id": "PHY_CH01",
+      "book_page": 31,
+      "pdf_page": 31,
+      "location_bn": "সৃজনশীল প্রশ্ন ২ (ঘ)",
+      "textbook_says": "এই রুলারটি বইয়ের ক্ষেত্রফল মাপার জন্য ঠিক আছে, কিন্তু ঘরের ক্ষেত্রফল মাপার জন্য ঠিক নেই",
+      "correction": "উক্তিটি ব্যবহারিক কারণে (ছোট রুলার বারবার বসাতে হয়, ত্রুটি জমে) সঠিক; কিন্তু শুধু একবারের ±0.5 cm ত্রুটি ধরলে বড় দৈর্ঘ্যে আপেক্ষিক ত্রুটি কম—মডেল উত্তরে দুটো দিকই রাখা হয়েছে",
+      "issue_type": "ambiguity",
+      "severity": "minor",
+      "action": "kept_with_note",
+      "affected_ids": [
+        "PHY_CH01_Q018"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH01_E06",
+      "chapter_id": "PHY_CH01",
+      "book_page": 21,
+      "pdf_page": 21,
+      "location_bn": "চিত্র ও টেবিল নম্বর (পৃষ্ঠা ২১, ২২, ২৫, ২৬)",
+      "textbook_says": "একই অধ্যায়ে চিত্র ১.০৬ / চিত্র 1.06, টেবিল ১.০১ / টেবিল 1.03 / টেবিল 1.06 — বাংলা ও ইংরেজি অঙ্ক মিশিয়ে",
+      "correction": "ডেটাসেটে আইডি ইংরেজিতে (PHY_CH01_T03) এবং শিরোনামে বইয়ের ছাপা রূপ রাখা হয়েছে",
+      "issue_type": "figure_numbering",
+      "severity": "minor",
+      "action": "kept_with_note",
+      "affected_ids": [
+        "PHY_CH01_T03",
+        "PHY_CH01_I031"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH01_E07",
+      "chapter_id": "PHY_CH01",
+      "book_page": 9,
+      "pdf_page": 9,
+      "location_bn": "১.৩.৪ সাম্প্রতিক পদার্থবিজ্ঞান, শেষ অনুচ্ছেদ",
+      "textbook_says": "2013 সালে পরীক্ষাগারে হিগস বোজনকে শনাক্ত করার এই ঘটনাটিকে…",
+      "correction": "হিগস বোজন শনাক্তের ঘোষণা দেওয়া হয় ৪ জুলাই ২০১২ (CERN); ২০১৩ সালে এটি হিগস বোজন বলে নিশ্চিত করা হয় এবং নোবেল পুরস্কার দেওয়া হয়",
+      "issue_type": "inconsistency",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH01_C016"
+      ],
+      "note": "C016-এর ব্যাখ্যায় ২০১২ লেখা হয়েছে।"
+    },
+    {
+      "errata_id": "PHY_CH01_E08",
+      "chapter_id": "PHY_CH01",
+      "book_page": 11,
+      "pdf_page": 11,
+      "location_bn": "পদার্থবিজ্ঞানের উদ্দেশ্য অংশের শিরোনাম",
+      "textbook_says": "১.৮ পদার্থবিজ্ঞানের উদ্দেশ্য (Objectives of Physics) — অথচ উপ-অংশগুলো ১.৪.১, ১.৪.২, ১.৪.৩",
+      "correction": "অংশ নম্বর ১.৪ হওয়া উচিত; ডেটাসেটে ১.৪ লেখা হয়েছে",
+      "issue_type": "typo",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH01_I012"
+      ],
+      "note": ""
+    },
+    {
+      "errata_id": "PHY_CH01_E09",
+      "chapter_id": "PHY_CH01",
+      "book_page": 23,
+      "pdf_page": 23,
+      "location_bn": "১.৬.২ ব্যালান্স, প্রথম অনুচ্ছেদ",
+      "textbook_says": "বস্তুর ওজন 1 gm বা 1 kg",
+      "correction": "গ্রামের SI প্রতীক g (gm নয়)",
+      "issue_type": "typo",
+      "severity": "minor",
+      "action": "corrected",
+      "affected_ids": [
+        "PHY_CH01_C012",
+        "PHY_CH01_I028"
+      ],
+      "note": "ডেটাসেটে গ্রামের প্রতীক g ব্যবহার করা হয়েছে।"
+    }
+  ],
+  "labs": [
+    {
+      "experiment_id": "PHY_CH01_L01",
+      "chapter_id": "PHY_CH01",
+      "section_id": "PHY_CH01_S19",
+      "textbook_activity_id": "অনুসন্ধান ১.০১",
+      "experiment_title_bn": "স্লাইড ক্যালিপার্স দিয়ে ম্যাচ বাক্সের দৈর্ঘ্য, প্রস্থ ও উচ্চতা মেপে আয়তন নির্ণয়",
+      "pilot": true,
+      "objective_bn": "স্লাইড ক্যালিপার্স দিয়ে একটি ম্যাচ বাক্স বা অন্য কিছুর দৈর্ঘ্য, প্রস্থ ও উচ্চতা মেপে তার আয়তন বের করা।",
+      "apparatus_bn": [
+        "স্লাইড ক্যালিপার্স (না থাকলে চিত্র ১.১১-এর মতো কাগজের তৈরি)",
+        "ম্যাচ বাক্স বা অন্য আয়তাকার বস্তু"
+      ],
+      "procedure_bn": [
+        "প্রধান স্কেলের ক্ষুদ্রতম এক ঘরের মান S এবং ভার্নিয়ার স্কেলের মোট ভাগসংখ্যা n দেখে ভার্নিয়ার ধ্রুবক VC = S/n বের করো।",
+        "ম্যাচ বাক্সটি স্লাইড ক্যালিপার্সের দুই চোয়ালের মাঝখানে রাখো, যেন চোয়াল দুটি বস্তুর দুই পাশ স্পর্শ করে।",
+        "ভার্নিয়ারের শূন্য দাগ মূল স্কেলের কোন দাগ সম্পূর্ণ অতিক্রম করেছে দেখো—এটি প্রধান স্কেল পাঠ M (যে দাগ বেশি কাছে সেটি নয়)।",
+        "ভার্নিয়ার স্কেলের কোন দাগটি মূল স্কেলের একটি দাগের সাথে মিলে গেছে বের করো—এটি ভার্নিয়ার সমপাতন V।",
+        "পাঠ = M + (V × VC) হিসাব করে ছকে বসাও; একাধিকবার মেপে গড় নাও।",
+        "একইভাবে প্রস্থ ও উচ্চতা মাপো এবং আয়তন = দৈর্ঘ্য × প্রস্থ × উচ্চতা বের করো।"
+      ],
+      "independent_variables": [
+        "মাপার দিক (দৈর্ঘ্য L, প্রস্থ W, উচ্চতা H)",
+        "ভার্নিয়ার স্কেলের ভাগসংখ্যা n (10, 20, 50)"
+      ],
+      "dependent_variables": [
+        "প্রধান স্কেল পাঠ M",
+        "ভার্নিয়ার সমপাতন V",
+        "পাঠ M + (V × VC)",
+        "আয়তন"
+      ],
+      "controlled_variables": [
+        "একই বস্তু",
+        "চোয়াল দুটি বস্তুকে হালকাভাবে স্পর্শ করে (চাপ দিয়ে নয়)"
+      ],
+      "observation_table_columns_bn": [
+        "বস্তুর মাপ",
+        "পর্যবেক্ষণ সংখ্যা",
+        "মূল স্কেল পাঠ M",
+        "ভার্নিয়ার সমপাতন V",
+        "ভার্নিয়ার ধ্রুবক VC",
+        "পাঠ M + (V × VC)",
+        "গড় পাঠ"
+      ],
+      "observation_instruction_bn": "প্রতিটি মাপ (L, W, H) অন্তত তিনবার নাও এবং টেবিল 1.06-এর ছকে নিজে লেখো; অ্যাপ পাঠ স্বয়ংক্রিয়ভাবে বসাবে না।",
+      "expected_result_bn": "তিনটি মাপের গড় পাঠ VC পর্যন্ত সূক্ষ্মতায় পাওয়া যাবে এবং আয়তন = গড় L × গড় W × গড় H; বারবার মাপলে পাঠ VC-এর এক-দুই ঘর এদিক-ওদিক হতে পারে।",
+      "calculation_steps_bn": [
+        "VC = S/n",
+        "প্রতিটি পাঠ = M + (V × VC)",
+        "গড় পাঠ = পাঠগুলোর যোগফল/পর্যবেক্ষণ সংখ্যা",
+        "আয়তন = গড় L × গড় W × গড় H (একক mm³ বা cm³)"
+      ],
+      "formula_ids": [
+        "PHY_CH01_F001",
+        "PHY_CH01_F002",
+        "PHY_CH01_F006"
+      ],
+      "concept_ids": [
+        "PHY_CH01_C009",
+        "PHY_CH01_C010",
+        "PHY_CH01_C008"
+      ],
+      "instrument_least_count": "VC = S/n; S = 1 mm হলে n = 10, 20, 50 এর জন্য VC = 0.1, 0.05, 0.02 mm",
+      "common_mistakes_bn": [
+        "সমপাতন V-কে সরাসরি মিলিমিটার ধরে M-এর সাথে যোগ করা",
+        "শূন্য দাগের সবচেয়ে কাছের দাগকে M ধরা (সম্পূর্ণ অতিক্রম করা দাগ নিতে হয়)",
+        "M cm-এ এবং VC mm-এ রেখে যোগ করা",
+        "একবার মেপেই চূড়ান্ত মান ধরে নেওয়া",
+        "চোয়াল দিয়ে বস্তু চেপে ধরা"
+      ],
+      "post_lab_questions": [
+        {
+          "q_bn": "তোমার স্লাইড ক্যালিপার্সের VC কত ছিল এবং তা কীভাবে বের করলে?",
+          "a_bn": "VC = S/n; যেমন S = 1 mm, n = 10 হলে VC = 0.1 mm।"
+        },
+        {
+          "q_bn": "একই মাপ তিনবার নিয়ে গড় নেওয়া হয় কেন?",
+          "a_bn": "প্রতিবার চোয়াল বসানো ও দাগ পড়ায় সামান্য ভিন্নতা হয়; গড় নিলে এলোমেলো ত্রুটি কমে।"
+        },
+        {
+          "q_bn": "VC 0.1 mm থেকে 0.05 mm করলে পরিমাপের কী পরিবর্তন হবে?",
+          "a_bn": "পরিমাপ আরও সূক্ষ্ম হবে; মান 0.05 mm পর্যন্ত বলা যাবে।"
+        }
+      ],
+      "implementation_complexity": "high",
+      "book_page": 25,
+      "pdf_page": 25,
+      "godot_scene_id": "lab_phy_ch01_vernier_calipers",
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ],
+  "lab_parameters": [
+    {
+      "parameter_id": "PHY_CH01_L01_P01",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "S",
+      "display_name_bn": "প্রধান স্কেলের ক্ষুদ্রতম এক ঘরের মান",
+      "role": "constant",
+      "unit": "mm",
+      "default_value": 1,
+      "min_value": 1,
+      "max_value": 1,
+      "step_size": "",
+      "editable": false,
+      "calculation_rule": "",
+      "validation_rule": "S == 1",
+      "observation_type": "",
+      "note_bn": "বইয়ের মতো মিলিমিটার দাগ।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P02",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "n",
+      "display_name_bn": "ভার্নিয়ার স্কেলের মোট ভাগসংখ্যা",
+      "role": "independent",
+      "unit": "",
+      "default_value": 10,
+      "min_value": 10,
+      "max_value": 50,
+      "step_size": "",
+      "editable": true,
+      "calculation_rule": "",
+      "validation_rule": "n in [10, 20, 50]",
+      "observation_type": "",
+      "note_bn": "বইয়ে n = 10; 20 ও 50 বাড়তি অনুশীলনের জন্য।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P03",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "VC",
+      "display_name_bn": "ভার্নিয়ার ধ্রুবক",
+      "role": "dependent",
+      "unit": "mm",
+      "default_value": 0.1,
+      "min_value": 0.02,
+      "max_value": 0.1,
+      "step_size": "",
+      "editable": false,
+      "calculation_rule": "PHY_CH01_F001: S/n",
+      "validation_rule": "VC == S/n",
+      "observation_type": "শিক্ষার্থী নিজে হিসাব করে লিখবে",
+      "note_bn": "অ্যাপ এটি দেখাবে না; শিক্ষার্থীর উত্তর যাচাই করবে।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P04",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "true_length",
+      "display_name_bn": "ম্যাচ বাক্সের প্রকৃত দৈর্ঘ্য (লুকানো)",
+      "role": "constant",
+      "unit": "mm",
+      "default_value": 52.4,
+      "min_value": 30,
+      "max_value": 80,
+      "step_size": 0.01,
+      "editable": false,
+      "calculation_rule": "",
+      "validation_rule": "30 <= x <= 80",
+      "observation_type": "",
+      "note_bn": "সিমুলেশনের জন্য বানানো মান, বাস্তব ম্যাচ বাক্সের মাপ নয়।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P05",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "true_width",
+      "display_name_bn": "ম্যাচ বাক্সের প্রকৃত প্রস্থ (লুকানো)",
+      "role": "constant",
+      "unit": "mm",
+      "default_value": 36.0,
+      "min_value": 20,
+      "max_value": 60,
+      "step_size": 0.01,
+      "editable": false,
+      "calculation_rule": "",
+      "validation_rule": "20 <= x <= 60",
+      "observation_type": "",
+      "note_bn": "সিমুলেশনের জন্য বানানো মান।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P06",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "true_height",
+      "display_name_bn": "ম্যাচ বাক্সের প্রকৃত উচ্চতা (লুকানো)",
+      "role": "constant",
+      "unit": "mm",
+      "default_value": 14.6,
+      "min_value": 8,
+      "max_value": 30,
+      "step_size": 0.01,
+      "editable": false,
+      "calculation_rule": "",
+      "validation_rule": "8 <= x <= 30",
+      "observation_type": "",
+      "note_bn": "সিমুলেশনের জন্য বানানো মান।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P07",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "M",
+      "display_name_bn": "প্রধান স্কেল পাঠ",
+      "role": "measured",
+      "unit": "mm",
+      "default_value": "",
+      "min_value": 0,
+      "max_value": 150,
+      "step_size": 1,
+      "editable": false,
+      "calculation_rule": "k = round(true_dim/VC); M = floor(k*VC/S)*S",
+      "validation_rule": "M <= k*VC < M + S",
+      "observation_type": "দাগ দেখে শিক্ষার্থী পড়বে",
+      "note_bn": "true_dim = মাপা হচ্ছে যে মাপ (L, W বা H)।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P08",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "V",
+      "display_name_bn": "ভার্নিয়ার সমপাতন",
+      "role": "measured",
+      "unit": "",
+      "default_value": "",
+      "min_value": 0,
+      "max_value": 49,
+      "step_size": 1,
+      "editable": false,
+      "calculation_rule": "k = round(true_dim/VC); V = k - round(M/VC)",
+      "validation_rule": "0 <= V < n",
+      "observation_type": "যে দাগ মিলে যায় শিক্ষার্থী তা পড়বে",
+      "note_bn": ""
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P09",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "reading",
+      "display_name_bn": "পাঠ M + (V × VC)",
+      "role": "dependent",
+      "unit": "mm",
+      "default_value": "",
+      "min_value": 0,
+      "max_value": 150,
+      "step_size": "",
+      "editable": false,
+      "calculation_rule": "PHY_CH01_F002: M + V*VC",
+      "validation_rule": "|reading - true_dim| <= VC/2",
+      "observation_type": "শিক্ষার্থী ছকে লিখবে",
+      "note_bn": ""
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P10",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "trials",
+      "display_name_bn": "প্রতিটি মাপের পর্যবেক্ষণ সংখ্যা",
+      "role": "independent",
+      "unit": "",
+      "default_value": 3,
+      "min_value": 1,
+      "max_value": 5,
+      "step_size": 1,
+      "editable": true,
+      "calculation_rule": "",
+      "validation_rule": "trials >= 3 সুপারিশ",
+      "observation_type": "",
+      "note_bn": "1 নিলে 'একবার মেপেই চূড়ান্ত মান ধরে নেওয়া' সতর্কবার্তা দেখাবে।"
+    },
+    {
+      "parameter_id": "PHY_CH01_L01_P11",
+      "experiment_id": "PHY_CH01_L01",
+      "parameter_name": "volume",
+      "display_name_bn": "আয়তন",
+      "role": "dependent",
+      "unit": "mm³",
+      "default_value": "",
+      "min_value": "",
+      "max_value": "",
+      "step_size": "",
+      "editable": false,
+      "calculation_rule": "PHY_CH01_F006: mean_L*mean_W*mean_H",
+      "validation_rule": "relative error vs true volume <= 1.5*VC/min_dim (প্রতিটি পাঠে ±VC/2) + গড়ের জন্য সামান্য ছাড়",
+      "observation_type": "শিক্ষার্থী নিজে গুণ করে লিখবে",
+      "note_bn": ""
+    }
+  ],
+  "reference_tables": [
+    {
+      "table_id": "PHY_CH01_T01",
+      "chapter_id": "PHY_CH01",
+      "title_bn": "টেবিল ১.০১: SI ইউনিটে সাতটি ভিন্ন ভিন্ন ভৌত রাশি",
+      "columns_bn": [
+        "রাশি",
+        "একক",
+        "প্রতীক"
+      ],
+      "rows": [
+        [
+          "দৈর্ঘ্য",
+          "মিটার (meter)",
+          "m"
+        ],
+        [
+          "ভর",
+          "কিলোগ্রাম (kilogram)",
+          "kg"
+        ],
+        [
+          "সময়",
+          "সেকেন্ড (second)",
+          "s"
+        ],
+        [
+          "বৈদ্যুতিক প্রবাহ",
+          "অ্যাম্পিয়ার (ampere)",
+          "A"
+        ],
+        [
+          "তাপমাত্রা",
+          "কেলভিন (kelvin)",
+          "K"
+        ],
+        [
+          "পদার্থের পরিমাণ",
+          "মোল (mole)",
+          "mol"
+        ],
+        [
+          "দীপন তীব্রতা",
+          "ক্যান্ডেলা (candela)",
+          "cd"
+        ]
+      ],
+      "book_page": 14,
+      "pdf_page": 14,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "table_id": "PHY_CH01_T02",
+      "chapter_id": "PHY_CH01",
+      "title_bn": "টেবিল ১.০৫: SI ইউনিটে ব্যবহৃত গুণিতক বা উপসর্গ",
+      "columns_bn": [
+        "উপসর্গ",
+        "প্রতীক",
+        "মান"
+      ],
+      "rows": [
+        [
+          "ডেকা",
+          "da",
+          "10¹"
+        ],
+        [
+          "হেক্টো",
+          "h",
+          "10²"
+        ],
+        [
+          "কিলো",
+          "k",
+          "10³"
+        ],
+        [
+          "মেগা",
+          "M",
+          "10⁶"
+        ],
+        [
+          "গিগা",
+          "G",
+          "10⁹"
+        ],
+        [
+          "টেরা",
+          "T",
+          "10¹²"
+        ],
+        [
+          "পেটা",
+          "P",
+          "10¹⁵"
+        ],
+        [
+          "এক্সা",
+          "E",
+          "10¹⁸"
+        ],
+        [
+          "ডেসি",
+          "d",
+          "10⁻¹"
+        ],
+        [
+          "সেন্টি",
+          "c",
+          "10⁻²"
+        ],
+        [
+          "মিলি",
+          "m",
+          "10⁻³"
+        ],
+        [
+          "মাইক্রো",
+          "μ",
+          "10⁻⁶"
+        ],
+        [
+          "ন্যানো",
+          "n",
+          "10⁻⁹"
+        ],
+        [
+          "পিকো",
+          "p",
+          "10⁻¹²"
+        ],
+        [
+          "ফেমটো",
+          "f",
+          "10⁻¹⁵"
+        ],
+        [
+          "এটো",
+          "a",
+          "10⁻¹⁸"
+        ]
+      ],
+      "book_page": 18,
+      "pdf_page": 18,
+      "source_type": "textbook_verbatim",
+      "review_status": "ai_drafted"
+    },
+    {
+      "table_id": "PHY_CH01_T03",
+      "chapter_id": "PHY_CH01",
+      "title_bn": "টেবিল 1.03: সাতটি ধ্রুবকের নির্দিষ্ট করে দেওয়া মান",
+      "columns_bn": [
+        "ধ্রুবক",
+        "মান"
+      ],
+      "rows": [
+        [
+          "আলোর বেগ (c)",
+          "299,792,458 meter/second"
+        ],
+        [
+          "প্ল্যাঙ্কের ধ্রুবক (h)",
+          "6.626 070 15 × 10⁻³⁴ Joule second"
+        ],
+        [
+          "ইলেকট্রনের চার্জ (e)",
+          "1.602176634 × 10⁻¹⁹ coulomb"
+        ],
+        [
+          "Cs133 পরমাণুর স্পন্দন (Δν) কম্পাঙ্ক",
+          "9,192,631,770 hertz"
+        ],
+        [
+          "বোল্টজম্যান ধ্রুবক (k)",
+          "1.380649 × 10⁻²³ joule/kelvin"
+        ],
+        [
+          "এভোগাড্রোর ধ্রুবক (N_A)",
+          "6.02214076 × 10²³ particles/mole"
+        ],
+        [
+          "বিকিরণ তীব্রতা (K_cd)",
+          "683 lumens/watt"
+        ]
+      ],
+      "book_page": 16,
+      "pdf_page": 16,
+      "source_type": "textbook_derived",
+      "review_status": "ai_drafted"
+    }
+  ]
+}

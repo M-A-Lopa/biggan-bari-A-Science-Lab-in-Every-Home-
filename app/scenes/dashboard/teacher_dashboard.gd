@@ -658,7 +658,7 @@ func _suggest_password() -> String:
 func _render_assign() -> void:
 	var token := _render_token
 	_page_header("ভার্চুয়াল ল্যাবের কাজ দাও", "পাঠ্যবইয়ের পরীক্ষণ, নির্দিষ্ট শিক্ষার্থীর জন্য")
-	var labs: Array = ContentLoader.labs
+	var labs: Array = ContentLoader.get_assignable_labs()
 	if labs.is_empty():
 		_content.add_child(_label("কোনো ভার্চুয়াল ল্যাব পরীক্ষণ পাওয়া যায়নি।", 14, C_MUTED))
 		return
@@ -1541,7 +1541,7 @@ func _render_settings() -> void:
 		_prefs["due_days"] = int(due.value)
 		_prefs["low_mastery_pct"] = int(low.value)
 		_prefs["tracking_filter"] = keys[filt.selected]
-		LocalDB.set_cache_json(PREFS_KEY, _prefs)
+		LocalDB.set_cache_json(LocalDB.personal_key(PREFS_KEY), _prefs)
 		_toast("পছন্দ সংরক্ষিত হয়েছে।")
 	)
 
@@ -1554,7 +1554,7 @@ func _render_settings() -> void:
 
 func _load_prefs() -> void:
 	_prefs = DEFAULT_PREFS.duplicate()
-	var saved: Variant = LocalDB.get_cache_json(PREFS_KEY, {})
+	var saved: Variant = LocalDB.get_cache_json(LocalDB.personal_key(PREFS_KEY), {})
 	if saved is Dictionary:
 		_prefs.merge(saved, true)
 

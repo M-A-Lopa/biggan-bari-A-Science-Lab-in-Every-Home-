@@ -14,7 +14,7 @@ config/name="Biggan Bari"
 config/description="Offline, Bangla-first Physics learning app for SSC (Class 9-10) students in Bangladesh."
 run/main_scene="res://scenes/welcome/welcome_screen.tscn"
 config/features=PackedStringArray("4.8", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://icon.png"
 
 [autoload]
 

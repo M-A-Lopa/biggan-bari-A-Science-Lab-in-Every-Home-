@@ -10,6 +10,7 @@ const UI := preload("res://scripts/utilities/dash_ui.gd")
 const ChatUI := preload("res://scripts/utilities/chat_ui.gd")
 const AnswerChecker := preload("res://scripts/mission/answer_checker.gd")
 const HintEngine := preload("res://scripts/mission/hint_engine.gd")
+const HintLadder := preload("res://scripts/mission/hint_ladder.gd")
 const Story := preload("res://scenes/chapter_missions/tea_stall_story.gd")
 const MissionAid := preload("res://scenes/chapter_missions/mission_aid.gd")
 const WhyBox := preload("res://scenes/components/why_box.gd")
@@ -77,6 +78,7 @@ var _picture_tween: Tween
 var _why := WhyBox.new()
 var _ask_bot := Button.new()
 var _hint_line := ""
+var _ladder: HintLadder
 var _sheet_height := STORY_SHEET
 var _keyboard := 0.0
 
@@ -168,6 +170,7 @@ func _open_question(index: int) -> void:
 	state = "question"
 	question_index = index
 	wrong_count = 0
+	_ladder = HintLadder.new(_question())
 	_why.close()
 	selected_option = -1
 	number_text = ""
@@ -279,8 +282,7 @@ func submit() -> Dictionary:
 	elif wrong_count > HINTS:
 		_open_revision()
 	else:
-		var hints := HintEngine.get_progressive_hints(ch, category, misconception)
-		_hint_line = "\n💡 ইঙ্গিত %s: %s" % [_bn(wrong_count), hints[wrong_count - 1]]
+		_set_hint(_ladder.after_wrong(str(check.get("common_wrong", "")), wrong_count))
 		_why.open(ch_id, chapter_id, false)
 		_say(str(check["feedback_bn"]) + _hint_line, UI.C_BAD)
 	return check
@@ -289,9 +291,20 @@ func submit() -> Dictionary:
 ## Bondhu Bot on the student's reason. While the question is still open, the hint stays too.
 func _on_why_replied(text: String, label: String) -> void:
 	if state == "question":
+		# The reason can show which misconception it is: then the hint changes to that one.
+		var better := _ladder.after_reason(_why.misconception_id, wrong_count)
+		if better != "":
+			_set_hint(better)
 		_say(text + _hint_line)
 	elif state == "solved":
 		_say(text, UI.C_GOOD if label == "sound" else BBTheme.TEXT_PRIMARY)
+
+
+## A reminder of an earlier mistake, when there is one, comes as a first line of its own.
+func _set_hint(hint: String) -> void:
+	var lines := hint.rsplit("\n", true, 1)
+	var note := "\n" + lines[0] if lines.size() > 1 else ""
+	_hint_line = "%s\n💡 ইঙ্গিত %s: %s" % [note, _bn(wrong_count), lines[-1]]
 
 
 func _clear_scene() -> void:

@@ -7,6 +7,7 @@ const FOLAFOL_SCRIPT := preload("res://scenes/chapter_missions/folafol_screen.gd
 const BBTheme := preload("res://scripts/utilities/bb_theme.gd")
 const AnswerChecker := preload("res://scripts/mission/answer_checker.gd")
 const HintEngine := preload("res://scripts/mission/hint_engine.gd")
+const HintLadder := preload("res://scripts/mission/hint_ladder.gd")
 const TeaStallIntro := preload("res://scenes/chapter_missions/tea_stall_intro.gd")
 const WhyBox := preload("res://scenes/components/why_box.gd")
 const Tutor := preload("res://scripts/bondhu_bot/bondhu_tutor.gd")
@@ -47,6 +48,8 @@ var state: String = "preview"
 var current_challenges: Array = []
 var selected_option_idx: int = -1
 var hints_revealed: int = 0
+var _hints: Array[String] = []
+var _ladder: HintLadder
 var attempts_on_current: int = 0
 var current_solved: bool = false
 var solution_unlocked: bool = false
@@ -326,6 +329,8 @@ func _render_scene_story(sc: Dictionary) -> void:
 func _reset_challenge_attempt_state() -> void:
 	selected_option_idx = -1
 	hints_revealed = 0
+	_hints.clear()
+	_ladder = null
 	attempts_on_current = 0
 	current_solved = false
 	solution_unlocked = false
@@ -561,9 +566,18 @@ func _on_ask_bot_pressed() -> void:
 
 
 func _on_next_hint_pressed() -> void:
-	if hints_revealed < 3:
-		hints_revealed += 1
+	_reveal_hint("")
 	_refresh_hints_ui()
+
+
+## common_wrong: the known wrong answer just given, or "" when the student only asks for a hint.
+func _reveal_hint(common_wrong: String) -> void:
+	if hints_revealed >= 3:
+		return
+	hints_revealed += 1
+	if _ladder == null:
+		_ladder = HintLadder.new(current_challenges[challenge_index])
+	_hints.append(_ladder.after_wrong(common_wrong, hints_revealed) if common_wrong != "" else _ladder.next(hints_revealed))
 
 
 func _on_show_solution_pressed() -> void:
@@ -579,11 +593,9 @@ func _refresh_hints_ui() -> void:
 		_bot_hints_box.remove_child(c)
 		c.queue_free()
 
-	var ch: Dictionary = current_challenges[challenge_index]
-	var hints := HintEngine.get_progressive_hints(ch, last_error_category, last_misconception_id)
-	for i in range(mini(hints_revealed, hints.size())):
+	for i in _hints.size():
 		var h_box := _make_plank(Color("FFF3C9"), BBTheme.GOLD_DARK)
-		h_box.add_child(_make_label("ইঙ্গিত %s: %s" % [BanglaUtils.to_bangla_digits(i + 1), hints[i]], 12, BBTheme.INK))
+		h_box.add_child(_make_label("ইঙ্গিত %s: %s" % [BanglaUtils.to_bangla_digits(i + 1), _hints[i]], 12, BBTheme.INK))
 		_bot_hints_box.add_child(h_box)
 
 	if _hint_btn != null:
@@ -660,8 +672,7 @@ func submit_current_attempt(override_raw_input: String = "", override_opt_idx: i
 
 	if not is_correct:
 		total_wrong_run += 1
-		if hints_revealed < 3:
-			hints_revealed += 1
+		_reveal_hint(str(check.get("common_wrong", "")))
 
 	LocalDB.record_attempt({
 		"source_type": "mission",

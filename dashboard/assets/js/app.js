@@ -751,6 +751,11 @@ function renderTeacherActions(root, stu) {
   root.replaceChildren(consentBlock, noteBlock);
 }
 
+// Same rules as content_loader.gd in the app: closed labs cannot be assigned,
+// and the calipers lab uses a cylinder where the textbook has a matchbox.
+const LABS_COMING_LATER = ['PHY_CH02_L01', 'PHY_CH02_L02', 'PHY_CH02_L03', 'PHY_CH04_L01'];
+const LAB_ASSIGN_TITLE = { PHY_CH01_L01: 'স্লাইড ক্যালিপার্স দিয়ে সিলিন্ডারের দৈর্ঘ্য ও ব্যাস মেপে আয়তন নির্ণয়' };
+
 async function renderAssign() {
   setActive('/assign');
   mount('tpl-assign', async view => {
@@ -762,12 +767,15 @@ async function renderAssign() {
     const listEl = view.querySelector('#assignList');
 
     expSel.replaceChildren(el('option', { value: '' }, '— বাছাই করো —'));
-    for (const lab of state.labs) {
+    const labs = state.labs
+      .filter(l => !LABS_COMING_LATER.includes(l.experiment_id))
+      .map(l => ({ ...l, experiment_title_bn: LAB_ASSIGN_TITLE[l.experiment_id] || l.experiment_title_bn }));
+    for (const lab of labs) {
       const text = `${lab.textbook_activity_id || lab.experiment_id} · ${lab.experiment_title_bn || ''}`;
       expSel.appendChild(el('option', { value: lab.experiment_id }, text));
     }
     expSel.addEventListener('change', () => {
-      const lab = state.labs.find(l => l.experiment_id === expSel.value);
+      const lab = labs.find(l => l.experiment_id === expSel.value);
       if (lab && !titleInput.value) titleInput.value = lab.experiment_title_bn || '';
     });
 

@@ -1,0 +1,86 @@
+{
+  "counts": {
+    "textbook_inventory.csv": 131,
+    "concept_registry.csv": 68,
+    "formula_registry.csv": 48,
+    "folafol_jachai.csv": 119,
+    "answer_verification.json": 123,
+    "misconception_registry.csv": 39,
+    "mission_scenes.json": 21,
+    "mission_challenges.csv": 59,
+    "virtual_lab_experiments.json": 5,
+    "virtual_lab_parameters.csv": 35,
+    "bondhu_bot.jsonl": 343,
+    "why_reasoning.json": 447,
+    "textbook_errata.csv": 43,
+    "reference_tables.json": 3
+  },
+  "total_rows": 1484,
+  "content_hash": "a8c32587c6893fa1e2248d6d689690fada4aeba518fbe1f72ece854baea555ed",
+  "generated_at_utc": "2026-12-19T18:17:42+00:00",
+  "git_sha": "110e558a81a26020eb4ebe125da591b24af763ee",
+  "per_chapter": {
+    "PHY_CH01": {
+      "bot": 86,
+      "concepts": 16,
+      "errata": 9,
+      "folafol": 26,
+      "formulas": 7,
+      "inventory": 36,
+      "lab_parameters": 11,
+      "labs": 1,
+      "misconceptions": 10,
+      "mission_challenges": 12,
+      "mission_scenes": 4,
+      "reference_tables": 3,
+      "verification": 26,
+      "why_reasoning": 94
+    },
+    "PHY_CH02": {
+      "bot": 86,
+      "concepts": 20,
+      "errata": 9,
+      "folafol": 28,
+      "formulas": 14,
+      "inventory": 23,
+      "lab_parameters": 16,
+      "labs": 3,
+      "misconceptions": 10,
+      "mission_challenges": 15,
+      "mission_scenes": 5,
+      "verification": 29,
+      "why_reasoning": 112
+    },
+    "PHY_CH03": {
+      "bot": 82,
+      "concepts": 16,
+      "errata": 15,
+      "folafol": 32,
+      "formulas": 15,
+      "inventory": 44,
+      "misconceptions": 9,
+      "mission_challenges": 16,
+      "mission_scenes": 6,
+      "verification": 34,
+      "why_reasoning": 119
+    },
+    "PHY_CH04": {
+      "bot": 89,
+      "concepts": 16,
+      "errata": 10,
+      "folafol": 33,
+      "formulas": 12,
+      "inventory": 28,
+      "lab_parameters": 8,
+      "labs": 1,
+      "misconceptions": 10,
+      "mission_challenges": 16,
+      "mission_scenes": 6,
+      "verification": 34,
+      "why_reasoning": 122
+    }
+  },
+  "review_status": {
+    "ai_drafted": 1406
+  }
+}

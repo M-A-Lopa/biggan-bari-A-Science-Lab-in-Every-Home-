@@ -15,7 +15,7 @@
       "PHY_CH01_C002"
     ],
     "feedback_bn": "দারুণ! একই মাপের অনেকগুলো টুকরা জোড়া দিলে মোট দৈর্ঘ্য গুণ করেই পাওয়া যায়।",
-    "split": "train",
+    "split": "validation",
     "split_group_id": "G_PHY_CH01_W001_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -36,7 +36,7 @@
       "PHY_CH01_C002"
     ],
     "feedback_bn": "ঠিক ধরেছ! বারবার যোগ করাকেই গুণ বলে।",
-    "split": "train",
+    "split": "validation",
     "split_group_id": "G_PHY_CH01_W001_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -935,7 +935,7 @@
       "PHY_CH01_C013"
     ],
     "feedback_bn": "ঠিক! ত্রুটি ভাগ মাপা মান, তারপর শতকরা।",
-    "split": "validation",
+    "split": "test",
     "split_group_id": "G_PHY_CH01_W010_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -956,7 +956,7 @@
       "PHY_CH01_C013"
     ],
     "feedback_bn": "চমৎকার! শতকরার মানেটা ধরতে পেরেছ।",
-    "split": "validation",
+    "split": "test",
     "split_group_id": "G_PHY_CH01_W010_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -1235,6 +1235,705 @@
     "review_status": "ai_drafted"
   },
   {
+    "reasoning_id": "PHY_CH01_W061",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH001",
+    "student_answer": "6000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C002"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W062",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH001",
+    "student_answer": "6000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C002"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W063",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH001",
+    "student_answer": "6000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "প্রতিটা স্প্যান 150 m, তাই 41 বার নিতে হবে",
+    "reasoning_banglish": "protita span 150 m, tai 41 bar nite hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C002"
+    ],
+    "feedback_bn": "ভাবনাটা একদম ঠিক! 👍 এবার 41 বার নেওয়ার হিসাবটা আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W001_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W064",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH001",
+    "student_answer": "191",
+    "answer_correct": false,
+    "reasoning_label": "flawed",
+    "reasoning_bn": "আমি 150 আর 41 যোগ করেছি",
+    "reasoning_banglish": "ami 150 ar 41 jog korechi",
+    "misconception_id": "",
+    "error_category": "calculation_error",
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C002"
+    ],
+    "feedback_bn": "একটা সংখ্যা মিটারে, আরেকটা শুধু গুনতি। 41টা স্প্যানের জায়গায় যোগে কয়টা স্প্যান ধরা হলো?",
+    "split": "test",
+    "split_group_id": "G_PHY_CH01_W001_3",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W065",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH001",
+    "student_answer": "191",
+    "answer_correct": false,
+    "reasoning_label": "flawed",
+    "reasoning_bn": "যোগ করতে হবে",
+    "reasoning_banglish": "jog korte hobe",
+    "misconception_id": "",
+    "error_category": "calculation_error",
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C002"
+    ],
+    "feedback_bn": "যোগ করলে কী কী যোগ হবে, ভাবো: 150 মিটারের সাথে কি গুনতির সংখ্যা যোগ হয়?",
+    "split": "test",
+    "split_group_id": "G_PHY_CH01_W001_3",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W066",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH002",
+    "student_answer": "61.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W067",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH002",
+    "student_answer": "61.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W068",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH002",
+    "student_answer": "0.615",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "মিটার থেকে বড় একক কিলোমিটারে গেলে সংখ্যা কমবে",
+    "reasoning_banglish": "meter theke boro ekok kilometer e gele shongkha kombe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ, সংখ্যা কমবে! 👍 কত গুণ কমবে, সেটা আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W002_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W069",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH003",
+    "student_answer": "গ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভর মাপার SI একক কিলোগ্রাম, গ্রাম না",
+    "reasoning_banglish": "vor mapar SI ekok kilogram, gram na",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C003"
+    ],
+    "feedback_bn": "ভরের এককটা ঠিক বলেছ! 👍 তোমার বেছে নেওয়া সারিতে কি সেটাই আছে?",
+    "split": "test",
+    "split_group_id": "G_PHY_CH01_W003_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W070",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH003",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "মিটার, কিলোগ্রাম আর সেকেন্ড",
+    "reasoning_banglish": "meter, kilogram ar second",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C005",
+      "PHY_CH01_C003"
+    ],
+    "feedback_bn": "তিনটাই ঠিক মনে আছে! 👍 এবার সারিগুলোর সাথে একটা একটা করে মেলাও।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W003_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W071",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH004",
+    "student_answer": "0.01",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C009"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W072",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH004",
+    "student_answer": "0.01",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C009"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W073",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH004",
+    "student_answer": "0.01",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "প্রধান স্কেলের এক ঘরকে ভার্নিয়ারের ঘরের সংখ্যা দিয়ে ভাগ",
+    "reasoning_banglish": "prodhan scale er ek ghor ke vernier er ghorer shongkha diye vag",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C009"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 ভাগফলে দশমিকের জায়গাটা আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W004_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W074",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH005",
+    "student_answer": "24.07",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "আগে গুণ করে তারপর যোগ করতে হবে",
+    "reasoning_banglish": "age gun kore tarpor jog korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C010",
+      "PHY_CH01_C009"
+    ],
+    "feedback_bn": "ধাপ দুটো ঠিক ধরেছ! 👍 এবার গুণফলে দশমিকটা ঠিক জায়গায় বসেছে কি না দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunjog",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W075",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH005",
+    "student_answer": "24.07",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করে যোগ করেছি",
+    "reasoning_banglish": "gun kore jog korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C010",
+      "PHY_CH01_C009"
+    ],
+    "feedback_bn": "ধাপ দুটো ঠিক ধরেছ! 👍 এবার গুণফলে দশমিকটা ঠিক জায়গায় বসেছে কি না দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunjog",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W076",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH005",
+    "student_answer": "25.4",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "মিলে যাওয়া দাগের মানটুকু প্রধান স্কেলের পাঠের সাথে যোগ হবে",
+    "reasoning_banglish": "mile jawa dager mantuku prodhan scale er pather shathe jog hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C010",
+      "PHY_CH01_C009"
+    ],
+    "feedback_bn": "ঠিক পথে আছ! 👍 মিলে যাওয়া দাগটার মান কত mm, সেটা আরেকবার বের করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W005_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W077",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH006",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "কয়েকবার মেপে গড় নিতে হবে",
+    "reasoning_banglish": "koyekbar mepe gor nite hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C013",
+      "PHY_CH01_C010"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 তোমার বেছে নেওয়া উত্তরে কি সেই কথাই আছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W006_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W078",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH006",
+    "student_answer": "গ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "একবারের মাপে ভুল থাকতে পারে",
+    "reasoning_banglish": "ekbarer mape vul thakte pare",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C013",
+      "PHY_CH01_C010"
+    ],
+    "feedback_bn": "ঠিক বলেছ, একবারের মাপে ভরসা কম! 👍 তাহলে কোন কাজটায় ভরসা বাড়ে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W006_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W079",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH007",
+    "student_answer": "0.1",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W080",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH007",
+    "student_answer": "0.1",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W081",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH007",
+    "student_answer": "0.001",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পিচটা বৃত্তাকার স্কেলের সব ঘরে সমান ভাগ হয়ে যায়",
+    "reasoning_banglish": "pitch ta brittakar scale er shob ghore shoman vag hoye jay",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 ভাগফলে কয়টা শূন্য হবে, আরেকবার গুনে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W007_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W082",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH008",
+    "student_answer": "7.2",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "আগে গুণ করে তারপর যোগ করতে হবে",
+    "reasoning_banglish": "age gun kore tarpor jog korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "feedback_bn": "ধাপ দুটো ঠিক ধরেছ! 👍 এবার গুণফলে দশমিকটা ঠিক জায়গায় বসেছে কি না দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunjog",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W083",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH008",
+    "student_answer": "7.2",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করে যোগ করেছি",
+    "reasoning_banglish": "gun kore jog korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "feedback_bn": "ধাপ দুটো ঠিক ধরেছ! 👍 এবার গুণফলে দশমিকটা ঠিক জায়গায় বসেছে কি না দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunjog",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W084",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH008",
+    "student_answer": "3.042",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "বৃত্তাকার স্কেলের ঘরগুলোকে ন্যূনাঙ্ক দিয়ে mm বানিয়ে রৈখিক পাঠে যোগ",
+    "reasoning_banglish": "brittakar scale er ghor gulo ke nunanko diye mm baniye roikhik pathe jog",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C011"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 বৃত্তাকার স্কেলের অংশটুকু কত mm হলো, আরেকবার হিসাব করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W008_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W085",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH009",
+    "student_answer": "0.0342",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W086",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH009",
+    "student_answer": "0.0342",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W087",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH009",
+    "student_answer": "0.342",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "মিটার অনেক বড় একক, তাই সংখ্যাটা অনেক ছোট হবে",
+    "reasoning_banglish": "meter onek boro ekok, tai shongkhata onek choto hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 মিলি মানে কত ভাগের এক ভাগ, সেটা মনে করে দশমিকটা আবার বসাও।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH01_W009_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W088",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH010",
+    "student_answer": "25",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করে 100 দিয়ে গুণ করতে হবে",
+    "reasoning_banglish": "vag kore 100 diye gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "feedback_bn": "শতকরা বের করার ভাবনাটা ঠিক! 👍 কোনটা ওপরে আর কোনটা নিচে বসবে, আরেকবার ভাবো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_shotokora",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W089",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH010",
+    "student_answer": "25",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ দিয়ে 100 গুণ করেছি",
+    "reasoning_banglish": "vag diye 100 gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "feedback_bn": "শতকরা বের করার ভাবনাটা ঠিক! 👍 কোনটা ওপরে আর কোনটা নিচে বসবে, আরেকবার ভাবো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_shotokora",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W090",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH010",
+    "student_answer": "0.25",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "মোট মাপের তুলনায় ত্রুটিটা কত ভাগ, সেটা শতকরায়",
+    "reasoning_banglish": "mot maper tulonay truti ta koto vag, sheta shotokoray",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "feedback_bn": "আপেক্ষিক ত্রুটির মানে ঠিক ধরেছ! 👍 হিসাবটা আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W010_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W091",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH011",
+    "student_answer": "5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "বাহু সবচেয়ে বড় হলে ক্ষেত্রফল কত বাড়ে, সেটা বের করতে হবে",
+    "reasoning_banglish": "bahu shobcheye boro hole khetrofol koto bare, sheta ber korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 বাড়তি ক্ষেত্রফলটা মাপা ক্ষেত্রফলের কত ভাগ, আরেকবার হিসাব করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W011_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W092",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH011",
+    "student_answer": "5.6",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সর্বোচ্চ ক্ষেত্রফল থেকে মাপা ক্ষেত্রফল বিয়োগ",
+    "reasoning_banglish": "shorbocho khetrofol theke mapa khetrofol biyog",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C014",
+      "PHY_CH01_C013"
+    ],
+    "feedback_bn": "প্রথম ধাপটা ঠিক! 👍 এরপর বিয়োগফলটাকে শতকরায় নিতে আর কী লাগবে?",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH01_W011_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W093",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH012",
+    "student_answer": "খ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পুকুর অনেক লম্বা, ছোট যন্ত্রে মাপা যাবে না",
+    "reasoning_banglish": "pukur onek lomba, choto jontre mapa jabe na",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C008",
+      "PHY_CH01_C014"
+    ],
+    "feedback_bn": "ঠিক বলেছ! 👍 তোমার বেছে নেওয়া যন্ত্রটা কি যথেষ্ট লম্বা?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W012_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH01_W094",
+    "chapter_id": "PHY_CH01",
+    "challenge_id": "PHY_CH01_CH012",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "লম্বা জিনিস মাপতে লম্বা যন্ত্র লাগে",
+    "reasoning_banglish": "lomba jinish mapte lomba jontro lage",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C008",
+      "PHY_CH01_C014"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 চারটার মধ্যে সবচেয়ে লম্বা কোনটা, আবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_W012_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
     "reasoning_id": "PHY_CH02_W001",
     "chapter_id": "PHY_CH02",
     "challenge_id": "PHY_CH02_CH001",
@@ -1409,7 +2108,7 @@
       "PHY_CH01_C006"
     ],
     "feedback_bn": "10⁶ মানে দশ লক্ষ। এক কিলোমিটারে কি দশ লক্ষ মিটার?",
-    "split": "test",
+    "split": "validation",
     "split_group_id": "G_PHY_CH02_W002_3",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -2753,7 +3452,7 @@
       "PHY_CH02_C019"
     ],
     "feedback_bn": "ত্বরণ উপরের দিকে হলে বলের বেগ বাড়ত। উপরে ওঠার সময় বেগ কি বাড়ে?",
-    "split": "validation",
+    "split": "train",
     "split_group_id": "G_PHY_CH02_W015_2",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -2776,6 +3475,769 @@
     "feedback_bn": "উত্তর ঠিক! কিন্তু নামার সময় আমাদের বলটা কি আস্তে হয়, নাকি জোরে?",
     "split": "train",
     "split_group_id": "G_PHY_CH02_021",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W076",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH001",
+    "student_answer": "2010",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W077",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH001",
+    "student_answer": "2010",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W078",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH001",
+    "student_answer": "201000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "কিলোমিটার ভেঙে মিটার করলে সংখ্যা বড় হবে",
+    "reasoning_banglish": "kilometer venge meter korle shongkha boro hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 কত গুণ বড় হবে, শূন্যগুলো আরেকবার গুনে দেখো।",
+    "split": "test",
+    "split_group_id": "G_PHY_CH02_W001_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W079",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH002",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "কিলো মানে এক হাজার",
+    "reasoning_banglish": "kilo mane ek hajar",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ঠিক! 👍 এক হাজারে কয়টা শূন্য, গুনে ঘাতটা আবার মেলাও।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W002_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W080",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH002",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "1 কিলোমিটারে যত মিটার, কিলোর মান তত",
+    "reasoning_banglish": "1 kilometer e joto meter, kilo r man toto",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH01_C006"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 সংখ্যাটা 1 এর চেয়ে বড়, না ছোট?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W002_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W081",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH003",
+    "student_answer": "83.8",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W082",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH003",
+    "student_answer": "83.8",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W083",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH003",
+    "student_answer": "0.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পুরো পথকে পুরো সময় দিয়ে ভাগ, একক বদলে নিয়ে",
+    "reasoning_banglish": "puro poth ke puro shomoy diye vag, ekok bodle niye",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 km আর মিনিট দুটোই বদলেছ তো? আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W003_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W084",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH004",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সব সময় সর্বোচ্চ বেগে চলে না",
+    "reasoning_banglish": "shob shomoy shorbocho bege chole na",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C016"
+    ],
+    "feedback_bn": "ঠিক বলেছ! 👍 কখন কখন বেগ কম থাকে, তার সাথে কোন উত্তরটা মেলে?",
+    "split": "test",
+    "split_group_id": "G_PHY_CH02_W004_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W085",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH004",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "থেমে থাকার সময়টাও মোট সময়ে ধরা হয়",
+    "reasoning_banglish": "theme thakar shomoy tao mot shomoye dhora hoy",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C015",
+      "PHY_CH02_C016"
+    ],
+    "feedback_bn": "দারুণ ধরেছ! 👍 তোমার বেছে নেওয়া উত্তরে কি থামার কথা আছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W004_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W086",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH005",
+    "student_answer": "9.72",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W087",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH005",
+    "student_answer": "9.72",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W088",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH005",
+    "student_answer": "0.097",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "এক সেকেন্ডে যেটুকু বেগ বাড়ে সেটাকে m/s এ আনতে হবে",
+    "reasoning_banglish": "ek second e jetuku beg bare sheta ke m/s e ante hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 km/h থেকে m/s বানানোর হিসাবটা আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W005_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W089",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH006",
+    "student_answer": "10",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C015"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W090",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH006",
+    "student_answer": "10",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C015"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W091",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH006",
+    "student_answer": "0.6",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "যতটা পথ হেঁটেছে সবটাই ধরে সময় দিয়ে ভাগ",
+    "reasoning_banglish": "jotota poth heteche shobtai dhore shomoy diye vag",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C015"
+    ],
+    "feedback_bn": "ঠিক, পুরো পথটাই লাগে! 👍 মিটার আর সেকেন্ড বানিয়েছ কি না, আরেকবার দেখো।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH02_W006_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W092",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH007",
+    "student_answer": "5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C012",
+      "PHY_CH02_C015"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W093",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH007",
+    "student_answer": "5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C012",
+      "PHY_CH02_C015"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W094",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH007",
+    "student_answer": "0.05",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "শুরু থেকে শেষ পর্যন্ত সোজা দূরত্বটাকে সময় দিয়ে ভাগ",
+    "reasoning_banglish": "shuru theke shesh porjonto shoja durotto take shomoy diye vag",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C012",
+      "PHY_CH02_C015"
+    ],
+    "feedback_bn": "ঠিক, এখানে সরণ লাগে! 👍 একক আর দশমিকটা আরেকবার মেলাও।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W007_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W095",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH008",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "দিনশেষে সে যেখান থেকে বেরিয়েছিল সেখানেই",
+    "reasoning_banglish": "dinsheshe she jekhan theke beriyechilo shekhanei",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C012"
+    ],
+    "feedback_bn": "ঠিক ধরেছ! 👍 শুরু আর শেষ একই জায়গা হলে দুটোর মাঝের তীরটা কত লম্বা?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W008_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W096",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH008",
+    "student_answer": "গ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সরণে শুধু শুরু আর শেষ দেখতে হয়",
+    "reasoning_banglish": "shorone shudhu shuru ar shesh dekhte hoy",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C011",
+      "PHY_CH02_C012"
+    ],
+    "feedback_bn": "একদম ঠিক নিয়ম! 👍 তোমার উত্তরে কি পুরো পথটা ঢুকে গেছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W008_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W097",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH009",
+    "student_answer": "28.8",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W098",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH009",
+    "student_answer": "28.8",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W099",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH009",
+    "student_answer": "4.8",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করে যে ঘণ্টা পাব সেটাকে মিনিট বানাতে হবে",
+    "reasoning_banglish": "vag kore je ghonta pabo sheta ke minute banate hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ধাপগুলো ঠিক! 👍 ঘণ্টা থেকে মিনিট করার হিসাবটা আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W009_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W100",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH010",
+    "student_answer": "12",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "দুই বেগে সময় বের করে বিয়োগ করতে হবে",
+    "reasoning_banglish": "dui bege shomoy ber kore biyog korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 দুটো সময়ই মিনিটে আছে কি না, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W010_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W101",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH010",
+    "student_answer": "0.192",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "আগের সময় থেকে এখনকার সময় বাদ",
+    "reasoning_banglish": "ager shomoy theke ekhonkar shomoy bad",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ঠিক পথে আছ! 👍 তোমার উত্তরটা ঘণ্টায়, নাকি মিনিটে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W010_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W102",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH011",
+    "student_answer": "4",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W103",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH011",
+    "student_answer": "4",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W104",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH011",
+    "student_answer": "1.44",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "শেষ বেগ থেকে শুরুর বেগ বাদ দিয়ে সময় দিয়ে ভাগ",
+    "reasoning_banglish": "shesh beg theke shurur beg bad diye shomoy diye vag",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 বেগটা কোন এককে বসিয়েছ, আরেকবার দেখো।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH02_W011_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W105",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH012",
+    "student_answer": "50",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সমত্বরণের দূরত্বের সূত্রে মান বসাতে হবে",
+    "reasoning_banglish": "shomottoroner durotter shutre man boshate hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "feedback_bn": "ঠিক সূত্রটাই খুঁজছ! 👍 সময়টা সূত্রে কীভাবে আছে, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W012_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W106",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH012",
+    "student_answer": "5000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "শুরুর বেগ শূন্য, তাই ত্বরণের অংশটুকুই থাকে",
+    "reasoning_banglish": "shurur beg shunno, tai toroner ongshotukui thake",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "feedback_bn": "দারুণ, প্রথম অংশটা বাদ যাবে! 👍 বাকি অংশের হিসাবটা আরেকবার করো।",
+    "split": "test",
+    "split_group_id": "G_PHY_CH02_W012_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W107",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH013",
+    "student_answer": "98",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "v² = 2gh দিয়ে করতে হবে",
+    "reasoning_banglish": "v² = 2gh diye korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C019",
+      "PHY_CH02_C020"
+    ],
+    "feedback_bn": "সূত্রটা ঠিক! 👍 হিসাব শেষে তুমি কি v পেয়েছ, নাকি v²?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W013_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W108",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH013",
+    "student_answer": "9",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সময় জানা নেই, তাই সময় ছাড়া সূত্রটা লাগবে",
+    "reasoning_banglish": "shomoy jana nei, tai shomoy chara shutro ta lagbe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C019",
+      "PHY_CH02_C020"
+    ],
+    "feedback_bn": "ঠিক ধরেছ! 👍 সূত্রে মান বসিয়ে শেষ ধাপটা আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W013_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W109",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH014",
+    "student_answer": "100",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সবচেয়ে ওপরে বেগ শূন্য হয়, সেখান থেকেই উচ্চতা বের হবে",
+    "reasoning_banglish": "shobcheye upore beg shunno hoy, shekhan thekei uchchota ber hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C019"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 বেগের বর্গ আর ভাগটা আরেকবার হিসাব করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W014_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W110",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH014",
+    "student_answer": "7.14",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "বেগের বর্গকে 2g দিয়ে ভাগ",
+    "reasoning_banglish": "beger borgo ke 2g diye vag",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C019"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 বর্গ করেছ তো, নাকি দুই গুণ?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W014_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W111",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH015",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পৃথিবীর টান তো বন্ধ হয় না",
+    "reasoning_banglish": "prithibir tan to bondho hoy na",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C019"
+    ],
+    "feedback_bn": "একদম ঠিক! 👍 টান থাকলে ত্বরণ কি শূন্য হতে পারে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W015_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH02_W112",
+    "chapter_id": "PHY_CH02",
+    "challenge_id": "PHY_CH02_CH015",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "g সব সময় নিচের দিকে টানে",
+    "reasoning_banglish": "g shob shomoy nicher dike tane",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017",
+      "PHY_CH02_C019"
+    ],
+    "feedback_bn": "ঠিক বলেছ! 👍 তোমার বেছে নেওয়া উত্তরে দিকটা কোন দিকে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH02_W015_12",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
   },
@@ -2894,7 +4356,7 @@
       "PHY_CH02_C017"
     ],
     "feedback_bn": "দারুণ! ত্বরণের মানে ঠিক এটাই।",
-    "split": "validation",
+    "split": "test",
     "split_group_id": "G_PHY_CH03_W002_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -2914,7 +4376,7 @@
       "PHY_CH02_C017"
     ],
     "feedback_bn": "ঠিক! আদিবেগ শূন্য ধরাটাও ঠিক হয়েছে।",
-    "split": "validation",
+    "split": "test",
     "split_group_id": "G_PHY_CH03_W002_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -3334,7 +4796,7 @@
       "PHY_CH03_C010"
     ],
     "feedback_bn": "এত বিশাল বার্জ কি প্রতি সেকেন্ডে 5 m/s করে জোর বাড়াতে পারে? F = ma থেকে a একা করে দেখো।",
-    "split": "validation",
+    "split": "test",
     "split_group_id": "G_PHY_CH03_W006_2",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -3649,7 +5111,7 @@
       "PHY_CH03_C006"
     ],
     "feedback_bn": "2mv আসে যখন বল একই জোরে ফিরে যায়। ফিল্ডারের হাতে বলটা কি ফিরে গেছে?",
-    "split": "train",
+    "split": "validation",
     "split_group_id": "G_PHY_CH03_W009_2",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -4420,6 +5882,803 @@
     "review_status": "ai_drafted"
   },
   {
+    "reasoning_id": "PHY_CH03_W081",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH001",
+    "student_answer": "1.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "হাজার দিয়ে গুণ করে 3600 দিয়ে ভাগ করতে হবে",
+    "reasoning_banglish": "hajar diye gun kore 3600 diye vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C014"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 এবার হিসাবটা ধাপে ধাপে আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunvag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W082",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH001",
+    "student_answer": "1.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "1000 দিয়ে গুণ আর 3600 দিয়ে ভাগ করেছি",
+    "reasoning_banglish": "1000 diye gun ar 3600 diye vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C014"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 এবার হিসাবটা ধাপে ধাপে আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunvag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W083",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH001",
+    "student_answer": "19.4",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "কিলোমিটারকে মিটার আর ঘণ্টাকে সেকেন্ড বানাতে হবে",
+    "reasoning_banglish": "kilometer ke meter ar ghonta ke second banate hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C014"
+    ],
+    "feedback_bn": "ঠিক পথে আছ! 👍 কোনটা দিয়ে গুণ আর কোনটা দিয়ে ভাগ, আরেকবার মেলাও।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W001_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W084",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH002",
+    "student_answer": "0.67",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W085",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH002",
+    "student_answer": "0.67",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W086",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH002",
+    "student_answer": "15",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "প্রতি সেকেন্ডে বেগ কতটা বাড়ল সেটাই ত্বরণ",
+    "reasoning_banglish": "proti second e beg kotota barlo shetai toron",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C017"
+    ],
+    "feedback_bn": "ত্বরণের মানে ঠিক বলেছ! 👍 বেগটা বাড়তে কত সেকেন্ড লেগেছে, হিসাবে নিয়েছ?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W002_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W087",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH003",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ক্রিয়া আর প্রতিক্রিয়া বল সমান",
+    "reasoning_banglish": "kriya ar protikriya bol shoman",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C013"
+    ],
+    "feedback_bn": "সূত্রটা ঠিক মনে আছে! 👍 তোমার বেছে নেওয়া উত্তরে কি বল দুটো সমান?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W003_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W088",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH003",
+    "student_answer": "খ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ধাক্কার সময় দুজনেই দুজনকে একই জোরে ঠেলে",
+    "reasoning_banglish": "dhakkar shomoy dujonei dujon ke eki jore thele",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C013"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 কোন উত্তরটা ঠিক এই কথাটাই বলছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W003_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W089",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH004",
+    "student_answer": "8000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W090",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH004",
+    "student_answer": "8000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W091",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH004",
+    "student_answer": "800000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "বেগটা m/s এ এনে ভরের সাথে গুণ",
+    "reasoning_banglish": "beg ta m/s e ene vorer shathe gun",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "ধাপগুলো ঠিক! 👍 m/s এ বেগ কত হলো, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W004_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W092",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH005",
+    "student_answer": "8",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গতিশক্তি বেগের বর্গের ওপর নির্ভর করে",
+    "reasoning_banglish": "gotishokti beger borger upor nirvor kore",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C009"
+    ],
+    "feedback_bn": "একদম ঠিক! 👍 বেগ কত গুণ হয়েছে, তার বর্গ কত?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W005_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W093",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH005",
+    "student_answer": "6400",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "দুই বেগের অনুপাতকে বর্গ করতে হবে",
+    "reasoning_banglish": "dui beger onupat ke borgo korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C009"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 আগে অনুপাতটা বের করো, তারপর বর্গ।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W005_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W094",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH006",
+    "student_answer": "2",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W095",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH006",
+    "student_answer": "2",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W096",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH006",
+    "student_answer": "0.02",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "যত বেশি ভর, একই বলে ত্বরণ তত কম",
+    "reasoning_banglish": "joto beshi vor, eki bole toron toto kom",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 বল আর ভরের শূন্যগুলো আরেকবার কাটাকাটি করে দেখো।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH03_W006_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W097",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH007",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "বল দুটো আলাদা আলাদা জিনিসের ওপর",
+    "reasoning_banglish": "bol duto alada alada jinisher upor",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C013",
+      "PHY_CH03_C005"
+    ],
+    "feedback_bn": "ঠিক ধরেছ! 👍 আলাদা জিনিসের ওপরের বল কি কাটাকাটি হয়?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W007_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W098",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH007",
+    "student_answer": "গ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "টাগবোট পানিকে পেছনে ঠেলে সামনে যায়",
+    "reasoning_banglish": "tugboat pani ke pechone thele shamne jay",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C013",
+      "PHY_CH03_C005"
+    ],
+    "feedback_bn": "দারুণ, আসল বলটা ধরেছ! 👍 কোন উত্তরে পানির কথা আছে?",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH03_W007_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W099",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH008",
+    "student_answer": "0.3",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ঘর্ষণ বাদ দিয়ে যা থাকে সেটাই ট্রলিকে এগিয়ে নেয়",
+    "reasoning_banglish": "ghorshon bad diye ja thake shetai trolley ke egiye ney",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_C005",
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 ঘর্ষণ কত নিউটন, হিসাবটা আরেকবার করো।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH03_W008_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W100",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH008",
+    "student_answer": "3.04",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "আগে লব্ধি বল, তারপর সেটাকে ভর দিয়ে ভাগ",
+    "reasoning_banglish": "age lobdhi bol, tarpor sheta ke vor diye vag",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_C005",
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ধাপগুলো ঠিক! 👍 শেষের ভাগে দশমিকটা আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W008_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W101",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH009",
+    "student_answer": "48",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W102",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH009",
+    "student_answer": "48",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W103",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH009",
+    "student_answer": "0.48",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "থেমে যাওয়ায় আগের ভরবেগের পুরোটাই হারিয়েছে",
+    "reasoning_banglish": "theme jaway ager vorbeger purotai hariyeche",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "একদম ঠিক! 👍 আগের ভরবেগ কত ছিল, গুণটা আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W009_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W104",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH010",
+    "student_answer": "24",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010",
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W105",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH010",
+    "student_answer": "24",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010",
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W106",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH010",
+    "student_answer": "2400",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভরবেগ কত দ্রুত বদলাল সেটাই বল",
+    "reasoning_banglish": "vorbeg koto druto bodlalo shetai bol",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010",
+      "PHY_CH03_C006"
+    ],
+    "feedback_bn": "সূত্রের মানেটা ঠিক ধরেছ! 👍 দশমিক দিয়ে ভাগটা আরেকবার করো।",
+    "split": "test",
+    "split_group_id": "G_PHY_CH03_W010_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W107",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH011",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সময় বাড়লে বল কমে",
+    "reasoning_banglish": "shomoy barle bol kome",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ঠিক! 👍 তোমার বেছে নেওয়া উত্তরে কি বল কমেছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W011_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W108",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH011",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "একই ভরবেগ বেশি সময় ধরে থামালে জোর কম লাগে",
+    "reasoning_banglish": "eki vorbeg beshi shomoy dhore thamale jor kom lage",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 কমে কি একেবারে শূন্য হবে, নাকি কিছুটা থাকবে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W011_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W109",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH012",
+    "student_answer": "19.6",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C015"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W110",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH012",
+    "student_answer": "19.6",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C015"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W111",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH012",
+    "student_answer": "1960",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ওজন বের করে ঘর্ষণ সহগ দিয়ে গুণ",
+    "reasoning_banglish": "ojon ber kore ghorshon shohog diye gun",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C015"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 ওজন কত নিউটন হলো, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W012_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W112",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH013",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "কাদায় চাকা পিছলে যায়",
+    "reasoning_banglish": "kaday chaka pichle jay",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_C016"
+    ],
+    "feedback_bn": "ঠিক বলেছ! 👍 পিছলে গেলে ঘর্ষণ বেশি, না কম?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W013_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W113",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH013",
+    "student_answer": "গ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পিচ্ছিল মাটিতে চাকা ঠেলার মতো ধরা পায় না",
+    "reasoning_banglish": "picchil matite chaka thelar moto dhora pay na",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C014",
+      "PHY_CH03_C016"
+    ],
+    "feedback_bn": "দারুণ ভাবনা! 👍 কোন উত্তরটা এই কথাই বলছে, আবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W013_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W114",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH014",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ঘর্ষণ বাড়াতে হবে",
+    "reasoning_banglish": "ghorshon barate hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C016",
+      "PHY_CH03_C009"
+    ],
+    "feedback_bn": "ঠিক! 👍 তোমার বেছে নেওয়া কাজটায় ঘর্ষণ বাড়ে, নাকি কমে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W014_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W115",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH014",
+    "student_answer": "খ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ধীরে চালালে বস্তা পড়বে না",
+    "reasoning_banglish": "dhire chalale bosta porbe na",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C016",
+      "PHY_CH03_C009"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 কোন উত্তরে ধীরে চালানোর কথা আছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W014_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W116",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH015",
+    "student_answer": "50",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "মোট ভরবেগ আগেও শূন্য পরেও শূন্য",
+    "reasoning_banglish": "mot vorbeg ageo shunno poreo shunno",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C007",
+      "PHY_CH03_C013"
+    ],
+    "feedback_bn": "নিয়মটা একদম ঠিক! 👍 গ্যাসের ভরবেগ কত, আর রকেটের ভর কত? হিসাবটা আবার মেলাও।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH03_W015_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W117",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH015",
+    "student_answer": "0.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গ্যাসের ভরবেগ যত, রকেটের ভরবেগও উল্টো দিকে তত",
+    "reasoning_banglish": "gas er vorbeg joto, rocket er vorbeg o ulto dike toto",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C007",
+      "PHY_CH03_C013"
+    ],
+    "feedback_bn": "ঠিক ধরেছ! 👍 এবার রকেটের বেগ বের করার ভাগটা আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W015_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W118",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH016",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গ্যাস নিচে গেলে রকেট ওপরে যায়",
+    "reasoning_banglish": "gas niche gele rocket upore jay",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C013",
+      "PHY_CH03_C007"
+    ],
+    "feedback_bn": "ঠিক বলেছ! 👍 তোমার উত্তরে কি গ্যাসের ধাক্কার কথা আছে, নাকি বাতাসের?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W016_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH03_W119",
+    "chapter_id": "PHY_CH03",
+    "challenge_id": "PHY_CH03_CH016",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "রকেটের বাতাস লাগে না, নিজের গ্যাসই যথেষ্ট",
+    "reasoning_banglish": "rocket er batash lage na, nijer gas i jothesto",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C013",
+      "PHY_CH03_C007"
+    ],
+    "feedback_bn": "দারুণ! 👍 কোন উত্তরে রকেটের নিজের গ্যাসের কথা আছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH03_W016_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
     "reasoning_id": "PHY_CH04_W001",
     "chapter_id": "PHY_CH04",
     "challenge_id": "PHY_CH04_CH001",
@@ -4735,7 +6994,7 @@
       "PHY_CH04_C012"
     ],
     "feedback_bn": "ঠিক! যা পেলাম ভাগ যা দিলাম।",
-    "split": "validation",
+    "split": "train",
     "split_group_id": "G_PHY_CH04_W004_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -4756,7 +7015,7 @@
       "PHY_CH04_C012"
     ],
     "feedback_bn": "দারুণ! শতকরার মানেও বলে দিয়েছ।",
-    "split": "validation",
+    "split": "train",
     "split_group_id": "G_PHY_CH04_W004_1",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -4882,7 +7141,7 @@
       "PHY_CH04_C012"
     ],
     "feedback_bn": "এটা এক রাতের খরচ। প্রশ্নে কত দিনের কথা বলেছে?",
-    "split": "test",
+    "split": "validation",
     "split_group_id": "G_PHY_CH04_W005_2",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -5108,7 +7367,7 @@
       "PHY_CH04_C010"
     ],
     "feedback_bn": "½mv² = mgh থেকে শুরু করো। বাঁ পাশের ½ টা সরালে ডান পাশে কী হয়?",
-    "split": "validation",
+    "split": "train",
     "split_group_id": "G_PHY_CH04_W007_3",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
@@ -6046,6 +8305,861 @@
     "feedback_bn": "কাজ সমান, ঠিক! কিন্তু একজনের লেগেছে 4 s, আরেকজনের 8 s। ক্ষমতায় সময়টা কী করে?",
     "split": "validation",
     "split_group_id": "G_PHY_CH04_001",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W081",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH001",
+    "student_answer": "10",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W082",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH001",
+    "student_answer": "10",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W083",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH001",
+    "student_answer": "1000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভর যত বেশি, একই ত্বরণে তত বেশি বল লাগে",
+    "reasoning_banglish": "vor joto beshi, eki torone toto beshi bol lage",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH03_C010"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 ভর আর ত্বরণ নিয়ে হিসাবটা আরেকবার করো।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH04_W001_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W084",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH002",
+    "student_answer": "50",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "হাজার দিয়ে গুণ করে 3600 দিয়ে ভাগ করতে হবে",
+    "reasoning_banglish": "hajar diye gun kore 3600 diye vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 এবার হিসাবটা ধাপে ধাপে আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunvag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W085",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH002",
+    "student_answer": "50",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "1000 দিয়ে গুণ আর 3600 দিয়ে ভাগ করেছি",
+    "reasoning_banglish": "1000 diye gun ar 3600 diye vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 এবার হিসাবটা ধাপে ধাপে আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gunvag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W086",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH002",
+    "student_answer": "0.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "এক সেকেন্ডে কত মিটার যায় সেটা বের করতে হবে",
+    "reasoning_banglish": "ek second e koto meter jay sheta ber korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH02_C013"
+    ],
+    "feedback_bn": "ঠিক, m/s মানে সেটাই! 👍 এক ঘণ্টায় কত সেকেন্ড, মিলিয়ে আবার করো।",
+    "split": "test",
+    "split_group_id": "G_PHY_CH04_W002_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W087",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH003",
+    "student_answer": "3000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W088",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH003",
+    "student_answer": "3000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W089",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH003",
+    "student_answer": "18000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ঘণ্টাকে সেকেন্ড বানিয়ে ওয়াট দিয়ে গুণ",
+    "reasoning_banglish": "ghonta ke second baniye watt diye gun",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 পাঁচ ঘণ্টায় কত সেকেন্ড, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W003_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W090",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH004",
+    "student_answer": "1.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করে 100 দিয়ে গুণ করতে হবে",
+    "reasoning_banglish": "vag kore 100 diye gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C016",
+      "PHY_CH04_C012"
+    ],
+    "feedback_bn": "শতকরা বের করার ভাবনাটা ঠিক! 👍 কোনটা ওপরে আর কোনটা নিচে বসবে, আরেকবার ভাবো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_shotokora",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W091",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH004",
+    "student_answer": "1.5",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ দিয়ে 100 গুণ করেছি",
+    "reasoning_banglish": "vag diye 100 gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C016",
+      "PHY_CH04_C012"
+    ],
+    "feedback_bn": "শতকরা বের করার ভাবনাটা ঠিক! 👍 কোনটা ওপরে আর কোনটা নিচে বসবে, আরেকবার ভাবো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_shotokora",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W092",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH004",
+    "student_answer": "0.15",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "যতটা আলো পড়ল তার কত ভাগ বিদ্যুৎ হলো",
+    "reasoning_banglish": "jotota alo porlo tar koto vag bidyut holo",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C016",
+      "PHY_CH04_C012"
+    ],
+    "feedback_bn": "কর্মদক্ষতার মানে ঠিক ধরেছ! 👍 উত্তরটা শতকরায় লিখেছ তো?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W004_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W093",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH005",
+    "student_answer": "78.9",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C012"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W094",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH005",
+    "student_answer": "78.9",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C012"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W095",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH005",
+    "student_answer": "5.26",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পুরো মাসে কত kWh লাগল তার দাম বের করতে হবে",
+    "reasoning_banglish": "puro mashe koto kWh laglo tar dam ber korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C012"
+    ],
+    "feedback_bn": "ঠিক পথে আছ! 👍 30 রাতে মোট কত kWh হলো, আরেকবার হিসাব করো।",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH04_W005_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W096",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH006",
+    "student_answer": "29.4",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W097",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH006",
+    "student_answer": "29.4",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W098",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH006",
+    "student_answer": "300",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "উচ্চতা কমলে জমা শক্তি কমে, ওজন গুণ উচ্চতা",
+    "reasoning_banglish": "uchchota komle joma shokti kome, ojon gun uchchota",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C006"
+    ],
+    "feedback_bn": "একদম ঠিক! 👍 পানির ওজন কত নিউটন, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W006_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W099",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH007",
+    "student_answer": "588",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "বিভব শক্তি গতিশক্তি হয়ে যায়",
+    "reasoning_banglish": "bivob shokti gotishokti hoye jay",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C005",
+      "PHY_CH04_C010"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 সেখান থেকে বেগ পেতে শেষ ধাপটা করেছ তো?",
+    "split": "validation",
+    "split_group_id": "G_PHY_CH04_W007_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W100",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH007",
+    "student_answer": "25.4",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "2gh এর বর্গমূল",
+    "reasoning_banglish": "2gh er borgomul",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C005",
+      "PHY_CH04_C010"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 গুণফল আর বর্গমূলটা আরেকবার হিসাব করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W007_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W101",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH008",
+    "student_answer": "ঘ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পানি আগে উঁচুতে থাকে, তারপর নিচে নামে",
+    "reasoning_banglish": "pani age uchute thake, tarpor niche name",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C009",
+      "PHY_CH04_C010"
+    ],
+    "feedback_bn": "ঠিক শুরু করেছ! 👍 উঁচুতে কোন শক্তি থাকে, আর সেটা কোন উত্তরে প্রথমে আছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W008_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W102",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH008",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "সবার শেষে বিদ্যুৎ পাওয়া যায়",
+    "reasoning_banglish": "shobar sheshe bidyut pawa jay",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C009",
+      "PHY_CH04_C010"
+    ],
+    "feedback_bn": "ঠিক! 👍 তোমার বেছে নেওয়া উত্তরে কি বিদ্যুৎ শেষে আছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W008_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W103",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH009",
+    "student_answer": "1.26e9",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W104",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH009",
+    "student_answer": "1.26e9",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W105",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH009",
+    "student_answer": "2.1e10",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "প্রতি সেকেন্ডের শক্তিকে যত সেকেন্ড চলল তা দিয়ে গুণ",
+    "reasoning_banglish": "proti second er shokti ke joto second chollo ta diye gun",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "একদম ঠিক নিয়ম! 👍 মেগা মানে কত, আর এক ঘণ্টায় কত সেকেন্ড, মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W009_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W106",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH010",
+    "student_answer": "9e10",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "E = mc² দিয়ে করতে হবে",
+    "reasoning_banglish": "E = mc² diye korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C014"
+    ],
+    "feedback_bn": "সূত্রটা ঠিক! 👍 c এর বর্গ নিলে 10 এর ঘাত কত হয়, আরেকবার দেখো।",
+    "split": "test",
+    "split_group_id": "G_PHY_CH04_W010_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W107",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH010",
+    "student_answer": "9e16",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভরকে আলোর বেগের বর্গ দিয়ে গুণ",
+    "reasoning_banglish": "vor ke alor beger borgo diye gun",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C014"
+    ],
+    "feedback_bn": "নিয়মটা ঠিক! 👍 ভরটা কেজিতে বসিয়েছ তো?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W010_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W108",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH011",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ক্ষমতা মানে প্রতি সেকেন্ডে কত শক্তি",
+    "reasoning_banglish": "khomota mane proti second e koto shokti",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "ঠিক বলেছ! 👍 তোমার উত্তরে কি 'প্রতি সেকেন্ডে' কথাটা আছে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W011_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W109",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH011",
+    "student_answer": "গ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ওয়াট মানে জুল প্রতি সেকেন্ড",
+    "reasoning_banglish": "watt mane joule proti second",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "একদম ঠিক! 👍 কোন উত্তরটা এই মানের সাথে মেলে?",
+    "split": "test",
+    "split_group_id": "G_PHY_CH04_W011_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W110",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH012",
+    "student_answer": "9800",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করতে হবে",
+    "reasoning_banglish": "gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C001",
+      "PHY_CH04_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W111",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH012",
+    "student_answer": "9800",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "গুণ করেছি",
+    "reasoning_banglish": "gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C001",
+      "PHY_CH04_C006"
+    ],
+    "feedback_bn": "গুণ করার ভাবনাটা ঠিক! 👍 এবার গুণফল আর এককটা আরেকবার মিলিয়ে দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_gun",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W112",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH012",
+    "student_answer": "980000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "পানির ওজনের বিরুদ্ধে যতটা উঁচুতে তুলল",
+    "reasoning_banglish": "panir ojoner biruddhe jotota uchute tullo",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C001",
+      "PHY_CH04_C006"
+    ],
+    "feedback_bn": "ভাবনাটা ঠিক! 👍 ওজন বের করে উচ্চতার সাথে হিসাবটা আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W012_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W113",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH013",
+    "student_answer": "70",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করতে হবে",
+    "reasoning_banglish": "vag korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W114",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH013",
+    "student_answer": "70",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করেছি",
+    "reasoning_banglish": "vag korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "ভাগ করার ভাবনাটা ঠিক! 👍 কোনটাকে কোনটা দিয়ে ভাগ করছ, আর একক কী, আরেকবার দেখো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_vag",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W115",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH013",
+    "student_answer": "7000",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "এক সেকেন্ডে কতটা কাজ হলো সেটাই ক্ষমতা",
+    "reasoning_banglish": "ek second e kotota kaj holo shetai khomota",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "ক্ষমতার মানে ঠিক ধরেছ! 👍 ভাগটা আরেকবার করো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W013_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W116",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH014",
+    "student_answer": "7",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ করে 100 দিয়ে গুণ করতে হবে",
+    "reasoning_banglish": "vag kore 100 diye gun korte hobe",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C016"
+    ],
+    "feedback_bn": "শতকরা বের করার ভাবনাটা ঠিক! 👍 কোনটা ওপরে আর কোনটা নিচে বসবে, আরেকবার ভাবো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_shotokora",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W117",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH014",
+    "student_answer": "7",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ভাগ দিয়ে 100 গুণ করেছি",
+    "reasoning_banglish": "vag diye 100 gun korsi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C016"
+    ],
+    "feedback_bn": "শতকরা বের করার ভাবনাটা ঠিক! 👍 কোনটা ওপরে আর কোনটা নিচে বসবে, আরেকবার ভাবো।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH01_S_shotokora",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W118",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH014",
+    "student_answer": "0.7",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "যত ক্ষমতা নিল তার কতটা কাজে লাগল",
+    "reasoning_banglish": "joto khomota nilo tar kotota kaje laglo",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C016"
+    ],
+    "feedback_bn": "ঠিক ভেবেছ! 👍 উত্তরটা শতকরায় লিখেছ তো?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W014_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W119",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH015",
+    "student_answer": "19.6",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "আগে কাজ বের করে তারপর সময় দিয়ে ভাগ",
+    "reasoning_banglish": "age kaj ber kore tarpor shomoy diye vag",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "ধাপগুলো ঠিক! 👍 কাজের হিসাবটা আরেকবার মেলাও।",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W015_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W120",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH015",
+    "student_answer": "1960",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "ওপরে উঠতে যে কাজ, সেটা প্রতি সেকেন্ডে কত",
+    "reasoning_banglish": "upore uthte je kaj, sheta proti second e koto",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015"
+    ],
+    "feedback_bn": "একদম ঠিক ভাবনা! 👍 কত সেকেন্ড লেগেছে, হিসাবে নিয়েছ তো?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W015_12",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W121",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH016",
+    "student_answer": "খ",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "তাড়াতাড়ি করলে ক্ষমতা বেশি",
+    "reasoning_banglish": "taratari korle khomota beshi",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C001"
+    ],
+    "feedback_bn": "ঠিক! 👍 তোমার উত্তরে কি মিতুর ক্ষমতা বেশি?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W016_11",
+    "source_type": "pedagogical_inference",
+    "review_status": "ai_drafted"
+  },
+  {
+    "reasoning_id": "PHY_CH04_W122",
+    "chapter_id": "PHY_CH04",
+    "challenge_id": "PHY_CH04_CH016",
+    "student_answer": "ক",
+    "answer_correct": false,
+    "reasoning_label": "sound",
+    "reasoning_bn": "কাজ দুজনেরই সমান, সময়টা আলাদা",
+    "reasoning_banglish": "kaj dujoneri shoman, shomoy ta alada",
+    "misconception_id": "",
+    "error_category": "",
+    "concept_ids": [
+      "PHY_CH04_C015",
+      "PHY_CH04_C001"
+    ],
+    "feedback_bn": "ঠিক ধরেছ! 👍 কাজ সমান রেখে কম সময়ে করলে কোনটা বাড়ে?",
+    "split": "train",
+    "split_group_id": "G_PHY_CH04_W016_12",
     "source_type": "pedagogical_inference",
     "review_status": "ai_drafted"
   }
