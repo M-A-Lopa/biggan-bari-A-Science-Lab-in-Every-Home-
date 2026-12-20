@@ -1,0 +1,395 @@
+{
+ "id": "SJ_C1",
+ "milestone": "SJ_M1",
+ "title_bn": "ফিসফিসে গ্রাম",
+ "intro_bn": "জগদীশ, গ্রামের গাছপালা যেন ফিসফিস করে কিছু বলছে! চলো, খুঁজে দেখি।",
+ "quests": [
+  {
+   "id": "walk",
+   "event": "walked",
+   "count": 1,
+   "target": "",
+   "text_bn": "হেঁটে গ্রামটা ঘুরে দেখো",
+   "bot_bn": "বাঁ পাশের জয়স্টিক ঘোরাও, আমি তোমার পাশেই আছি।"
+  },
+  {
+   "id": "clues",
+   "event": "clue",
+   "count": 3,
+   "target": "clue",
+   "text_bn": "লেন্স দিয়ে ৩টি লুকানো সূত্র খোঁজো",
+   "bot_bn": "কম্পাসের লাল কাঁটা সূত্রের দিক দেখায়। কাছে গিয়ে ‘দেখো’ চাপো।"
+  },
+  {
+   "id": "plant",
+   "event": "plant",
+   "count": 1,
+   "target": "plant",
+   "text_bn": "পুকুরপাড়ের অচেনা গাছটি দেখো",
+   "bot_bn": "পুকুরের সামনের ওই গাছটা ছুঁলেই পাতা নুয়ে পড়ে! কাছ থেকে দেখি চলো।"
+  },
+  {
+   "id": "experiment",
+   "event": "experiment",
+   "count": 1,
+   "target": "station",
+   "text_bn": "পাঠশালার টেবিলে গাছটি পরীক্ষা করো",
+   "bot_bn": "শুধু দেখলেই হবে না, পরীক্ষা করে প্রমাণ চাই! পাঠশালার সামনে টেবিল আছে।"
+  },
+  {
+   "id": "to_forest",
+   "event": "forest",
+   "count": 1,
+   "target": "exit",
+   "text_bn": "পুব দিকের পথে বনে যাও",
+   "bot_bn": "দারুণ আবিষ্কার! এবার পুব দিকের পথ ধরে বনে ঢুকি।"
+  },
+  {
+   "id": "mistlings",
+   "event": "mistling",
+   "count": 4,
+   "target": "enemy",
+   "text_bn": "কুয়াশা-ভূত সরিয়ে পথ পরিষ্কার করো",
+   "bot_bn": "সাবধান, কুয়াশা-ভূত! ‘রশ্মি’ ছোড়ো, আর কাছে এলে ‘তরঙ্গ’।"
+  },
+  {
+   "id": "puzzle",
+   "event": "puzzle",
+   "count": 2,
+   "target": "push",
+   "text_bn": "লুকানো চিহ্নে স্ফটিক দুটি ঠেলে বসাও",
+   "bot_bn": "লেন্স দিয়ে মাটির লুকানো চিহ্ন খোঁজো, তারপর স্ফটিক ঠেলে তার ওপর নাও।"
+  },
+  {
+   "id": "guardian",
+   "event": "guardian",
+   "count": 1,
+   "target": "boss",
+   "text_bn": "বনরক্ষকের পরীক্ষায় জয়ী হও",
+   "bot_bn": "ওর বুকের স্ফটিক পাথরে ঢাকা। ‘তরঙ্গ’ দিয়ে নীল স্ফটিক জ্বালাও, তারপর ওকে তার কাছে টেনে আনো!"
+  },
+  {
+   "id": "shard",
+   "event": "shard",
+   "count": 1,
+   "target": "shard",
+   "text_bn": "পর্যবেক্ষণ শার্ড তুলে নাও",
+   "bot_bn": "বনরক্ষক শান্ত হয়েছে। ওই দেখো, পর্যবেক্ষণ শার্ড!"
+  }
+ ],
+ "zones": {
+  "village": {
+   "title_bn": "ফিসফিসে গ্রাম",
+   "plan": "village_3d.json",
+   "spawn": [
+    -6,
+    8
+   ],
+   "objects": [
+    {
+     "kind": "clue",
+     "id": "OBS_ROOT",
+     "tex": "leaf",
+     "pos": [
+      -3.6,
+      -7.9
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "clue",
+     "id": "OBS_LOTUS",
+     "tex": "lotus",
+     "pos": [
+      -5.9,
+      1.6
+     ],
+     "h": 0.6
+    },
+    {
+     "kind": "clue",
+     "id": "OBS_SUN",
+     "tex": "specimen",
+     "pos": [
+      10.4,
+      1.2
+     ],
+     "h": 0.8
+    },
+    {
+     "kind": "plant",
+     "id": "OBS_TOUCH",
+     "tex": "bush",
+     "pos": [
+      2.6,
+      5.2
+     ],
+     "h": 1.2,
+     "prompt": "ছুঁয়ে দেখো",
+     "needs": "clues"
+    },
+    {
+     "kind": "station",
+     "id": "EXP_TOUCH",
+     "tex": "station",
+     "pos": [
+      1.2,
+      -8.6
+     ],
+     "h": 1.7,
+     "prompt": "পরীক্ষা করো",
+     "needs": "plant",
+     "solid": 1.0
+    },
+    {
+     "kind": "prop",
+     "id": "board",
+     "tex": "board",
+     "pos": [
+      4.4,
+      -8.7
+     ],
+     "h": 1.5,
+     "solid": 0.6
+    },
+    {
+     "kind": "energy",
+     "id": "v1",
+     "tex": "energy",
+     "pos": [
+      8.2,
+      -5.6
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "potion",
+     "id": "v2",
+     "tex": "potion",
+     "pos": [
+      -9.4,
+      8.4
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "toolkit",
+     "id": "v3",
+     "tex": "toolkit",
+     "pos": [
+      11.4,
+      5.6
+     ],
+     "h": 0.8
+    },
+    {
+     "kind": "exit",
+     "id": "forest_path",
+     "to": "forest",
+     "pos": [
+      17.5,
+      -4.4
+     ],
+     "prompt": "ফিসফিসে বন",
+     "needs": "experiment"
+    }
+   ]
+  },
+  "forest": {
+   "title_bn": "ফিসফিসে বন",
+   "plan": "forest_3d.json",
+   "spawn": [
+    0,
+    25
+   ],
+   "objects": [
+    {
+     "kind": "barrier",
+     "id": "b1",
+     "pos": [
+      0,
+      2
+     ],
+     "h": 3.2,
+     "until": "mistlings"
+    },
+    {
+     "kind": "push",
+     "id": "p1",
+     "tex": "energy",
+     "pos": [
+      -3.2,
+      -1.6
+     ],
+     "h": 1.5
+    },
+    {
+     "kind": "push",
+     "id": "p2",
+     "tex": "energy",
+     "pos": [
+      3.4,
+      -4.6
+     ],
+     "h": 1.5
+    },
+    {
+     "kind": "spot",
+     "id": "s1",
+     "pos": [
+      4.6,
+      -1.4
+     ]
+    },
+    {
+     "kind": "spot",
+     "id": "s2",
+     "pos": [
+      -4.4,
+      -5.0
+     ]
+    },
+    {
+     "kind": "clue",
+     "id": "OBS_MIST",
+     "tex": "leaf",
+     "pos": [
+      -3.6,
+      14.4
+     ],
+     "h": 0.7,
+     "extra": true
+    },
+    {
+     "kind": "barrier",
+     "id": "b2",
+     "pos": [
+      0,
+      -8.5
+     ],
+     "h": 3.2,
+     "until": "puzzle"
+    },
+    {
+     "kind": "potion",
+     "id": "f1",
+     "tex": "potion",
+     "pos": [
+      2.6,
+      20
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "energy",
+     "id": "f2",
+     "tex": "energy",
+     "pos": [
+      4.6,
+      7.6
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "potion",
+     "id": "f3",
+     "tex": "potion",
+     "pos": [
+      6.6,
+      -3.2
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "potion",
+     "id": "f4",
+     "tex": "potion",
+     "pos": [
+      -8.5,
+      -13
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "potion",
+     "id": "f5",
+     "tex": "potion",
+     "pos": [
+      8.5,
+      -21
+     ],
+     "h": 0.7
+    },
+    {
+     "kind": "resonance",
+     "id": "r1",
+     "tex": "energy",
+     "pos": [
+      -6,
+      -17.5
+     ],
+     "h": 1.9
+    },
+    {
+     "kind": "resonance",
+     "id": "r2",
+     "tex": "energy",
+     "pos": [
+      6,
+      -17.5
+     ],
+     "h": 1.9
+    },
+    {
+     "kind": "resonance",
+     "id": "r3",
+     "tex": "energy",
+     "pos": [
+      0,
+      -12.6
+     ],
+     "h": 1.9
+    },
+    {
+     "kind": "portal",
+     "id": "portal",
+     "tex": "portal_tree",
+     "pos": [
+      0,
+      -25.5
+     ],
+     "h": 11.5
+    }
+   ],
+   "enemies": [
+    [
+     -3,
+     18
+    ],
+    [
+     3.5,
+     15
+    ],
+    [
+     -2,
+     9
+    ],
+    [
+     4,
+     6.2
+    ]
+   ],
+   "boss": [
+    0,
+    -21.5
+   ],
+   "arena": [
+    -10.5,
+    -23.5,
+    10.5,
+    -10
+   ]
+  }
+ },
+ "start": "village"
+}
